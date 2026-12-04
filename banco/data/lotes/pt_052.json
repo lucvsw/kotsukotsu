@@ -1,0 +1,476 @@
+{
+ "lote": "pt_052",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Atenção: o texto a seguir refere-se às seis próximas questões.\n\n“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "T2": "Eu e ele No vertiginoso mundo dos computadores o meu, que devo ter há uns quatro ou cinco anos, já pode ser definido como uma carroça. Nosso convívio não tem sido muito confortável. Ele produz um texto limpo, e é só o que lhe peço. Desde que literalmente metíamos a mão no barro e depois gravávamos nossos símbolos primitivos com cunhas em tabletes até as laudas arrancadas da máquina de escrever para serem revisadas com esferográfica, não havia processo de escrever que não deixasse vestígio nos dedos. Nem o abnegado monge copiando escrituras na sua cela asséptica estava livre do tinteiro virado. Agora, não. Damos ordens ao computador, que faz o trabalho sujo por nós. Deixamos de ser trabalhadores braçais e viramos gerentes de texto. Ficamos pós‐industriais. Com os dedos limpos.\n\nMas com um custo. Nosso trabalho ficou menos respeitável. O que ganhamos em asseio perdemos em autoridade. A um computador não se olha de cima, como se olhava uma máquina de escrever. Ele nos olha na cara. Tela no olho. A máquina de escrever fazia o que você queria, mesmo que fosse a tapa. Já o computador impõe certas regras. Se erramos, ele nos avisa. Não diz “Burro!”, mas está implícito na sua correção. Ele é mais inteligente do que você. Sabe mais coisas, e está subentendido que você jamais aproveitará metade do que ele sabe. Que ele só desenvolverá todo o seu potencial quando estiver sendo programado por um igual. Isto é, outro computador. A máquina de escrever podia ter recursos que você também nunca usaria (abandonei a minha sem saber para o que servia “tabulador”, por exemplo), mas não tinha a mesma empáfia, o mesmo ar de quem só aguenta os humanos por falta de coisa melhor, no momento.\n\nEu e o computador jamais seríamos íntimos. Nosso relacionamento é puramente profissional. Mesmo porque, acho que ele não se rebaixaria ao ponto de ser meu amigo. E seu ar de reprovação cresce. Agora mesmo, pedi para ele enviar esta crônica para o jornal e ele perguntou: “Tem certeza?”\n\n(<b>Luís Fernando Veríssimo</b>)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-11",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Sabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão”.\n\nNesse fragmento do texto observamos que",
+   "alternativas": {
+    "A": "nem todos os delitos são punidos, porque falta modernização tecnológica e dedicação dos funcionários públicos.",
+    "B": "a sonegação fiscal tende a desaparecer no país, em função das providências legais tomadas contra ela.",
+    "C": "a conjunção “porém” faz a oposição, respectivamente, entre a legalidade e a ilegalidade.",
+    "D": "as providências legais aparecem sempre após a verificação de delitos.",
+    "E": "o termo “órgão” se refere ao termo anterior “supercomputadores”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-12",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“As Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.”\n\nAssinale a observação que está <u><b>em desacordo</b></u> com as informações e com a estruturação desse segmento textual.",
+   "alternativas": {
+    "A": "a forma do adjetivo “Estaduais” está errada, pois devia obrigatoriamente concordar com o substantivo “Fazenda”.",
+    "B": "o segmento entre parênteses mostra um exemplo da modernização dos órgãos de fiscalização.",
+    "C": "o termo “uso da tecnologia” indica uma valorização dos processos fiscalizatórios.",
+    "D": "o termo “para tratamento das informações recebidas” equivale a “para que se tratem as informações recebidas”.",
+    "E": "a locução “a fim de” mostra a finalidade das duas orações seguintes."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-13",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Sobre as siglas empregadas no texto – DF, TED, DOC, SPED – assinale a afirmativa <u><b>incorreta</b></u>.",
+   "alternativas": {
+    "A": "A sigla DOC corresponde à forma abreviada de “documento”.",
+    "B": "A sigla SPED tem sua explicação entre parênteses por não ser de amplo conhecimento do público.",
+    "C": "As siglas TED e DOC são vistas pelo autor do texto como de amplo conhecimento dos leitores.",
+    "D": "O emprego de siglas traz como uma de suas consequências a economia de espaço gráfico.",
+    "E": "Todas as letras das siglas correspondem a palavras significativas da expressão original."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-14",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“A Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.”\n\nNesse segmento do texto, o vocábulo “verdadeira” mostra o mesmo significado que na seguinte frase:",
+   "alternativas": {
+    "A": "Os caixas dos supermercados verificam sempre se as cédulas de alto valor recebidas são verdadeiras.",
+    "B": "As verdadeiras afirmações de Cristo deviam ser ouvidas com mais atenção, pois, não sendo falsas, geram o bem.",
+    "C": "As moedas achadas no navio naufragado são verdadeiras e foram cunhadas no século X.",
+    "D": "Os supercomputadores são verdadeiros espiões contra o crime.",
+    "E": "A única afirmação verdadeira do ministro foi desprezada pelos ouvintes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-25",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No modelo das três linhas, cada linha tem seu papel definido, e não há hierarquia entre elas.\n\nEm relação ao modelo, relacione a linha a sua respectiva função.\n\n1. Primeira linha 2. Segunda linha 3. Terceira linha ( ) Fornecer expertise e apoio; monitorar a implementação de recomendações; verificar questões relacionadas a riscos; analisar conformidade com as normas, regulamentos e comportamento ético. ( ) Executar atividades de acordo com as normas vigentes; gerenciar riscos; prestar contas aos Secretários Estaduais, Presidentes e Dirigentes das organizações públicas. ( ) Realizar auditorias sobre as atividades realizadas, avaliando a adequação e eficácia da governança e do gerenciamento de riscos; promover a prestação de contas das atividades da auditoria ao Chefe do Poder Executivo.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "1 – 3 – 2.",
+    "C": "2 – 1 – 3.",
+    "D": "2 – 3 – 1.",
+    "E": "3 – 1 – 2."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-57",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Nos últimos anos, mudanças significativas nos padrões de vida, comportamentos e expectativas têm produzido um pronunciado efeito no comportamento das pessoas nas organizações. A consequência desse processo evolutivo é a constante evolução e adequação das estruturas de gestão, que, cada vez mais, acontecem de forma mais rápida, muito em função das necessidades de mudança provocadas pelos ambientes nos quais as organizações estão inseridas.\n\nSobre a gestão de projetos, analise as afirmativas a seguir:\n\nI. O patrocinador do projeto é responsável pela ligação entre estruturas internas e externas do projeto. II. O gerente do projeto é um membro da alta gerência da organização que tem interesse real e autoriza formalmente o projeto. III. Muitas estruturas externas são formadas por circunstâncias que escapam ao controle do gerente do projeto.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II, apenas.",
+    "E": "III, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-1",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma carta (traduzida) de Van Gogh a seu irmão Théo, diz o seguinte:\n\nA respeito do Meerestille de Heine, que eu tinha copiado no teu caderno, não é? Há algum tempo atrás eu vi um quadro de Thijs Maris que me fez pensar nele.\n\nUma velha cidade da Holanda, com fileiras de casas num castanho avermelhado com oitões em escadinha e patamares nas portas, telhados cinzas, e portas brancas ou amarelas, vãos e cornijas, canais com barcos e uma grande ponte levadiça branca sob a qual se encontra uma chata com um homem ao leme, a casinha do guarda da ponte que se vê pela janela sentado em sua pequena escrivaninha.\n\nUm pouco mais longe no canal, uma ponte de pedra sobre a qual passam pessoas e uma charrete com cavalos brancos.\n\nÉ movimento por toda parte; um homem com um carrinho de mão, um outro apoiado no parapeito, olhando para a água, mulheres de preto com toucas brancas.\n\nNo primeiro plano, um cais com lajotas e um parapeito preto.\n\nAssinale a afirmação correta sobre esse fragmento textual.",
+   "alternativas": {
+    "A": "Trata-se de texto basicamente descritivo, com exceção do penúltimo parágrafo, de tipo narrativo.",
+    "B": "Há possíveis problemas na tradução do texto, como a ambiguidade no emprego de “nele”, no primeiro parágrafo.",
+    "C": "Ocorre nítida incoerência no segmento “portas brancas ou amarelas”, no segundo parágrafo.",
+    "D": "Há emprego indevido da preposição “sob” em lugar de “sobre” no segundo parágrafo.",
+    "E": "A expressão “Um pouco mais longe no canal”, no terceiro parágrafo, mostra ilogicidade, pois um quadro, sendo um plano, não tem profundidade."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-1-0.png"
+   ]
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-2",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a seguinte reflexão:\n\nA abelha vive fazendo cera. Sempre. E com tudo isto acontecendo, como é que a abelha consegue ser a imagem do labor incessante?\n\nSobre a estrutura e a composição desse pensamento, assinale a afirmativa <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "O advérbio “Sempre” é redundante, pois o verbo “viver” já indica uma ação interminável.",
+    "B": "A expressão “fazendo cera” aparece nesse pensamento com duplo sentido.",
+    "C": "O segmento “tudo isto” traz a ideia de uma grande quantidade de ações, sentido adequado ao contexto.",
+    "D": "A forma do pronome demonstrativo “isto” deveria ser substituída por “isso”, por referir-se a um termo anterior.",
+    "E": "A expressão “é que” é empregada enfaticamente, sem ligações sintáticas com os outros termos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-2-0.png"
+   ]
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-3",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um escritor americano deu a seguinte opinião sobre os aborígenes, ou seja, os primitivos habitantes de um país:\n\nGente de valor escasso que atravanca o solo de um país recém- descoberto. Mas logo deixa de atravancar, e passa a fertilizá-lo.\n\nSobre a estrutura e a significação desse pensamento, assinale a afirmativa adequada.",
+   "alternativas": {
+    "A": "O texto mostra uma visão positiva dos aborígenes, por seu eficiente trabalho com a terra.",
+    "B": "O fragmento textual mostra o desenvolvimento agrícola dos aborígenes, que aprendem novas técnicas de fertilização com os descobridores.",
+    "C": "O autor do texto critica a utilização de técnicas agrícolas antiquadas por parte dos aborígenes.",
+    "D": "O texto faz uma referência irônico-trágica ao fato de os descobridores matarem os aborígenes.",
+    "E": "O enunciador do texto faz referência à tentativa europeia de “civilizar” os aborígenes de países recém-descobertos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-4",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um folheto de conteúdo religioso trazia o seguinte fragmento textual, retirado do Velho Testamento:\n\nPor isso se chamou o seu nome Babel, porque ali confundiu o Senhor a linguagem de toda a terra, e dali os dispersou por toda a superfície dela.\n\nHá uma série de marcas que indicam claramente que esse fragmento textual foi retirado de um texto de maior extensão; entre essas marcas, assinale a única que foi <u><b>incorretamente</b></u> indicada.",
+   "alternativas": {
+    "A": "A expressão inicial “Por isso” se prende logicamente a motivos anteriormente citados.",
+    "B": "O possessivo “seu” também deve referir-se a um termo que não está presente neste segmento do texto.",
+    "C": "Os vocábulos “ali” e “dali” se referem a um lugar que não está indicado anteriormente neste segmento.",
+    "D": "O pronome pessoal “os” também não mostra o seu antecedente neste fragmento textual.",
+    "E": "O pronome pessoal “dela” não mostra neste segmento, como outros já citados, o antecedente a que se refere."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-5",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir mostram uma palavra ou expressão com duplo sentido, <u><b>à exceção de uma</b></u>. Assinale-a.",
+   "alternativas": {
+    "A": "Não ligue para os problemas da vida: eles não têm telefone.",
+    "B": "Neste ônibus o motorista é o único a ter assento permanente; o resto é passageiro.",
+    "C": "Se as abelhas vivem fazendo cera, como é que elas podem ser o símbolo do trabalho incessante?",
+    "D": "Problemas que vão embora sozinhos voltam sozinhos.",
+    "E": "Eles cortaram as relações, mas como a faca estava cega, reataram logo depois."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-6",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a modificação de uma oração reduzida para uma desenvolvida tenha sido feita de forma <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "Os estrangeiros terão de comer muito feijão para chegar à posição de maior banco do mundo. / para que cheguem.",
+    "B": "Não existe política cultural no Brasil. Existem pessoas que têm talento para captar dinheiro. / para que captem dinheiro.",
+    "C": "Negócios são negócios: alguns pagam para fazermos, outros nós pagamos para fazer. / para que façamos, para que façam.",
+    "D": "Falência é um procedimento da lei que permite pôr o dinheiro nos bolsos das calças e entregar o paletó aos credores. / que se ponha, que se entregue.",
+    "E": "A protelação é como um cartão de crédito: é muito divertido até você receber a conta. / até o recebimento da conta."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-7",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que se mostra inteiramente coerente.",
+   "alternativas": {
+    "A": "No México que é bom. Lá a gente recebe semanalmente, de 15 em 15 dias.",
+    "B": "Vou me aposentar cinco ou dez anos depois de morto.",
+    "C": "Há ocasiões em que a melhor decisão é não fazer nada.",
+    "D": "Você tem de prestar muita atenção se não souber para onde está indo, porque você pode não chegar lá.",
+    "E": "Se você não tem o que dizer, diga assim mesmo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-8",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto:\n\nA felicidade depende da habilidade que tenhamos naquelas atividades que consideramos importantes: somente se lhes damos um real valor aos pequenos detalhes cotidianos, poderemos ter instantes felizes. A felicidade absoluta não existe, e já que só podemos acessar os pequenos detalhes daquilo que nos interessa, devemos contentar-nos com isso. Por isso, a infelicidade é um sinal claro de nossa incompetência na arte de viver.\n\nSobre a estrutura e a significação desse texto, assinale a afirmação <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "O tema do texto gira em torno do que consiste a felicidade e o que viria a ser o seu oposto.",
+    "B": "A afirmação de que “A felicidade absoluta não existe” é de cunho pessoal do autor do texto, representando uma opinião.",
+    "C": "O raciocínio utilizado na estruturação argumentativa é do tipo dedutivo.",
+    "D": "O conector “Por isso” mostra a preocupação com o caráter lógico da argumentação.",
+    "E": "A tese do texto é a de que a infelicidade é fruto de nossa incompetência na arte de viver."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-9",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte fragmento textual:\n\nEra a primeira vez que viajava sozinha, mas não estava assustada; ao contrário, me parecia uma aventura agradável aquela profunda liberdade na noite. O sangue, depois daquela longa viagem, começava a circular nas pernas entumecidas e com um sorriso de assombro olhava aquela grande estação e os grupos que aguardavam o expresso e os que chegávamos com três horas de atraso.\n\nO cheiro especial, o grande rumor das pessoas, as luzes sempre tristes tinham para mim um grande encanto, já que envolvia todas as minhas impressões na maravilha de haver chegado finalmente a uma cidade grande, adorada em meus sonhos por ser desconhecida.\n\nComecei a seguir – uma gota numa corrente – o rumo da massa humana que, carregada de maletas, se aglomerava na saída. Minha bagagem era uma maleta pesada – porque estava cheia de livros – e a levava eu mesma com toda a força de minha juventude e de minha ansiosa expectativa.\n\nSobre a estrutura e a significação desse texto, assinale a afirmativa <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "O texto está narrado na primeira pessoa do singular e emprega preferencialmente o pretérito imperfeito do indicativo.",
+    "B": "O último período do texto é de tipo narrativo, mostrando a última ação de uma sequência.",
+    "C": "O narrador do texto é também o seu protagonista, com ponto de vista interno.",
+    "D": "Trata-se de uma narrativa linear, pois segue uma ordem cronologicamente temporal lógica.",
+    "E": "O último parágrafo começa por uma forma verbal no pretérito perfeito do indicativo, indicando uma ação que só acontece uma vez."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-10",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte fragmento textual:\n\nO desaparecimento dos dinossauros. Há atualmente duas teorias para tentar explicar a extinção dos dinossauros no fim do Cretáceo. A primeira alude à possibilidade de uma catástrofe cósmica, a propósito da qual foram feitas diversas opiniões: uma estrela teria explodido perto de nosso sistema solar e teria contaminado a Terra com radiações mortais; um meteorito gigante, com 10 quilômetros de diâmetro, que teria colidido com nosso planeta, causando uma gigantesca explosão que teria projetado uma grande quantidade de poeira e de vapor d’água na atmosfera, formando uma capa espessa que escondeu o Sol durante meses ou menos. O resultado teria sido o desaparecimento completo das plantas e da vida animal, de tudo o que depende da luz solar. Para apoiar essa tese, descobriu-se um elemento muito raro, o irídio, concentrado em sedimentos calcários nos últimos tempos do Cretáceo.\n\nSobre esse fragmento textual é correto observar que",
+   "alternativas": {
+    "A": "apesar de o início do texto falar de duas teorias, na verdade há três suposições explicativas para o desaparecimento dos dinossauros.",
+    "B": "o autor do texto interfere no que informa, mostrando claramente sua preferência por uma teoria.",
+    "C": "o texto se desenvolve na relação causa / consequência, mostrando uma teoria explicativa e as consequências encadeadas dela advindas.",
+    "D": "todas as ideias apresentadas no texto se apoiam na autoridade de quem o enuncia.",
+    "E": "não há qualquer preocupação em dar um caráter científico ao que é exposto."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-27",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Quinze vereadores da Câmara Municipal de Fortaleza apresentaram proposta de emenda da Lei Orgânica Municipal. Essa proposta foi aprovada e discutida em dois turnos, com interstício de quinze dias entre eles, sendo aprovada, em ambos, pelo voto de vinte e nove vereadores. Por fim, a emenda foi promulgada pelo Prefeito do Município de Fortaleza.\n\nÀ luz da sistemática estabelecida pela Lei Orgânica do Município de Fortaleza, é correto afirmar que essa narrativa",
+   "alternativas": {
+    "A": "não apresenta nenhuma irregularidade.",
+    "B": "somente apresenta irregularidade em relação à autoridade que promulgou a emenda.",
+    "C": "somente apresenta irregularidade em relação ao interstício entre os turnos de votação.",
+    "D": "apresenta irregularidade em relação ao número de vereadores que aprovou a proposta de emenda.",
+    "E": "apresenta irregularidade em relação ao número de vereadores que apresentou a proposta de emenda."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-29",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Joana, sacerdotisa da religião X, almejava montar um templo religioso no Município de Fortaleza.\n\nAo se inteirar dos requisitos previstos exclusivamente na Lei Orgânica desse ente federativo, concluiu corretamente que",
+   "alternativas": {
+    "A": "é dispensada a exigência de alvará de funcionamento para o templo religioso.",
+    "B": "deve requerer autorização, ao Poder Executivo, para a criação da associação religiosa que irá operar o templo.",
+    "C": "deve observar, por força do princípio da isonomia, os requisitos a serem cumpridos pela generalidade das associações.",
+    "D": "apenas deve solicitar alvará de funcionamento para o templo religioso, sendo dispensada a autorização para a criação da associação religiosa.",
+    "E": "deve obter certificação, junto à secretaria municipal competente, atestando a compatibilidade da prática religiosa com os interesses locais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-37",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Segundo o Art. 100, da Constituição Federal de 1988, os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim.\n\nSobre o tema apresentado, é firme a jurisprudência da Suprema Corte no sentido de que as empresas públicas e sociedades de economia mista",
+   "alternativas": {
+    "A": "não se submetem, em nenhuma hipótese, ao regime constitucional dos precatórios, pois a elas não são extensíveis os privilégios da Fazenda Pública.",
+    "B": "se submetem ao regime constitucional dos precatórios, ainda que exerçam atividade econômica em sentido estrito, por serem pessoas jurídicas de direito público.",
+    "C": "se submetem ao regime constitucional dos precatórios, desde que executem atividades em regime de concorrência.",
+    "D": "devem prestar, exclusivamente, serviços públicos de caráter essencial, em regime não concorrencial e não ter a finalidade primária de distribuir lucros para se submeterem ao regime constitucional dos precatórios.",
+    "E": "não se submetem ao regime constitucional dos precatórios, pois todas atuam em atividades econômicas em sentido estrito, sob pena de grave desiquilíbrio do mercado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-38",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Relacione as despesas à respectiva definição:\n\n1. Despesas de capital 2. Despesas extraorçamentárias 3. Despesas produtivas 4. Despesas correntes ( ) Gastos para a produção ou geração de novos bens ou serviços que integrarão o patrimônio público. ( ) Gastos de manutenção e funcionamento dos serviços públicos em geral. ( ) Despesas que não precisam de autorização legislativa para ser realizadas. ( ) Despesas que, além de satisfazer necessidades públicas, enriquecem o patrimônio do Estado ou aumentam a capacidade econômica do contribuinte.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 4 – 2 – 3.",
+    "B": "3 – 4 – 1 – 2.",
+    "C": "4 – 2 – 3 – 1.",
+    "D": "2 – 3 – 4 – 1.",
+    "E": "3 – 1 – 4 – 2."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-63",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a NBC TSP Estrutura Conceitual - Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público, a compreensibilidade é a qualidade da informação que permite que os usuários compreendam o seu significado.\n\nAlguns fenômenos econômicos e de outra natureza são complexos e difíceis de ser representados no Relatório Contábil de Propósito Geral das Entidades do Setor Público, de modo que alguns usuários podem precisar de ajuda de assistente para auxiliá-los em sua compreensão.\n\nNesse caso, a informação deve ser",
+   "alternativas": {
+    "A": "excluída do relatório.",
+    "B": "mencionada como Fato Relevante.",
+    "C": "incluída apenas em notas explicativas, com as devidas informações.",
+    "D": "incluída no relatório, com esforços para que seja compreensível para grande parte dos usuários.",
+    "E": "incluída no relatório, apenas quando considerada indispensável para a formação de opinião dos usuários."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-1",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "“No vertiginoso mundo dos computadores o meu, que devo ter há uns quatro ou cinco anos, já pode ser definido como uma carroça.”\n\nEstá implícito nessa frase do texto que",
+   "alternativas": {
+    "A": "o envelhecimento de computadores é muito rápido.",
+    "B": "o preço dos computadores há alguns anos era bem mais baixo.",
+    "C": "a posse de um computador por pouco tempo nos dá ideia de nossa velhice.",
+    "D": "os computadores tornam‐se lentos com o passar do tempo.",
+    "E": "o tempo de vida útil de um computador é mais longo a cada dia."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

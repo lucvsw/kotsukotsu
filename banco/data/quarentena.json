@@ -1,0 +1,5 @@
+[
+  {"fonte_pdf_sufixo": "065_SUSEP_001_01.pdf",
+   "motivo": "Gabarito trocado: o caderno 001 (Cargo 1) recebeu o gabarito do 002, porque o Gab_Definitivo_065_SUSEP_001_01.pdf tem descrição com erro de digitação na API do Cebraspe e não foi baixado. Sai da quarentena depois de baixar o gabarito e reconstruir o banco.",
+   "desde": "2026-11-27"}
+]

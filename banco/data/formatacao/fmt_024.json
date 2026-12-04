@@ -1,0 +1,471 @@
+{
+ "lote": "fmt_024",
+ "grupos": [
+  {
+   "grupo": "g330",
+   "caderno": "AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Em determinada economia, o preço do frete é dado por uma curva de demanda linear negativamente inclinada, tal como indica a figura precedente, e, quanto maior a quantidade transportada, menor será o preço do frete. A partir da situação hipotética apresentada, julgue os itens que se seguem, com base na teoria da elasticidade da demanda.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-45",
+     "numero": 45,
+     "formato": "CE",
+     "enunciado_extraido": "Os três pontos possuem a mesma elasticidade, já que apresentam a mesma inclinação.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-45-0.png"
+     ]
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-46",
+     "numero": 46,
+     "formato": "CE",
+     "enunciado_extraido": "O ponto A tem a maior elasticidade entre os demais pontos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-46-0.png"
+     ]
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-47",
+     "numero": 47,
+     "formato": "CE",
+     "enunciado_extraido": "A elasticidade seria zero se a curva de demanda fosse uma reta paralela ao eixo da quantidade.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-47-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-47-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g331",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Em economia, duas medidas muito usadas de bem-estar social são o excedente do consumidor e o excedente do produtor. A figura a seguir ajuda a entender esses conceitos. Dadas a curva de demanda e a curva de oferta de um mercado, ambas determinam um preço de equilíbrio p* e uma quantidade de equilíbrio q*. O excedente do consumidor é a área denotada por EC abaixo da curva de demanda, enquanto o excedente do produtor é a área denotada por EP acima da curva de oferta. O bem-estar social, nesse caso, é a soma W = EC + EP. Considere o mercado de um produto cuja demanda seja dada pela equação (D) qD = 100p –2, enquanto a oferta seja dada pela equação (S) qS = 800p. Isso marca o primeiro equilíbrio. Um choque de oferta faz a oferta mudar para (S1) qS = 100p. Temos, então, o segundo equilíbrio. A partir dessas informações, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-51",
+     "numero": 51,
+     "formato": "CE",
+     "enunciado_extraido": "O preço do segundo equilíbrio é o dobro do preço do primeiro equilíbrio.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-51-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-52",
+     "numero": 52,
+     "formato": "CE",
+     "enunciado_extraido": "No primeiro equilíbrio, o excedente do consumidor é o dobro do excedente do produtor.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-52-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-52-1.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-53",
+     "numero": 53,
+     "formato": "CE",
+     "enunciado_extraido": "Na passagem do primeiro para o segundo equilíbrio, apesar de o bem-estar social ter diminuído, o aumento de preço fez o excedente do produtor aumentar.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-53-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-53-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g332",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Tabela A Classes Freq.\n\n10-12 3 12-14 7 14-16 9 16-18 12 18-20 8 20-22 6 22-24 4 24-26 2 Tabela B Classes Freq.\n\n2-4 1 4-6 4 6-8 5 8-10 7 10-12 10 12-14 13 14-16 17 16-18 21 18-20 18 20-22 15 22-24 11 24-26 9 26-28 6 28-30 3 30-32 2 Com base nas tabelas de frequência A e B apresentadas anteriormente, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-56",
+     "numero": 56,
+     "formato": "CE",
+     "enunciado_extraido": "As médias aritméticas das séries A e B são idênticas, considerando o arredondamento até a segunda casa decimal.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-56-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-57",
+     "numero": 57,
+     "formato": "CE",
+     "enunciado_extraido": "O desvio-padrão da série B é menor do que o desvio-padrão da série A.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-57-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-57-1.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-58",
+     "numero": 58,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando a aproximação das séries A e B para uma Curva Normal, a probabilidade de os valores de ambas as distribuições estarem entre aproximadamente dois desvios-padrão de suas respectivas médias é de 95%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-58-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-58-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g333",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Os jogadores X e Y disputam um jogo estático, cada qual com duas estratégias possíveis: X1 ou X2 para o jogador X; e Y1 ou Y2 para o jogador Y. Ambos devem escolher simultaneamente uma de suas possíveis estratégias, considerando os ganhos apresentados na tabela a seguir, na qual os ganhos do jogador X são apresentados à esquerda e os ganhos do jogador Y são apresentados à direita.\n\nY Y1 Y2 X X1 4;8 0;0 X2 2;4 12;6 Assim, se o jogador X adotar a estratégia X1 e o jogador Y adotar a estratégia Y1, o jogador X ganhará 4 reais e o jogador Y ganhará 8 reais. Com base nessas informações, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-69",
+     "numero": 69,
+     "formato": "CE",
+     "enunciado_extraido": "O jogo não possui equilíbrio em estratégias dominantes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-69-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-70",
+     "numero": 70,
+     "formato": "CE",
+     "enunciado_extraido": "O par de estratégias (X1;Y1) é um equilíbrio de Nash em estratégias puras.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-70-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-70-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g334",
+   "caderno": "701_POLC_AL_CB1_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "O gráfico precedente mostra a composição da matriz elétrica brasileira de 2020. Com base nessas informações, julgue o item a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-25",
+     "numero": 25,
+     "formato": "CE",
+     "enunciado_extraido": "A matriz elétrica brasileira tem fontes de energia renováveis e não renováveis, e a forte dependência do petróleo para a geração de energia elétrica impacta os preços da oferta desse serviço e gera um processo inflacionário.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-POLC_AL_22-701_POLC_AL_CB1_01-25-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g335",
+   "caderno": "059_SEFAZRJANALISTA_003_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-46",
+     "numero": 46,
+     "formato": "ME",
+     "enunciado_extraido": "índice de preço ao preço nominal ano consumidor ovo carne bovina 2000 50 R$ 5 R$ 20 2010 140 R$ 7 R$ 50 2020 210 R$ 30 R$ 100 Com base nas informações da tabela precedente, na qual são apresentados o preço nominal de ovo e carne bovina, em reais, em três anos, bem como o índice de preço ao consumidor, que era igual a 100 no ano de 2008, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Aos preços de 2020, o preço real do ovo em 2010 é 40% maior que o respectivo valor corrigido no ano 2000.",
+      "B": "Aos preços reais de 2020, o preço da carne bovina corrigido é crescente em todo o período.",
+      "C": "A variação percentual do preço nominal da carne bovina foi de 100% entre os anos de 2000 e 2010.",
+      "D": "Verifica-se uma variação percentual negativa de 50% no preço do ovo entre os anos de 2000 e 2010, aos preços reais do ano 2000.",
+      "E": "O preço real da carne bovina em 2010, aos preços de 2000, seria de R$ 21,00."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-46-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g336",
+   "caderno": "059_SEFAZRJANALISTA_003_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-52",
+     "numero": 52,
+     "formato": "ME",
+     "enunciado_extraido": "A respeito do gráfico precedente, referente a uma curva ou fronteira de possibilidades de produção, em que x corresponde à quantidade de insumos e y, à quantidade produzida, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "O ponto c é eficiente quando comparado a d, mas ineficiente quando comparado a b.",
+      "B": "O ponto de maior produção é a.",
+      "C": "O ponto d, além de eficiente, é aquele com a maior produtividade.",
+      "D": "Comparado aos demais pontos, o ponto d é ineficiente.",
+      "E": "O ponto b, além de eficiente, é aquele com a maior produtividade."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-52-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g337",
+   "caderno": "059_SEFAZRJANALISTA_003_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-57",
+     "numero": 57,
+     "formato": "ME",
+     "enunciado_extraido": "Com base na teoria microeconômica, julgue os itens que se seguem, relativos à curva no gráfico precedente. I A curva z pode representar, segundo a teoria do produtor, diferentes quantidades de produção. II De acordo com a teoria do consumidor, a renda a1b2 representa a restrição orçamentária. III Consoante a teoria do produtor, A e B representam fatores de produção. Assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Apenas o item I está certo.",
+      "B": "Apenas o item II está certo.",
+      "C": "Apenas os itens I e III estão certos.",
+      "D": "Apenas os itens II e III estão certos.",
+      "E": "Todos os itens estão certos."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-57-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g338",
+   "caderno": "9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-10",
+     "numero": 10,
+     "formato": "ME",
+     "enunciado_extraido": "As empresas A e B, de mobilidade urbana, disputam licitação para operar um novo corredor de transporte. Cada empresa pode escolher entre oferecer tarifa baixa ou tarifa alta. Os lucros esperados (em milhares de reais) correspondem aos valores apresentados na seguinte tabela. empresa B tarifa baixa tarifa alta tarifa baixa (20, 20) (30, 10) empresa A tarifa alta (10, 30) (25, 25) Considerando esse jogo simultâneo e as informações precedentes, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "O jogo representa um dilema dos prisioneiros clássico.",
+      "B": "O equilíbrio de Nash ocorrerá se ambas as empresas escolherem tarifa alta.",
+      "C": "O equilíbrio de Nash ocorrerá se ambas as empresas escolherem tarifa baixa.",
+      "D": "A empresa A obterá maior lucro se escolher tarifa baixa, independentemente da escolha feita pela empresa B.",
+      "E": "A estratégia dominante para ambas as empresas é escolher tarifa alta."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-10-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g339",
+   "caderno": "990_TCEPR_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-63",
+     "numero": 63,
+     "formato": "ME",
+     "enunciado_extraido": "Na representação gráfica de um equilíbrio de mercado, as áreas delimitadas pelas curvas de oferta (S) e de demanda (D) e, ocasionalmente, pelos eixos coordenados servem de referência para avaliar se determinada política ou intervenção no mercado aumenta ou reduz o bem-estar dos consumidores e dos produtores. O gráfico a seguir ilustra como ocorre uma política de controle de preços que impõe um preço máximo pelo qual o produto pode ser vendido: em um mercado totalmente livre, o equilíbrio ocorreria ao preço p*, sendo transacionadas q* unidades; sob o regime de preço máximo, o equilíbrio ocorre ao preço pm, para qm unidades do produto, sendo, neste caso, a demanda maior que a quantidade ofertada, de modo que serão transacionadas apenas as unidades que as empresas decidirem ofertar. Com base nessas informações, e considerando-se as regiões identificadas pelos algarismos romanos de I a V no gráfico, é correto afirmar que, após a execução da política de preço máximo, o excedente do consumidor será dado pela área definida por",
+     "alternativas_extraidas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "II + IV.",
+      "D": "I + II + III.",
+      "E": "III + V."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-63-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g340",
+   "caderno": "990_TCEPR_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-65",
+     "numero": 65,
+     "formato": "ME",
+     "enunciado_extraido": "No modelo clássico de monopólio, não é possível determinar uma curva de oferta para o monopolista, uma vez que a decisão de quanto produzir para maximizar o lucro depende da curva de demanda do mercado. Todavia, é costume usar uma representação gráfica simplificada do mercado para determinar a perda de bem-estar social devida ao monopólio, a exemplo do gráfico a seguir, em que: a curva D representa a demanda do mercado; a curva R, a receita marginal; e qm é a quantidade que será produzida pelo monopolista. A partir das informações precedentes, é correto afirmar que, no gráfico apresentado, a curva C representa",
+     "alternativas_extraidas": {
+      "A": "a demanda individual do monopolista.",
+      "B": "o lucro do monopolista.",
+      "C": "o custo total do monopolista.",
+      "D": "o custo marginal do monopolista.",
+      "E": "o excedente do produtor."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-65-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g341",
+   "caderno": "990_TCEPR_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-68",
+     "numero": 68,
+     "formato": "ME",
+     "enunciado_extraido": "Em um jogo de dois agentes, A e B, o agente A pode escolher entre as ações H, M ou L, e o agente B pode escolher entre as ações E, C ou D. O payoff para os dois agentes está indicado na tabela a seguir, em que o primeiro número do par ordenado é o resultado para o agente A, e o segundo número, o resultado para o agente B. B E C D H (2, 5) (1, 8) (4, 1) A M (3, 3) (0, 0) (2, 4) L (7, 4) (4, 5) (3, 3) Com base nas informações precedentes, julgue os seguintes itens, a respeito do referido jogo. I A estratégia M é dominada por L para o agente A. II O perfil em que A escolhe L e B escolhe E é um equilíbrio de Nash. III O equilíbrio de Nash do jogo é Pareto-ótimo. Assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Nenhum item está certo.",
+      "B": "Apenas o item II está certo.",
+      "C": "Apenas o item III está certo.",
+      "D": "Apenas os itens I e II estão certos.",
+      "E": "Apenas os itens I e III estão certos."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-68-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g342",
+   "caderno": "378_ABIN_002_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Sabendo que as funções F(x) e G(x) são funções distribuição de probabilidade e considerando a escolha do consumidor em um ambiente de risco, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ABIN_17-378_ABIN_002_01-87",
+     "numero": 87,
+     "formato": "CE",
+     "enunciado_extraido": "Se F(x) possui dominância estocástica de primeira ordem sobre G(x), então, no plano probabilidade-retorno, o gráfico de F estará sempre abaixo do gráfico de G.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ABIN_17-378_ABIN_002_01-87-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g343",
+   "caderno": "ANAC12_CBNM3_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "[ℓ1] A demanda por transporte aéreo doméstico de passageiros cresceu 7,65% em setembro deste ano em relação ao mês de setembro de 2011. Trata-se do maior nível de [ℓ4] demanda para o mês de setembro desde o início da série de medições, em 2000. De janeiro a setembro de 2012, a demanda acumulada apresentou crescimento de 7,30% e a oferta [ℓ7] ampliou-se em 5,52% em relação ao mesmo período de 2011. Entretanto, a oferta (assentos-quilômetros oferecidos – ASK), no mês de setembro, apresentou queda de 2,13%, após oito [ℓ10] anos consecutivos de crescimento, sendo essa a primeira redução de oferta para o mês de setembro desde 2003.\n\nA taxa de ocupação dos voos domésticos de [ℓ13] passageiros alcançou 75,57% em setembro de 2012, enquanto, no mesmo mês, em 2011, essa taxa foi de 68,71%, o que representou uma melhora de 9,99%. A taxa de ocupação [ℓ16] registrada é a mais alta para o mês de setembro desde o início da série em 2000. De janeiro a setembro de 2012, a taxa de ocupação cresceu 1,69%, passando de 70,81%, em 2011, [ℓ19] para 72,01%, em 2012.\n\nA taxa de ocupação dos voos internacionais operados por empresas brasileiras alcançou 82,80% em setembro de [ℓ22] 2012, ao passo que, no mesmo mês, em 2011, a taxa foi de 82,60%, o que representa uma variação positiva de 0,23%. Entretanto, a demanda do transporte aéreo [ℓ25] internacional de passageiros das empresas aéreas brasileiras apresentou redução de 2,43% em setembro de 2012 em relação ao mesmo mês de 2011.\n\nInternet: <www.anac.gov.br> (com adaptações). Com relação às ideias e a aspectos linguísticos do texto acima, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANAC_12-ANAC12_CBNM3_01-8",
+     "numero": 8,
+     "formato": "CE",
+     "enunciado_extraido": "As palavras “início” e “série” recebem acento gráfico com base em regras gramaticais distintas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANAC_12-ANAC12_CBNM3_01-8-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANAC_12-ANAC12_CBNM3_01-8-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g344",
+   "caderno": "106ANATEL14_009_21.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "jogador b estratégia BBB BB B jogador a AAA 2 , 10 12 , 8 10 , 2 AA 10 , 2 12 , 8 2 , 10 A 8 , 12 14 , 14 8 , 12 A tabela acima mostra a matriz de pagamentos (payoffs) que descreve determinado jogo. Tendo como referência essa tabela, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-56",
+     "numero": 56,
+     "formato": "CE",
+     "enunciado_extraido": "Um dos jogadores apresenta estratégia dominada.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-56-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-57",
+     "numero": 57,
+     "formato": "CE",
+     "enunciado_extraido": "O único equilíbrio de Nash em estratégias puras é o resultado (A, BB).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-57-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-57-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g345",
+   "caderno": "106ANATEL14_009_21.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "A respeito das trocas analisadas pelo diagrama de Edgeworth, julgue o item a seguir, supondo que haja preferências convexas.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-58",
+     "numero": 58,
+     "formato": "CE",
+     "enunciado_extraido": "Uma troca feita a partir de uma alocação ineficiente, ainda que melhore a situação de dois indivíduos, não resultará necessariamente em uma alocação eficiente.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-58-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

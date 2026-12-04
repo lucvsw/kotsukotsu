@@ -1,0 +1,354 @@
+{
+ "lote": "fmt_025",
+ "grupos": [
+  {
+   "grupo": "g346",
+   "contexto": "Com relação à aplicação dos conceitos básicos de microeconomia, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-72",
+     "enunciado": "O gráfico que relaciona a demanda de determinado bem com o preço de outro bem, que seja substituto ou concorrente do primeiro, apresenta uma inclinação crescente.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-73",
+     "enunciado": "Um servidor recém-nomeado da ANTAQ foi testado pelo seu supervisor, que lhe pediu que desenhasse um gráfico da curva de oferta de transportes aquaviários, demonstrando uma elevação na quantidade ofertada decorrente do aumento de preço desse tipo de serviço. Nessa situação hipotética, para atender corretamente à solicitação recebida, o referido servidor deve apresentar um gráfico com deslocamento da curva de oferta para a direita.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g347",
+   "contexto": "Acerca das teorias de atuação dos agentes econômicos em relação aos diversos tipos de bens, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-103",
+     "enunciado": "Considere que em cada célula da matriz de ganhos de um jogo hipotético, mostrada na tabela abaixo, o primeiro e o segundo número correspondem, respectivamente, ao ganho do jogador A e ao ganho do jogador B.\n\n| | | jogador B: esquerda | jogador B: direita |\n|---|---|:---:|:---:|\n| jogador A | alto | 0, 0 | 2, −1 |\n| jogador A | baixo | 2, 0 | 1, 3 |\n\nNessa situação, é correto afirmar que o par 1, 3 constitui o equilíbrio de Nash.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "A matriz de ganhos não estava no recorte; transcrita do PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g348",
+   "contexto": "A teoria contemporânea da administração apresenta o gerenciamento de projetos e processos como soluções efetivas para o enfrentamento dos atuais cenários de instabilidade do mercado. A respeito desse assunto e de múltiplos aspectos a ele relacionados, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-53",
+     "enunciado": "Em organizações, é comum surgirem problemas, e caberá ao administrador solucioná-los. Dessa forma, o tomador de decisões deverá lançar mão de algumas técnicas acessórias ao ciclo do processo decisório, sendo o diagrama de causa e efeito e o princípio de Pareto recursos utilizados na etapa de diagnóstico de problemas.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g349",
+   "contexto": "| preço (R$) | demanda (quantidade) | oferta (quantidade) |\n|---:|---:|---:|\n| 30 | 11 | 7 |\n| 40 | 10 | 8 |\n| 50 | 9 | 9 |\n| 60 | 8 | 10 |\n\nConsiderando a tabela acima, que apresenta as quantidades demandadas e ofertadas de um produto, aos diferentes preços, relativos a um mercado em concorrência perfeita, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-51",
+     "enunciado": "O preço de equilíbrio de mercado é igual a R$ 55,00.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-52",
+     "enunciado": "Se o preço do produto for R$ 40,00, o módulo da elasticidade-preço da demanda será igual a 0,40, o que caracteriza a demanda como inelástica ao preço.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-53",
+     "enunciado": "Se o preço do produto for R$ 40,00, o módulo da elasticidade-preço da oferta será igual a 0,50, o que caracteriza a oferta como elástica ao preço.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-54",
+     "enunciado": "Se o preço máximo para a compra for fixado em R$ 60,00, haverá escassez de produto.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g350",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_RS_17-368_SEFAZRS_002_01-161",
+     "enunciado": "Para um mercado hipotético, que opera em concorrência perfeita, as quantidades demandadas e ofertadas bem como os respectivos preços, em unidades monetárias (UM), estão descritos na tabela a seguir.\n\n| preço | demanda | oferta |\n|---:|---:|---:|\n| 10 | 7 | 3 |\n| 20 | 6 | 4 |\n| 30 | 5 | 5 |\n| 40 | 4 | 6 |\n\nCom relação a essa economia, assinale a opção correta.",
+     "alternativas": {
+      "A": "Se o preço for fixado em 40 UM, haverá excesso de demanda.",
+      "B": "Ao preço de 20 UM, a elasticidade-preço da oferta, em valor absoluto, será igual a 0,5, sendo, portanto, inelástica.",
+      "C": "Ao preço de 30 UM, a elasticidade-preço da demanda será maior que a elasticidade-preço da oferta, em valores absolutos.",
+      "D": "Ao preço de 30 UM, a elasticidade-preço da demanda, em valor absoluto, será igual 0,5, sendo, portanto, inelástica.",
+      "E": "O preço de equilíbrio será de 35 UM."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g351",
+   "contexto": "Figura: gráfico intitulado \"Imposto sobre emissões\". Eixo vertical \"$\"; eixo horizontal com \"redução\" (seta para a direita, a partir da origem), o ponto e* e \"emissão\" (seta para a esquerda, em direção a e = 0, na extremidade direita). A curva de benefício marginal é uma reta decrescente que parte do eixo vertical (em cima, à esquerda) e chega ao eixo horizontal em e = 0. A curva de custo marginal de redução da poluição é uma reta crescente que parte da origem e sobe até o canto superior direito, na vertical que passa por e = 0. As duas curvas se cruzam no ponto em que a linha horizontal \"nível ótimo\" (imposto por unidade de poluição) as intercepta, sobre a vertical de e*. Áreas: acima da linha horizontal, A (entre o eixo vertical e a vertical de e*, abaixo da curva de benefício marginal) e G (entre a vertical de e* e a vertical de e = 0, abaixo da curva de custo marginal); abaixo da linha horizontal, à esquerda de e*: B (acima da curva de custo marginal) e C (abaixo da curva de custo marginal); à direita de e*: F (acima da curva de benefício marginal) e D (abaixo da curva de benefício marginal).\n\nSuponha que o nível ótimo de poluição <b>e*</b> seja dado pela interseção das curvas de benefício marginal e custo marginal de controle da poluição, representadas no gráfico acima. Considere, ainda, que esse nível ótimo é atingido mediante a fixação de um imposto, por unidade de poluição, representado pela linha horizontal no gráfico. Considerando essas informações, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_009_9-101",
+     "enunciado": "No equilíbrio eficiente, no sentido de Pareto, a arrecadação do governo decorrente da imposição do imposto sobre poluição é dada pela área A + B + C.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "A descrição das áreas do gráfico está no contexto; manter o recorte é prudente porque a posição exata das regiões A a G importa."
+    },
+    {
+     "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_009_9-102",
+     "enunciado": "A curva de benefício marginal corresponde ao valor monetário, atribuído pela sociedade, de se atingir diferentes níveis de redução de poluição.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g352",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-68",
+     "enunciado": "Figura: gráfico com eixo vertical \"quantidade\" (marcas em 10, 20, 30, 40, 50 e 60) e eixo horizontal \"tempo\". Há uma linha horizontal contínua no nível 10 e outra no topo, pouco acima do nível 60, que marca o nível máximo. A curva em dente de serra: o estoque parte do nível máximo (pouco acima de 60), decresce linearmente até o nível 10, onde sobe verticalmente de volta ao máximo; repete a queda e, no terceiro ciclo, também decresce até 10 e sobe verticalmente. Uma linha tracejada horizontal em torno do nível 36 (entre 30 e 40) cruza a curva no meio de cada queda; desses cruzamentos descem linhas tracejadas verticais até o eixo do tempo. O segmento a (seta de duas pontas) vai da primeira linha tracejada vertical (primeiro cruzamento com o nível tracejado) até a segunda linha tracejada vertical (segundo cruzamento), ou seja, de um cruzamento ao seguinte. O segmento b (seta de duas pontas, logo abaixo) vai da primeira linha tracejada vertical até a linha vertical do instante em que o estoque chega a 10 e é reposto (a subida vertical).\n\nFonte: M. Dias. <i>Administração de materiais: uma abordagem logística</i>. 5.ª ed. São Paulo: Atlas, 2010, p. 53 (com adaptações).\n\nA curva dente de serra mostrada acima representa os níveis de estoque de determinado material de consumo em uma empresa de calçados. Com base nesse gráfico, assinale a opção correta.",
+     "alternativas": {
+      "A": "É correto afirmar que o sistema de controle de estoques utilizado para o item é o sistema das revisões periódicas.",
+      "B": "O segmento <i>b</i> representa o intervalo de reposição.",
+      "C": "O segmento <i>a</i> representa o período de revisão.",
+      "D": "O ponto de pedido é de 10 unidades.",
+      "E": "Não existe estoque mínimo."
+     },
+     "precisa_imagem": true,
+     "obs": "Gráfico de estoque com posição relativa dos segmentos a e b; descrição feita, mas o recorte ajuda."
+    }
+   ]
+  },
+  {
+   "grupo": "g353",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-53",
+     "enunciado": "Considere as curvas de demanda abaixo:\n\nFigura: gráfico com eixo vertical \"p\" e eixo horizontal \"y\". Há uma linha horizontal no nível p* (\"Preço de mercado\"), rotulada \"Curva de demanda com que a empresa se defronta\", que vai do eixo vertical até o ponto em que encontra a curva \"Demanda de mercado\". A curva \"Demanda de mercado\" é decrescente e convexa: parte do alto, desce íngreme, cruza a linha horizontal em p* e continua descendo suavemente para a direita.\n\n(Gráfico extraído do livro Microeconomia, Hal Varian)\n\nCom base nesse gráfico, é possível concluir que se trata de um mercado",
+     "alternativas": {
+      "A": "monopolista.",
+      "B": "oligopolista.",
+      "C": "de concorrência monopolística.",
+      "D": "competitivo.",
+      "E": "discriminatório de preços."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g354",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--48",
+     "enunciado": "Considere os dados de produção e custo de uma empresa hipotética no curto prazo apresentados na tabela a seguir.\n\n| Q | CFT | CVT | CT | CMg | CFMe | CVMe | CTMe |\n|---:|---:|---:|---:|---:|---:|---:|---:|\n| 0 | 50 | 0 | | - | - | - | - |\n| 1 | 50 | 50 | | | | | |\n| 2 | 50 | 78 | | | | | |\n| 3 | 50 | 98 | | | | | |\n| 4 | 50 | 112 | | | | | |\n| 5 | 50 | 130 | | | | | |\n| 6 | 50 | 150 | | | | | |\n| 7 | 50 | 175 | | | | | |\n| 8 | 50 | 204 | | | | | |\n\n<b>Legenda:</b> Q = Nível de Produção, CFT = Custo Fixo (CF) Total, CVT = Custo Variável (CV) Total, CT = Custo Total, CMg = Custo Marginal, CFMe = CF Médio, CVMe = CV Médio, CTMe = CT Médio.\n\nCom base na análise da tabela (realizando os cálculos necessários para Custo Total, Custo Marginal, Custo Fixo Médio, Custo Variável Médio e Custo Total Médio) e nos princípios da Teoria da Produção e de Custos, assinale a afirmativa correta.",
+     "alternativas": {
+      "A": "O CMg atinge seu ponto mínimo em Q=4 (CMg=14), e as curvas de CVMe e CTMe apresentam formato em \"U\" no curto prazo, com o CMg interceptando-as em seus respectivos pontos mínimos.",
+      "B": "O ponto de maior eficiência de produção, onde o CTMe é minimizado, ocorre em Q=6, momento a partir do qual a empresa deveria cessar a produção.",
+      "C": "A Lei dos Rendimentos Marginais Decrescentes implica que o CMg e o CVMe diminuem continuamente à medida que a produção aumenta, tornando a produção mais eficiente indefinidamente.",
+      "D": "O CFMe, ao ser diluído por um volume maior de produção, inicialmente cresce e depois decresce, sendo o principal fator para o formato em \"U\" do CTMe.",
+      "E": "Quando o CMg é menor que o CVMe, este último está em sua fase de crescimento, e quando o CMg é maior, o CVMe está em sua fase de declínio."
+     },
+     "precisa_imagem": false,
+     "obs": "As colunas CT, CMg, CFMe, CVMe e CTMe estão em branco na prova (para o candidato calcular)."
+    }
+   ]
+  },
+  {
+   "grupo": "g355",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-57",
+     "enunciado": "Suponha que duas firmas tenham que decidir simultaneamente entre fixar um preço alto (A) ou baixo (B) em um mercado. Os lucros obtidos a partir do resultado de suas ações estão na tabela a seguir.\n\n| | | <b>Firma2</b> | |\n|---|---|---|---|\n| | | A | B |\n| <b>Firma1</b> | A | (10, 10) | (20, 5) |\n| | B | (5, 20) | (15, 15) |\n\nO primeiro número dentro de cada parêntese é o lucro da firma 1 e o segundo, o da firma 2.\n\nUm equilíbrio do jogo é dado por {X,Y}, sendo X a estratégia da firma 1 (A ou B) e Y a da firma 2 (A ou B).\n\nOs equilíbrios cooperativo e de Nash em estratégias puras são, respectivamente,",
+     "alternativas": {
+      "A": "{A, A} e {B, B}.",
+      "B": "{B, B} e {A, A}.",
+      "C": "{B, B} e {B, B}.",
+      "D": "{A, A} e não existe.",
+      "E": "não existe e {A.A}."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g356",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-36",
+     "enunciado": "A figura a seguir mostra a curva de custo de produção de uma empresa hipotética.\n\nFigura: gráfico com eixo vertical \"Custo [em milhares de R$]\" (marcas em 10, 12 e 20) e eixo horizontal \"Quantidade [milhares de unidades]\" (marcas em 1, 2, 3, 4 e 5). A curva é uma linha crescente formada por dois segmentos retos: parte do ponto (0, 10) no eixo vertical, passa por (2, 12) e segue até (5, 20). Linhas tracejadas ligam o ponto (2, 12) aos eixos e o ponto (5, 20) aos eixos.\n\nApós a análise da curva, é correto afirmar que",
+     "alternativas": {
+      "A": "o custo fixo de produção é de R$ 20.000,00.",
+      "B": "o custo de produção não varia em função da quantidade de bens produzidos.",
+      "C": "o custo marginal de produção para aumentar a produção de 1 mil para 2 mil unidades é de R$ 1.000,00 por unidade.",
+      "D": "o custo marginal de produção para aumentar a produção de 1 mil para 2 mil unidades é de R$ 1,00 por unidade.",
+      "E": "o custo de produção para mil unidades é R$ 12.000,00."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g357",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-2",
+     "enunciado": "Suponha uma sociedade que produza laranjas (eixo horizontal) e bananas (eixo vertical), cuja fronteira de possibilidades de produção é representada pelo gráfico a seguir.\n\nFigura: gráfico com eixo horizontal (laranjas) e eixo vertical (bananas) e uma fronteira de possibilidades de produção côncava (arco que parte do eixo vertical e desce até o eixo horizontal). O ponto A está na região abaixo da fronteira, o ponto B está sobre a fronteira e o ponto C está acima da fronteira (fora, no canto superior direito).\n\nNote que há três capacidades produtivas:\n\n<b>A</b> está abaixo da fronteira, <b>B</b> está sob a fronteira e <b>C</b> está acima da fronteira.\n\nAssim, as situações de pleno emprego, capacidade ociosa e inexistência de tecnologia produtiva são representadas, respectivamente, por",
+     "alternativas": {
+      "A": "A, B e C.",
+      "B": "A, C e B.",
+      "C": "B, A e C.",
+      "D": "B, C e A.",
+      "E": "C, A e B."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g358",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-88",
+     "enunciado": "Considere o gráfico a seguir, referente ao modelo IS-LM.\n\nFigura: gráfico com eixo vertical \"r\" e eixo horizontal \"Y\". A curva LM é uma reta crescente; a curva IS é decrescente e convexa; elas se cruzam no centro, dividindo o plano em quatro regiões. Em cada região há um ponto com duas setas (uma horizontal e uma vertical): região I (no alto, acima da LM): seta horizontal para a esquerda e seta vertical para baixo; região II (à esquerda): seta horizontal para a direita e seta vertical para baixo; região III (embaixo, abaixo da LM): seta horizontal para a direita e seta vertical para cima; região IV (à direita, acima da curva IS): seta horizontal para a esquerda e seta vertical para cima. Os rótulos I, II, III e IV ficam ao lado de cada ponto.\n\nFonte: Lopes e Vasconcellos. Manual de Macroconomia. USP.\n\nConsidere as seguintes siglas:\n\nEOB: excesso de oferta de bens;\n\nEOM: excesso de oferta de moeda;\n\nEDB: excesso de demanda por bens;\n\nEDM: excesso de demanda de moeda.\n\nAssinale a opção que indica uma correspondência correta entre essas siglas e suas respectivas regiões.",
+     "alternativas": {
+      "A": "I: EOM e EOB.",
+      "B": "I: EOM e EDB.",
+      "C": "II: EDM e EOB.",
+      "D": "III: EDM e EOB.",
+      "E": "IV: EOM e EDB."
+     },
+     "precisa_imagem": true,
+     "obs": "A descrição das setas é aproximada; o recorte é necessário para identificar as regiões I a IV."
+    }
+   ]
+  },
+  {
+   "grupo": "g359",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-81",
+     "enunciado": "Suponha que o mercado de chocolate do país Abust se encontre em equilíbrio \\(E_0 = (Q_0, P_0)\\) ilustrado no gráfico abaixo.\n\nFigura: gráfico com eixo vertical \"Preço de barra de chocolate\" (marcas de 0 a 7) e eixo horizontal \"Quantidade de barras de chocolate\" (marcas de 0 a 6). A curva de oferta (tracejada) é crescente e a curva de demanda (contínua) é decrescente e convexa. Elas se cruzam no ponto \\(E_0\\), com preço \\(P_0\\) (em torno de 3,7, entre 3 e 4) e quantidade \\(Q_0\\) (em torno de 3,2, entre 3 e 4); linhas de referência ligam \\(E_0\\) a \\(P_0\\) no eixo vertical e a \\(Q_0\\) no eixo horizontal.\n\nConsidere, agora, que haja um choque no mercado de açúcar (insumo para a fabricação das barras de chocolate) que eleve seus preços. O novo equilíbrio \\(E_1 = (Q_1, P_1)\\) no mercado de chocolates será dado por:",
+     "alternativas": {
+      "A": "\\(Q_1 > Q_0\\) e \\(P_1 > P_0\\);",
+      "B": "\\(Q_1 < Q_0\\) e \\(P_1 > P_0\\);",
+      "C": "\\(Q_1 < Q_0\\) e \\(P_1 < P_0\\);",
+      "D": "\\(Q_1 > Q_0\\) e \\(P_1 < P_0\\);",
+      "E": "\\(Q_1 = Q_0\\) e \\(P_1 = P_0\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g360",
+   "contexto": "As questões abaixo referem-se ao gráfico 1 a seguir:\n\nOs termos S e D se referem, respectivamente, às curvas de oferta e demanda atuais por gasolina no Brasil.\n\nFigura: gráfico 1, com \"Preço da gasolina\" no eixo vertical e \"Quantidade de gasolina\" no eixo horizontal. Duas retas de oferta positivamente inclinadas, \\(S_1\\) (acima) e \\(S_2\\) (abaixo e à direita de \\(S_1\\)), com uma seta indicando o deslocamento de \\(S_1\\) para \\(S_2\\). Duas retas de demanda negativamente inclinadas, \\(D_1\\) (à esquerda) e \\(D_2\\) (à direita de \\(D_1\\)), com uma seta indicando o deslocamento de \\(D_1\\) para \\(D_2\\).",
+   "questoes": [
+    {
+     "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-44",
+     "enunciado": "Considerando o gráfico 1, a situação que ilustra o que pode ter ocorrido com a curva da demanda é:",
+     "alternativas": {
+      "A": "redução do preço do gás (bem substituto da gasolina);",
+      "B": "queda da renda dos consumidores;",
+      "C": "expectativa pelos consumidores de queda do preço da gasolina em poucos meses;",
+      "D": "aumento do imposto sobre carros movidos à gasolina (bem complementar à gasolina);",
+      "E": "aumento do número de imigrantes estrangeiros que residem no país."
+     },
+     "precisa_imagem": false,
+     "obs": "O gráfico 1 não estava no recorte; descrito a partir do PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g361",
+   "contexto": "As questões abaixo referem-se ao gráfico 1 a seguir:\n\nOs termos S e D se referem, respectivamente, às curvas de oferta e demanda atuais por gasolina no Brasil.\n\nFigura: gráfico 1, com \"Preço da gasolina\" no eixo vertical e \"Quantidade de gasolina\" no eixo horizontal. Duas retas de oferta positivamente inclinadas, \\(S_1\\) (acima) e \\(S_2\\) (abaixo e à direita de \\(S_1\\)), com uma seta indicando o deslocamento de \\(S_1\\) para \\(S_2\\). Duas retas de demanda negativamente inclinadas, \\(D_1\\) (à esquerda) e \\(D_2\\) (à direita de \\(D_1\\)), com uma seta indicando o deslocamento de \\(D_1\\) para \\(D_2\\).",
+   "questoes": [
+    {
+     "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-45",
+     "enunciado": "Considerando o gráfico 1, a situação que ilustra o que pode ter ocorrido com a curva de oferta é:",
+     "alternativas": {
+      "A": "expectativa pelos vendedores de queda do preço da gasolina nos próximos meses devido a uma recessão mundial;",
+      "B": "aumento no preço do petróleo cru (insumo para a produção de gasolina) no mercado internacional;",
+      "C": "imposição de restrições pelo governo no uso de tecnologia poluente no refino da gasolina;",
+      "D": "aumento do tributo cobrado sobre o preço da gasolina comercializada com o consumidor final;",
+      "E": "aumento das barreiras sobre a vinda de empresas estrangeiras para construção de postos de gasolina."
+     },
+     "precisa_imagem": false,
+     "obs": "O gráfico 1 não estava no recorte; descrito a partir do PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g362",
+   "contexto": "A respeito dos métodos de custeio de mercadorias, produtos e serviços e da avaliação gerencial desses custos, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-88",
+     "enunciado": "Considere que uma indústria fabrique dois produtos, A e B, cuja estrutura de custos e despesas e cujo preço de venda são os descritos na tabela a seguir; considere, ainda, que o produto B tenha maior penetração no mercado, sendo vendidas duas unidades desse produto para cada unidade vendida do produto A; considere, por fim, que os custos fixos de produção somem R$ 400 mil, as despesas fixas de administração e venda, R$ 80 mil, e as despesas variáveis, R$ 2 por unidade vendida.\n\n| item | produto A | produto B |\n|---|---:|---:|\n| mão de obra direta | R$ 4 | R$ 6 |\n| matérias-primas | R$ 14 | R$ 12 |\n| preço de venda | R$ 40 | R$ 30 |\n\nNessas condições, preservadas as proporções de vendas do produto A e do produto B, a venda de 24 mil unidades do produto B constitui o necessário para o alcance do ponto de equilíbrio contábil da indústria.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "A tabela e o comando final não estavam no recorte (o extrator os pôs no contexto da Q89); transcritos do PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g363",
+   "contexto": "Figura: diagrama de um circuito ferroviário em forma de elipse alongada, com duas estações principais nas extremidades, JOÃO PESSOA (à esquerda) e RECIFE (à direita), e três estações intermediárias em cada lado: Alhandra, Goiana e Igarassu (da esquerda para a direita), tanto na linha de cima quanto na de baixo. Setas indicam o sentido de circulação: na linha de cima, de João Pessoa para Recife; na linha de baixo, de Recife para João Pessoa. Tempos de viagem na linha de cima: João Pessoa a Alhandra, 50 min; Alhandra a Goiana, 30 min; Goiana a Igarassu, 40 min; Igarassu a Recife, 30 min. Tempos na linha de baixo: Recife a Igarassu, 30 min; Igarassu a Goiana, 40 min; Goiana a Alhandra, 30 min; Alhandra a João Pessoa, 50 min.\n\nUm dos grandes projetos nacionais sobre mobilidade é a ligação de grandes capitais nordestinas por ferrovias. Determinado projeto planeja a construção de uma ferrovia que ligará as cidades de João Pessoa e Recife, seguindo o trajeto ilustrado na figura precedente. De acordo com o planejamento do projeto, o tempo que um trem levará para viajar de uma cidade para a seguinte será correspondente aos intervalos apresentados na figura. Conforme esse projeto, os trens que chegarem a cada uma das estações intermediárias (Alhandra, Goiana e Igarassu) permanecerão nessas estações por exatamente quinze minutos, e os trens que chegarem às estações principais (João Pessoa e Recife) permanecerão nessas estações por exatamente uma hora. Cada um dos trens que fará o trajeto ilustrado na figura iniciará sua viagem no início da manhã e permanecerá nesse circuito de forma ininterrupta até o encerramento de suas viagens, no final da noite.\n\nConsiderando que todos os aspectos planejados no âmbito do projeto a que se refere a situação hipotética em apreço ocorram conforme o planejamento, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-21",
+     "enunciado": "Se um trem que se desloca em direção a Recife chegar a Goiana às 12 h 35 min, então ele terá partido de João Pessoa antes das 11 h 13 min.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-22",
+     "enunciado": "Um trem parte de Recife às 5 h estará às 15 h 25 min em algum ponto entre as cidades de Goiana e Alhandra.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Item anulado (sem gabarito oficial). O texto extraído trazia \"parta\"; a imagem mostra \"parte\"."
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-23",
+     "enunciado": "Um trem que partir de Alhandra às 13 h 15 min em direção a Recife retornará a Alhandra antes das 18 h.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

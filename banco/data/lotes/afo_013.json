@@ -1,0 +1,530 @@
+{
+ "lote": "afo_013",
+ "materia_esperada": "AFO e Orçamento Público",
+ "textos": {
+  "T1": "Considerando aspectos diversos relacionados à administração pública, julgue os itens de 187 a 190."
+ },
+ "questoes": [
+  {
+   "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_001_01-187",
+   "banca": "Cebraspe",
+   "orgao": "CESPE/UnB",
+   "ano": 2015,
+   "formato": "CE",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Acredita-se que o orçamento participativo aumenta o compromisso do cidadão com o bem público, uma vez que o torna corresponsável pela gestão pública.",
+   "alternativas": null,
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-37",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Lei de Responsabilidade Fiscal, nenhum benefício ou serviço relativo à seguridade social poderá ser criado, majorado ou estendido sem a indicação da fonte de custeio total.\n\nNo entanto, é dispensada da compensação o aumento de despesa em alguns casos. Avalie se a dispensa de compensação inclui os seguintes itens:\n\nI. expansão quantitativa do atendimento e dos serviços prestados. II. reajustamento de valor do benefício ou serviço, a fim de preservar o seu valor real. III. concessão de benefício a quem satisfaça as condições de habilitação prevista na legislação pertinente.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-50",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que indica corretamente o princípio orçamentário e sua respectiva explicação.",
+   "alternativas": {
+    "A": "Orçamento Bruto: determina que o orçamento de cada ente deverá conter todas as suas receitas e despesas.",
+    "B": "Legalidade: estabelece que todas as receitas e despesas constarão da Lei de Orçamento pelos seus totais, vedadas quaisquer deduções.",
+    "C": "Universalidade: estabelece que a Lei Orçamentária Anual, com algumas ressalvas, não deverá contar dispositivo estranho à previsão da receita e à fixação da despesa.",
+    "D": "Exclusividade: estabelece que cabe ao Poder Público fazer ou deixar de fazer somente aquilo que a lei expressamente autorizar, ou seja, subordina-se aos ditames da lei.",
+    "E": "Unidade: determina existência de orçamento único para cada um dos entes federados, com a finalidade de se evitarem múltiplos orçamentos paralelos dentro da mesma pessoa política."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-51",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Lei de Responsabilidade Fiscal, a transparência é assegurada mediante alguns mecanismos.\n\nAvalie se tais mecanismos incluem: I. Incentivo à participação popular e realização de audiências públicas, durante os processos de elaboração e discussão dos planos, lei de diretrizes orçamentárias e orçamentos. II. Liberação ao pleno conhecimento e acompanhamento da sociedade, em tempo real, de informações pormenorizadas sobre a execução orçamentária e financeira, em meios eletrônicos de acesso público. III. Adoção de dois sistemas independentes, sendo o primeiro relacionado à administração financeira e o segundo ao controle, atendendo ao padrão de qualidade definido em processo de audiência pública.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-54",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O projeto de Lei Orçamentária Anual é enviado ao Presidente da República para sanção e publicação no Diário Oficial da União após a seguinte fase do ciclo orçamentário:",
+   "alternativas": {
+    "A": "Controle.",
+    "B": "Execução.",
+    "C": "Avaliação.",
+    "D": "Aprovação.",
+    "E": "Planejamento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-56",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o fragmento a seguir.\n\nPrincípios Orçamentários Os princípios são normas gerais que, pela sua relevância, abrangência e valor intrínseco, fundamentam o sistema jurídico. Permitem a interpretação de situações concretas com base nos fins a que se destinam a norma. Desde seus primórdios, a instituição orçamentária foi cercada de uma série de princípios e regras com a finalidade de aumentar-lhe a consistência no cumprimento de sua principal finalidade política: auxiliar o controle parlamentar sobre o governo.\n\nTais normas receberam grande ênfase na fase em que os orçamentos possuíam preponderante conotação jurídica, sendo que alguns foram incorporados na legislação: basicamente a Constituição Federal de 1988, a Lei 4.320/64 (Lei de Finanças Públicas), a Lei 101/2000 (Lei de Responsabilidade Fiscal) e as Leis de Diretrizes Orçamentárias (LDOs). Os princípios orçamentários são premissas a serem observadas na elaboração e na execução da lei orçamentária.\n\n(Fonte: Câmara dos Deputados, Orçamento da União. )\n\nA esse respeito, relacione cada princípio orçamentário à respectiva característica.\n\n1. Regionalização. 2. Não Afetação das Receitas. 3. Equilíbrio Orçamentário. 4. Orçamento Impositivo. ( ) Trata-se de princípio novo que define o dever de execução das programações orçamentárias, o que supera o antigo debate acerca da natureza jurídica da lei orçamentária, ou seja, se as programações representavam mera autorização para a execução (modelo autorizativo) ou se, diante do sistema de planejamento e orçamento da Constituição Federal de 1988, poder-se-ia extrair o caráter vinculante da lei orçamentária, o que acabou prevalecendo. ( ) Ex-ante esse princípio é respeitado do ponto de vista formal, uma vez que eventual lacuna no lado das receitas, quando cotejada com as despesas, é preenchida com operações de crédito, desde que dentro dos limites da regra de ouro. ( ) Esse princípio tem como propósito atender à necessidade de se verificar, na elaboração e na execução da lei orçamentária, o cumprimento do Art. 3º, inciso III, da Constituição Federal de 1988. ( ) O não atendimento desse princípio tende a reduzir o grau de liberdade do gestor e engessa o planejamento de longo, médio e curto prazos.\n\nAssinale a opção que indica a relação correta na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "2 – 3 – 1 – 4.",
+    "C": "3 – 2 – 4 – 1.",
+    "D": "4 – 3 – 1 – 2.",
+    "E": "4 – 3 – 2 – 1."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-62",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os princípios orçamentários são premissas a serem observadas na elaboração e na execução da lei orçamentária.\n\nRelacione cada um dos seguintes princípios orçamentários às suas respectivas características.\n\n1. Unidade. 2. Totalidade. 3. Universalidade 4. Pureza ( ) Deve existir um orçamento para dado exercício financeiro e para determinado ente, contendo todas as receitas e despesas. ( ) Possibilita a coexistência de vários orçamentos autônomos, mas que podem ser vistos de forma consolidada, permitindo- se assim uma visão ao mesmo tempo segregada e geral das finanças públicas. ( ) A adoção desse princípio possibilita: conhecer a priori todas as receitas e despesas do governo e dar prévia autorização para respectiva arrecadação e realização, além de garantir que todos os órgãos e unidades da administração pública estejam contemplados no orçamento. ( ) Estabelece que a LOA não conterá dispositivo estranho à previsão da receita e à fixação da despesa, ressalvados a autorização para abertura de créditos suplementares e a contratação de operações de crédito.\n\nAssinale a opção que indica a relação correta, segundo a ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "1 – 3 – 2 – 4.",
+    "C": "3 – 2 – 1 – 4.",
+    "D": "3 – 4 – 1 – 2.",
+    "E": "4 – 1 – 2 – 3."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--56",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Art. 3º da Lei estadual nº 12.736/2023 dispõe, nesses termos, que: “Na lei orçamentária, os recursos relativos a programas sociais serão prioritariamente destinados ao atendimento de habitantes de municípios de menor Índice de Desenvolvimento Humano, inclusive a periferia das cidades de médio e grande porte do Estado”. Ao tratar desse conteúdo, a referida Lei deve dispor também sobre:",
+   "alternativas": {
+    "A": "parâmetros para redução das desigualdades inter-regionais;",
+    "B": "diretrizes relativas à execução dos programas de duração continuada;",
+    "C": "objetivos relativos às despesas de capital e outras delas decorrentes;",
+    "D": "limites para elaboração das propostas orçamentárias do Poder Judiciário;",
+    "E": "programação de despesas relativas à dívida pública, mobiliária e contratual."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--57",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O trecho a seguir foi extraído da LOA 2023 de um Estado da Federação: “Art. 2º A receita total estimada nos orçamentos fiscal e da seguridade social somam R$ 17.142.931.453,00 (dezessete bilhões, cento e quarenta e dois milhões, novecentos e trinta e um mil e quatrocentos e cinquenta e três reais).” O trecho em destaque indica que:",
+   "alternativas": {
+    "A": "as despesas do orçamento da seguridade social devem ser complementadas com receitas extraorçamentárias;",
+    "B": "as receitas arrecadadas além do previsto no exercício só podem cobrir despesas autorizadas em períodos anteriores;",
+    "C": "as receitas primárias não devem ser inferiores ao valor total estimado para a arrecadação;",
+    "D": "uma operação de crédito precisa ser realizada para cobrir os investimentos do ente;",
+    "E": "tanto receitas efetivas quanto não efetivas são consideradas na estimativa de receita do ente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--58",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um ente federado recebeu um pedido amparado pela Lei de Acesso à Informação no qual foi solicitada a disponibilização de informação pormenorizada acerca do que se pretende alcançar com a implementação de políticas públicas na área de gestão ambiental e sustentabilidade ao longo do exercício financeiro corrente. O pedido pode ser atendido com o fornecimento de informações:",
+   "alternativas": {
+    "A": "categorizadas por grupo de natureza de despesa;",
+    "B": "constantes no relatório resumido da execução orçamentária;",
+    "C": "da estrutura programática da despesa;",
+    "D": "dos anexos da lei de diretrizes orçamentárias;",
+    "E": "organizadas conforme a respectiva função governamental."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--59",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um instrumento que desde 2015 tem alterado a dinâmica de aplicação de recursos do orçamento da União são as emendas parlamentares impositivas, conforme demonstrado na tabela a seguir, com valores executados expressos em milhões de reais:\n\n<u>Tipo</u> <u>Ano</u> <u>De bancada Individual</u> <u>Total</u> <u>2015</u> <u>-</u> <u>1.810,3</u> <u>1.810,3</u> <u>2016</u> <u>-</u> <u>4.194,9</u> <u>4.194,9</u> <u>2017</u> <u>644,2</u> <u>3.628,7</u> <u>4.272,9</u> <u>2018</u> <u>1.564,5</u> <u>7.259,3</u> <u>8.823,8</u> <u>2019</u> <u>2.023,9</u> <u>6.521,5</u> <u>8.545,4</u> <u>2020</u> <u>4.273,6</u> <u>8.195,0 12.468,6</u> <u>2021</u> <u>4.097,7</u> <u>8.466,4 12.564,1</u> <u>2022</u> <u>4.008,8</u> <u>9.385,6 13.394,4</u> <u>2023</u> <u>4.312,1 16.147,9 20.460,0</u> <u>Total</u> <u>20.924,8 65.609,6 86.534,4</u> Nota: Valores de 2023 atualizados até 09/11/2023. Fonte: Tesouro Transparente.\n\nA análise dos valores apresentados na tabela, à luz do regramento sobre emendas parlamentares no âmbito federal, permite afirmar que:",
+   "alternativas": {
+    "A": "desde 2015, as emendas parlamentares impositivas representam 2% da receita corrente líquida do exercício;",
+    "B": "o montante destinado às emendas parlamentares impositivas é dividido em quotas iguais entre senadores e deputados;",
+    "C": "no ano de 2022, pelo menos cerca de R$ 6,7 bilhões devem ter sido destinados a ações e serviços públicos de saúde;",
+    "D": "o montante de recursos de emendas de bancada deverá ser integralmente aplicado em investimentos na área de saúde;",
+    "E": "em 2021, o montante total de emendas impositivas deveria representar até 2,2% da receita corrente líquida de referência."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--59-0.png"
+   ]
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--60",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um ente público alugou um imóvel para instalação de uma das suas secretarias. Para adequar o imóvel às necessidades do ente foi necessário adquirir e instalar divisórias removíveis e persianas. Um servidor recém-lotado da divisão de gestão patrimonial do ente tinha dúvidas quanto ao tratamento contábil desses itens, dada a sua natureza, e foi orientado que tais itens:",
+   "alternativas": {
+    "A": "terão seu valor descontado do valor do aluguel do imóvel;",
+    "B": "devem ser, em geral, tombados como material permanente;",
+    "C": "serão classificados como despesa orçamentária de natureza corrente;",
+    "D": "devem ser tratados como despesas do exercício em que foram adquiridos;",
+    "E": "não estão sujeitos à depreciação sistemática, por estarem instalados em imóvel de terceiros."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-47",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em uma entidade do setor público, os créditos referentes à dívida ativa devem ser inicialmente registrados",
+   "alternativas": {
+    "A": "no Ativo circulante.",
+    "B": "no Passivo circulante.",
+    "C": "no Ativo não circulante.",
+    "D": "na Variação patrimonial.",
+    "E": "no Passivo não circulante."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-48",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em uma entidade do setor público, as despesas orçamentárias relacionadas a serviços de consultoria e a planejamento e execução de obras são classificados, respectivamente, como",
+   "alternativas": {
+    "A": "investimentos e investimentos.",
+    "B": "outras despesas correntes e investimentos.",
+    "C": "inversões financeiras e inversões financeiras.",
+    "D": "outras despesas correntes e inversões financeiras.",
+    "E": "outras despesas correntes e outras despesas correntes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-49",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com o Manual de Contabilidade Aplicada ao Setor Público (MCASP), as receitas correntes intraorçamentárias e as receitas de capital intraorçamentárias foram incluídas nas categorias econômicas da receita corrente e de receita de capital, com a finalidade de",
+   "alternativas": {
+    "A": "criar novas categorias econômicas de receita corrente e de receita de capital.",
+    "B": "evitar a dupla contagem dos valores financeiros objeto de operações intraorçamentárias na consolidação das contas públicas.",
+    "C": "representar a contrapartida das despesas classificadas como inversões financeiras.",
+    "D": "diferenciar a destinação das multas da dívida ativa da destinação dos juros de mora da dívida ativa.",
+    "E": "registrar as operações realizadas entre órgãos e demais entidades da Administração Pública que integram o orçamento fiscal e o orçamento da seguridade social de entes federativos distintos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-50",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com relação à dedução de receita orçamentária, considere os itens a seguir:\n\nI. Renúncia de receita orçamentária. II. Restituição de receitas recebidas a maior ou indevidamente. III. Recursos que o ente tenha a competência de arrecadar, mas que pertencem a outro ente, de acordo com a legislação vigente.\n\nNo âmbito da administração pública, e salvo a existência de determinação legal contrária, a dedução de receita orçamentária é o procedimento padrão a ser usado em",
+   "alternativas": {
+    "A": "II, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-51",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Lei nº 10.180/2001, o Sistema de Planejamento e de Orçamento Federal compreende as atividades de elaboração, acompanhamento e avaliação de planos, programas e orçamentos, e de realização de estudos e pesquisas socioeconômicas.\n\nIntegram o Sistema de Planejamento e de Orçamento Federal, o Ministério do Planejamento, Orçamento e Gestão, como órgão central, os órgãos setoriais e os órgãos específicos.\n\nEm relação aos órgãos setoriais e específicos, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os órgãos setoriais e específicos ficam sujeitos à orientação normativa e à supervisão técnica do órgão em cuja estrutura administrativa estiverem integrados.",
+    "B": "Os órgãos setoriais são aqueles vinculados ou subordinados ao órgão central do Sistema, cuja missão está voltada para as atividades de planejamento e orçamento.",
+    "C": "Os órgãos específicos são as unidades de planejamento e orçamento dos Ministérios, da Advocacia-Geral da União, da Vice-Presidência e da Casa Civil da Presidência da República.",
+    "D": "O órgão setorial da Casa Civil da Presidência da República tem como área de atuação todos os órgãos integrantes da Presidência da República, ressalvados outros determinados em legislação específica.",
+    "E": "As unidades de planejamento e orçamento das entidades vinculadas aos Ministérios e órgãos setoriais ficam sujeitas à orientação normativa e à supervisão técnica exclusiva do respectivo órgão setorial."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-52",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os procedimentos previstos na Lei nº 12.527/2011 destinam-se a assegurar o direito fundamental de acesso à informação e devem ser executados em conformidade com os seguintes princípios básicos da Administração Pública e diretrizes, <u><b>à exceção de um</b></u>. Assinale-o.",
+   "alternativas": {
+    "A": "Desenvolvimento do controle social da Administração Pública.",
+    "B": "Observância da publicidade como preceito geral e do sigilo como exceção.",
+    "C": "Fomento ao desenvolvimento da cultura de transparência na Administração Pública.",
+    "D": "Uso de meios de comunicação viabilizados pela tecnologia da informação.",
+    "E": "Divulgação de informações de interesse público condicionada à solicitação de requerente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-53",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Lei nº 12.527/2011, a pessoa física ou entidade privada que detiver informações em virtude de vínculo de qualquer natureza com o poder público e deixar de observar o disposto na Lei estará sujeita a sanções.\n\nAssegurado o direito de defesa do interessado, as sanções representadas por advertência e rescisão do vínculo com o poder público poderão ser aplicadas juntamente com",
+   "alternativas": {
+    "A": "multa.",
+    "B": "reclusão.",
+    "C": "suspensão temporária de participar em licitação.",
+    "D": "impedimento de contratar com a Administração Pública.",
+    "E": "declaração de inidoneidade para licitar ou contratar com a Administração Pública."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-32",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação às disposições da Constituição Federal sobre finanças públicas e orçamento, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os recursos públicos vinculados ao orçamento de estatais prestadoras de serviço público essencial, em regime não concorrencial e sem intuito lucrativo primário, não podem ser bloqueados ou sequestrados por decisão judicial para pagamento de suas dívidas.",
+    "B": "É inconstitucional a lei estadual que, ao prever o aumento da alíquota do Imposto sobre Circulação de Mercadorias e Serviços – ICMS, impõe ao Chefe do Executivo a divulgação da aplicação dos recursos provenientes desse aumento.",
+    "C": "É legítima a utilização de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, ainda que não autorizado em legislação específica.",
+    "D": "Verbas estaduais podem ser objeto de bloqueio, penhora e/ou sequestro para pagamento de valores devidos em ações trabalhistas, quando as empresas reclamadas detenham créditos a receber da administração pública estadual.",
+    "E": "É legítima a vinculação, por meio de lei estadual, de receita de ICMS a órgãos estaduais de incentivo ao esporte e à cultura."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-35",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Decreto Legislativo nº 06, de março de 2020, reconheceu, para os fins do disposto na Lei de Responsabilidade Fiscal (LRF), a ocorrência do estado de calamidade pública, nos termos da solicitação do Presidente da República.\n\nA Emenda Constitucional nº 106, de 2020, por sua vez, institui regime extraordinário fiscal, financeiro e de contratações para enfrentamento de calamidade pública nacional decorrente de pandemia do coronavírus.\n\nConforme previsto na LRF, durante a vigência do estado de calamidade pública",
+   "alternativas": {
+    "A": "não se dispensa o atingimento dos resultados fiscais e a limitação de empenho.",
+    "B": "não se dispensa as condições e demais restrições da lei de responsabilidade fiscal à União, aos Estados, ao Distrito Federal e aos Municípios para a contratação e aditamento de operações de crédito.",
+    "C": "afasta-se as disposições relativas à transparência, controle e fiscalização.",
+    "D": "dispensa-se os limites aplicáveis à União, aos Estados, ao Distrito Federal e aos Municípios para concessão de garantias.",
+    "E": "não se dispensa os limites aplicáveis à União, aos Estados, ao Distrito Federal e aos Municípios para a contratação entre entes da Federação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-60",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Relatório Resumido da Execução Orçamentária abrange todos os Poderes e o Ministério Público, e é publicado até trinta dias após o encerramento de cada bimestre.\n\nAvalie se a composição do referido relatório inclui:\n\nI. Balanço Orçamentário, especificando, por categoria econômica, as receitas por fonte e as despesas por grupo de natureza. II. Demonstrativos da execução das receitas, por categoria econômica e fonte, e das despesas, por categoria econômica e grupo de natureza da despesa. III. Demonstrativo do montante das disponibilidades de caixa e da inscrição em Restos a Pagar das despesas liquidadas, empenhas e não liquidadas e não inscritas por falta de disponibilidade de caixa.\n\nDe acordo com a Lei de Responsabilidade Fiscal, o Relatório Resumido da Execução Orçamentária é composto pelo que se apresenta em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--59",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo e Saúde",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considerando os princípios orçamentários que orientam a gestão pública no Brasil, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O Princípio da Anualidade Orçamentária estabelece que o orçamento deve ser elaborado e autorizado para um período de 12 meses, e no Brasil, opcionalmente, esse período coincide com o ano civil (1º de janeiro a 31 de dezembro). ( ) O Princípio da Exclusividade Orçamentária proíbe categoricamente que a Lei Orçamentária Anual (LOA) contenha qualquer dispositivo além da previsão da receita e da fixação da despesa, não admitindo exceções. ( ) O Princípio da Não Vinculação da Receita de Impostos determina que nenhuma parcela da receita de impostos pode ser destinada a órgão, fundo ou despesa específicos, e não há ressalvas constitucionais a essa regra.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – V.",
+    "B": "V – V – F.",
+    "C": "F – F – V.",
+    "D": "F – V – F.",
+    "E": "F – F – F."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-40",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“A Câmara dos De eputados aprov vou no dia 27 d de agosto de 20 013, em m segundo turn o, a Proposta de Emenda à Constituição (P PEC) que e obriga o Exe cutivo federal a liberar recur rsos para despe esas inse eridas no Or rçamento da União atrav vés de emen ndas par rlamentares ind dividuais”.\n\n(Apud http p://g1.globo.com/p politica/noticia/2013 3/08)\n\nO t recho da notíci ia refere‐se à d iscussão e à ap rovação",
+   "alternativas": {
+    "A": "da Lei de Diret trizes Orçamen ntárias.",
+    "B": "do Orçamento o Participativo.",
+    "C": "da Lei de Resp ponsabilidade F Fiscal.",
+    "D": "do Orçamento o Impositivo.",
+    "E": "da Lei Orçame entária Anual."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-58",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O orçamento possui duas funções essenciais e inseparáveis: planejamento e controle. Essas funções devem coexistir, de modo que a realização de uma implica, naturalmente, a realização da outra.\n\nÉ uma atividade típica do controle orçamentário",
+   "alternativas": {
+    "A": "aumentar os gastos sem verificar os fluxos de caixa.",
+    "B": "ignorar os desvios entre o planejado e o realizado.",
+    "C": "verificar os fluxos de caixa e resultados realizados.",
+    "D": "não comunicar os resultados às partes interessadas.",
+    "E": "realizar ajustes financeiros sem considerar os resultados globais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

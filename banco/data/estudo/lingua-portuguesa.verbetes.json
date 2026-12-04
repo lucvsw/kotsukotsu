@@ -1,0 +1,703 @@
+{
+ "materia": "Língua Portuguesa",
+ "verbetes": [
+  {
+   "slug": "compreensao-inferencia-extrapolacao",
+   "topico": "Compreensão e interpretação de texto",
+   "titulo": "Compreensão, inferência e extrapolação",
+   "expressoes": [
+    "inferência",
+    "inferências",
+    "inferir",
+    "extrapolação",
+    "extrapola",
+    "extrapolar",
+    "ideia implícita",
+    "informação implícita",
+    "fidelidade ao texto"
+   ]
+  },
+  {
+   "slug": "pressupostos-subentendidos",
+   "topico": "Compreensão e interpretação de texto",
+   "titulo": "Pressupostos e subentendidos",
+   "expressoes": [
+    "pressuposto",
+    "pressupostos",
+    "subentendido",
+    "subentendidos",
+    "pressuposição"
+   ]
+  },
+  {
+   "slug": "tese-argumentacao",
+   "topico": "Compreensão e interpretação de texto",
+   "titulo": "Tese, argumentos e progressão do texto",
+   "expressoes": [
+    "tese",
+    "argumento",
+    "argumentos",
+    "argumentação",
+    "ideia central",
+    "ponto de vista",
+    "progressão textual",
+    "progressão do texto"
+   ]
+  },
+  {
+   "slug": "linguagem-figurada",
+   "topico": "Compreensão e interpretação de texto",
+   "titulo": "Linguagem figurada e figuras de linguagem",
+   "expressoes": [
+    "figura de linguagem",
+    "figuras de linguagem",
+    "metáfora",
+    "metonímia",
+    "ironia",
+    "hipérbole",
+    "eufemismo",
+    "antítese",
+    "sentido figurado",
+    "personificação"
+   ]
+  },
+  {
+   "slug": "intertextualidade-discurso",
+   "topico": "Compreensão e interpretação de texto",
+   "titulo": "Intertextualidade, discurso direto e indireto",
+   "expressoes": [
+    "intertextualidade",
+    "discurso direto",
+    "discurso indireto",
+    "discurso indireto livre",
+    "polifonia"
+   ]
+  },
+  {
+   "slug": "tipos-textuais",
+   "topico": "Tipologia e gêneros textuais",
+   "titulo": "Tipos textuais",
+   "expressoes": [
+    "tipo textual",
+    "tipos textuais",
+    "tipologia textual",
+    "texto narrativo",
+    "texto descritivo",
+    "texto dissertativo",
+    "texto argumentativo",
+    "texto expositivo",
+    "texto injuntivo",
+    "sequência narrativa",
+    "sequência argumentativa"
+   ]
+  },
+  {
+   "slug": "generos-textuais",
+   "topico": "Tipologia e gêneros textuais",
+   "titulo": "Gêneros textuais",
+   "expressoes": [
+    "gênero textual",
+    "gêneros textuais",
+    "crônica",
+    "editorial",
+    "artigo de opinião",
+    "resenha",
+    "reportagem"
+   ]
+  },
+  {
+   "slug": "funcoes-da-linguagem",
+   "topico": "Tipologia e gêneros textuais",
+   "titulo": "Funções da linguagem",
+   "expressoes": [
+    "função da linguagem",
+    "funções da linguagem",
+    "função referencial",
+    "função emotiva",
+    "função conativa",
+    "função apelativa",
+    "função fática",
+    "função metalinguística",
+    "função poética"
+   ]
+  },
+  {
+   "slug": "variacao-linguistica",
+   "topico": "Tipologia e gêneros textuais",
+   "titulo": "Variação linguística e registro",
+   "expressoes": [
+    "variação linguística",
+    "registro formal",
+    "registro informal",
+    "linguagem coloquial",
+    "norma-padrão",
+    "norma culta",
+    "nível de linguagem"
+   ]
+  },
+  {
+   "slug": "sinonimia-antonimia-polissemia",
+   "topico": "Semântica e significação das palavras",
+   "titulo": "Sinonímia, antonímia e polissemia",
+   "expressoes": [
+    "sinônimo",
+    "sinônimos",
+    "sinonímia",
+    "antônimo",
+    "antônimos",
+    "antonímia",
+    "polissemia",
+    "polissêmica",
+    "polissêmico"
+   ]
+  },
+  {
+   "slug": "homonimos-paronimos",
+   "topico": "Semântica e significação das palavras",
+   "titulo": "Homônimos e parônimos",
+   "expressoes": [
+    "homônimo",
+    "homônimos",
+    "parônimo",
+    "parônimos",
+    "paronímia"
+   ]
+  },
+  {
+   "slug": "denotacao-conotacao",
+   "topico": "Semântica e significação das palavras",
+   "titulo": "Denotação e conotação",
+   "expressoes": [
+    "denotação",
+    "denotativo",
+    "denotativa",
+    "conotação",
+    "conotativo",
+    "conotativa",
+    "sentido literal"
+   ]
+  },
+  {
+   "slug": "sentido-no-contexto",
+   "topico": "Semântica e significação das palavras",
+   "titulo": "Sentido da palavra no contexto",
+   "expressoes": [
+    "valor semântico",
+    "sentido contextual",
+    "acepção",
+    "campo semântico"
+   ]
+  },
+  {
+   "slug": "reescrita-equivalencia",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "titulo": "Reescrita: correção gramatical e manutenção do sentido",
+   "expressoes": [
+    "reescrita",
+    "reescritura",
+    "paráfrase",
+    "manutenção do sentido",
+    "preservação do sentido",
+    "correção gramatical"
+   ]
+  },
+  {
+   "slug": "conjuncoes-coordenativas",
+   "topico": "Conectivos e relações de sentido",
+   "titulo": "Conjunções coordenativas",
+   "expressoes": [
+    "conjunção coordenativa",
+    "conjunções coordenativas",
+    "adversativa",
+    "adversativo",
+    "conclusiva",
+    "conclusivo",
+    "aditiva"
+   ]
+  },
+  {
+   "slug": "conjuncoes-subordinativas-adverbiais",
+   "topico": "Conectivos e relações de sentido",
+   "titulo": "Conjunções subordinativas adverbiais",
+   "expressoes": [
+    "conjunção subordinativa",
+    "conjunções subordinativas",
+    "concessiva",
+    "concessivo",
+    "causal",
+    "condicional",
+    "consecutiva",
+    "proporcional",
+    "conformativa",
+    "comparativa"
+   ]
+  },
+  {
+   "slug": "operadores-argumentativos",
+   "topico": "Conectivos e relações de sentido",
+   "titulo": "Operadores argumentativos e conectivos",
+   "expressoes": [
+    "conectivo",
+    "conectivos",
+    "operador argumentativo",
+    "operadores argumentativos",
+    "relação de sentido",
+    "relações de sentido",
+    "relação lógica",
+    "relações lógicas"
+   ]
+  },
+  {
+   "slug": "coesao-referencial",
+   "topico": "Pronomes e coesão referencial",
+   "titulo": "Coesão referencial: anáfora, catáfora e elipse",
+   "expressoes": [
+    "coesão referencial",
+    "referente",
+    "retomada",
+    "anáfora",
+    "anafórico",
+    "anafórica",
+    "catáfora",
+    "catafórico",
+    "elipse"
+   ]
+  },
+  {
+   "slug": "pronomes-relativos",
+   "topico": "Pronomes e coesão referencial",
+   "titulo": "Pronomes relativos",
+   "expressoes": [
+    "pronome relativo",
+    "pronomes relativos",
+    "cujo"
+   ]
+  },
+  {
+   "slug": "pronomes-demonstrativos",
+   "topico": "Pronomes e coesão referencial",
+   "titulo": "Pronomes demonstrativos",
+   "expressoes": [
+    "pronome demonstrativo",
+    "pronomes demonstrativos",
+    "demonstrativo"
+   ]
+  },
+  {
+   "slug": "pronomes-pessoais",
+   "topico": "Pronomes e coesão referencial",
+   "titulo": "Pronomes pessoais e oblíquos",
+   "expressoes": [
+    "pronome pessoal",
+    "pronomes pessoais",
+    "pronome oblíquo",
+    "pronomes oblíquos",
+    "pronome reto"
+   ]
+  },
+  {
+   "slug": "coesao-sequencial",
+   "topico": "Coesão e coerência",
+   "titulo": "Coesão sequencial",
+   "expressoes": [
+    "coesão sequencial",
+    "coesão textual",
+    "mecanismos de coesão"
+   ]
+  },
+  {
+   "slug": "coerencia",
+   "topico": "Coesão e coerência",
+   "titulo": "Coerência textual",
+   "expressoes": [
+    "coerência",
+    "incoerência"
+   ]
+  },
+  {
+   "slug": "classes-de-palavras",
+   "topico": "Classes de palavras e morfologia",
+   "titulo": "As classes de palavras",
+   "expressoes": [
+    "classe de palavra",
+    "classes de palavras",
+    "classe gramatical",
+    "classes gramaticais",
+    "morfologia",
+    "derivação imprópria"
+   ]
+  },
+  {
+   "slug": "substantivo-adjetivo",
+   "topico": "Classes de palavras e morfologia",
+   "titulo": "Substantivo, adjetivo e locução adjetiva",
+   "expressoes": [
+    "substantivo",
+    "substantivos",
+    "adjetivo",
+    "adjetivos",
+    "locução adjetiva",
+    "substantivação",
+    "substantivado"
+   ]
+  },
+  {
+   "slug": "adverbio-locucao-adverbial",
+   "topico": "Classes de palavras e morfologia",
+   "titulo": "Advérbio e locução adverbial",
+   "expressoes": [
+    "advérbio",
+    "advérbios",
+    "locução adverbial",
+    "locuções adverbiais",
+    "adverbial de modo",
+    "adverbial de tempo",
+    "adverbial de lugar",
+    "advérbio de intensidade"
+   ]
+  },
+  {
+   "slug": "preposicao",
+   "topico": "Classes de palavras e morfologia",
+   "titulo": "Preposição e locução prepositiva",
+   "expressoes": [
+    "preposição",
+    "preposições",
+    "locução prepositiva"
+   ]
+  },
+  {
+   "slug": "que-e-se",
+   "topico": "Classes de palavras e morfologia",
+   "titulo": "Os empregos do \"que\" e do \"se\"",
+   "expressoes": [
+    "conjunção integrante",
+    "partícula apassivadora",
+    "índice de indeterminação do sujeito",
+    "pronome apassivador",
+    "partícula expletiva",
+    "palavra expletiva",
+    "pronome reflexivo"
+   ]
+  },
+  {
+   "slug": "formacao-de-palavras",
+   "topico": "Classes de palavras e morfologia",
+   "titulo": "Formação de palavras",
+   "expressoes": [
+    "formação de palavras",
+    "prefixo",
+    "sufixo",
+    "derivação prefixal",
+    "derivação sufixal",
+    "derivação parassintética",
+    "composição por justaposição",
+    "composição por aglutinação"
+   ]
+  },
+  {
+   "slug": "virgula",
+   "topico": "Pontuação",
+   "titulo": "Vírgula",
+   "expressoes": [
+    "vírgula",
+    "vírgulas",
+    "oração intercalada",
+    "termo intercalado",
+    "adjunto adverbial deslocado"
+   ]
+  },
+  {
+   "slug": "outros-sinais",
+   "topico": "Pontuação",
+   "titulo": "Ponto e vírgula, dois-pontos, travessão, parênteses e aspas",
+   "expressoes": [
+    "ponto e vírgula",
+    "dois-pontos",
+    "travessão",
+    "travessões",
+    "parênteses",
+    "aspas"
+   ]
+  },
+  {
+   "slug": "concordancia-verbal",
+   "topico": "Concordância verbal e nominal",
+   "titulo": "Concordância verbal",
+   "expressoes": [
+    "concordância verbal",
+    "concorda com o sujeito",
+    "concordar com o sujeito",
+    "núcleo do sujeito",
+    "sujeito composto",
+    "sujeito posposto"
+   ]
+  },
+  {
+   "slug": "concordancia-nominal",
+   "topico": "Concordância verbal e nominal",
+   "titulo": "Concordância nominal",
+   "expressoes": [
+    "concordância nominal"
+   ]
+  },
+  {
+   "slug": "verbos-impessoais",
+   "topico": "Concordância verbal e nominal",
+   "titulo": "Verbos impessoais (haver, fazer, existir)",
+   "expressoes": [
+    "verbo impessoal",
+    "verbos impessoais",
+    "oração sem sujeito"
+   ]
+  },
+  {
+   "slug": "regencia-verbal",
+   "topico": "Regência verbal e nominal",
+   "titulo": "Regência verbal",
+   "expressoes": [
+    "regência verbal",
+    "regência do verbo",
+    "transitivo direto",
+    "transitivo indireto",
+    "verbo transitivo",
+    "verbo intransitivo"
+   ]
+  },
+  {
+   "slug": "regencia-nominal",
+   "topico": "Regência verbal e nominal",
+   "titulo": "Regência nominal",
+   "expressoes": [
+    "regência nominal"
+   ]
+  },
+  {
+   "slug": "crase",
+   "topico": "Crase",
+   "titulo": "Crase",
+   "expressoes": [
+    "crase",
+    "acento grave",
+    "a craseado"
+   ]
+  },
+  {
+   "slug": "colocacao-pronominal",
+   "topico": "Colocação pronominal",
+   "titulo": "Colocação pronominal",
+   "expressoes": [
+    "colocação pronominal",
+    "próclise",
+    "ênclise",
+    "mesóclise",
+    "atrator"
+   ]
+  },
+  {
+   "slug": "sujeito",
+   "topico": "Termos da oração",
+   "titulo": "Sujeito",
+   "expressoes": [
+    "sujeito simples",
+    "sujeito oculto",
+    "sujeito desinencial",
+    "sujeito indeterminado",
+    "sujeito da oração"
+   ]
+  },
+  {
+   "slug": "predicado-predicativo",
+   "topico": "Termos da oração",
+   "titulo": "Predicado e predicativo",
+   "expressoes": [
+    "predicado verbal",
+    "predicado nominal",
+    "predicado verbo-nominal",
+    "predicativo",
+    "verbo de ligação"
+   ]
+  },
+  {
+   "slug": "complementos",
+   "topico": "Termos da oração",
+   "titulo": "Objeto direto, objeto indireto e complemento nominal",
+   "expressoes": [
+    "objeto direto",
+    "objeto indireto",
+    "complemento nominal",
+    "complemento verbal",
+    "agente da passiva"
+   ]
+  },
+  {
+   "slug": "adjuntos-aposto-vocativo",
+   "topico": "Termos da oração",
+   "titulo": "Adjuntos, aposto e vocativo",
+   "expressoes": [
+    "adjunto adnominal",
+    "adjunto adverbial",
+    "aposto",
+    "vocativo"
+   ]
+  },
+  {
+   "slug": "oracoes-coordenadas",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "titulo": "Orações coordenadas",
+   "expressoes": [
+    "oração coordenada",
+    "orações coordenadas",
+    "coordenação",
+    "período composto"
+   ]
+  },
+  {
+   "slug": "oracoes-substantivas",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "titulo": "Orações subordinadas substantivas",
+   "expressoes": [
+    "oração subordinada substantiva",
+    "orações substantivas",
+    "oração substantiva"
+   ]
+  },
+  {
+   "slug": "oracoes-adjetivas",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "titulo": "Orações adjetivas restritivas e explicativas",
+   "expressoes": [
+    "oração adjetiva",
+    "orações adjetivas",
+    "adjetiva restritiva",
+    "adjetiva explicativa"
+   ]
+  },
+  {
+   "slug": "oracoes-adverbiais",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "titulo": "Orações subordinadas adverbiais",
+   "expressoes": [
+    "oração adverbial",
+    "orações adverbiais",
+    "oração subordinada adverbial"
+   ]
+  },
+  {
+   "slug": "oracoes-reduzidas",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "titulo": "Orações reduzidas",
+   "expressoes": [
+    "oração reduzida",
+    "orações reduzidas",
+    "reduzida de infinitivo",
+    "reduzida de gerúndio",
+    "reduzida de particípio"
+   ]
+  },
+  {
+   "slug": "tempos-modos",
+   "topico": "Tempos e modos verbais",
+   "titulo": "Tempos e modos verbais",
+   "expressoes": [
+    "tempo verbal",
+    "tempos verbais",
+    "modo verbal",
+    "pretérito perfeito",
+    "pretérito imperfeito",
+    "pretérito mais-que-perfeito",
+    "futuro do pretérito",
+    "futuro do presente",
+    "subjuntivo",
+    "correlação verbal",
+    "modo subjuntivo",
+    "modo indicativo",
+    "modo imperativo"
+   ]
+  },
+  {
+   "slug": "vozes-verbais",
+   "topico": "Tempos e modos verbais",
+   "titulo": "Vozes verbais",
+   "expressoes": [
+    "voz passiva",
+    "voz ativa",
+    "voz reflexiva",
+    "passiva sintética",
+    "passiva analítica"
+   ]
+  },
+  {
+   "slug": "formas-nominais",
+   "topico": "Tempos e modos verbais",
+   "titulo": "Formas nominais: infinitivo, gerúndio e particípio",
+   "expressoes": [
+    "forma nominal",
+    "formas nominais",
+    "infinitivo",
+    "gerúndio",
+    "particípio",
+    "infinitivo pessoal"
+   ]
+  },
+  {
+   "slug": "acentuacao",
+   "topico": "Ortografia e acentuação",
+   "titulo": "Acentuação gráfica",
+   "expressoes": [
+    "acentuação",
+    "acento gráfico",
+    "paroxítona",
+    "proparoxítona",
+    "oxítona",
+    "hiato",
+    "ditongo"
+   ]
+  },
+  {
+   "slug": "ortografia",
+   "topico": "Ortografia e acentuação",
+   "titulo": "Ortografia e hífen",
+   "expressoes": [
+    "ortografia",
+    "hífen",
+    "grafia"
+   ]
+  },
+  {
+   "slug": "redacao-oficial-atributos",
+   "topico": "Redação oficial",
+   "titulo": "Atributos da redação oficial",
+   "expressoes": [
+    "redação oficial",
+    "Manual de Redação da Presidência",
+    "impessoalidade"
+   ]
+  },
+  {
+   "slug": "pronomes-de-tratamento-fechos",
+   "topico": "Redação oficial",
+   "titulo": "Pronomes de tratamento, vocativos e fechos",
+   "expressoes": [
+    "pronome de tratamento",
+    "pronomes de tratamento",
+    "Vossa Excelência",
+    "Vossa Senhoria",
+    "fecho",
+    "Atenciosamente",
+    "Respeitosamente"
+   ]
+  },
+  {
+   "slug": "documentos-oficiais",
+   "topico": "Redação oficial",
+   "titulo": "Documentos oficiais: padrão ofício",
+   "expressoes": [
+    "padrão ofício",
+    "ofício",
+    "memorando",
+    "exposição de motivos"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "lote": "da_021",
+ "materia_esperada": "Direito Administrativo",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_politicas_microeconomicase4cns21_-86",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um dos normativos mais importantes sobre o regime de concessão, autorização e permissão de prestação de serviços públicos é a Lei nº 8.987, de 13 de fevereiro de 1995.\n\nCom relação a essa lei e suas alterações após sua promulgação, analise os itens a seguir.\n\nI. Alguns dos critérios usados na licitação da concessão do serviço público são: o menor valor da tarifa do serviço público a ser prestado; a maior oferta, nos casos de pagamento ao poder concedente pela outorga da concessão; a melhor proposta técnica, com preço fixado no edital. II. Como forma de se ter um bom desenho no processo de concessão, o contrato de concessão deve incluir, entre outros itens: prazo de concessão, fórmulas e parâmetros definidores da qualidade do serviço, procedimentos para o reajuste e a revisão das tarifas e critérios para o cálculo e a forma de pagamento das indenizações devidas à concessionária. III. No caso de extinção da concessão, retornam ao poder concedente todos os bens reversíveis, direitos e privilégios transferidos ao concessionário conforme previsto no edital de licitação e estabelecido no contrato.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e II, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-41",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Para fins de dirimir uma dúvida que surgiu no âmbito de certa fase preparatória levada a efeito por determinado órgão da Administração Pública Federal, Demétrio, no exercício de suas atribuições como agente da contratação, com vistas a esclarecer e exemplificar as diferentes modalidades de contratação direta, à luz do disposto na Lei nº 14.133/2021, pontuou corretamente que",
+   "alternativas": {
+    "A": "nas situações em que a licitação é inexigível, o rol é taxativo e há discricionariedade da Administração em realizar ou não o procedimento licitatório, do qual é exemplo a celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de forma associada nos termos autorizados em contrato de consórcio público ou em convênio de cooperação.",
+    "B": "nas situações em que a licitação é dispensável, o rol é taxativo e há discricionariedade da Administração em realizar ou não o procedimento, do qual é exemplo a contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+    "C": "nas situações em que a licitação é inexigível, o rol é exemplificativo e não há discricionariedade da Administração em realizar ou não o procedimento licitatório, do qual é exemplo a aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.",
+    "D": "nas situações em que a licitação é dispensável, o rol é exemplificativo e não há discricionariedade da Administração em realizar ou não o procedimento licitatório, do qual é exemplo a aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos.",
+    "E": "nas situações em que a licitação é inexigível, o rol é taxativo e não há discricionariedade da Administração em realizar ou não o procedimento licitatório, do qual é exemplo a contratação realizada nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-42",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Certo órgão da Administração Federal está adotando as providências necessárias para promover um registro de preços destinado à compra de produtos que exigem aquisição frequente pelo Poder Público, com vistas a realizar também o gerenciamento da ata dele decorrente.\n\nEm razão disso, tal órgão está em vias de proceder os atos condizentes com a intenção de registro de preços – IRP, em relação a qual, à luz da Lei nº 14.133/2021 e do Decreto nº 11.462/2023, o aludido gerenciador",
+   "alternativas": {
+    "A": "deverá possibilitar, pelo prazo mínimo de quinze dias úteis, a participação de outros órgãos ou outras entidades da Administração Pública na ata de registro de preços.",
+    "B": "não poderá estabelecer número máximo de participantes, considerando a sua capacidade de gerenciamento.",
+    "C": "não poderá dispensar o procedimento da intenção de registro de preços, ainda que seja o único contratante.",
+    "D": "não deverá indicar a estimativa total de quantidades da contratação, a fim de não restringir a participação de outros interessados.",
+    "E": "deverá consultar as intenções de registro de preços em andamento e deliberar a respeito da conveniência de sua participação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-43",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Após o devido processo administrativo, a autoridade competente aplicou a penalidade de declaração de inidoneidade para licitar ou contratar com a Administração Pública à sociedade Amora, sendo certo que a apenada almeja apresentar o recurso administrativo pertinente especificamente em relação à aludida sanção.\n\nNesse caso, à luz do disposto na Lei nº 14.133/2021, é correto afirmar que é cabível a apresentação",
+   "alternativas": {
+    "A": "de recurso hierárquico, no prazo de 3 (três) dias úteis, contado da data da intimação.",
+    "B": "de pedido de reconsideração, no prazo de 3 (três) dias úteis, contado da data da intimação.",
+    "C": "de recurso hierárquico, no prazo de 5 (cinco) dias úteis, contado da data da intimação.",
+    "D": "de pedido de reconsideração, no prazo de 15 (quinze) dias úteis, contado da data da intimação.",
+    "E": "de recurso hierárquico, no prazo de 15 (quinze) dias úteis, contado da data da intimação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-44",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Administração Pública Federal irá formalizar, com organizações da sociedade civil, as seguintes parcerias para a consecução de finalidades de interesse público:\n\nI. Parceria que não envolve a transferência de recursos financeiros. II. Parceria proposta pela administração pública, que envolve a transferência de recursos financeiros. III. Parceria proposta por organização da sociedade civil, que envolve a transferência de recursos financeiros.\n\nConsiderando os instrumentos previstos na Lei nº 13.019/2014, com a redação conferida pela Lei nº 13.204/2015, assinale a associação que se revela correta.",
+   "alternativas": {
+    "A": "I. termo de colaboração; II. acordo de cooperação; III. termo de fomento.",
+    "B": "I. acordo de cooperação; II. termo de colaboração; III. termo de fomento.",
+    "C": "I. termo de fomento; II. termo de colaboração; III. acordo de cooperação.",
+    "D": "I. termo de colaboração; II. termo de fomento; III. acordo de cooperação.",
+    "E": "I. acordo de cooperação; termo de fomento; III. termo de colaboração."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-45",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Diante do tratamento conferido pela Lei nº 14.133/2021 às nulidades contratuais, caso verificado um vício insanável em determinado contrato administrativo, é correto afirmar que",
+   "alternativas": {
+    "A": "a declaração de nulidade independe da análise prévia do interesse público, na medida em que o seu reconhecimento é obrigatório nas situações em que verificada ilegalidade insanável.",
+    "B": "os efeitos da declaração de nulidade, em regra, não podem retroagir, restringindo-se aqueles que o contrato ainda iria produzir.",
+    "C": "o poder público não pode optar pela continuidade do contrato, inexistindo circunstância que justifique tal conduta diante de uma ilegalidade insanável.",
+    "D": "é inviável que se declare que a nulidade só terá efeito em momento futuro, diante da necessidade de se lhe reconhecer efeitos pretéritos em quaisquer circunstâncias.",
+    "E": "a declaração nulidade não exonerará a Administração do dever de indenizar o contratado pelo que houver executado até a data em que for declarada ou tornada eficaz, quando o vício não for a ele imputável."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-46",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A IN SGD/ME nº 94, de 23 de dezembro de 2022, que dispõe sobre o processo de contratação de soluções de Tecnologia da Informação e Comunicação – TIC pelos órgãos e entidades integrantes do Sistema de Administração dos Recursos de Tecnologia da Informação – SISP do Poder Executivo Federal, define o registro de oportunidade, estabelecendo que o órgão ou entidade contratante deverá exigir das empresas licitantes declaração que ateste a sua não ocorrência, de modo a garantir o seguinte princípio consagrado no Art. 5º da Lei nº 14.133/2021:",
+   "alternativas": {
+    "A": "Princípio da Motivação.",
+    "B": "Princípio da Economicidade.",
+    "C": "Princípio da Competitividade.",
+    "D": "Princípio da Segurança jurídica.",
+    "E": "Princípio da Segregação de funções."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-47",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No exercício de suas atribuições como agente da contratação, ao ser questionado sobre os impedimentos para disputar licitações, à luz da Lei nº 14.133/2021, Victor respondeu corretamente que",
+   "alternativas": {
+    "A": "não há impedimento para que as empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404/2006, concorram entre si.",
+    "B": "o impedimento atinente ao autor do projeto básico veda que a sua elaboração seja realizada pelo licitante vencedor nas hipóteses de contratação integrada.",
+    "C": "o impedimento atinente à participação da sociedade autora de anteprojeto, do projeto básico ou do projeto executivo pode ser estendido às empresas integrantes do mesmo grupo econômico, que são a ela equiparadas.",
+    "D": "o impedimento condizente ao autor do projeto executivo veda a sua participação na gestão do contrato, ainda que a critério da Administração e exclusivamente a seu serviço, sob a supervisão exclusiva de agentes públicos do órgão ou entidade.",
+    "E": "o impedimento imposto a determinada sociedade decorrente de sanção imposta com base na aludida lei, não pode ser aplicado ao licitante que atue em substituição à apenada com o intuito de burlar a efetividade da sanção a ela aplicada, mesmo que devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do licitante."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-48",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A viabilidade de a Administração promover a modificação unilateral dos contratos administrativos para melhor adequação às finalidades de interesse público é considerada uma cláusula exorbitante por excelência, que foi consagrada no Art. 104, I, da Lei nº 14.133/2021.\n\nAcerca de tal assunto, o aludido Diploma Legal estabelece que tal alteração",
+   "alternativas": {
+    "A": "pode transfigurar o objeto do contrato, desde que o percentual modificado atenda os limites estabelecidos em lei.",
+    "B": "é possível quando houver modificação do projeto ou das especificações, para melhor adequação técnica a seus objetivos.",
+    "C": "deve ser aceita pelo contratado, desde que mantidas as condições contratuais, inexistindo limites para tanto.",
+    "D": "pode recair sobre as cláusulas econômico-financeiras e monetárias dos contratos, independentemente de alteração do objeto, sem a prévia concordância do contratado.",
+    "E": "depende da concordância do contratado, com relação aos limites e valores decorrentes de tal modificação, quaisquer que sejam os acréscimos e supressões no objeto do contrato."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-49",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A fase preparatória do processo licitatório é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual e com as leis orçamentárias, bem como abordar todas as considerações técnicas, mercadológicas e de gestão que podem interferir na contratação, compreendendo, entre outros aspectos, as justificativas para o parcelamento ou não da contratação, nas hipóteses em que ele for tecnicamente viável e economicamente vantajoso.\n\nAcerca do parcelamento do objeto, à luz da Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": {
+    "A": "o parcelamento deve ser adotado para as compras quando o objeto a ser contratado configurar sistema único e integrado e houver a possibilidade de risco ao conjunto do objeto pretendido.",
+    "B": "o parcelamento, tanto para as contratações relacionadas às compras quanto para aquelas atinentes a serviços em geral, deve buscar a ampliação da competição e evitar a concentração de mercado.",
+    "C": "o parcelamento referente às compras deve ser adotado caso verificada a sua possibilidade, a despeito do aproveitamento das peculiaridades do mercado local, ainda que seja possível a sua verificação.",
+    "D": "o parcelamento para a contratação de serviços em geral deve considerar o custo para a Administração de vários contratos frente às vantagens da redução de custos, mesmo que não seja promovida a divisão do objeto em itens.",
+    "E": "o parcelamento referente às compras deve ser aplicado quando o processo de padronização ou escolha de marca levar a fornecedor exclusivo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-50",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Imagine que determinado órgão da Administração Pública Federal almeje alienar bens móveis inservíveis ou legalmente apreendidos por meio da modalidade leilão, na forma eletrônica.\n\nDiante dessa situação hipotética, à luz do disposto acerca dos respectivos procedimentais operacionais estabelecidos no Decreto Federal nº 11.461/2023, é correto afirmar que",
+   "alternativas": {
+    "A": "o leilão poderá ser cometido à servidor público designado pela autoridade competente, mediante pagamento de comissão para tal atuação como leiloeiro.",
+    "B": "a aludida norma deve ser aplicada aos leilões realizados nas hipóteses de bens legalmente apreendidos, administrados e alienados pela Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda.",
+    "C": "na hipótese de realização de leilão por intermédio de leiloeiro oficial, sua seleção será realizada mediante licitação, na modalidade concurso, cujo edital deverá prever a taxa de comissão a ser paga pelo comitente.",
+    "D": "na realização de tal leilão, a fase de recurso é imediatamente subsequente a de abertura da sessão pública e envio de lances, após a qual haverá o julgamento pelo critério do maior lance.",
+    "E": "ao leiloeiro oficial poderão ser designadas tarefas como vistoria e avaliação de bens, loteamento, verificação de ônus e débitos, desembaraço de documentos, organização da visitação, atendimento integral aos interessados e arrematantes, entre outras."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-51",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as penalidades previstas em decorrência das infrações relacionadas às licitações e contratações na Lei nº 14.133/2021, está a multa.\n\nCom base no mencionado Diploma Legal, é correto afirmar que tal sanção",
+   "alternativas": {
+    "A": "não pode ser cumulada com qualquer outra penalidade prevista na norma em questão.",
+    "B": "pode ser aplicada apenas nas situações em que se verifique a inexecução parcial da avença pelo contratado.",
+    "C": "há de ser aplicada em valor fixo e preestabelecido, não sendo cabível considerar a natureza e gravidade da infração cometida, nem as circunstâncias agravantes e atenuantes.",
+    "D": "pode importar na perda de valor eventualmente devido pela Administração, caso a multa seja superior a tal montante, hipótese em que a lei admite o desconto da diferença restante da garantia prestada pelo contratado.",
+    "E": "deve ser calculada na forma do edital ou do contrato, não podendo ser inferior 10% (dez por cento) nem superior a 50% (cinquenta por cento) do valor do contrato licitado ou celebrado com contratação direta."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-52",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os órgãos e as entidades da Administração Pública Federal poderão celebrar convênios ou contratos de repasse para transferências de recursos com órgãos e entidades da administração pública estadual, distrital e municipal, consórcios públicos, entidades privadas sem fins lucrativos e serviços sociais autônomos, para a execução de programas, projetos e atividades de interesse recíproco e em regime de mútua colaboração.\n\nNesse contexto, à luz do Decreto nº11.531/2023, preenchidos os demais requisitos, é correto afirmar que é possível a celebração de contrato de repasse",
+   "alternativas": {
+    "A": "com valor de R$600.000,000 (seiscentos mil reais) para a execução de obras.",
+    "B": "com órgãos e entidades da administração pública estadual, distrital e municipal cadastrados como filiais no Cadastro Nacional da Pessoa Jurídica (CNPJ).",
+    "C": "entre órgãos e entidades da administração pública federal integrantes do Orçamento Fiscal e da Seguridade Social da União.",
+    "D": "cuja vigência se encerre no último trimestre do mandato do Chefe do Poder Executivo do ente federativo convenente ou no primeiro trimestre do mandato seguinte.",
+    "E": "com entidades privadas sem fins lucrativos, ainda que não comprovem experiência prévia na execução do objeto do convênio ou do contrato de repasse ou de objeto de mesma natureza."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-53",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A análise das normas atinentes à fiscalização dos contratos e à designação dos respectivos agentes, à luz do disposto na Lei nº 14.133/2021 e no Decreto Federal nº 11.246/2022, permite concluir corretamente que",
+   "alternativas": {
+    "A": "a comprovação da existência de fiscal do contrato designado e atuante no exercício de suas atribuições reduz a responsabilidade do contratado pelos danos causados à Administração ou a terceiros em razão da execução do contrato.",
+    "B": "o profissional regularmente contratado para auxiliar ou subsidiar o fiscal do contrato, dentre outras peculiaridades, assumirá responsabilidade civil objetiva pela veracidade e pela precisão das informações prestadas.",
+    "C": "é aconselhável que o agente da contratação seja designado fiscal dos respectivos contratos, apesar dos riscos envolvidos para fins de responsabilização, pois ele é aquele que melhor conhece as avenças realizadas.",
+    "D": "a contratação de terceiros exime a responsabilidade do fiscal do contrato, nos limites das informações prestadas pelo contratado com a finalidade de assisti-lo e subsidiá-lo no exercício de suas atribuições.",
+    "E": "a falha na fiscalização do contrato não pode importar em responsabilização subsidiária da Administração Pública pelos encargos trabalhistas inadimplidos pelo contratado nos casos de contratação de serviços contínuos com dedicação exclusiva de mão de obra."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

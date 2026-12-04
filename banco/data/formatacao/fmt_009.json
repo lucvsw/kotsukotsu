@@ -1,0 +1,390 @@
+{
+ "lote": "fmt_009",
+ "grupos": [
+  {
+   "grupo": "g106",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Não classificada",
+   "contexto_extraido": "Julgue os itens a seguir, considerando que E1 e E2 sejam eventos mutuamente independentes e que E1 e E3 sejam eventos mutuamente excludentes, de maneira que 0 < P(Ek) < 1 para todo ∈\r1, 2, 3, 4�.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-117",
+     "numero": 117,
+     "formato": "CE",
+     "enunciado_extraido": "Se P(E3) = 0,4, então P(E1) ≤ 0,6.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-117-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-118",
+     "numero": 118,
+     "formato": "CE",
+     "enunciado_extraido": "�� ⊂��.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-118-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-119",
+     "numero": 119,
+     "formato": "CE",
+     "enunciado_extraido": "Se P(E1) = P(E2) = 0,5, então P(E1 ∪ E2) = 0,75.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-119-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-119-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-120",
+     "numero": 120,
+     "formato": "CE",
+     "enunciado_extraido": "Se P(E1) = P(E3) = 0,1, então P(E1 ∩ E3) = 0,01.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-120-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-120-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g107",
+   "caderno": "MPU10_011_30.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "A figura acima mostra uma janela do IE 8.0 aberta em um computador com o Windows XP e conectado à Internet. Com base nessa figura, julgue os itens que se seguem, acerca da utilização de tecnologias, ferramentas, aplicativos e procedimentos associados à Internet.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-52",
+     "numero": 52,
+     "formato": "CE",
+     "enunciado_extraido": "A mensagem de alerta exibida na figura, introduzida pelo símbolo do usuário para que esse complemento seja instalado no computador. Existem, no entanto, complementos que podem ser instalados sem o conhecimento do usuário, quando, por exemplo, for parte de outro programa instalado anteriormente.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-52-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-53",
+     "numero": 53,
+     "formato": "CE",
+     "enunciado_extraido": "Antes de permitir a execução do complemento MSXML 5.0, recomenda-se que o usuário clique a opção clique Ativar Filtragem InPrivate para executar o antivírus do IE 8.0.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-53-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-53-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-54",
+     "numero": 54,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se clicar a opção e, em seguida, a opção Zoom, serão exibidas opções que permitem ampliar ou reduzir a exibição da página da Web mostrada na figura.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-54-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-54-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-55",
+     "numero": 55,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se digitar uma palavra na caixa de pesquisa � e, na sequência, pressionar a tecla �, serão exibidos, em nova guia, os resultados da pesquisa realizada em todos os sítios da Web em que essa palavra foi encontrada.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-55-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-55-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-56",
+     "numero": 56,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se clicar o botão , será apresentada a opção Adicionar a Favoritos... Esta, por sua vez, ao ser clicada, permite adicionar o endereço www.mpu.gov.br na lista de favoritos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-56-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-56-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g108",
+   "caderno": "cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-5",
+     "numero": 5,
+     "formato": "ME",
+     "enunciado_extraido": "Considere os seguintes dados (em bilhões de reais): � Nível absoluto de preços = 1.000 � Produto real = 500 � Quantidade de moeda = 10.000 A velocidade-renda da moeda (em bilhões de reais) é igual a",
+     "alternativas_extraidas": {
+      "A": "50.",
+      "B": "500.",
+      "C": "1.000.",
+      "D": "10.000.",
+      "E": "20.000."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-5-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g109",
+   "caderno": "analista-de-tecnologia-da-informacao-gestao-economico-financeira-cns010-tipo-1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-27",
+     "numero": 27,
+     "formato": "ME",
+     "enunciado_extraido": "Um sistema utiliza um contador que apresenta inicialmente o número 1. A cada comando executado, o número exibido é substituído por um dos seguintes valores: � o número exibido acrescido de uma unidade; � o dobro do número exibido. O menor número de comandos necessários para que o contador passe a exibir o número 100 é",
+     "alternativas_extraidas": {
+      "A": "6.",
+      "B": "7.",
+      "C": "8.",
+      "D": "9.",
+      "E": "10."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-27-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g110",
+   "caderno": "analista-de-tecnologia-da-informacao-gestao-economico-financeira-cns010-tipo-1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-59",
+     "numero": 59,
+     "formato": "ME",
+     "enunciado_extraido": "Uma entidade presta serviços de tecnologia a terceiros. No primeiro semestre de 2026, a entidade decidiu elaborar um livro para distribuir a seus clientes. Para a elaboração, incorreu em custos unitários: � diretos fixos: R$ 20,00 � diretos variáveis: R$ 30,00 � indiretos fixos: R$ 15,00 � indiretos variáveis: R$ 25,00 Considerando que a entidade utiliza o Custeio por Absorção, o custo de cada livro produzido foi de",
+     "alternativas_extraidas": {
+      "A": "R$ 35,00.",
+      "B": "R$ 40,00.",
+      "C": "R$ 50,00.",
+      "D": "R$ 55,00.",
+      "E": "R$ 90,00."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-59-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g111",
+   "caderno": "agente-tecnico-economista-cns111-tipo-1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-14",
+     "numero": 14,
+     "formato": "ME",
+     "enunciado_extraido": "O \"grau\" do álcool doméstico indica a concentração de etanol presente na mistura com água. No Brasil, essa medida é expressa em <b>INPM.</b> Por exemplo, o álcool 46� INPM possui, a cada 100 gramas de produto, 46 gramas de etanol e 54 gramas de água e outros componentes. Misturando-se 200g de álcool 46� INPM com 300 gramas de álcool 70� INPM, produz-se 500g de álcool com concentração INPM igual a",
+     "alternativas_extraidas": {
+      "A": "59,4�.",
+      "B": "59,6�.",
+      "C": "59,8�.",
+      "D": "60,2�.",
+      "E": "60,4�."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-14-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g112",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "O modelo matemático a seguir revela o número F de usuários conectados a um provedor de Internet, a cada instante t, em horas, por um período de 24 horas. Nesse modelo, � ∈�0, 24 e \n�� é dado em milhares.\n\n� � �1 50 ��� 3 � 12�� � 63�� � 22 A partir dessas informações, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-93",
+     "numero": 93,
+     "formato": "CE",
+     "enunciado_extraido": "No instante � 12 h, houve uma mudança na concavidade do gráfico de � .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-93-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-94",
+     "numero": 94,
+     "formato": "CE",
+     "enunciado_extraido": "O menor número de usuários conectados ao provedor de Internet, durante o período de 24 horas, ocorreu em algum momento entre 4 h e 5 h.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-94-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-94-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-95",
+     "numero": 95,
+     "formato": "CE",
+     "enunciado_extraido": "No instante � 6 h, existiam mais de 20 mil usuários conectados ao provedor de Internet.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-95-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-95-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g113",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Determinado equipamento está alocado em uma sala cuja temperatura ambiente é 20 ℃. A temperatura desse equipamento, em graus Celsius, é indicada pela função ��� , para o instante t, em minutos, tal que ��0 � 40 ℃ e ��10 � 30 ℃. Além disso, essa função satisfaz a equação diferencial a seguir, em que a constante � � 0.\n\n�� �� � ����� � 20� Tendo como referência a situação hipotética apresentada, julgue os itens a seguir, considerando que ln�0,5 � �0,7 e ln�0,24 � �1,4.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-99",
+     "numero": 99,
+     "formato": "CE",
+     "enunciado_extraido": "No instante � 20 min, a temperatura do equipamento será inferior a 26 ℃.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-99-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-100",
+     "numero": 100,
+     "formato": "CE",
+     "enunciado_extraido": "0 � 0,08. Ao valor de compra e instalação de uma antena de",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-100-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-100-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g114",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Julgue os itens a seguir, considerando o par de variáveis aleatórias contínuas ��, !�, cuja função de densidade conjunta é dada por \"�#, $� = �� �# + #$ + $ �, em que � é uma constante � positiva, 0 < # < 1 e 0 < $ < 1, e # e $ representam, respectivamente, os suportes de � e !.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-116",
+     "numero": 116,
+     "formato": "CE",
+     "enunciado_extraido": "�� > 0,5� ≤0,50.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-116-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-117",
+     "numero": 117,
+     "formato": "CE",
+     "enunciado_extraido": "A variância de ! é igual ou superior a 0,1. �",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-117-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-117-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-118",
+     "numero": 118,
+     "formato": "CE",
+     "enunciado_extraido": "Os valores esperados de � e de ! são iguais a ��.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-118-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-118-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-119",
+     "numero": 119,
+     "formato": "CE",
+     "enunciado_extraido": "A função de densidade de probabilidade de �, para � � � 0 < # < 1, é \"�#� = . ��",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-119-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-119-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-120",
+     "numero": 120,
+     "formato": "CE",
+     "enunciado_extraido": "A covariância entre � e ! é positiva.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-120-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-120-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

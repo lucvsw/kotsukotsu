@@ -1,0 +1,502 @@
+{
+ "lote": "pt_047",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Valores democráticos Deu no Datafolha: para 62% dos brasileiros, a democracia “é sempre melhor que qualquer outra forma de governo”. Folgo em saber que a imagem da democracia vai bem, mas a frase é verdadeira?\n\nEu não faria uma afirmação tão forte. Como Churchill, acho melhor limitar a comparação ao universo do conhecido. \"Ninguém pretende que a democracia seja perfeita ou sem defeito. Tem‐se dito que a democracia é a pior forma de governo, salvo todas as demais que têm sido experimentadas de tempos em tempos\", proclamou o estadista britânico.\n\nCom efeito, não há necessidade de transformar a democracia num valor religioso. Ela deve ser defendida por suas virtudes práticas. Para descobri‐las, precisamos listar seus defeitos.\n\nJá desde Platão sabemos que ela é sensível à ação dos demagogos. E, quanto mais avançamos no conhecimento do cérebro e da psicologia humana, descobrimos novas e mais sutis maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão na hora de fazer suas escolhas. É verdade que, com a prática, os cidadãos aprendem a defender‐se, mas, de modo geral, são os marqueteiros que têm a vantagem.\n\nOutro ponto sensível e delicado é o levantado pelo economista Bryan Caplan. A democracia até tende a limitar o radicalismo nas situações em que os eleitores se dividem bastante sobre um tema, mas ela se revela impotente nos assuntos em que vieses cognitivos estão em operação, como é o caso da fixação de políticos e eleitores por criar empregos, mesmo que eles reduzam a eficiência econômica.\n\nSe a democracia se presta a manipulações e não evita que a maioria tome decisões erradas, por que ela é boa? Bem, além de promover a moderação em parte das controvérsias, ela oferece um caminho para grupos antagônicos disputarem o poder de forma institucionalizada e pouco violenta. É menos do que sonhavam os iluministas, mas dado o histórico de nossa espécie, isso não é pouco.\n\n(Hélio Schwartsman, Folha de São Paulo, 01/04/2014)",
+  "T2": "A tira a seguir se refere às questões 18, 19 e 20."
+ },
+ "questoes": [
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-18",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Nessa tira, a primeira informação sobre o vocábulo “democracia” – do grego, demos, povo, e kratos, autoridade – “governo em que o povo exerce a soberania” – tem caráter",
+   "alternativas": {
+    "A": "histórico.",
+    "B": "sintático.",
+    "C": "etimológico.",
+    "D": "morfológico.",
+    "E": "fonético."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-18-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-18-1.png"
+   ]
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-19",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "A contínua risada da personagem Mafalda indica",
+   "alternativas": {
+    "A": "uma aprovação do regime democrático.",
+    "B": "uma crítica à elaboração dos dicionários.",
+    "C": "uma ironia diante da realidade democrática.",
+    "D": "uma visão humorística diante dos valores das gerações mais velhas.",
+    "E": "uma demonstração de desconhecimento do regime democrático."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-19-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-19-1.png"
+   ]
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-20",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Os quadrinhos da tira têm a finalidade de mostrar",
+   "alternativas": {
+    "A": "uma sequência cronológica.",
+    "B": "uma variedade de situações familiares.",
+    "C": "uma modificação de atitude dos pais.",
+    "D": "um acréscimo contínuo de argumentos.",
+    "E": "uma mudança contínua na atitude de Mafalda."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-20-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-20-1.png"
+   ]
+  },
+  {
+   "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-17",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Nas frases a seguir foram feitas modificações de modo a mudar o adjetivo da primeira frase para substantivo na segunda.\n\nAssinale a opção em que essa modificação é inadequada.",
+   "alternativas": {
+    "A": "A afirmação categórica / a categorização da afirmação.",
+    "B": "Uma frase prolixa / a prolixidade da frase.",
+    "C": "Uma apresentação brilhante / o brilhantismo da apresentação.",
+    "D": "A cor opaca / a opacidade da cor.",
+    "E": "O céu escuro / a escuridão do céu."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-18",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Um asno será sempre um asno, mesmo se o cobrires de ouro”. A ideia central dessa frase é a de que",
+   "alternativas": {
+    "A": "os animais nunca deixarão de ser animais.",
+    "B": "os seres menores costumam apresentar-se como maiores.",
+    "C": "a riqueza não deve ser desperdiçada.",
+    "D": "muda-se a aparência, mas não a essência.",
+    "E": "homens e animais se equiparam."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-19",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir são construídas com dois segmentos. Assinale aquela em que não há oposição entre eles.",
+   "alternativas": {
+    "A": "Nos mortos eu sempre lia alguma coisa nova / e nos vivos ouvia repetir mil vezes mil coisas velhas.",
+    "B": "Chama-se perseverança quando é por uma boa causa / e obstinação quando é por uma ruim.",
+    "C": "O poder desgosta / quem não o possui.",
+    "D": "O segredo de todo poder consiste em saber / que os outros são mais covardes do que nós.",
+    "E": "Deus fez a fêmea / e os costureiros fizeram a mulher."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-20",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte segmento textual, de autoria do célebre escritor francês Diderot:\n\n“Além do equador um homem não é inglês, holandês, francês, espanhol ou português. Ele se apega somente àqueles princípios e preconceitos de seu país de origem que justificam a sua conduta ou servem de desculpa para esta. Ele rasteja quando está fraco; ele é violento quando forte; ele tem pressa para adquirir, pressa para desfrutar, e é capaz de todo crime que o conduza mais rapidamente a seus objetivos. Ele é um tigre doméstico que retorna à selva; a sede de sangue toma conta dele outra vez. É assim que todos os europeus, cada um deles indistintamente, têm se mostrado nos países do Novo Mundo. Um delírio coletivo toma conta deles – a sede de ouro”.\n\nTodas as opções a seguir trazem informações explícitas ou implícitas contidas nesse texto.\n\nAssinale a opção que mostra uma informação explícita.",
+   "alternativas": {
+    "A": "quando viajam para o Novo Mundo, todos os europeus pretendem enriquecer.",
+    "B": "os europeus, quando no Novo Mundo, voltam a um estágio anterior primitivo, não respeitando as leis.",
+    "C": "os europeus, culturalmente falando, são superiores aos povos do Novo Mundo.",
+    "D": "os europeus, no Novo Mundo, apesar de diferentes países, se igualam em seu procedimento primitivo e ilegal.",
+    "E": "os europeus procedem de forma irracional quando, no Novo Mundo, pretendem adquirir riqueza."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A citação da fala de uma atriz de teatro dizia o seguinte:\n\n“Não, sou projetada. A coxa é minha, o abdome também. Inclusive o peito é meu, eu comprei ele (sic)”.\n\nSobre essa fala, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O emprego de “Não” ao início do texto mostra que a fala responde a uma pergunta que afirmava ser a atriz uma construção da cirurgia plástica.",
+    "B": "Ao dizer “A coxa é minha”, a atriz está querendo dizer que não houve modificações plásticas em sua coxa.",
+    "C": "Ao dizer que “o peito é meu”, a atriz mostra que tem preocupações estéticas em sua atividade.",
+    "D": "A fala da atriz mostra um erro na construção da frase “Eu comprei ele”, sendo a forma correta “eu lhe comprei”.",
+    "E": "O emprego do latinismo “sic” mostra que a frase foi modificada pelo jornalista para publicação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto do escritor Mário da Silva Brito:\n\n“Os judeus esperam, até hoje, pelo seu Messias, mas, no fundo, torcem para que ele não venha: temem que também ele os persiga”.\n\nAssinale a afirmativa inadequada em função da frase acima.",
+   "alternativas": {
+    "A": "A frase faz uma referência implícita a um fato religioso, o da espera de um Messias pelos judeus.",
+    "B": "O escritor indica a presença do antissemitismo em nossa sociedade moderna.",
+    "C": "O expressão “até hoje” mostra que o autor da frase considera o tempo de espera como demasiadamente longo.",
+    "D": "O segmento colocado após os dois pontos (:) traz a explicação de algo dito anteriormente.",
+    "E": "O emprego do possessivo “seu” na expressão “seu Messias” mostra as ligações afetivas em relação a esse Messias."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um dos Evangelhos traz a seguinte passagem:\n\n“Se alguém não vos recebe e não dá ouvidos a vossas palavras, saí daquela casa ou daquela cidade e sacudi o pó de vossos pés”.\n\nA tradução do texto do Evangelho de Mateus traz alguns problemas, entre os quais está",
+   "alternativas": {
+    "A": "o termo “daquela cidade” não mostra, nesse segmento, um antecedente explícito.",
+    "B": "os possessivos “vossas” e “vossos” estão mal-empregados porque o texto está expresso em terceira pessoa.",
+    "C": "a forma do imperativo “sacudi” deveria ser substituída por “sacudam”.",
+    "D": "as formas do demonstrativo “aquela” e “aquele” deveriam ser respectivamente substituídas por “essa” e “esse”.",
+    "E": "a forma popular “dá ouvidos” deveria ser substituída por uma só forma verbal, como “escuta”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma escritora americana declarou o seguinte:\n\n“Durante toda a minha vida quis ser alguém. Descubro agora que deveria ter sido mais específica”.\n\nSobre essa frase, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Entre os dois períodos do texto há uma relação respectivamente de causa / consequência.",
+    "B": "A expressão “ser alguém” está empregada em lugar de, por exemplo, “casar e ter filhos”.",
+    "C": "A mais especificidade referida no texto se prende à expressão “ser alguém”.",
+    "D": "O advérbio “agora” marca uma mudança de tempo e não de opinião.",
+    "E": "A frase mostra que a enunciadora da frase obteve sucesso, mas que preferia uma vida mais simples."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a modificação de uma oração reduzida para uma forma nominal tenha sido feita de forma inadequada.",
+   "alternativas": {
+    "A": "Ir para a cama cedo e levantar-se cedo torna um homem são, rico e sábio. / a ida para a cama cedo e o levantamento cedo.",
+    "B": "A função de todos os diretores executivos é destruir boas ideias. /a destruição de boas ideias.",
+    "C": "Mais vale agir sem arrependimento do que se arrepender de não ter feito nada. / a ação sem arrependimento.",
+    "D": "Economizei o dinheiro para pagar meu imposto de renda. / para pagamento de.",
+    "E": "Ninguém consegue promover uma pessoa feia, chata e pobre. / a promoção de uma pessoa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um pensador indiano declarou: “A vida é como um jogo de cartas. A mão que as distribuem representa determinismo. A forma como você as joga é o livre arbítrio”.\n\nSobre esse pensamento, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "A comparação inicial do texto é explicada de forma objetiva a seguir.",
+    "B": "Os termos “determinismo” e “livre arbítrio” aparecem como sinônimos no texto.",
+    "C": "As duas ocorrências do vocábulo “as” se referem a antecedentes diferentes.",
+    "D": "As ações dos dois últimos períodos se referem a diferentes agentes.",
+    "E": "O pensamento representa uma visão otimista da vida humana, já que dirigida pelo próprio homem."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O líder de um antigo partido político brasileiro declarou certa vez: “O meu partido não agirá como macaco em cristaleira, mas também não vai se acocorar”.\n\nSobre essa declaração, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A frase-resposta define claramente a posição de um partido político diante de um problema.",
+    "B": "“agir como macaco em cristaleira” e “acocorar-se” mostram duas posições opostas a serem tomadas pelo partido político em questão.",
+    "C": "O segmento “mas também” tem valor semântico de adição.",
+    "D": "As duas atitudes citadas são, respectivamente a de agitação e a de acomodação.",
+    "E": "Os dois segmentos oracionais se opõem com valor alternativo, como se fossem ligados por “ou”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que mostra uma estruturação diferente das demais, por não ser uma definição.",
+   "alternativas": {
+    "A": "Negócios são a minha forma de arte.",
+    "B": "A genialidade não é outra coisa senão uma grande aptidão para a paciência.",
+    "C": "A inteligência é feita por um terço de instinto, um terço de memória e o último terço de vontade.",
+    "D": "A genialidade é uma variedade da loucura.",
+    "E": "A liberdade é um conceito vago."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que não se apoia em um outro texto amplamente conhecido (intertextualidade).",
+   "alternativas": {
+    "A": "Não faça de seu cargo uma arma; a vítima pode ser você.",
+    "B": "Quem não deve não tem.",
+    "C": "Às vezes, a alegria do dono do circo é ver o palhaço pegar fogo.",
+    "D": "No Brasil, sucesso é ofensa pessoal.",
+    "E": "Quem espera, nunca alcança."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-21",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As audiências públicas são reuniões realizadas pelas comissões com a participação de cidadãos, órgãos e entidades públicas ou civis para instruir a análise de alguma proposição em tramitação na Câmara ou para tratar de questão de interesse público relevante que esteja dentro dos temas reservados para a comissão.\n\nDiante do exposto e de acordo com o Regimento Interno da Assembleia Legislativa, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "Será permitida a inscrição de integrante de entidade civil interessada durante a audiência para usar a palavra, no número máximo de dez inscrições, tendo como prazo para formular seus questionamentos e ponderações vinte minutos e a população também poderá enviar questionamentos e posicionamentos por meio do site oficial da Assembleia Legislativa do Estado do Paraná, em local específico criado para cada audiência pública.",
+    "B": "Caso o expositor se desvie do assunto ou perturbe a ordem dos trabalhos, o Presidente da Comissão poderá adverti-lo, cassar-lhe a palavra ou determinar a sua retirada do recinto, e a parte convidada não poderá valer-se de assessores credenciados e os Deputados inscritos para interpelar o expositor poderão fazê-lo, pelo prazo de trinta minutos, tendo o interpelado igual dez minutos para responder, vedadas a réplica e a tréplica, não sendo permitido ao orador interpelar qualquer dos presentes.",
+    "C": "Caberá às Comissões Temporárias e Permanentes, observadas suas competências específicas, convocar audiências públicas com entidades da sociedade civil, sempre abertas à participação popular, para debater e instruir matéria legislativa em trâmite, bem como para tratar de assuntos de interesse público relevante, atinentes à sua área de atuação, mediante deliberação e autorização da maioria absoluta da mesa, proposta de qualquer membro ou a pedido de entidade interessada.",
+    "D": "Aprovada a realização de audiência pública, a Comissão selecionará para serem ouvidas as autoridades, as pessoas interessadas e os especialistas ligados às entidades participantes, cabendo ao Presidente da Assembleia Legislativa expedir os convites. Lavrar-se-á ata da audiência pública, arquivando-se, no âmbito da Comissão e da Assembleia, os pronunciamentos escritos e documentos que os acompanharem. Os documentos referidos serão disponibilizados mediante requerimento e autorização do Presidente da Assembleia Legislativa.",
+    "E": "Na hipótese de haver defensores e opositores relativamente à matéria objeto de exame, a Comissão procederá de forma que possibilite a apresentação das diversas correntes de opinião e o convidado deverá limitar-se ao tema ou questão em debate e disporá, para tanto, de vinte minutos, prorrogáveis a juízo da Comissão, não podendo ser aparteado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-25",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Paraná",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Constituição do Estado do Paraná, quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo estadual, citará previamente o Procurador-Geral do Estado e o Procurador-Geral da Assembleia Legislativa, que defenderão o ato ou texto impugnado, ou, no caso de norma legal ou ato normativo municipal, o Prefeito e o Presidente da Câmara, para a mesma finalidade.\n\nSobre a ação direta de inconstitucionalidade em face da Constituição do Estado do Paraná, é correto afirmar que",
+   "alternativas": {
+    "A": "é parte legítima para propor a ação direta de inconstitucionalidade de lei ou ato normativo estadual ou municipal, em face da Constituição do Estado do Paraná, o Defensor Público Geral do Estado do Paraná.",
+    "B": "somente pelo voto da maioria absoluta dos seus membros ou dos membros do órgão especial, poderá o Tribunal de Justiça declarar a inconstitucionalidade de lei ou ato normativo do Poder Público e o Procurador-Geral de Justiça será sempre ouvido nas ações de inconstitucionalidade, mesmo quando não for o autor da ação.",
+    "C": "poderá ser reconhecida a inconstitucionalidade por omissão de medida para tornar efetiva norma desta Constituição, a decisão será comunicada ao poder competente para adoção das providências necessárias à prática do ato ou início do processo legislativo, e, em se tratando de órgão administrativo, para emiti-lo em 90 (noventa) dias, sob pena de responsabilidade.",
+    "D": "é parte legítima para propor a ação direta de inconstitucionalidade de lei ou ato normativo estadual ou municipal, em face da Constituição do Estado do Paraná, o Prefeito de município localizado no Estado do Paraná.",
+    "E": "foi declarado inconstitucional pelo Supremo Tribunal Federal o dispositivo previsto na Constituição do Estado do Paraná que exclui o Governador e o Presidente da Assembleia Legislativa da citação prévia para defender o ato normativo quando este for estadual."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Interpretar um texto é poder ver todos os seus significados. Com essa ideia em mente, leia o texto a seguir com atenção.\n\n“Todas as ideias econômicas importantes podem ser enunciadas de forma simples. Para desenvolver uma ideia, é claro, você pode precisar de algum aparato formal a fim de fazê-lo de um modo sistemático, mas você pode enunciar a essência de uma ideia de forma simples. E, quando as pessoas dizem que uma ideia é complicada em demasia para ser enunciada de forma simples, isso significa que elas não sabem como enunciá-la de forma simples, algumas vezes pelo fato de que elas não a compreendem inteiramente”. (Gary Becker)\n\nIndique a opção cuja informação está contida no texto lido.",
+   "alternativas": {
+    "A": "O autor fala de um nível simples de linguagem, que não pode ser empregado em textos de conteúdo complicado.",
+    "B": "As ideias complicadas podem ser veiculadas de forma simples, sem prejuízo de seu conteúdo.",
+    "C": "Às vezes, algum aparato formal utilizado no texto pode prejudicar a simplicidade da linguagem.",
+    "D": "Algumas pessoas, por ignorância redacional, não conseguem expressar ideias simples em linguagem formal.",
+    "E": "A simplicidade da linguagem empregada está diretamente ligada à simplicidade do conteúdo a ser expresso."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir.\n\n“Os países da América Latina não precisam criar uma civilização. Ela já foi criada pela Europa nos últimos quatro séculos. Cabe-nos assimilar essa civilização.” (Eugênio Gudin)\n\nSobre o conteúdo e a estruturação desse pequeno texto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O conceito de civilização, nesse texto, se prende exclusivamente aos valores clássicos de cultura.",
+    "B": "Entre os dois primeiros períodos do texto há uma relação, respectivamente, de causa e consequência.",
+    "C": "O autor defende a criação de uma civilização nacional original, apoiada em valores europeus.",
+    "D": "O texto mostra uma visão negativa das possibilidades culturais dos países da América latina.",
+    "E": "O último período do texto mostra uma justificativa das ideias apresentadas anteriormente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o fragmento textual a seguir.\n\n“O ensino superior no Brasil parece não ensinar o mínimo necessário às diferentes profissões, o que é evidenciado pelo péssimo desempenho profissional da grande maioria. A prioridade de um governo brasileiro deve estar sempre voltada para a educação, que é a fonte de todos os bens.”\n\nSobre esse texto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O segundo período do texto reafirma as ideias já expressas anteriormente.",
+    "B": "Os argumentos comprovadores de nossa má educação carecem de evidências convincentes.",
+    "C": "A conclusão desse texto é a de que o grande culpado do péssimo nível de nossa educação está no atual governo.",
+    "D": "A tese desse texto é a constatação de um péssimo serviço educacional das universidades.",
+    "E": "Trata-se de um texto argumentativo em que a defesa da tese se apoia num argumento de autoridade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o segmento textual a seguir.\n\n“Todos os homens se dividem em todos os tempos e também hoje, em escravos e livres; pois aquele que não tem dois terços do dia para si é escravo, não importa o que seja: estadista, comerciante, funcionário ou erudito.” (Nietzche)\n\nSobre a estruturação desse texto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os vocábulos presentes na expressão “e também” são redundantes, bastando apenas um deles na frase.",
+    "B": "O sentido de “e também hoje” já está incluído no termo anterior “em todos os tempos”.",
+    "C": "A enumeração “estadista, comerciante, funcionário ou erudito” está em progressão de valor cultural.",
+    "D": "A definição de “escravo” é dada em função do tempo livre variável nas diferentes atividades.",
+    "E": "A diferença entre escravos e livres está na valorização do trabalho nas diversas profissões."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a frase a seguir.\n\n“Os verdadeiros amigos são aqueles que realmente o conhecem e o amam independentemente de qualquer outra coisa.”\n\nO problema estrutural desse pensamento é que",
+   "alternativas": {
+    "A": "mostra uma longa estruturação sem qualquer pausa interna.",
+    "B": "a falta de identificação da realidade que é referida pelo termo “qualquer outra coisa”.",
+    "C": "traz duas ocorrências do pronome “o” sem antecedente identificado.",
+    "D": "apresenta um erro gramatical relacionado ao mau emprego de um pronome indefinido.",
+    "E": "ocorre a utilização de uma linguagem popular em uma situação de linguagem culta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

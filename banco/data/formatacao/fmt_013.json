@@ -1,0 +1,513 @@
+{
+ "lote": "fmt_013",
+ "grupos": [
+  {
+   "grupo": "g158",
+   "caderno": "TCERO13_004_08.pdf",
+   "materia": "Auditoria e Controle",
+   "contexto_extraido": "Acerca das normas relativas aos tribunais de contas, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_004_08-52",
+     "numero": 52,
+     "formato": "CE",
+     "enunciado_extraido": "O tribunal de contas pode contratar consultores ou especialistas de procedência externa para executar trabalho limitado ao escopo definido pelo servidor do quadro do tribunal de contas responsável pelos trabalhos de auditoria governamental.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_004_08-52-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g159",
+   "caderno": "TCU13POD2_002_06.pdf",
+   "materia": "Auditoria e Controle",
+   "contexto_extraido": "No que concerne ao planejamento da auditoria, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD2_002_06-186",
+     "numero": 186,
+     "formato": "CE",
+     "enunciado_extraido": "Os auditores não podem examinar todas as possíveis evidências que eliminariam os riscos de um julgamento equivocado. Um desses possíveis riscos é o risco inerente, presente, por exemplo, na situação em que uma empresa competidora de licitação bilionária é levada a elaborar demonstrações contábeis que favorecem sua imagem quanto à sua real situação econômico-financeira.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCU_13_AUDITOR-TCU13POD2_002_06-186-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCU_13_AUDITOR-TCU13POD2_002_06-186-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g160",
+   "caderno": "cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1.pdf",
+   "materia": "Auditoria e Controle",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-18",
+     "numero": 18,
+     "formato": "ME",
+     "enunciado_extraido": "Em relação aos papéis de trabalho, analise os exemplos a seguir:\n\nI. organograma II. documentos do planejamento III. relatos de visitas ou inspeções realizadas IV. fluxograma de procedimentos operacionais V. relatórios de auditoria de exercícios anteriores VI. solicitações de auditoria e as respectivas respostas Assinale a opção que indica apenas os papéis de trabalho classificados como correntes.",
+     "alternativas_extraidas": {
+      "A": "I, IV e V.",
+      "B": "I, V e VI.",
+      "C": "II, III e IV.",
+      "D": "II, III e VI.",
+      "E": "II, V e VI."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-18-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g161",
+   "caderno": "auditor_de_controle_externo_-_ciencias_economicasaudcieeco_tipo_1.pdf",
+   "materia": "Auditoria e Controle",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-29",
+     "numero": 29,
+     "formato": "ME",
+     "enunciado_extraido": "João, recém-empossado como servidor do Tribunal de Justiça do Estado Alfa, decidiu se inteirar a respeito das linhas de defesa a que estarão sujeitas as contratações públicas, conforme dispõe a Lei nº 14.133/2021. Ao final, concluiu que o controle interno integra a segunda linha de defesa e o Tribunal de Contas figura, isolado, na terceira linha de defesa. À luz do que dispõe o referido diploma normativo, é correto afirmar que a conclusão de João está:",
+     "alternativas_extraidas": {
+      "A": "errada, pois as linhas de defesa não se apresentam de modo sequencial, mas simultâneo, congregando todos os agentes públicos, as unidades de assessoramento jurídico, o controle interno, o Tribunal de Contas e o Poder Judiciário;",
+      "B": "certa, pois a generalidade dos órgãos de controle interno integra a segunda linha, enquanto o Tribunal de Contas ocupa a última linha de defesa administrativa, imediatamente anterior ao controle jurisdicional;",
+      "C": "certa, ressaltando-se que a última linha de defesa é móvel, de modo que o Tribunal de Contas ali se encontra, de forma isolada, enquanto a questão não é judicializada;",
+      "D": "errada, pois o Tribunal de Contas não integra, isolado, a terceira linha de defesa, estando acompanhado do órgão central de controle interno da Administração;",
+      "E": "errada, pois a generalidade dos órgãos de controle interno não integra a segunda linha, mas, sim, a terceira linha, juntamente com o Tribunal de Contas."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-29-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g162",
+   "caderno": "assessoramento_em_orcamentos_orcamento_e_analise_economicae4cns02_tipo_1.pdf",
+   "materia": "Ciência Política",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-35",
+     "numero": 35,
+     "formato": "ME",
+     "enunciado_extraido": "No Brasil, o debate sobre o pacto federativo é recorrente em momentos de crise econômica e de governabilidade, estando associado ao desequilíbrio estrutural entre a descentralização de recursos, estabelecida pela Constituição de 1988, e a correspondente indefinição da redistribuição das responsabilidades sobre os serviços. Esse cenário teria se agravado nas últimas décadas, com o aumento das obrigações estaduais e municipais em relação a áreas como saúde, segurança e educação, por exemplo, sem o devido crescimento de arrecadação destinada a essas entidades federativas.\n\nAdaptado de https://www12.senado.leg.br/noticias/entenda-o-assunto/pacto- federativo.\n\nSobre os conflitos de ordem fiscal, institucional e política associados ao pacto federativo vigente, analise as afirmativas a seguir.\n\nI. As reivindicações de governadores e prefeitos para revisão das dívidas destes com a União, e para receber compensações tributárias decorrentes de desonerações promovidas pela União em relação às exportações e aos produtos da cesta básica, entre outros, exemplificam como a concentração de competências tributárias e de recursos financeiros na União afeta criticamente o pacto federativo. II. As disputas sobre o orçamento público autorizativo ou impositivo, o peso das despesas com empregados celetistas e estatutários - e seus custos previdenciários - para estados- membros e municípios, e a revisão das regras dos Fundos Federais de Participação de estados e municípios, entre outros, exemplificam como o desequilíbrio institucional entre a União e os entes federados contribui para a crise do pacto federativo. III. A exacerbação do multipartidarismo, a inexistência de fidelidade partidária e a dificuldade de o Executivo garantir uma maioria legislativa induzem à formação de coalizões, mediante alianças políticas, mas também por práticas de clientelismo, nepotismo e rent-seeking, o que exemplifica como o presidencialismo de coalização pode fomentar um quadro de corrupção e ineficiência na alocação de recursos públicos, sendo um elemento de instabilidade para o pacto federativo.\n\nEstá correto o que se afirma em",
+     "alternativas_extraidas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas",
+      "E": "I, II e III."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-35-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g163",
+   "caderno": "893_DATAPREV_015_01.PDF",
+   "materia": "Contabilidade",
+   "contexto_extraido": "A tabela a seguir exibe as informações apresentadas no balanço patrimonial da empresa Alfa Ltda.\n\nativo circulante R$ 4.000.000 ativo não circulante R$ 10.000.000 passivo circulante R$ 5.000.000 passivo não circulante R$ 7.000.000 patrimônio líquido R$ 2.000.000 No balanço patrimonial, a Alfa Ltda. também informou que não teve receitas diferidas registradas. Com base na situação hipotética precedente, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-57",
+     "numero": 57,
+     "formato": "CE",
+     "enunciado_extraido": "O índice de garantia do capital de terceiros é igual a 6.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-57-0.png"
+     ]
+    },
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-58",
+     "numero": 58,
+     "formato": "CE",
+     "enunciado_extraido": "O debt ratio da empresa Alfa Ltda. é inferior a 0,8.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-58-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-58-1.png"
+     ]
+    },
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-59",
+     "numero": 59,
+     "formato": "CE",
+     "enunciado_extraido": "O índice de solvência geral da empresa Alfa Ltda. é superior a 1, o que indica que não há passivo a descoberto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-59-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-59-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g164",
+   "caderno": "893_DATAPREV_015_01.PDF",
+   "materia": "Contabilidade",
+   "contexto_extraido": "A companhia ABC fabrica e vende um único produto. As receitas de vendas, os custos e as despesas no período estão presentes na tabela a seguir.\n\natividade valor vendas R$ 600.000 custos variáveis R$ 220.000 custos fixos R$ 130.000 despesas variáveis R$ 80.000 despesas fixas R$ 20.000 Considerando a situação hipotética precedente, e tendo em vista que a empresa fabricou 20.000 unidades do produto durante o período, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-104",
+     "numero": 104,
+     "formato": "CE",
+     "enunciado_extraido": "O ponto de equilíbrio contábil do produto, calculado em termos de quantidades vendidas, é 10.000 unidades, o que equivale a uma receita de vendas no valor de R$ 300.000,00.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-104-0.png"
+     ]
+    },
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-105",
+     "numero": 105,
+     "formato": "CE",
+     "enunciado_extraido": "O valor da margem de contribuição unitária do produto é R$ 19,00.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-105-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_015_01-105-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g165",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Contabilidade",
+   "contexto_extraido": "A tabela a seguir apresenta dados sobre as transações de certo país com o resto do mundo em determinado ano.\n\nUS$ itens milhões exportação de bens 700 importação de bens financiados pelo exterior 500 doações ao exterior em dinheiro 100 receitas de lucros recebidos do exterior 20 remessas de lucros ao exterior 600 pagamentos de serviços de seguros 100 empréstimo de empresa brasileira ao exterior 50 investimento direto recebido em equipamentos 100 Com base nessas informações, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-71",
+     "numero": 71,
+     "formato": "CE",
+     "enunciado_extraido": "O passivo externo líquido desse país aumentou em US$ 680 milhões.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-71-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-72",
+     "numero": 72,
+     "formato": "CE",
+     "enunciado_extraido": "As reservas internacionais desse país diminuíram em US$ 630 milhões.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-72-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-73",
+     "numero": 73,
+     "formato": "CE",
+     "enunciado_extraido": "Se o produto interno bruto (PIB) a preços de mercado desse país foi de US$ 900 milhões e os impostos indiretos líquidos de subsídios somaram US$ 50 milhões, no mesmo ano, o produto nacional bruto (PNB) a custo de fatores no período totalizou US$ 170 milhões.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-73-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-73-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g166",
+   "caderno": "106ANATEL14_009_21.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "O diagrama acima ilustra um conjunto de oportunidades de investimento do mercado (área sombreada), formado por carteiras com diferentes padrões de risco e retorno. O ponto R representa o retorno do ativo livre de risco da economia. Considerando essas informações, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-107",
+     "numero": 107,
+     "formato": "CE",
+     "enunciado_extraido": "A carteira ótima de ativos de risco, representada pelo ponto T, maximiza a utilidade esperada dos investidores independentemente do nível de aversão ao risco.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-107-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-108",
+     "numero": 108,
+     "formato": "CE",
+     "enunciado_extraido": "O segmento de reta RT representa a fronteira eficiente de investimentos e indica as carteiras com o maior retorno esperado para um dado nível de risco.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-108-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-108-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g167",
+   "caderno": "MPU10_011_30.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "Acerca da elaboração e do controle dos orçamentos e balanços da União, dos estados, dos municípios e do Distrito Federal, julgue os itens de 126 a 137.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-133",
+     "numero": 133,
+     "formato": "CE",
+     "enunciado_extraido": "O sumário geral da receita por fontes e das despesas por funções do governo deve seguir os princípios da unidade, universalidade e anualidade, integrando a Lei de Orçamento e o quadro demonstrativo do passivo orçamentário anual.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-133-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-133-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-137",
+     "numero": 137,
+     "formato": "CE",
+     "enunciado_extraido": "Na elaboração da proposta orçamentária, o quadro de recursos e de aplicação de capital compreende as despesas, receitas, dotações orçamentárias e transferências de capital efetuadas, assim como as projeções contínuas dos períodos sub judice.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-137-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-137-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g168",
+   "caderno": "SEFAZ13_001_01.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-85",
+     "numero": 85,
+     "formato": "ME",
+     "enunciado_extraido": "Determinada empresa utilizou, no sistema de inventário permanente, o método PEPS e, durante o mês de janeiro de 2013, realizou as transações com mercadorias representadas na tabela abaixo. Na conta contábil de estoque de mercadorias, constava registrado, em 1.º de janeiro de 2013, um saldo de R$1.120,00 referente a 14 unidades. Incidiram sobre as transações realizadas alíquota de 10% de ICMS. data transações 2/1/2013 venda de 6 unidades pelo valor total de R$ 1.200,00 5/1/2013 aquisição de 25 unidades por R$ 100,00 cada 15/1/2013 venda de 16 unidades pelo preço de 210,00 cada 22/1/2013 compra de 38 unidades pelo valor total de R$ 4.560,00 25/1/2013 venda de 45 unidades pelo preço de R$ 220,00 Com base nessa situação hipotética, assinale a opção correta a respeito das movimentações de estoque, apuração do custo das mercadorias vendidas e dos impostos incidentes.",
+     "alternativas_extraidas": {
+      "A": "O ICMS apurado no final do período é de R$ 740,00 a recolher aos cofres públicos, considerando-se que não existe saldo do mês anterior.",
+      "B": "A receita líquida de vendas corresponde a R$ 14.460,00.",
+      "C": "O saldo final de estoque de mercadorias é igual a 10 unidades, ao custo unitário de R$ 120,00.",
+      "D": "O valor do custo de mercadorias vendidas apurado no período corresponde a R$ 6.980,00.",
+      "E": "As compras líquidas apuradas no período são iguais a R$ 7.060,00."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-85-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g169",
+   "caderno": "TCEES13_001_01.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-62",
+     "numero": 62,
+     "formato": "ME",
+     "enunciado_extraido": "nota entradas saídas saldos dia fiscal qtde. preço total qtde. preço total qtde. total 1/5 001 100 15 1.500 100 1.500 2/5 002 150 20 3.000 250 4.500 3/5 80 15 1.200 170 3.300 5/5 20 15 300 150 3.000 O quadro acima mostra a ficha de movimentação de determinado item em estoque. Com base nesse quadro, assinale o método de avaliação dos estoques ilustrado por essa ficha.",
+     "alternativas_extraidas": {
+      "A": "partidas dobradas",
+      "B": "lote a lote",
+      "C": "PEPS (primeiro a entrar, primeiro a sair)",
+      "D": "UEPS (último a entrar, primeiro a sair)",
+      "E": "custo médio"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-62-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g170",
+   "caderno": "220TCEPR_001_01.PDF",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_PR_15_AUDITOR-220TCEPR_001_01-19",
+     "numero": 19,
+     "formato": "ME",
+     "enunciado_extraido": "receita de vendas 5.000 variação do estoque de produtos acabados e 500 em processos consumo de matérias-primas e de materiais 650 salários e benefícios a empregados 100 depreciações e amortizações 200 comissões sobre vendas 80 outras despesas 130 total de despesas 1.660 resultado antes dos impostos 3.340 A tabela mostrada acima, em que os valores estão em reais, exemplifica uma demonstração do resultado",
+     "alternativas_extraidas": {
+      "A": "elaborada adotando-se o método da natureza da despesa, válida para fins societários.",
+      "B": "abrangente, conforme o CPCt.",
+      "C": "proposta no formato de contribuição.",
+      "D": "gerencial, sem valor societário.",
+      "E": "proposta no formato funcional, com aplicação societária."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_PR_15_AUDITOR-220TCEPR_001_01-19-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_PR_15_AUDITOR-220TCEPR_001_01-19-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g171",
+   "caderno": "TCU13POD2_002_06.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "dados do balanço patrimonial* 2012 2011 caixa e equivalentes de caixa 7.000 7.000 clientes 43.000 65.000 estoques 82.000 59.000 investimento longo prazo 10.000 8.000 imobilizado 98.000 70.000 depreciação acumulada (38.000) (25.000) total do ativo 202.000 184.000 fornecedores 80.000 46.000 financiamentos longo prazo 26.000 54.000 capital social 90.000 80.000 reservas 6.000 4.000 total passivo + patrimônio líquido 202.000 184.000 dados da demonstração do resultado * 2012 vendas 240.000 custo da mercadoria vendida (170.000) despesas de vendas (20.000) despesas administrativas (15.000) despesas financeiras (10.000) despesas de depreciação (13.000) imposto sobre a renda (2.000) lucro líquido 12.000 * saldos em reais Considerando os dados da tabela acima, julgue o item subsequente, relacionado à elaboração da demonstração do fluxo de caixa.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD2_002_06-130",
+     "numero": 130,
+     "formato": "CE",
+     "enunciado_extraido": "O caixa líquido gerado pelas atividades operacionais é menor que R$ 35.000.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCU_13_AUDITOR-TCU13POD2_002_06-130-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g172",
+   "caderno": "173TCUAUFC_001_01.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "Julgue os itens subsequentes, que dizem respeito à estrutura e às características dos balanços orçamentário, financeiro e patrimonial e da demonstração das variações patrimoniais, previstos na Lei n.º 4.320/1964.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_001_01-168",
+     "numero": 168,
+     "formato": "CE",
+     "enunciado_extraido": "Situação hipotética: No demonstrativo do resultado nominal do governo federal constante do Relatório Resumido da Execução Orçamentária de maio de 2015, constavam as informações mostradas na tabela a seguir, e os restos a pagar processados apresentavam o valor de R$ 45.446.936. especificação saldo (em R$) dívida consolidada 3.610.068.016 deduções ativo disponível 720.847.465 haveres financeiros 1.575.856.214 Assertiva: Nesse caso, a dívida consolidada líquida será de R$ 1.358.811.273.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCU_15_AUFC-173TCUAUFC_001_01-168-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCU_15_AUFC-173TCUAUFC_001_01-168-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g173",
+   "caderno": "cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e-financas-publicasauditorcontabilfinancas-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--22",
+     "numero": 22,
+     "formato": "ME",
+     "enunciado_extraido": "Para a construção do mapa estratégico e dos projetos e planos de ação, os gestores dessa mesma organização (figura 1) deverão levar em consideração questões orientadoras que sempre remetam aos princípios e valores estratégicos compatíveis com cada perspectiva. É compatível com a perspectiva de aprendizagem e crescimento:",
+     "alternativas_extraidas": {
+      "A": "maximizar capital social com cidadãos;",
+      "B": "aumentar as receitas e melhorar fluxo de caixa;",
+      "C": "melhorar continuamente as atividades dos setores;",
+      "D": "incorporar nos serviços a coprodução com usuários;",
+      "E": "ampliar a capacidade de integração com outros atores."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--22-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g174",
+   "caderno": "cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e-financas-publicasauditorcontabilfinancas-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--71",
+     "numero": 71,
+     "formato": "ME",
+     "enunciado_extraido": "O servidor recém-empossado em uma Secretaria Estadual de Saúde foi solicitado a apresentar uma planilha com informações sobre o custo mensal de materiais descartáveis distribuídos gratuitamente para exames laboratoriais realizados nas unidades de saúde do ente. Esses materiais são adquiridos pela Secretaria e mantidos em almoxarifado, com requisições periódicas por parte das unidades de saúde. Ao consultar as orientações do Manual de Contabilidade Aplicada ao Setor Público (MCASP) e a legislação aplicável acerca dos estoques para preparar a planilha, o servidor constatou que materiais de almoxarifado devem ser mensurados pelo:",
+     "alternativas_extraidas": {
+      "A": "custo médio de reposição das compras;",
+      "B": "preço médio ponderado das compras;",
+      "C": "preço presumido ou valor realizável;",
+      "D": "valor de mercado ou valor recuperável;",
+      "E": "valor justo ou custo corrente de reposição."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--71-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g175",
+   "caderno": "cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e-financas-publicasauditorcontabilfinancas-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--83",
+     "numero": 83,
+     "formato": "ME",
+     "enunciado_extraido": "Uma empresa apresentou cinco processos trabalhistas, da mesma natureza, julgados contra ela por juízes diferentes, em que há chances de pagamentos das indenizações reclamadas. A probabilidade de ocorrência dos desembolsos futuros é dada pela tabela a seguir.\n\nProbabilidade Processos Desembolso <u>de ocorrência</u> A <u>R$ 50.000</u> <u>75%</u> B <u>R$ 70.000</u> <u>15%</u> C <u>R$ 20.000</u> <u>80%</u> D <u>R$ 100.000</u> <u>75%</u> E <u>R$ 60.000</u> <u>20%</u> Considerando-se as informações apresentadas, será necessário o reconhecimento do(a):",
+     "alternativas_extraidas": {
+      "A": "passivo contingente no valor de R$ 22.500;",
+      "B": "provisão no valor de R$ 30.200;",
+      "C": "passivo contingente no valor de R$ 60.000;",
+      "D": "provisão no valor de R$ 128.500;",
+      "E": "provisão no valor de R$ 151.000."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--83-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

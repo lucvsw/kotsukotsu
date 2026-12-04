@@ -1,0 +1,492 @@
+{
+ "lote": "fmt_011",
+ "grupos": [
+  {
+   "grupo": "g122",
+   "caderno": "7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "O número de processos baixados no TJPA durante as primeiras 40 semanas de determinado ano pode ser descrito pela a função �(�) = 18�460 + 36� −���, em que x varia no intervalo [1, 40] e N(x) é igual ao número de processos baixados na semana de número x. Com base nessas informações, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-46",
+     "numero": 46,
+     "formato": "CE",
+     "enunciado_extraido": "O número de processos baixados na 15.ª semana foi superior a 13 mil.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-46-0.png"
+     ]
+    },
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-47",
+     "numero": 47,
+     "formato": "CE",
+     "enunciado_extraido": "O número máximo de processos baixados em qualquer uma dessas semanas foi inferior a 15 mil.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-47-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-47-1.png"
+     ]
+    },
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-48",
+     "numero": 48,
+     "formato": "CE",
+     "enunciado_extraido": "Entre as 40 semanas consideradas, existem pelo menos três em que o número de processos baixados foi o mesmo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-48-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-48-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g123",
+   "caderno": "TCERO13_CBNS01_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "empregado receba um único equipamento, julgue o seguinte item. 18 A quantidade de maneiras distintas de se distribuir esses equipamentos de forma que os homens recebam somente desktops é superior a 2 × (9!)2. Considerando a figura acima, que ilustra parte de uma janela do ambiente Windows 7, julgue o item que se segue. 19 Os arquivos e possuem, cada um, mais de 500 milhões de bytes. Com base na figura acima, que ilustra uma planilha do Excel 2010, julgue o item seguinte. 20 O conteúdo da célula E3 da planilha em edição será igual a 8, após a realização do seguinte procedimento: clicar a célula E3, digitar =B3+C3+D3/3 e teclar �. Com base na figura acima, que mostra uma janela do Word 2010 contendo um documento em processo de edição, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-21",
+     "numero": 21,
+     "formato": "CE",
+     "enunciado_extraido": "Para se aplicar negrito à palavra Relatório e ao número 2013, é suficiente realizar a seguinte sequência de ações: selecionar a palavra Relatório, clicar o botão , clicar o botão e, finalmente, clicar entre dois algarismos do número 2013.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-21-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-21-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-22",
+     "numero": 22,
+     "formato": "CE",
+     "enunciado_extraido": "No documento em edição, ao clicar-se entre as letras a e t da palavra Relatório e, em seguida, pressionar-se a tecla �, a letra t dessa palavra será apagada.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-22-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-22-1.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-22-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g124",
+   "caderno": "cns102-analista-economico-financeiro-gestao-contabilcns102-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-26",
+     "numero": 26,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir é formada pela união de cubos todos idênticos e de volume 2mm3 cada. Alguns desses cubos estão empilhados sobre outros.\n\nA figura está apoiada sobre um plano horizontal e encostada em dois planos verticais que formam 90� entre si.\n\nO volume dessa figura é",
+     "alternativas_extraidas": {
+      "A": "16 mm3.",
+      "B": "18 mm3.",
+      "C": "20 mm3.",
+      "D": "22 mm3.",
+      "E": "24 mm3."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-26-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g125",
+   "caderno": "analista-de-tecnologia-da-informacao-gestao-economico-financeira-cns010-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-26",
+     "numero": 26,
+     "formato": "ME",
+     "enunciado_extraido": "Em relação às alterações processadas por determinada organização, considere verdadeiras as seguintes afirmações: � toda alteração classificada como emergencial foi implantada no mesmo dia em que foi autorizada; � toda alteração implantada no mesmo dia em que foi autorizada foi submetida a uma revisão posterior. Uma dessas alterações, denominada Alfa, não foi submetida a uma revisão posterior. Com base exclusivamente nessas informações, conclui-se necessariamente que a alteração Alfa",
+     "alternativas_extraidas": {
+      "A": "não foi autorizada.",
+      "B": "foi autorizada, mas não foi implantada.",
+      "C": "não foi classificada como emergencial.",
+      "D": "foi implantada em dia posterior ao de sua autorização.",
+      "E": "foi classificada como emergencial, mas não foi implantada no mesmo dia em que foi autorizada."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-26-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g126",
+   "caderno": "analista-de-tecnologia-da-informacao-gestao-economico-financeira-cns010-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-28",
+     "numero": 28,
+     "formato": "ME",
+     "enunciado_extraido": "Um sistema de monitoramento utiliza dois sensores e pode operar em modo de manutenção. Considere as proposições: � p: o sensor A detecta uma anomalia; � q: o sensor B detecta uma anomalia; e � r: o modo de manutenção está ativado. O sistema aciona um alerta quando pelo menos um dos sensores detecta uma anomalia e o modo de manutenção não está ativado, ou quando ambos os sensores detectam uma anomalia. A proposição que representa o acionamento do alerta é",
+     "alternativas_extraidas": {
+      "A": "[(p∨q)∧¬r]∨(p∧q)",
+      "B": "[(p∧q)∧¬r]∨(p∧q)",
+      "C": "[(p∨q)∧r]∨(p∧¬q)",
+      "D": "[(p∨q)∨¬r]∨(p∧q)",
+      "E": "[(p∨q)∧¬r]∧(p∨q)"
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-28-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g127",
+   "caderno": "analista-area-de-apoio-especializado-economiaanaapoespeconomia-tipo-1_0.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-29",
+     "numero": 29,
+     "formato": "ME",
+     "enunciado_extraido": "O triângulo ABC da figura abaixo é retângulo em A e são dadas as medidas AB = 8 m e AC = 6 m.\n\nO ponto P do lado AB é tal que, para ir de P até C pelo contorno do triângulo, o percurso PA + AC tem o mesmo comprimento que o percurso PB + BC. Use <u>o</u> necessário: � √2 = 1,41 � √3 = 1,73 � √5 = 2,24 A distância de P até C é, aproximadamente:",
+     "alternativas_extraidas": {
+      "A": "7,5 m;",
+      "B": "7,8 m;",
+      "C": "8,1 m;",
+      "D": "8,5 m;",
+      "E": "9,0 m."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-29-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g128",
+   "caderno": "agente-tecnico-economista-cns111-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-11",
+     "numero": 11,
+     "formato": "ME",
+     "enunciado_extraido": "Um sistema de criptografia atribuiu valores numéricos às letras do alfabeto. Cada letra recebeu um único valor. Letras distintas têm valores distintos. Nesse sistema: � a soma das letras da palavra NARA é 19; � a soma das letras da palavra MARIA é 25; � a soma das letras da palavra MAIARA é 27; � a soma das letras da palavra MARIANA é 31. Com base nessas informações, é correto afirmar que a valor atribuído a R foi",
+     "alternativas_extraidas": {
+      "A": "10.",
+      "B": "11.",
+      "C": "12.",
+      "D": "13.",
+      "E": "14."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-11-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g129",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-13",
+     "numero": 13,
+     "formato": "ME",
+     "enunciado_extraido": "Valter fala sobre seus hábitos no almoço: � Como carne ou frango. � Como legumes ou não como carne. � Como macarrão ou não como frango.\n\nCerto dia, no almoço, Valter não comeu macarrão.\n\nÉ correto afirmar que, nesse dia, Valter",
+     "alternativas_extraidas": {
+      "A": "comeu frango e carne.",
+      "B": "não comeu frango nem carne.",
+      "C": "comeu carne e não comeu legumes.",
+      "D": "comeu legumes e carne.",
+      "E": "não comeu frango nem legumes."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-13-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g130",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-16",
+     "numero": 16,
+     "formato": "ME",
+     "enunciado_extraido": "Sabe-se que as 3 sentenças a seguir são verdadeiras. � Se Pedro é capixaba ou Raquel não é carioca, então Renata não é pernambucana. � Se Pedro não é capixaba ou Renata é pernambucana, então Raquel é carioca. � Se Raquel não é carioca, então Pedro é capixaba e Renata é pernambucana.\n\nÉ correto concluir que",
+     "alternativas_extraidas": {
+      "A": "Pedro é capixaba.",
+      "B": "Raquel é carioca.",
+      "C": "Renata é pernambucana.",
+      "D": "Pedro não é capixaba.",
+      "E": "Raquel não é carioca."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-16-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g131",
+   "caderno": "sudene_2013_ns_economista_tipo_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-22",
+     "numero": 22,
+     "formato": "ME",
+     "enunciado_extraido": "Sendo a e b números naturais não nulos, considere as operações � e � definidas a seguir: � � � � � � � ( � a b a b 1 a b a b )1 e , onde � e � são as operações usuais de adição e multiplicação de números naturais, respectivamente. Se a, b e c são naturais não nulos quaisquer, analise as afirmativas a seguir: � � � 2 1 2 1 I.\n\n� � � a b b a II.\n\n� � � � � � a ( b c ) ( a b ) ( a c ) III.\n\nAssinale:",
+     "alternativas_extraidas": {
+      "A": "se apenas a afirmativa I for verdadeira.",
+      "B": "se apenas a afirmativa II for verdadeira.",
+      "C": "se apenas as afirmativas I e III forem verdadeiras.",
+      "D": "se apenas as afirmativas II e III forem verdadeiras.",
+      "E": "se todas as afirmativas forem verdadeiras."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-22-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g132",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "Julgue os próximos itens, considerando que, em determinado país, a probabilidade de um habitante viver mais que x anos � � � ⁄ (função de sobrevivência) é dada por ���� = �1 − ���� , para 0 ≤ x ≤ 100, e por ���� = 0, para x < 0 e x > 100.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-91",
+     "numero": 91,
+     "formato": "CE",
+     "enunciado_extraido": "A força de mortalidade correspondente à função de sobrevivência é dada por ���� = � ������.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-91-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-92",
+     "numero": 92,
+     "formato": "CE",
+     "enunciado_extraido": "Caso uma pessoa nascida no referido país já tenha 36 anos de idade, a probabilidade de ela viver um total maior que 75 anos é menor que 50%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-92-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-92-1.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-93",
+     "numero": 93,
+     "formato": "CE",
+     "enunciado_extraido": "A probabilidade de uma pessoa nascida nesse país viver mais de 64 anos é o dobro da probabilidade de ela viver mais de 91 anos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-93-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-93-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g133",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "x �� 0 100.000 10 98.000 20 97.500 30 92.000 40 80.000 50 75.000 60 72.000 70 60.000 80 40.000 Considerando os dados da tabela de mortalidade precedente, em que ℓ� indica a quantidade de pessoas, em uma dada população, que estão vivas quando completam x anos de vida (apenas algumas linhas são mostradas), julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-94",
+     "numero": 94,
+     "formato": "CE",
+     "enunciado_extraido": "Caso um dos cônjuges de um casal dessa população tenha 40 anos de idade e o outro, 50 anos de idade, a probabilidade de pelo menos um dos cônjuges morrer dentro de 20 anos é 20q40:50 = 2,5%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-94-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-95",
+     "numero": 95,
+     "formato": "CE",
+     "enunciado_extraido": "A probabilidade de uma pessoa de 50 anos dessa população alcançar os 70 anos de idade é �� = 97,5%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-95-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g134",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "Funções de comutação são úteis para planejamento e projeções em seguros de vida, pois permitem a simplificação de expressões matemáticas que seriam naturalmente longas. Fixada uma tábua de sobrevivência com idade terminal \n, dada a idade x, o número de pessoas vivas com x anos completos é ℓ�, e o número de pessoas que morrem com x anos completos — entre as idades � e � + 1 — é �� = ℓ� −ℓ���. Fixada uma taxa de juros i, seja � = 1/�1 + \r�. As principais funções de comutação são expressas a seguir.\n\n�� = ��ℓ� �� = � � � �� = ������ �� = � � � Com base nas informações precedentes, julgue os seguintes itens, considerando que Pedro, que completa 45 anos hoje, deseje contratar um seguro dotal puro para, ao fim de 7 anos, resgatar $ 100.000, pagando um prêmio único hoje.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-96",
+     "numero": 96,
+     "formato": "CE",
+     "enunciado_extraido": "Daqui a 7 anos, caso Pedro esteja vivo e aplique o prêmio à taxa de juros contratada no seguro dotal, o prejuízo da seguradora referente ao contrato descrito será igual a $ 100.000(1– ℓ �/ℓ ).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-96-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-97",
+     "numero": 97,
+     "formato": "CE",
+     "enunciado_extraido": "O prêmio único a ser pago por Pedro hoje é igual a �������",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-97-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g135",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "$ 100.000 · 7E45 = $ 100.000 ∙ .\n\n��� A respeito do valor embutido como ferramenta de avaliação de seguros de vida, julgue o item a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-98",
+     "numero": 98,
+     "formato": "CE",
+     "enunciado_extraido": "No cálculo do valor embutido, incluem-se variáveis econômicas, como projeções de taxa de juros e inflação futuras, e variáveis não econômicas, como as tábuas de mortalidade usadas pelo atuário responsável pelo cálculo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-98-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-98-1.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-98-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g136",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "Em determinada localidade, observam-se, em média, 4 acidentes de automóveis por dia. A quantidade de acidentes que ocorre por dia, nessa localidade, é representada por uma variável aleatória X que segue uma distribuição de Poisson, dada por ��∙��� ��� = �� = .\n\n�! Com base nas informações precedentes, julgue os itens que se seguem, considerando e = 2,7, caso necessário.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-99",
+     "numero": 99,
+     "formato": "CE",
+     "enunciado_extraido": "A variância de X é igual a 16.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-99-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-100",
+     "numero": 100,
+     "formato": "CE",
+     "enunciado_extraido": "Em um dia qualquer nessa localidade, a probabilidade de ocorrerem 3 acidentes é igual à probabilidade de ocorrerem 4 acidentes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-100-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-100-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g137",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "Julgue os itens subsequentes, a respeito da análise de risco individual e coletivo no contexto de uma seguradora que apenas venda seguros de danos.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-101",
+     "numero": 101,
+     "formato": "CE",
+     "enunciado_extraido": "No modelo de risco coletivo, o valor agregado das indenizações é uma variável aleatória � = ∑ � �� , em que � � cada �� e N são variáveis aleatórias contínuas normalmente distribuídas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-101-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-102",
+     "numero": 102,
+     "formato": "CE",
+     "enunciado_extraido": "No modelo de risco individual, o valor agregado das indenizações é uma variável aleatória � = �� + �� + ⋯+ ��, em que cada �� é uma variável aleatória independente das demais e n é o número fixo de apólices.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-102-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-102-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

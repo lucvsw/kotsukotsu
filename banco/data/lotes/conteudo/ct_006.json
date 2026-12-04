@@ -1,0 +1,1355 @@
+{
+ "instrucoes": "Para cada questão, escreva `conteudo`: a matéria que a pessoa precisa saber para responder, mostrada num botão\nANTES da resposta. De 2 a 5 frases, no nível que a questão cobra (nem aula completa, nem só um rótulo): o conceito,\na regra ou o método, com o dispositivo legal quando houver. NÃO revele o gabarito nem julgue o item ou as\nalternativas: quem lê ainda vai responder. Use a `explicacao` (que já confere o gabarito) como base, sem copiá-la.\nSe houver `atualizada`, a questão é desatualizada e a `explicacao` descreve a regra ANTIGA: explique a regra vigente, com base em `observacao` e `atualizada.explicacao`. Fórmulas em LaTeX entre \\( e \\) (em destaque, entre \\[ e \\]); \"$\" não delimita fórmula, porque o app lê R$ como moeda.\nGrave ct_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "questoes": [
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-16",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Julgar a classificação do texto quanto ao gênero textual e suas características",
+   "enunciado": "O texto apresenta características do gênero parábola, pois constitui uma narrativa alegórica que transmite uma mensagem indireta.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O trecho de Kafka ('Diante da lei') é uma narrativa curta, com personagens genéricos (o homem do campo, o porteiro) e elementos simbólicos (a porta da lei), que transmite indiretamente uma reflexão sobre o acesso à lei. Essas são características da parábola."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-17",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "A forma verbal “está”, empregada no primeiro período do texto, poderia ser substituída por se posta, sem prejuízo dos sentidos e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Diante da lei está um porteiro', 'estar' indica a posição do porteiro. 'Postar-se' significa colocar-se ou ficar parado em um lugar, de modo que 'Diante da lei se posta um porteiro' mantém o sentido e a correção, com a próclise favorecida pelo adjunto adverbial anteposto."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-18",
+   "materia_topico": "Língua Portuguesa > Colocação pronominal",
+   "molde": "Julgar se o deslocamento de pronome átono (próclise, ênclise) mantém a correção gramatical",
+   "enunciado": "Seria mantida a correção gramatical do texto caso, no trecho “que se havia equipado para a viagem”, o pronome “se” fosse deslocado para depois do particípio, escrevendo-se equipado-se.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na locução 'havia equipado', o pronome átono não pode ficar depois do particípio: 'equipado-se' é forma inaceitável na norma-padrão. Além disso, o pronome relativo 'que' é palavra atrativa e exige a próclise, como no original 'que se havia equipado'."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-19",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "Em ‘Se o atrai tanto, tente entrar apesar da minha proibição’, a expressão ‘apesar da’ está empregada com o mesmo sentido de não obstante a.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'tente entrar apesar da minha proibição', 'apesar de' introduz uma concessão: a proibição existe, mas não impede a tentativa. 'Não obstante' tem o mesmo valor concessivo ('tente entrar não obstante a minha proibição'), por isso as expressões têm o mesmo sentido."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-20",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "A locução “Uma vez que”, que inicia o período “Uma vez que a porta da lei continua como sempre aberta, e o porteiro se põe de lado, o homem se inclina para o interior através da porta”, foi empregada no sentido de conformidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Uma vez que a porta da lei continua como sempre aberta, e o porteiro se põe de lado, o homem se inclina para o interior', a locução introduz o motivo de o homem se inclinar: a porta aberta e o porteiro afastado. Com o verbo no indicativo, 'uma vez que' tem valor causal (= já que); conformidade seria expressa por 'conforme', 'segundo', 'como'."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-21",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o sentido indicado no item",
+   "enunciado": "O termo “lugar-comum”, no primeiro período do texto, foi utilizado pelo autor para veicular a ideia de que O processo pode ser compreendido como um tipo de fonte geral de onde é possível tirar argumentos e provas para determinadas questões do século vinte.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No primeiro período, o autor diz que a antevisão, em O processo, do inferno burocrático e dos regimes totalitários 'já é um lugar-comum', isto é, uma ideia amplamente repetida e aceita pela crítica. O item atribui à expressão o sentido retórico de fonte de argumentos e provas (os 'lugares' da retórica clássica), que não é o empregado no texto."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-22",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a substituição de uma conjunção por sinal de pontuação mantém a correção e o sentido do texto",
+   "enunciado": "Em ‘Acolhe-te quando vens e te deixa ir quando partes’, a conjunção ‘e’ poderia ser substituída por ponto e vírgula, sem prejuízo do sentido original e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Com ponto e vírgula no lugar de 'e', a segunda oração começaria pelo pronome átono: 'Acolhe-te quando vens; te deixa ir quando partes'. Na norma-padrão, não se inicia oração com pronome oblíquo átono depois de pausa, o que exigiria a ênclise ('deixa-te ir'). Mantida a forma do texto, a correção gramatical ficaria prejudicada."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-23",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre a ideia central ou o tema do texto",
+   "enunciado": "O cerne da reflexão do autor é a proximidade entre o que escreveu Kafka nas obras mencionadas no texto e os fatos que se sucederam na realidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Todo o texto gira em torno da relação entre a ficção de Kafka e os acontecimentos posteriores: a antevisão da burocracia e dos regimes totalitários, 'A colônia penal' que 'transformou-se em realidade', a 'realização concreta de suas premonições' e a pergunta sobre se a profecia teria contribuído para se realizar. Essa proximidade é, de fato, o cerne da reflexão."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-24",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "O autor do texto explicita a ideia de que Kafka conseguiu, por meio de suas obras, antever o autoritarismo, o antissemitismo e o imperialismo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto fala da antevisão da burocracia moderna, da tortura anônima e dos regimes totalitários, e menciona o extermínio dos judeus da Europa Central, mas não trata de imperialismo nem explicita a tríade apresentada no item. A afirmação acrescenta ideias ausentes do texto."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-25",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "O autor sugere que o trecho 'A justiça nada quer de ti. Acolhe-te quando vens e te deixa ir quando partes', de Kafka, pode ser compreendido como um tipo de definição da vida humana marcada por uma culpa que precede o próprio nascimento dos sujeitos inseridos na lógica da religião cristã.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O autor diz que a fala do sacerdote 'está muito próxima de ser uma definição da vida humana, da liberdade de ser culpado, que é a liberdade concedida ao homem expulso do Paraíso'. A referência à expulsão do Paraíso alude ao pecado original da tradição cristã, culpa que antecede o nascimento de cada pessoa, o que autoriza a leitura do item."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-26",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar se a substituição de uma forma verbal por outra mantém a correção e a coerência do texto",
+   "enunciado": "No quinto período do texto, a locução verbal “teriam contribuído” poderia ser substituída por contribuiriam, sem prejuízo da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No quinto período ('Haveria algum sentido em pensar que [...] as previsões [...] teriam contribuído para que de fato ocorressem?'), o futuro do pretérito simples 'contribuiriam' também expressa hipótese e se articula corretamente com 'ocorressem'. A forma composta marca a anterioridade da contribuição, nuance que se atenua, mas o item avalia apenas a correção gramatical, que se mantém."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-27",
+   "materia_topico": "Língua Portuguesa > Ortografia e acentuação",
+   "molde": "Julgar o emprego do hífen em palavra formada por prefixação segundo o Acordo Ortográfico",
+   "enunciado": "Conforme as regras oficiais de grafia, “Coexistem” poderia ser grafado alternativamente como Co-existem.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo Acordo Ortográfico de 1990, o prefixo 'co-' em geral se aglutina ao segundo elemento, mesmo quando este começa por 'o' (cooperar, coordenar) ou por 'h', que cai (coerdeiro). Assim, a única grafia correta é 'coexistem', sem hífen."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-28",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar a função atribuída ao emprego de um sinal de pontuação (aspas, travessão, parênteses, dois-pontos) em trecho do texto",
+   "enunciado": "No trecho “Como diz o sacerdote, em triste zombaria (seria mesmo zombaria?)”, os parênteses, que poderiam ser substituídos por travessões, foram empregados para isolar uma digressão feita pelo autor do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Como diz o sacerdote, em triste zombaria (seria mesmo zombaria?)', os parênteses isolam uma breve interrogação em que o autor põe em dúvida a própria qualificação 'zombaria'. Trata-se de um comentário ligado diretamente ao termo anterior, e não de uma digressão, isto é, de um desvio do assunto; por isso a banca considerou o item errado."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVA005__PAG_5-60",
+   "materia_topico": "Macroeconomia > Contas nacionais",
+   "molde": "Julgar conceitos de agregados das contas nacionais (PIB, PNB, valores reais e nominais)",
+   "enunciado": "O PNB, uma medida abrangente da economia, pode ser mensurado de duas formas: o PNB real e o PNB nominal. O PNB nominal é a mensuração do PNB a preços constantes.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O PNB nominal é medido a preços correntes, isto é, aos preços de cada período, e por isso reflete variações de quantidade e de preços. A mensuração a preços constantes (de um ano-base) corresponde ao PNB real, que isola a variação das quantidades. O item troca os dois conceitos."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVA005__PAG_5-61",
+   "materia_topico": "Macroeconomia > Ciclos econômicos e escolas de pensamento",
+   "molde": "Julgar conceito de hiato do produto e sua relação com a fronteira de possibilidades de produção e os ciclos econômicos",
+   "enunciado": "A existência de um hiato do PNB indica que a economia está no interior da fronteira de possibilidades de produção; um pequeno hiato indica que há evolução decrescente de produção e, nesse caso, tem-se uma recessão.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O hiato do produto é a diferença entre o produto potencial e o efetivo; havendo hiato, a economia produz abaixo de sua capacidade e opera no interior da fronteira de possibilidades de produção, com recursos ociosos. O gabarito oficial também considerou correta a associação do hiato a uma trajetória de produção decrescente, característica de recessão."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que seu autor concorda com a ideia de que a cidade do Rio de Janeiro, à época, assemelhava-se a um vasto paiol.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Depois de mencionar quem chama o Rio de 'cidade das explosões', o autor confirma a ideia com 'Na verdade, não há semana em que os jornais não registrem uma'. Em seguida, expõe a imagem do Rio como 'um vasto paiol' e passa a discutir as explosões como problema real, o que permite inferir que concorda com essa caracterização."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Conforme o texto, o governo vendia a particulares todo o excedente de explosivos não utilizados.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que, segundo os jornais, o governo vende, 'quando avariada, grande quantidade dessas pólvoras'. Trata-se de pólvora danificada e de grande quantidade, não de todo o excedente de explosivos não utilizados; o item generaliza e troca o critério da venda."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Conclui-se do texto que as autoridades do estado do Rio de Janeiro eximiam-se de investigar as causas das explosões que ocorriam no estado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O autor diz que convinha averiguar as causas das explosões e que 'até hoje não têm as autoridades chegado a resultados positivos'. Isso indica que a apuração não produziu resultados, e não que as autoridades se recusassem a investigar. O item tira uma conclusão mais forte do que o texto autoriza."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-4",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se o deslocamento de um termo no período preserva a correção e o sentido original",
+   "enunciado": "Feitas as devidas alterações nas letras maiúsculas e minúsculas e retirada a vírgula após “Na verdade” (R.2), esta expressão poderia ser deslocada para o final do período, logo após “rural”, sem prejuízo para a correção gramatical e para os sentidos do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No início do período, 'Na verdade' funciona como elemento coesivo que confirma a afirmação anterior (a de que o Rio é a cidade das explosões) e incide sobre todo o período. Deslocada para depois de 'rural', a expressão passaria a parecer uma correção do local ('na parte rural, na verdade'), o que altera o sentido do texto."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-5",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "O trecho “se são acidentais ou propositais” (R.11) exprime uma condição sobre a ideia expressa na oração anterior.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'convinha que se averiguassem bem as causas das explosões, se são acidentais ou propositais', o 'se' introduz uma interrogativa indireta que especifica o que deveria ser averiguado (se as causas são acidentais ou propositais). É conjunção integrante, e não condicional; o trecho não expressa condição."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-6",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a substituição de oração reduzida por desenvolvida preserva a correção e a coerência",
+   "enunciado": "A inserção de caso fossem imediatamente antes do termo “submetidas” (R.15) explicitaria o sentido condicional do trecho “submetidas a dadas condições” (R. 15 e 16) sem que houvesse prejuízo para a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A oração reduzida 'submetidas a dadas condições' tem de fato valor condicional, mas a forma proposta não respeita a correlação verbal: 'caso fossem submetidas' (pretérito imperfeito do subjuntivo) não combina com o presente 'explodem'. O correto seria 'caso sejam submetidas', por isso a inserção prejudicaria a correção do texto."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-7",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "A correção gramatical do texto seria mantida, se o período “Noticiam os jornais que o governo vende, quando avariada, grande quantidade dessas pólvoras” (R. 20 e 21) fosse reescrito como Uma grande quantidade dessas pólvoras é vendida pelo governo, quando avariadas — noticia-se nos jornais, embora a ênfase nas informações desse período fosse alterada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A reescrita passa a oração para a voz passiva analítica ('Uma grande quantidade dessas pólvoras é vendida pelo governo'), com 'avariadas' concordando com 'pólvoras', e desloca a fonte da notícia para o fim ('noticia-se nos jornais'). A frase está correta, mas o foco deixa de ser a notícia dos jornais e passa a ser a venda das pólvoras, como reconhece o item."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-8",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se o deslocamento de um termo no período preserva a correção e o sentido original",
+   "enunciado": "A correção gramatical do penúltimo parágrafo do texto seria preservada, embora seu sentido fosse alterado, caso o advérbio “não” (R.23) fosse deslocado para imediatamente após “governo” (R.22).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No original, 'o primeiro cuidado do governo devia ser não entregar a particulares tão perigosas pólvoras', a negação incide sobre 'entregar': o cuidado é deixar de entregá-las. Com 'o primeiro cuidado do governo não devia ser entregar...', a frase continua correta, mas passa a negar que entregar seja o primeiro cuidado, o que muda o sentido."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-9",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Identificar o sujeito de uma oração do texto, inclusive elíptico",
+   "enunciado": "O sujeito elíptico da forma verbal “anda” (R.28) retoma a expressão “um negociante ganancioso” (R. 26 e 27).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'creio que não é, porquanto anda sempre zangado com os farmacêuticos', quem anda zangado é o governo, sujeito de 'não é assim um negociante ganancioso'. 'Um negociante ganancioso' é predicativo do sujeito, aquilo que o autor nega que o governo seja, e não o referente do sujeito de 'anda'."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-10",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Segundo o texto, realizava-se a delimitação de foco, medida de prevenção à reprodução do Aedes aegypti, no caso de serem identificados os pontos estratégicos de ocorrência do mosquito em São José do Rio Preto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, os pontos estratégicos eram visitados de forma sistemática e periódica, e a delimitação de foco era feita 'quando do encontro de sítios positivos', isto é, quando se constatava a presença do mosquito. O item condiciona a delimitação à identificação dos pontos estratégicos e ainda a qualifica como medida de prevenção à reprodução, o que o texto não diz."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-11",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma relação de causa e consequência atribuída ao texto é fiel a ele",
+   "enunciado": "De 1991 a 2015, houve um aumento progressivo de casos de dengue no município de São José do Rio Preto, devido à resistência do mosquito Aedes aegypti às medidas implantadas para seu controle.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto descreve as incidências após 1991 como de 'comportamento cíclico' (com picos em 2010 e 2015), e não como aumento progressivo contínuo. Além disso, relaciona esse fenômeno sobretudo 'à circulação dos múltiplos sorotipos do vírus', e não à resistência do mosquito às medidas de controle."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-12",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a supressão de termos (como expressão expletiva) preserva a correção e a coerência",
+   "enunciado": "A correção gramatical do texto seria preservada caso a preposição que inicia o trecho “em área de clima tropical” (R. 3 e 4) fosse eliminada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'localizada na região noroeste do estado de São Paulo, em área de clima tropical', a preposição introduz um adjunto adverbial de lugar. Eliminada, 'área de clima tropical' passa a funcionar como aposto explicativo da região, e a frase continua gramaticalmente correta."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-13",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a retirada ou inserção de vírgulas mantém a correção e o sentido",
+   "enunciado": "A inserção de uma vírgula imediatamente após o vocábulo “Logo” (R.18) alteraria os sentidos do texto, apesar de manter sua correção gramatical.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Logo após a detecção de focos positivos', 'logo' é advérbio de tempo que intensifica 'após' (imediatamente depois). Com vírgula ('Logo, após a detecção...'), 'logo' passa a ser conjunção conclusiva, apresentando o período como conclusão do anterior. A frase continua correta, mas o sentido muda."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-14",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar a relação de sentido (causa, finalidade, consequência etc.) expressa por um trecho do texto",
+   "enunciado": "A expressão “com a introdução dos demais sorotipos” (R. 26 e 27) exprime ideia de causa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Posteriormente, com a introdução dos demais sorotipos, as incidências [...] apresentaram comportamento cíclico', a expressão indica o fator que provocou esse comportamento. O último parágrafo confirma a leitura ao relacionar o fenômeno 'à circulação dos múltiplos sorotipos do vírus'; a expressão tem, portanto, valor de causa."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-15",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Julgar se palavras ou expressões do texto retomam o mesmo referente",
+   "enunciado": "Os vocábulos “mosquito” (R.18) e “patógeno” (R.39) têm o mesmo referente no texto: “Aedes aegypti” (R. 6 e 11).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Mosquito' retoma o Aedes aegypti, que é o vetor da doença. 'Patógeno' designa o agente causador, o vírus da dengue, como mostra o trecho 'o desenvolvimento do vetor e de sua relação com o patógeno', que distingue os dois. Os vocábulos não têm o mesmo referente."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-19",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar regras de composição, nomeação e destituição dos órgãos de administração previstas no estatuto ou na lei do órgão",
+   "enunciado": "A EBSERH é administrada por uma Diretoria Executiva, cujos integrantes são nomeados, por prazo determinado, pelo presidente da República, que pode destituí-los antes do término do mandato desde que haja deliberação do Conselho de Administração da empresa nesse sentido.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A EBSERH é administrada por um Conselho de Administração e por uma Diretoria Executiva, e não apenas por esta. Segundo o entendimento do gabarito oficial, os membros da Diretoria Executiva podem ser destituídos a qualquer tempo pela autoridade que os nomeia, sem que a destituição dependa de deliberação do Conselho de Administração, condição que o item acrescenta."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma relação de causa e consequência atribuída ao texto é fiel a ele",
+   "enunciado": "A cultura familista e pró-natalista que predominou no Brasil durante séculos foi fruto da forte influência católica da colonização portuguesa.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto justifica o incentivo à fecundidade elevada pelas altas taxas de mortalidade, pelos interesses da colonização portuguesa, pela expansão da ocupação territorial e pelo crescimento do mercado interno. Não menciona influência católica; atribuir a ela a cultura pró-natalista é extrapolação."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "Durante o Estado Novo, os privilégios oferecidos aos homens casados e com filhos eram parte das medidas adotadas pelo governo para incentivar a natalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo parágrafo lista, entre os dispositivos adotados no Estado Novo 'para fortalecer a família numerosa', as 'regras que privilegiavam os homens casados e com filhos quanto ao acesso e à promoção no serviço público'. Dizer que esses privilégios integravam as medidas de incentivo à natalidade é paráfrase fiel."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "A legislação vigente na primeira metade do século XX desestimulava o controle da natalidade pela população brasileira.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo menciona o decreto de 1932, que vedava a prática médica destinada a impedir a concepção ou interromper a gestação, e a Lei das Contravenções Penais de 1941, que proibia anunciar meios de evitar a gravidez. Essa legislação, da primeira metade do século XX, desestimulava o controle da natalidade."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-4",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a substituição de um sinal de pontuação por outro mantém a correção do texto",
+   "enunciado": "A substituição do ponto empregado logo após “pró-natalista” (R.2) por vírgula, com a devida alteração da letra inicial maiúscula para minúscula, manteria a correção do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O ponto separa duas orações independentes, com sujeitos distintos ('O Brasil [...] manteve uma cultura familista e pró-natalista' e 'o incentivo à fecundidade elevada era justificado'). Trocá-lo por vírgula uniria as orações sem conectivo e faria o adjunto 'Por cerca de [...] anos' parecer ligado à oração anterior, o que prejudica a correção e a clareza do texto."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-9",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "A correção gramatical e o sentido do texto seriam preservados caso o trecho “que tivesse por fim impedir a concepção” (R. 22 e 23) fosse assim reescrito: adotada afim de impedir a concepção.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A locução que expressa finalidade é 'a fim de', escrita em três palavras. 'Afim' é adjetivo e significa 'semelhante, que tem afinidade', de modo que 'adotada afim de impedir a concepção' está incorreta. A forma correta seria 'adotada a fim de impedir a concepção'; como está, a reescrita prejudica a correção, e o item está errado."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-10",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o texto, um estudo da Universidade da Califórnia apresentou uma novidade: os efeitos nocivos do consumo do açúcar para a aprendizagem e para a memória.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O primeiro parágrafo diz que o estudo 'acrescentou mais itens ao vasto repertório de problemas' do açúcar: além do risco de diabetes, ele pode atrapalhar o aprendizado e a memória. A novidade apresentada pelo estudo é justamente o efeito nocivo sobre a aprendizagem e a memória, como afirma o item."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-11",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma relação de causa e consequência atribuída ao texto é fiel a ele",
+   "enunciado": "Os efeitos danosos do açúcar para o organismo não eram conhecidos até poucas décadas atrás, o que justifica o aumento considerável do consumo desse produto pela população.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que o consumo anual de açúcar passou de dois para 37 quilos por pessoa e que o açúcar é ingrediente recente na dieta humana, mas não diz que seus efeitos danosos eram desconhecidos até poucas décadas atrás. Muito menos apresenta esse desconhecimento como causa do aumento do consumo. O item cria uma relação causal ausente do texto."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-12",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Julgar se palavras ou expressões do texto retomam o mesmo referente",
+   "enunciado": "No segundo parágrafo do texto, o nome “açúcar” (R.6) é retomado por meio do pronome “ele” (R.7) e da expressão “desse alimento” (R. 8 e 9).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'O potencial danoso do açúcar pode ter origem no fato de que ele é um ingrediente recente', o pronome 'ele' retoma 'açúcar'. Na frase seguinte, 'o homem obteve quantidades limitadas desse alimento, por meio de frutas ou mel', a expressão 'desse alimento' também se refere ao açúcar. O item está correto."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-13",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "A correção e a coerência do texto seriam mantidas caso o termo “ileso” (R.15) fosse substituído por incólume.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Ileso' e 'incólume' são sinônimos: significam 'que não sofreu dano'. Em 'Essa mudança drástica não deixou o organismo humano incólume', o adjetivo concorda com 'organismo' e o sentido se mantém, por isso a substituição preserva a correção e a coerência."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-14",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a retirada ou inserção de vírgulas mantém a correção e o sentido",
+   "enunciado": "A colocação de uma vírgula logo após a forma verbal “mostram” (R.15) prejudicaria a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Estudos mostram que o açúcar [...] pode ser o responsável', a oração iniciada por 'que' é o objeto direto de 'mostram'. Uma vírgula logo após o verbo separaria o verbo de seu complemento, o que fere a norma de pontuação. Por isso o item, que afirma haver prejuízo à correção, está certo."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-15",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "A correção gramatical e o sentido original do texto seriam preservados caso o trecho “o açúcar pode causar, ainda, problemas metabólicos, como diabetes, hipertensão e aumento do colesterol ruim” (R. 18 a 20) fosse reescrito da seguinte forma: problemas metabólicos, como por exemplo diabetes, hipertensão e aumento do colesterol ruim, também tem origem no consumo de açúcar.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na reescrita, o sujeito é 'problemas metabólicos', plural, e o verbo deveria ser 'têm', com acento; 'tem' está no singular e fere a concordância. Além disso, o original diz que o açúcar 'pode causar' esses problemas (possibilidade), enquanto a reescrita afirma que eles 'têm origem' no consumo de açúcar, como certeza, o que altera o sentido. A expressão 'como por exemplo' também é redundante."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o texto, conhecimento e riqueza compõem uma relação paradoxal no contexto da economia globalizada, na medida em que a produção de saberes é parte constitutiva da geração de riqueza, mas esta permanece sem reverter-se em conhecimento.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto não apresenta uma relação paradoxal entre conhecimento e riqueza. Ao contrário, o último parágrafo defende que a contrapartida da transformação do conhecimento em riqueza é 'a consequente transformação da riqueza em conhecimento', ou seja, uma via de mão dupla. Dizer que a riqueza 'permanece sem reverter-se em conhecimento' contraria essa ideia."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-2",
+   "materia_topico": "Língua Portuguesa > Coesão e coerência",
+   "molde": "Julgar o efeito de sentido atribuído a um recurso coesivo (repetição, retomada, elipse) empregado no texto",
+   "enunciado": "A reiteração do segmento \"O Brasil\", empregado tanto no início do primeiro parágrafo quanto no início do segundo, constitui estratégia coesiva para enfatizar a ideia de que, entre os países do globo, a nação brasileira é aquela em que há maior urgência de inovação e desenvolvimento tecnológico.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A repetição de 'O Brasil' no início dos dois parágrafos mantém o tema em foco e contribui para a coesão, mas não estabelece comparação com outros países. O texto diz que o Brasil 'tem muitas urgências', e não que seja a nação com maior urgência de inovação no mundo. O item atribui ao recurso coesivo uma ideia que o texto não contém."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-3",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar se a substituição de uma forma verbal por outra mantém a correção e a coerência do texto",
+   "enunciado": "Em \"Encontros e reuniões nacionais e internacionais têm ocorrido com o objetivo de buscar soluções institucionais\" (segundo parágrafo), a locução \"têm ocorrido\" poderia ser substituída por estão ocorrendo sem prejuízo da correção gramatical e da coerência textual, mas tal substituição alteraria os sentidos do texto, apesar de ambas as locuções expressarem ação com duração continuada no tempo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Têm ocorrido' (pretérito perfeito composto) indica fatos que se repetem desde o passado até o momento presente; 'estão ocorrendo' (estar + gerúndio) indica ação em curso no momento da fala. As duas formas são gramaticalmente corretas e coerentes no trecho e exprimem duração, mas a primeira enfatiza a reiteração ao longo do tempo e a segunda, o andamento atual, o que altera o sentido. O item está certo."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "A expressão \"como é próprio da ciência\" é empregada ao final do segundo parágrafo para indicar que é típico do fazer científico utilizar-se da bioprospecção para transformar riqueza natural e cultural em riqueza material e social.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho 'possibilitem, de forma associativa, como é próprio da ciência, a bioprospecção', a expressão 'como é próprio da ciência' se liga a 'de forma associativa': o que é típico da ciência é o trabalho associativo, colaborativo. O texto não afirma que é próprio do fazer científico usar a bioprospecção para gerar riqueza material e social."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-5",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar caso de concordância verbal (inclusive silepse) em trecho do texto",
+   "enunciado": "No último período do segundo parágrafo, a forma verbal \"possibilitem\" está flexionada no plural porque concorda com a expressão \"espécies vegetais, animais e microrgânicas\", que é o sujeito de referência da oração expressa pela referida forma verbal.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O período fala em 'soluções institucionais que respondam adequadamente [...] e que, ao mesmo tempo, possibilitem [...] a bioprospecção'. O sujeito de 'possibilitem' é o pronome relativo 'que', cujo antecedente é 'soluções institucionais', e é com ele que o verbo concorda no plural. 'Espécies vegetais, animais e microrgânicas' integra o complemento ('da vida das espécies'), não o sujeito."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-6",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar a função sintática ou o papel de um termo ou trecho no período",
+   "enunciado": "No trecho \"consequente possibilidade de transformar o conhecimento produzido em nossos centros de ensino e pesquisa em riqueza\" (primeiro parágrafo), a expressão adverbial \"em nossos centros de ensino e pesquisa\" modifica a forma verbal \"transformar\", indicando os espaços onde ocorre transformação do conhecimento.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'transformar o conhecimento produzido em nossos centros de ensino e pesquisa em riqueza', a expressão 'em nossos centros de ensino e pesquisa' se liga ao particípio 'produzido' e indica onde o conhecimento é produzido. O complemento de 'transformar' é 'em riqueza'. Assim, o termo não indica o lugar da transformação do conhecimento."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-7",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "Em \"o domínio de todo o processo que vai dele ao produto final comercializável é intrinsecamente constitutivo dessa imperiosa necessidade\" (primeiro parágrafo), a palavra \"imperiosa\" poderia ser substituída, sem prejuízo da coerência das ideias do texto, por impreterível.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No trecho, 'imperiosa necessidade' é uma necessidade que se impõe, que não pode ser adiada nem evitada. 'Impreterível' significa 'que não se pode deixar de fazer, inadiável', sentido compatível com o contexto. A substituição mantém a coerência das ideias."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-8",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar a justificativa apresentada para o emprego de vírgulas em trecho do texto",
+   "enunciado": "A vírgula empregada no trecho \"o problema da exploração da biodiversidade brasileira continua, e a biopirataria é constante em nossas florestas e matas\" (segundo parágrafo) separa orações coordenadas cujos sujeitos são distintos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O trecho tem duas orações coordenadas ligadas por 'e': 'o problema da exploração da biodiversidade brasileira continua' (sujeito: 'o problema da exploração da biodiversidade brasileira') e 'a biopirataria é constante' (sujeito: 'a biopirataria'). Como os sujeitos são distintos, a vírgula antes do 'e' é admitida, e a justificativa do item está correta."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-9",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar a relação de sentido (causa, finalidade, consequência etc.) expressa por um trecho do texto",
+   "enunciado": "No trecho \"O Brasil acordou tardiamente para essa realidade e, mesmo acordado, demorou cerca de dez anos para dar-se conta de que definitivamente não podia mais continuar simplesmente a produzir com tecnologia importada\" (segundo parágrafo), o segmento \"mesmo acordado\" expressa valor concessivo em relação à oração que lhe é subsequente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Mesmo acordado' equivale a 'embora tivesse acordado' ou 'apesar de ter acordado': apresenta um fato que se esperaria impedir a demora, mas que não a impediu. Essa ideia de contraste com expectativa frustrada é o valor concessivo, relacionado à oração seguinte, 'demorou cerca de dez anos para dar-se conta'."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-10",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "No trecho \"Transformar conhecimento em riqueza é, assim, um dos grandes desafios que só poderemos enfrentar se não perdermos de vista\" (terceiro parágrafo), o termo \"se\" expressa circunstância de condição e poderia ser substituído por caso, sem prejuízo dos sentidos e da correção gramatical do texto, desde que houvesse também a substituição da forma verbal \"perdermos\" por percamos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'só poderemos enfrentar se não perdermos de vista', 'se' é conjunção condicional e rege o futuro do subjuntivo ('perdermos'). 'Caso' também é condicional, mas se constrói com o presente ou o pretérito imperfeito do subjuntivo; por isso a troca exige 'caso não percamos de vista'. Com esse ajuste, sentido e correção se mantêm."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-19",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar o emprego de pronome de tratamento, vocativo, endereçamento e fecho adequados ao destinatário de documento oficial",
+   "enunciado": "Memorando emitido pelo vice-reitor e destinado à reitora deve utilizar o endereçamento À Sua Magnificência, assim como a forma de tratamento Vossa Magnificência, e ser concluído com a saudação Respeitosamente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Reitores recebem o tratamento 'Vossa Magnificência' (e 'Sua Magnificência' quando se fala deles, como no endereçamento). Como o vice-reitor se dirige a autoridade hierarquicamente superior, o fecho adequado é 'Respeitosamente', e não 'Atenciosamente'. O gabarito oficial considera correto o conjunto indicado segundo as normas da UnB."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-20",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a estrutura e as partes obrigatórias de um tipo de documento oficial",
+   "enunciado": "Parte obrigatória de toda resolução oficial, a ementa deverá explicitar, de modo resumido, o objeto do instrumento normativo em questão.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A ementa é a parte do ato normativo, como a resolução, que resume de forma concisa o seu objeto, permitindo identificar o assunto sem ler todo o texto. As normas de padronização tratam a ementa como elemento obrigatório desses atos, o que torna o item correto."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-46",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "No Word 2010, por meio do botão Pincel de Formatação, é possível somente copiar a formatação de texto selecionado, já que esse botão não copia a formatação de estruturas como parágrafos, tabelas etc.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No Word 2010, o Pincel de Formatação copia a formatação do trecho selecionado e a aplica a outro trecho, incluindo atributos de parágrafo (alinhamento, recuos, espaçamento) quando a marca de parágrafo está na seleção, e também pode ser usado com elementos como tabelas. A afirmação de que ele copia 'somente' a formatação de texto é restritiva demais."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-47",
+   "materia_topico": "Tecnologia da Informação > Redes e internet",
+   "molde": "Julgar a configuração ou o funcionamento de recurso de navegador de internet",
+   "enunciado": "Se, em uma sessão, a página inicial do Internet Explorer 11 for alterada, ela somente aparecerá novamente quando se abrir uma nova sessão de navegação ou janela e se clicar o botão Início — — ou, ainda, se forem usadas as teclas de atalho � + �.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A página inicial é a que o Internet Explorer exibe ao iniciar uma nova sessão de navegação ou janela. Depois de navegar para outros sítios na mesma sessão, ela volta a aparecer quando se clica no botão Início (ícone de casa) ou se usa o atalho Alt + Home. O gabarito oficial considera o item correto."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-48",
+   "materia_topico": "Tecnologia da Informação > Redes e internet",
+   "molde": "Julgar a configuração ou o funcionamento de recurso de navegador de internet",
+   "enunciado": "No Internet Explorer 11, o recurso de salvar senhas não é ativado por padrão; caso se deseje ativá-lo, deve-se realizar o seguinte procedimento: clicar o botão Ferramentas — —, escolher Opções da Internet e, na lista disponibilizada, clicar a opção Salvar Senhas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em Opções da Internet não há uma opção 'Salvar Senhas' na lista inicial. No Internet Explorer 11, o salvamento de nomes de usuário e senhas é controlado em Opções da Internet > Conteúdo > Preenchimento Automático > Configurações, e o navegador já oferece salvar senhas por padrão. O procedimento descrito no item não existe."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-49",
+   "materia_topico": "Tecnologia da Informação > Redes e internet",
+   "molde": "Julgar o efeito de um operador de busca avançada em mecanismo de pesquisa (Google)",
+   "enunciado": "Na realização de pesquisa por meio do Google, o uso do termo info:www.unb.br permite a obtenção de detalhes sobre o sítio eletrônico da UnB.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O operador 'info:' seguido de um endereço fazia o Google exibir informações sobre o sítio indicado (versão em cache, páginas semelhantes, páginas que apontam para ele). Assim, 'info:www.unb.br' retornava detalhes sobre o sítio da UnB, como afirma o item."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-1",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Julgar a identificação das tipologias textuais (narrativa, expositiva, argumentativa) presentes no texto",
+   "enunciado": "Além de prestar informações, o texto também apresenta trechos com viés argumentativo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto apresenta dados (53,3% das emissões do setor de energia, número de ônibus elétricos na América Latina e no Brasil), mas também defende posições: diz que é 'fundamental' começar pelo transporte coletivo, que as políticas públicas são 'centrais' e que cabe ao governo estruturar financiamentos. Esses trechos opinativos e prescritivos têm viés argumentativo."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Os benefícios da eletrificação das frotas de ônibus no Brasil citados no texto não estão circunscritos à sustentabilidade ambiental.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que a eletrificação garante 'não somente benefícios ambientais, mas também de saúde e qualidade de vida' e que a troca poderia gerar economia de até R$ 62 milhões por ano em custos de saúde pública. Os benefícios citados, portanto, não se limitam à sustentabilidade ambiental."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Entende-se da leitura do texto que o setor de transportes é responsável por mais emissões de carbono que o setor de energia.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, o transporte responde por 53,3% das emissões do setor de energia, ou seja, é parte desse setor. Logo, emite menos que o setor de energia como um todo, e não mais. O item inverte a relação entre parte e todo."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "A eletrificação da frota de ônibus pode contribuir para a melhoria da qualidade do ar nas cidades brasileiras, de acordo com o texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo parágrafo apresenta a eletrificação da frota de ônibus como 'uma das estratégias mais eficazes para reduzir emissões de gases de efeito estufa e melhorar a qualidade do ar nas cidades'. O item reproduz fielmente essa ideia."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-5",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Entende-se da leitura do texto que os avanços verificados nas cidades brasileiras quanto à transformação de seus sistemas de transporte equiparam-se aos de outros países do mundo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O quarto parágrafo reconhece avanços importantes das cidades brasileiras, 'ainda que sigam atrás dos esforços de outros países', e cita a China (98% das vendas) e a Europa como exemplos mais avançados. O texto afirma, portanto, que o Brasil está atrás, e não que seus avanços se equiparam aos de outros países."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Conclui-se do texto que o alinhamento do Brasil à meta de neutralidade climática não depende exclusivamente da eletrificação da frota de ônibus.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz que o Brasil ainda precisa percorrer um longo caminho para alinhar o setor de transportes à neutralidade climática até 2050 e que a eletrificação das frotas de ônibus 'é apenas a primeira etapa de um esforço mais amplo'. Logo, o alinhamento à meta não depende exclusivamente dessa medida."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-7",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Conforme as informações do texto, as esferas local e federal compartilham a mesma responsabilidade pela implementação das frotas de ônibus eletrificadas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto distribui papéis diferentes: no âmbito federal, cabe ao governo estruturar mecanismos de financiamento estáveis; os governos locais devem modernizar os marcos regulatórios do transporte público (licitações, contratos, remuneração). As esferas não compartilham a mesma responsabilidade, como afirma o item."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-8",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Identificar o sujeito de uma oração do texto, inclusive elíptico",
+   "enunciado": "No último parágrafo, as ações expressas pelas formas verbais \"reduzir\", \"melhorar\", \"sinalizar\" e \"liderar\" são atribuídas ao mesmo agente: \"o país\".",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'o país pode não só reduzir emissões e melhorar a qualidade de vida urbana, mas também sinalizar ao mundo que é capaz de liderar pelo exemplo', 'reduzir', 'melhorar' e 'sinalizar' formam locuções com 'pode', cujo sujeito é 'o país'. Em 'que é capaz de liderar', o sujeito elíptico de 'é' também é o país, que é quem lideraria. Todas as ações têm o mesmo agente."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-9",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Julgar o efeito da substituição de uma palavra por outra de classe gramatical diferente sobre o sentido e a sintaxe",
+   "enunciado": "No primeiro período do segundo parágrafo, a substituição do termo \"justa\" por justamente alteraria o sentido do texto e as relações sintáticas originalmente estabelecidas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'transição energética justa', 'justa' é adjetivo que qualifica 'transição energética' (adjunto adnominal). 'Justamente' é advérbio e passaria a modificar outro termo ou a ter valor de 'exatamente', deixando de qualificar a transição. A substituição altera o sentido e as relações sintáticas."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-10",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de uma expressão nominal ou termo anafórico no texto",
+   "enunciado": "A expressão \"Nesse contexto\", empregada no início do quarto parágrafo, remete à realidade de o nível de emissão de gases de efeito estufa dos ônibus a diesel superar o dos elétricos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Nesse contexto' retoma o que foi dito no parágrafo imediatamente anterior: os ônibus a diesel produzem, em média, de 3 a 4 vezes mais emissões de gases de efeito estufa do que os elétricos. É diante dessa realidade que o texto passa a tratar dos avanços das cidades brasileiras na eletrificação."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-11",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Julgar a classificação morfológica ou o valor de uma palavra em trecho do texto",
+   "enunciado": "O vocábulo \"Segundo\", no início do sétimo parágrafo, é empregado como conjunção que expressa conformidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Segundo um estudo lançado recentemente, o Brasil tem potencial...', 'segundo' equivale a 'conforme' ou 'de acordo com' e indica a fonte da informação, com valor de conformidade. O gabarito oficial aceitou a classificação como conjunção conformativa."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-12",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Sem prejuízo da correção gramatical e da coesão do texto, o trecho \"cabe ao governo estruturar mecanismos de financiamento estáveis\" (primeiro período do sexto parágrafo) poderia ser reescrito como cabe o governo à estruturação de mecanismos de financiamento estáveis.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'cabe ao governo estruturar mecanismos de financiamento', 'caber' significa 'competir': o sujeito é a oração 'estruturar mecanismos...' e 'ao governo' é o objeto indireto. Na reescrita 'cabe o governo à estruturação de mecanismos', 'o governo' passa a sujeito e a frase fica sem sentido (o governo 'caberia' na estruturação), comprometendo a correção e a coesão. O item está errado."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-13",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de uma expressão nominal ou termo anafórico no texto",
+   "enunciado": "No sétimo parágrafo, a expressão \"Essa transição\" (último período) é empregada em referência à possível substituição de ônibus a diesel por elétricos mencionada no período imediatamente anterior.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O período anterior diz que o Brasil tem potencial para substituir, nos próximos cinco anos, mais de 14 mil ônibus a diesel por modelos elétricos. Em seguida, 'Essa transição reduziria em 24,6% as emissões' retoma justamente essa possível substituição, resumindo-a por um nome. O item está correto."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-14",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "O trecho \"sigam atrás dos esforços de outros países\" (primeiro período do quarto parágrafo) poderia ser reescrito, sem prejuízo dos sentidos originais e da correção gramatical do texto, da seguinte forma: persigam os esforços de outros países.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No texto, as cidades brasileiras avançaram, 'ainda que sigam atrás dos esforços de outros países', isto é, ainda estão atrasadas em relação a eles. 'Persigam os esforços de outros países' significaria que buscam alcançar ou imitar esses esforços, sentido diferente. A reescrita altera o sentido original."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-15",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No segundo período do sexto parágrafo, o termo \"Já\" é empregado com sentido temporal.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O período anterior trata do papel do governo federal; em 'Já os governos locais devem avançar na modernização dos marcos regulatórios', 'já' introduz o outro termo da comparação, com valor de contraste, equivalente a 'por sua vez' ou 'por outro lado'. Não indica tempo ('neste momento', 'imediatamente'); o item está errado."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-16",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar a justificativa apresentada para o emprego de vírgulas em trecho do texto",
+   "enunciado": "A vírgula empregada no segundo período do primeiro parágrafo separa termos de uma enumeração.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo período do primeiro parágrafo é 'O transporte rodoviário por carros, caminhões e ônibus é responsável por mais de 90% dessas emissões de carbono'. A única vírgula separa 'carros' de 'caminhões', elementos de uma enumeração cujo último termo vem ligado por 'e'. A justificativa está correta."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-17",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "A substituição do vocábulo \"estratégias\" (segundo período do segundo parágrafo) por metas preservaria a correção gramatical e os sentidos do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No texto, a eletrificação da frota é 'uma das estratégias mais eficazes para reduzir emissões', ou seja, um meio para atingir um fim. 'Meta' designa o próprio objetivo a ser alcançado; chamar a eletrificação de 'uma das metas mais eficazes para reduzir emissões' altera o sentido e soa incoerente, pois metas não são 'eficazes para' algo."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-18",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se o emprego do acento grave é obrigatório, facultativo ou proibido em trecho do texto",
+   "enunciado": "No trecho \"correspondem a 98% das vendas\" (segundo período do quarto parágrafo), o emprego do sinal indicativo de crase no vocábulo \"a\" seria gramaticalmente correto devido à presença do numeral cardinal.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'correspondem a 98% das vendas', há apenas a preposição 'a' exigida por 'corresponder'; a porcentagem não vem precedida de artigo feminino, por isso não há crase. A presença de numeral cardinal não justifica o acento grave; a crase só ocorreria se houvesse artigo feminino determinando o numeral, como em indicação de horas ('às 8 horas')."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-19",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "No segundo período do primeiro parágrafo, os termos do trecho \"é responsável\" poderiam ser flexionados no plural — são responsáveis —, sem prejuízo da correção do texto, dada a previsão gramatical de concordância nominal e verbal, nesse tipo de construção, com os elementos mais próximos —\"carros, caminhões e ônibus\".",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito de 'é responsável' é 'O transporte rodoviário por carros, caminhões e ônibus', cujo núcleo é 'transporte', no singular. 'Carros, caminhões e ônibus' integram um adjunto preposicionado ('por carros...') e não determinam a concordância. A concordância com os elementos mais próximos vale para sujeito composto posposto ou adjetivo junto a vários substantivos, não para este caso; o plural 'são responsáveis' seria incorreto."
+  },
+  {
+   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-20",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "Estariam mantidos os sentidos e a correção gramatical do texto caso a expressão \"Apesar desses avanços\" (início do penúltimo parágrafo) fosse reescrita como Não obstante esses avanços.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Apesar desses avanços' expressa concessão. 'Não obstante' tem o mesmo valor e pode anteceder diretamente um sintagma nominal, sem preposição: 'Não obstante esses avanços, o Brasil ainda precisa percorrer um caminho longo'. A troca preserva o sentido e a correção."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar a identificação de recurso argumentativo (comparação, exemplificação, analogia) empregado em trecho do texto",
+   "enunciado": "No quarto período, a referência às viagens e explorações realizadas antes da descoberta da América demonstra como era (e é) considerado grandioso o feito de Colombo nos livros escolares.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O quarto período, 'Descidas Saara adentro ou intermináveis caravanas por montes e desertos até a China de nada valiam comparadas com a aventura do genovês', compara as explorações anteriores com a viagem de Colombo para mostrar o lugar 'muito especial' que ela ocupa nos livros escolares. O 'eram e são' do período anterior autoriza a ideia de que esse feito era e continua sendo considerado grandioso."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-5",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar a função sintática ou o papel de um termo ou trecho no período",
+   "enunciado": "O trecho “da prevalência de altas taxas de mortalidade, dos interesses da colonização portuguesa, da expansão da ocupação territorial e do crescimento do mercado interno” (R. 4 a 6) constitui uma enumeração que complementa o sentido da expressão iniciada por “em função” (R.4).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A locução 'em função de' (= por causa de) exige um complemento que indique o motivo; esse complemento é a sequência coordenada 'da prevalência de altas taxas de mortalidade, dos interesses da colonização portuguesa, da expansão da ocupação territorial e do crescimento do mercado interno'. Cada termo da enumeração é introduzido por 'de' contraído com artigo, completando o sentido da expressão iniciada por 'em função'. Por isso o item está certo."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-6",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "A substituição de “foram adotados” (R.8) por adotou-se preservaria a correção e o sentido do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'foram adotados dispositivos legais', o sujeito paciente é 'dispositivos legais', no plural. Na voz passiva sintética, o verbo transitivo direto com 'se' continua concordando com esse sujeito, de modo que a forma correta seria 'adotaram-se', e não 'adotou-se'. A substituição proposta prejudica a correção gramatical, por isso o item está errado."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-7",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Seriam mantidos o sentido e a correção do texto caso o trecho “complemento de renda dos casados com filhos e regras que privilegiavam os homens casados e com filhos” (R. 12 e 13) fosse reescrito da seguinte forma: complementar à renda dos casados com filhos e privilegiar aos homens casados e com filhos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Os verbos 'complementar' e 'privilegiar' são transitivos diretos (complementar a renda, privilegiar os homens), de modo que 'complementar à renda' e 'privilegiar aos homens' ferem a regência. Além disso, o trecho integra uma enumeração de substantivos depois de 'medidas:' ('desestímulo', 'facilidades', 'complemento', 'regras'), e a troca por infinitivos quebra o paralelismo. A reescrita também altera o sentido, pois as 'regras que privilegiavam' viram a ação genérica de privilegiar. Item errado."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-8",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o sentido indicado no item",
+   "enunciado": "A forma verbal “vigia” (R.20) tem, no texto, o sentido de estava vigente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Vigia' é o pretérito imperfeito do indicativo do verbo 'viger', que significa estar em vigor, ter vigência. No trecho, 'vigia uma legislação que proibia o uso de métodos contraceptivos' equivale a 'estava vigente uma legislação'. Não se trata do verbo 'vigiar', o que tornaria o trecho incoerente. Item certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-1",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Sem alteração dos sentidos e da coesão do texto, o primeiro período do primeiro parágrafo poderia ser reescrito da seguinte maneira: Esta é minha declaração de amor à língua portuguesa.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No original, o período anuncia 'uma declaração de amor' e, depois dos dois-pontos, explicita seu conteúdo ('amo a língua portuguesa'), deixando 'a língua portuguesa' como referente imediato de 'Ela', no período seguinte. Na reescrita, o núcleo passa a ser 'minha declaração de amor', e 'Ela não é fácil' poderia retomar 'declaração', o que prejudica a coesão. A troca de 'uma' por 'minha' e a fusão das orações também alteram o sentido. Item errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Com o emprego do termo “pontapé” (R.5), a autora dá a entender que a língua portuguesa às vezes resiste furiosamente às tentativas de ser domesticada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A autora diz que a língua tende a 'reagir às vezes com um verdadeiro pontapé contra os que temerariamente ousam transformá-la' numa linguagem de sentimento. O 'pontapé' é uma imagem de reação violenta, de resistência de quem não se deixa domar, o que combina com a comparação posterior com o cavalo guiado pelas rédeas. Logo, é correto entender que a língua às vezes resiste furiosamente a ser domesticada."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-3",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Julgar a classificação das orações de um período e as relações de sentido que estabelecem",
+   "enunciado": "No período em que aparece, o termo “tirando” (R.8) introduz o modo peculiar como alguns escritores desenvolvem o seu ofício.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Sobretudo para quem escreve tirando das coisas e das pessoas a primeira capa de superficialismo', a oração 'tirando...' é reduzida de gerúndio e indica de que modo certos escritores escrevem: retirando a superficialidade das coisas. O gerúndio introduz, portanto, o modo peculiar de exercer o ofício de quem escreve, e o item está certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-4",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "O vocábulo “ela” (R.10) retoma o trecho “a primeira capa de superficialismo” (R.9).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Às vezes ela reage diante de um pensamento mais complicado', o pronome 'ela' retoma 'a língua portuguesa', sujeito ao longo de todo o texto e a quem se atribuem as ações de reagir e assustar-se. Não faz sentido dizer que 'a primeira capa de superficialismo' reage a pensamentos ou se assusta com frases. Item errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-5",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a troca da preposição exigida por um termo preserva a correção e o sentido",
+   "enunciado": "No primeiro período do terceiro parágrafo, há uma ambiguidade que poderia ser corretamente eliminada com a substituição da preposição a, presente na contração “ao” (R.15), pela preposição em — no —, sem alteração dos sentidos originais do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Eu queria que a língua portuguesa chegasse ao máximo nas minhas mãos', não há ambiguidade: 'chegar ao máximo' significa atingir seu ponto mais alto, sua plenitude. Trocar por 'no máximo' criaria justamente o sentido de 'quando muito, no limite', alterando o sentido original. O item erra ao apontar ambiguidade e ao afirmar que a troca manteria o sentido."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Depreende-se do texto, sobretudo da afirmação “O que recebi de herança não me chega” (R.23), que uma das dificuldades encontradas pela autora no manejo da língua portuguesa é o fato de ela não dispor de acesso adequado a todos os textos já escritos nesse idioma.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A 'herança' a que a autora se refere é a língua portuguesa como recebida de Camões e outros, que 'não bastaram para nos dar para sempre uma herança de língua já feita'. 'Não me chega' significa 'não me basta': a língua herdada é insuficiente, pouco aprofundada pelo pensamento. Nada no texto trata de falta de acesso aos textos escritos no idioma. Item errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-7",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Sem alteração do seu sentido original e da sua correção gramatical, o primeiro parágrafo do texto poderia ser assim reescrito: Descobrir que, hoje, quase todas as traduções são feitas com a ajuda de máquinas pode assustar, na medida em que vivemos tempos nos quais nos sentimos amedrontados e paranoicos, mas também fascinados, pela presença da inteligência artificial no dia-a-dia.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No original, 'Em um momento no qual...' situa no tempo a constatação; a reescrita introduz 'na medida em que', que estabelece relação de causa ou proporção inexistente no texto. Também muda o sujeito da percepção: o original diz que a presença da IA 'frequentemente gera medo e paranoia', e a reescrita generaliza para 'nos sentimos amedrontados e paranoicos'. Além disso, pelo Acordo Ortográfico vigente, a locução 'dia a dia' não leva hífen. Item errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-8",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de uma expressão nominal ou termo anafórico no texto",
+   "enunciado": "O termo “atividade” (R.8) refere-se apenas à tradução feita com a ajuda de máquinas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'fazer avançar o uso do computador nessa atividade', a expressão retoma 'traduções', mencionadas no parágrafo anterior: a atividade é a tradução de modo geral. Tanto é assim que o texto diz que essa atividade, 'particularmente em sua vertente literária, pleiteia para si o status de arte', o que se aplica à tradução humana, não apenas à feita com máquinas. Item errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-9",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Julgar a identificação das tipologias textuais (narrativa, expositiva, argumentativa) presentes no texto",
+   "enunciado": "O texto apresenta elementos textuais característicos das tipologias expositiva e argumentativa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto expõe informações, como o dado de que 99% das traduções são feitas com auxílio de máquinas e a contagem de 250 bilhões de palavras por dia, o que caracteriza a tipologia expositiva. Ao mesmo tempo, o autor defende um ponto de vista, criticando a 'falsa medida de eficiência' do relatório e argumentando que a linguagem transcende o nível lexical, o que é próprio da tipologia argumentativa. Item certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-10",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do terceiro parágrafo do texto que foram poucos os profissionais tradutores de textos literários que perderam seus empregos e oportunidades de trabalho em razão da utilização de tradutores automatizados.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O terceiro parágrafo afirma que 'muitos foram dispensados ao longo das últimas décadas, exceto um punhado de privilegiados', referindo-se aos tradutores profissionais em geral. O texto não informa quantos tradutores literários perderam o emprego; apenas explica que ainda não há obra literária traduzida satisfatoriamente por algoritmos. A inferência de que foram poucos os literários prejudicados não é autorizada. Item errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-11",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "A correção e os sentidos do texto seriam preservados caso o trecho “até a menos sofisticada das recriações de uma língua a outra não se faz palavra por palavra” (R. 20 e 21) fosse reescrito da seguinte maneira: não se traduz palavra por palavra nem mesmo os textos mais simples.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na reescrita, 'os textos mais simples' é sujeito paciente da voz passiva sintética 'se traduz'; como está no plural, o verbo deveria ser 'traduzem' ('nem mesmo os textos mais simples se traduzem palavra por palavra'). A forma singular prejudica a correção. Além disso, 'a menos sofisticada das recriações de uma língua a outra' não equivale exatamente a 'os textos mais simples'. Item errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-12",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Julgar a classificação morfológica ou o valor de uma palavra em trecho do texto",
+   "enunciado": "O emprego do advérbio “precisamente” (R.25) enfatiza o nexo causal entre o avanço da qualidade da tradução feita por computadores e a percepção de seus desenvolvedores de que uma língua não é feita apenas de conjuntos de palavras.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'só começou, precisamente, quando seus desenvolvedores perceberam que a linguagem humana transcende o nível lexical', o advérbio 'precisamente' (= exatamente) realça que o avanço das máquinas dependeu dessa percepção, reforçando o nexo entre os dois fatos. Transcender o nível lexical significa justamente que a língua não é apenas um conjunto de palavras, mas texto e contexto. Item certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-13",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre o propósito ou a postura do autor em trecho do texto",
+   "enunciado": "Infere-se do texto que, pelo emprego do adjetivo “compreensível” (R.7), o narrador transmite sua opinião, o que se confirma pela ponderação exposta no último período do primeiro parágrafo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Ao qualificar a resignação do balconista como 'compreensível', o narrador emite um juízo de valor: considera justificável a reação diante da letra ilegível. Essa avaliação se confirma em 'Letra de médico já se tornou sinônimo de hieróglifo', que expressa a mesma visão sobre a ilegibilidade da caligrafia médica. Item certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-14",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Depreende-se da narrativa apresentada no primeiro parágrafo que o cliente desiste de comprar o medicamento naquela farmácia porque o balconista não consegue compreender o texto da receita médica.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o primeiro parágrafo, balconista e cliente tentam juntos, sem sucesso, decifrar o nome do medicamento, e o senhor diz que vai telefonar ao médico e voltar mais tarde. Ele não desiste de comprar naquela farmácia, e a dificuldade não é só do balconista. O item distorce a narrativa, por isso está errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-15",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar a relação de sentido (causa, finalidade, consequência etc.) expressa por um trecho do texto",
+   "enunciado": "A expressão “para conquistar” (R.11) foi empregada no texto com o mesmo sentido de a fim de que obtenham.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'devem escrever de modo legível para conquistar a boa vontade dos professores', a oração 'para conquistar' indica finalidade, e seu sujeito é 'os alunos'. A forma desenvolvida 'a fim de que obtenham' mantém a finalidade, o sujeito plural e o sentido de conquistar como obter. Item certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-16",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar a identificação de recurso argumentativo (comparação, exemplificação, analogia) empregado em trecho do texto",
+   "enunciado": "Citado na linha 17, o “mecanismo de poder” é explicado de forma irônica no período seguinte: “Doutor não precisa se fazer entender: são os outros, os seres humanos comuns, que têm de se familiarizar com a caligrafia médica” (R. 18 a 20).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Depois de apresentar a explicação 'mais ressentida' para os garranchos, o autor a desenvolve no período seguinte, dizendo que o doutor não precisa se fazer entender e que 'os seres humanos comuns' é que devem se adaptar. A expressão 'seres humanos comuns' sugere, ironicamente, que os médicos se colocariam acima dos demais, o que explica o mecanismo de poder em tom irônico. Item certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-17",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Sem prejuízo da correção gramatical e dos sentidos do texto, a oração “A receita satisfaz a voracidade de nossa cultura pelo remédio” (R. 26 e 27) poderia ser reescrita da seguinte maneira: A receita atende à avidez da nossa cultura pelo remédio.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Satisfazer' pode ser substituído por 'atender', que, no sentido de satisfazer ou corresponder, admite complemento introduzido pela preposição 'a'; daí a crase em 'atende à avidez'. 'Avidez' é sinônimo de 'voracidade' nesse contexto, e o acréscimo do artigo antes do possessivo ('da nossa cultura') é facultativo. A reescrita mantém a correção e o sentido. Item certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-18",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de uma expressão nominal ou termo anafórico no texto",
+   "enunciado": "Na linha 37, o vocábulo “daí” remete a “dúvida”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Daí a dúvida, daí a ansiedade da dúvida', as duas ocorrências de 'daí' (= disso decorre) retomam a afirmação precedente de que a luta contra a doença se apoia em tentativas, não em certezas. A 'dúvida' é uma consequência apresentada pelo próprio 'daí', não o termo que ele retoma. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-11",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que a Europa foi o berço das primeiras invenções científicas e tecnológicas, as quais demandaram reconhecimento e proteção para impedir sua apropriação e imitação.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz apenas que, com o avanço científico e tecnológico na Europa durante o Renascimento, os inventores passaram a demandar reconhecimento oficial de suas criações. Não afirma nem permite concluir que a Europa tenha sido o berço das primeiras invenções científicas e tecnológicas. O item extrapola o texto, por isso está errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-12",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o texto, meio século depois de ter sido concedida, em Veneza, a primeira patente, foi promulgado o Estatuto de Veneza, que conferiu ao inventor o direito de explorar comercialmente a sua invenção por meio da concessão do privilégio dessa invenção por dez anos.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "A primeira patente foi concedida em 1421 e o Estatuto de Veneza foi promulgado em 1474, que garantiu ao inventor a exploração comercial do invento pela concessão do privilégio por dez anos. O conteúdo do item reproduz o texto, mas o intervalo real é de 53 anos, e a expressão 'meio século' é aproximada, o que pode ter gerado divergência e motivado a anulação."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-13",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Conforme as informações do texto, a lei de patentes britânica, promulgada em 1624, instituiu o sistema de patentes inglês em substituição ao Estatuto dos Monopólios de 1623, que, até então, constituía a base legal de concessão de patentes na Inglaterra.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que o Estatuto dos Monopólios, de 1623, foi a primeira base legal para patentes na Inglaterra e 'contribuiu para a promulgação da Lei de Patentes de 1624', que instituiu o sistema britânico. Em nenhum momento diz que a lei de 1624 substituiu o estatuto; a relação descrita é de contribuição, não de substituição. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-14",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Da leitura do texto conclui-se que a promulgação do Alvará de 28 de abril de 1809 colocou o Brasil em sintonia com um movimento de reconhecimento da proteção dos direitos dos inventores.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto narra uma sequência de países que passaram a proteger os direitos dos inventores (Veneza, Inglaterra, EUA, França) e afirma que o Alvará de 1809 tornou o Brasil 'um dos primeiros no mundo' a reconhecer essa proteção, atrás apenas desses países. Logo, é legítimo concluir que o alvará pôs o Brasil em sintonia com esse movimento. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-15",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Entende-se da leitura do texto que os Estados Unidos da América e a França promulgaram suas respectivas leis de patentes na mesma época e com o mesmo teor, tendo garantido aos inventores a exclusividade na exploração comercial de suas criações por um período de quatorze anos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que o Patent Act dos EUA (1790) autorizava direitos exclusivos aos inventores por quatorze anos e que a França promulgou sua lei em 1791, 'nessa mesma conjuntura'. Nada é dito sobre o teor da lei francesa nem sobre seu prazo, de modo que afirmar que ambas tinham o mesmo conteúdo e o mesmo prazo extrapola o texto. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-16",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar a justificativa apresentada para o emprego de um tempo ou modo verbal",
+   "enunciado": "O predomínio do emprego do pretérito perfeito do indicativo no texto justifica-se pela apresentação de uma série de eventos que ocorreram e se concluíram antes do processo de produção do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto é um relato histórico de fatos datados (1421, 1474, 1623, 1790, 1809), expressos sobretudo no pretérito perfeito: 'foi concedida', 'foi promulgado', 'promulgou', 'contribuiu', 'instituiu'. Esse tempo indica ações pontuais, iniciadas e concluídas antes do momento da enunciação, o que justifica seu predomínio. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-17",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a inserção ou supressão de preposição após um verbo ou nome mantém a correção conforme sua regência",
+   "enunciado": "A inserção da preposição por após o verbo “demandar” (primeiro período do texto) seria gramaticalmente correta, sem prejuízo dos sentidos originais, dada a regência variável desse verbo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'os inventores começaram a demandar reconhecimento oficial', o verbo 'demandar' tem o sentido de exigir, requerer, e é transitivo direto segundo a norma-padrão. A construção 'demandar por', embora frequente no uso coloquial, não é abonada pela norma, e o verbo não tem a regência variável alegada no item. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-18",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar a função sintática ou o papel de um termo ou trecho no período",
+   "enunciado": "No segundo período do primeiro parágrafo, o segmento “a primeira patente” funciona como complemento direto da locução verbal “foi concedida”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'foi concedida ao inventor Filippo Brunelleschi [...] a primeira patente', a locução 'foi concedida' está na voz passiva analítica. Nessa construção, 'a primeira patente' é o sujeito paciente (posposto), com o qual o particípio concorda no feminino singular. Locução na voz passiva não tem complemento direto; o termo 'ao inventor' é o objeto indireto. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-19",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a retirada ou inserção de vírgulas mantém a correção e o sentido",
+   "enunciado": "Haveria prejuízo à correção gramatical do texto caso fosse inserida vírgula imediatamente após a expressão “República de Veneza” (terceiro período do primeiro parágrafo).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No trecho 'foi promulgado na República de Veneza o Estatuto de Veneza', 'o Estatuto de Veneza' é o sujeito posposto da locução 'foi promulgado'. Uma vírgula logo após 'República de Veneza' isolaria o sujeito do restante da oração, separando sujeito e verbo, o que a norma não admite. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-20",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Sem prejuízo da correção gramatical ou do sentido original do texto, o terceiro parágrafo poderia ser reescrito da seguinte forma: No Brasil, promulgou-se o Alvará de 28 de abril de 1809 por Dom João VI, o príncipe regente, tornando o Brasil um dos primeiros países do mundo a reconhecer a proteção dos direitos do inventor, seguido apenas pela República de Veneza (1474), pela Inglaterra (1623), pelos Estados Unidos da América (1790) e pela França (1791).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No original, o Brasil está 'atrás apenas' de Veneza, Inglaterra, EUA e França, ou seja, esses países reconheceram a proteção antes dele. Na reescrita, o Brasil aparece 'seguido apenas' por esses países, o que inverte a cronologia e sugere que eles vieram depois. A alteração prejudica o sentido original. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-21",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "No terceiro período do segundo parágrafo, a forma verbal “promulgaram” poderia ser substituída por promulgou, sem prejuízo da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito 'os Estados Unidos da América' é um nome próprio de forma plural precedido de artigo plural. Nesse caso, a norma exige verbo no plural ('promulgaram'); o singular só seria possível sem artigo ('Estados Unidos promulgou'). A substituição por 'promulgou' prejudicaria a correção. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-22",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "De acordo com o expresso no texto, a despeito das diferenças entre as sociedades antigas, a tecnologia era um elemento importante para todas elas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que havia múltiplas diferenças entre as civilizações antigas e, com 'Contudo', acrescenta que 'uma faceta de fundamental importância para todas elas era a tecnologia'. A paráfrase 'a despeito das diferenças [...] a tecnologia era um elemento importante para todas elas' reproduz fielmente essa ideia. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-23",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "No texto, destacam-se duas concepções diferentes de tecnologia: a tecnologia como ciência empírica e oral (que floresceu nas civilizações antigas) e a tecnologia como ciência aplicada (que floresceu nas civilizações modernas).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto contrapõe a tecnologia atual, sinônimo de ciência aplicada, às tecnologias básicas, que 'foram originalmente empíricas e transmitidas de uma geração para outra', ressaltando que a ciência é um fenômeno relativamente recente. Assim, as tecnologias antigas não são apresentadas como 'ciência empírica e oral', e o texto não menciona oralidade nem divide as concepções entre civilizações antigas e modernas. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-24",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma relação de causa e consequência atribuída ao texto é fiel a ele",
+   "enunciado": "Conforme expresso no texto, não é possível apresentar de modo uno e preciso o conceito de civilização porque tal concepção é, por natureza, evolucionária, e também porque sofre influência de questões religiosas, sociais, políticas e artísticas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, o conceito de civilização não pode ser definido com precisão porque é um processo evolucionário e porque se manifestou de formas muito diferentes através dos tempos. As diferenças religiosas, sociais, políticas e artísticas são citadas como exemplos dessas variações entre civilizações antigas, não como influências que impediriam a definição. O item troca a segunda causa. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-25",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma relação de causa e consequência atribuída ao texto é fiel a ele",
+   "enunciado": "De acordo com o texto, graças à tecnologia, as sociedades organizadas criaram as condições para que as artes em geral pudessem se desenvolver.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que a tecnologia 'proporcionava os recursos necessários para sociedades organizadas' e que essas sociedades tornaram possível 'um ambiente no qual puderam florescer as artes em geral'. A cadeia causal do item (graças à tecnologia, as sociedades organizadas criaram condições para o desenvolvimento das artes) corresponde ao texto. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-26",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o sentido indicado no item",
+   "enunciado": "Nas orações em que ocorrem, os vocábulos “precisamente” (primeiro período do texto) e “especialmente” (último período do texto) significam, respectivamente, de modo preciso e de modo especial, podendo ser deslocados para após o termo que modificam, sem prejuízo gramatical ou interpretativo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Precisamente' significa 'de modo preciso' e pode ser deslocado ('não pode ser definido precisamente'). Já em 'teatros especialmente construídos', 'especialmente' tem o sentido de 'especificamente, para esse fim', e não 'de modo especial' (com capricho ou distinção). Como a equivalência proposta falha para um dos advérbios, o item está errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-27",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No primeiro período do texto, o conectivo “mas também” confere sentido aditivo à oração que introduz, de modo que são complementares entre si as informações veiculadas no trecho “não apenas por ser um processo evolucionário, mas também por ter se manifestado de formas muito diferentes através dos tempos”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A estrutura correlativa 'não apenas... mas também' tem valor aditivo: soma duas razões que se complementam para explicar por que o conceito de civilização não pode ser definido com precisão (ser um processo evolucionário e ter se manifestado de formas diferentes). Não há oposição entre as informações, apesar do 'mas'. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-28",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a substituição do verbo haver impessoal por verbo pessoal mantém a concordância e a correção",
+   "enunciado": "No segundo período do primeiro parágrafo, a substituição de “havia” por existia manteria os sentidos do texto, mas prejudicaria a sua correção gramatical.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'havia múltiplas diferenças', o verbo 'haver' no sentido de existir é impessoal e fica no singular, sendo 'múltiplas diferenças' seu objeto direto. Já 'existir' é pessoal e concorda com o sujeito, de modo que a forma correta seria 'existiam múltiplas diferenças'. Com 'existia', mantém-se o sentido, mas a concordância fica incorreta. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-29",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar a justificativa apresentada para a concordância nominal ou verbal de um termo do texto",
+   "enunciado": "No segundo parágrafo, a flexão de plural no termo “possíveis” (segundo período) justifica-se por sua concordância com “essas sociedades”, que é o sujeito da oração.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'essas sociedades tornaram possíveis não apenas a divisão do trabalho [...] como também um ambiente', o adjetivo 'possíveis' é predicativo do objeto direto composto 'a divisão do trabalho' e 'um ambiente'. O plural decorre da concordância com esse objeto composto, e não com o sujeito 'essas sociedades'. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-30",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No segundo parágrafo, a oração introduzida por “já que” (segundo período) denota a razão que justifica a afirmação contida na oração imediatamente anterior.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'A tecnologia foi fundamental, já que proporcionava os recursos necessários para sociedades organizadas', a locução 'já que' introduz a causa ou razão que justifica a afirmação anterior, de que a tecnologia foi fundamental. Equivale a 'porque' ou 'visto que'. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-31",
+   "materia_topico": "Língua Portuguesa > Coesão e coerência",
+   "molde": "Julgar a identificação de termo elíptico (verbo, sujeito, complemento) em trecho do texto",
+   "enunciado": "Após a forma verbal “deveriam” (segundo período), está elíptico o verbo tentar.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho 'sejam tentadas a gastar mais tempo em mídias sociais do que talvez deveriam', a comparação recai sobre o tempo gasto: as pessoas gastam mais tempo do que deveriam gastar. O verbo elíptico após 'deveriam' é, portanto, 'gastar', e não 'tentar', que nem aparece no texto nessa forma. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-32",
+   "materia_topico": "Língua Portuguesa > Colocação pronominal",
+   "molde": "Julgar se o deslocamento de pronome átono (próclise, ênclise) mantém a correção gramatical",
+   "enunciado": "No trecho “é o impulso das trocas linguísticas que as está levando a essa situação” (segundo período), seria gramaticalmente correta a colocação da forma pronominal “as” em ênclise à forma de gerúndio “levando” — levando-as.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na locução verbal 'está levando', o pronome átono pode ficar antes do auxiliar ('que as está levando') ou depois do verbo principal no gerúndio ('que está levando-as'). A presença do pronome relativo 'que' atrai o pronome para junto do auxiliar, mas a gramática tradicional admite a ênclise ao gerúndio na locução, pois o pronome se liga ao verbo principal. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-33",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se a inserção do acento grave em reescrita de trecho mantém a correção gramatical",
+   "enunciado": "No segmento “a essa situação” (segundo período), poderia ser corretamente inserido o acento indicativo de crase no vocábulo “a”, em razão da presença do pronome “essa”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'levando a essa situação', o 'a' é apenas preposição exigida por 'levar'. Os pronomes demonstrativos 'essa', 'esse', 'esta' e 'este' não admitem artigo, de modo que não há fusão de preposição com artigo e o acento grave é proibido. A crase com demonstrativos só ocorre com 'aquele(s)', 'aquela(s)' e 'aquilo'. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-34",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar se dois termos do texto exercem a mesma função sintática",
+   "enunciado": "Os termos preposicionados “à necessidade” (primeiro período), “na tela” (terceiro período) e “de romances” (quarto período) desempenham diferentes funções sintáticas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'À necessidade' é objeto indireto de 'satisfaz' (satisfazer a algo). 'Na tela' indica a localização da conversa, funcionando como adjunto (adverbial de lugar ou adnominal de 'conversa'). 'De romances' é complemento nominal de 'leitura/escrita', pois indica o alvo da ação expressa pelos substantivos. As três funções são diferentes. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-35",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Julgar a classificação das orações de um período e as relações de sentido que estabelecem",
+   "enunciado": "As orações “o quão ocupadas algumas pessoas estejam” e “não participarem de alguma conversa na tela à sua frente”, no terceiro período, são ambas orações que exercem a função de sujeito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Não importa o quão ocupadas algumas pessoas estejam', a oração 'o quão ocupadas algumas pessoas estejam' é o sujeito de 'importa' (o que não importa?). Em 'é difícil não participarem de alguma conversa', a oração reduzida de infinitivo 'não participarem...' é o sujeito da expressão 'é difícil'. Ambas são subordinadas substantivas subjetivas. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1001",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "El período de apogeo de la arquitectura del hierro fue el anticipo de la Revolución Industrial.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que a arquitetura do ferro 'tiene su auge en el siglo XIX tras la Revolución Industrial', isto é, seu apogeu ocorreu depois da Revolução Industrial. Dizer que esse apogeu foi uma antecipação da Revolução Industrial inverte a ordem cronológica. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1002",
+   "materia_topico": "Língua Espanhola > Gramática",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "En el enunciado “la ingeniería civil e industrial” (en el segundo párrafo), si alteramos el orden de los vocablos “civil” e “industrial”, lo correcto será la ingeniería industrial y civil.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em espanhol, a conjunção copulativa 'y' é substituída por 'e' quando a palavra seguinte começa com som de 'i' (i-, hi-), como em 'civil e industrial'. Invertida a ordem, a palavra seguinte passa a ser 'civil', e a forma correta volta a ser 'y': 'la ingeniería industrial y civil'. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1003",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "Una de las particularidades de la arquitectura industrial es el hecho de prescindir de adornos en sus construcciones.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo diz que o estilo industrial 'se caracteriza por ser funcional y minimalista' e que 'no suele incluir elementos decorativos innecesarios'. Afirmar que uma de suas particularidades é prescindir de adornos é paráfrase fiel dessa ideia. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1004",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Los materiales utilizados por el estilo arquitectónico industrial tienen una característica en común: son resistentes a golpes e inclemencias temporales.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto menciona que o estilo industrial incorporou materiais como ferro, aço laminado, concreto armado ('hormigón armado') e vidro, mas não lhes atribui nenhuma característica comum. A resistência a golpes e às intempéries é informação externa ao texto; aliás, o vidro dificilmente seria descrito como resistente a golpes. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1005",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "La construcción del Mercado de San Miguel surgió a partir de una pequeña feria de productos en una plaza en la que previamente había una construcción religiosa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto informa que o mercado ocupa o lugar onde existiu a Igreja Paroquial de San Miguel de los Octoes, demolida após um incêndio. Depois ficou ali uma praça onde se comerciavam produtos perecíveis em barracas ao ar livre, e decidiu-se cobri-la com o mercado de ferro. A afirmação de que o mercado surgiu de uma pequena feira numa praça onde antes havia uma construção religiosa resume fielmente essa sequência. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1006",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "La construcción del mercado de San Miguel conllevó ciertas mejorías en las actividades comerciales que se llevaban a cabo en la plaza en la que se construyó.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz que a praça foi coberta com o mercado de ferro 'con el fin de higienizar el sitio y la venta de los productos', que antes ocorria em barracas ao ar livre. Se a obra tornou mais higiênicos o local e a venda, é correto concluir que ela trouxe melhorias às atividades comerciais realizadas ali. Item certo."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1007",
+   "materia_topico": "Língua Espanhola > Vocabulário e significado contextual",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "Es posible sustituir el vocablo “emplazamiento” por ubicación manteniendo el mismo sentido original del texto, así como su corrección gramatical.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Emplazamiento' e 'ubicación' são sinônimos (localização), mas têm gêneros diferentes. No trecho 'Su emplazamiento fue el mismo en el que existió...', a simples troca por 'ubicación' manteria 'el mismo en el que', em desacordo com o substantivo feminino; seria preciso dizer 'la misma en la que'. Como o item afirma que a substituição isolada preserva a correção gramatical, está errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1008",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "La construcción del puente alejaba la llegada de visitantes a los balnearios de la región.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, a ponte foi feita 'para el turismo hacia los balnearios burgueses de la época, ahorrando un camino en carretera de 20 km'. Ela aproximava, e não afastava, os visitantes dos balneários. O item inverte o sentido. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1009",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "La construcción destacada en el texto carecía de función, pero se destacaba por la inmensidad de su estructura de hierro.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que a ponte une as duas margens da ria de Bilbao, transporta veículos e passageiros e é uma obra 'más basada en la necesidad social del momento y en la funcionalidad que en la añadidura de elementos superfluos'. Dizer que a construção carecia de função contraria frontalmente o texto. Item errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-1010",
+   "materia_topico": "Língua Espanhola > Compreensão de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acuerdo con el texto, es posible caminar por el puente y atravesar la ría en un máximo de noventa segundos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que, para o transporte de veículos e passageiros, a ponte dispõe de uma 'barquilla' (gôndola) com capacidade para 6 veículos e até 200 pessoas, num trajeto de minuto e meio. A travessia é feita nessa barquilla; o texto não diz que se pode caminhar pela ponte para atravessar a ria. Item errado."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "No texto são mencionadas quatro diferentes visões do movimento filosófico e artístico que, no Brasil, teve seu ápice em 1922.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto apresenta diferentes marcos propostos para o nascimento da modernidade, período histórico: o 'espirro cartesiano', o empirismo de Bacon, a abertura dos primeiros bancos e a viagem de Colombo em 1492. Não trata do Modernismo, movimento artístico que no Brasil teve como marco a Semana de 1922. O item confunde os dois conceitos, por isso está errado."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-3",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Julgar a classificação das orações de um período e as relações de sentido que estabelecem",
+   "enunciado": "Nos dois últimos períodos do texto, a substituição de “Precisa” por É preciso manteria inalterada a função sintática das orações “ler Mediterrâneo de Fernand Braudel” e “evocar o mar Mediterrâneo”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Com 'Precisa ler Mediterrâneo...', as orações de infinitivo funcionam como complemento do verbo 'precisar' (orações subordinadas substantivas objetivas). Com 'É preciso ler...', a estrutura passa a ser verbo de ligação mais predicativo, e as orações de infinitivo tornam-se o sujeito da expressão (subordinadas substantivas subjetivas). A substituição alteraria, portanto, a função sintática das orações. Item errado."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Segundo o autor do texto, o ensino da história da modernidade dirigido aos jovens fixou-se em um passado que se mantém como referência dos tempos modernos apesar das concepções relacionadas ao que foi chamado no texto de “espirro cartesiano”.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "O autor conta que, quando era rapaz, se ensinava que a modernidade começou em 1492, e que nos livros escolares o primeiro capítulo dos tempos modernos 'eram e são' as grandes explorações, antes e apesar das teorias que depois lhe apresentaram, como a do 'espirro cartesiano'. O item parece compatível com essa leitura, mas a formulação ('fixou-se em um passado', 'apesar das concepções') é imprecisa, o que pode ter motivado a anulação."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-5",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar a função sintática ou o papel de um termo ou trecho no período",
+   "enunciado": "No primeiro período do texto, o trecho “Bem antes que (...) bem antes de tudo isso” indica quando a modernidade começou, assim como o faz o trecho “em outubro de 1492”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O trecho 'Bem antes que tentassem me convencer [...] bem antes de tudo isso' situa no tempo a ação de 'se ensinava', isto é, indica quando o autor aprendeu a versão escolar, antes de conhecer outras teorias. Quem indica quando a modernidade começou é apenas 'em outubro de 1492', complemento de 'começou'. Item errado."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Pela leitura do texto, é possível relacionar a construção da história da modernidade a uma perspectiva eurocêntrica, apesar de o Mediterrâneo fazer parte do passado e do presente de outras culturas, além da europeia.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Todos os marcos mencionados para o início da modernidade (Descartes, Bacon, os primeiros bancos, a viagem do genovês Colombo) são europeus, e a viagem é medida pela saída do Mediterrâneo, o que permite associar essa construção histórica a uma perspectiva eurocêntrica. O próprio texto descreve o Mediterrâneo como 'pátio comum' e 'útero vital compartilhado', navegado por milênios, o que indica que ele pertence também a outras culturas. Item certo."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-7",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "No texto, a região do Mediterrâneo representa o mundo fechado, como identificável, no último período do texto, no uso conotativo das expressões “útero” e “casa materna e paterna”, embora essa visão seja minimizada pela ideia transmitida por “navegável e navegado”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O Mediterrâneo é, de fato, apresentado como o mundo fechado e familiar, um 'pátio comum' e 'útero vital compartilhado', que a viagem de Colombo abandona ('fim do mundo fechado', 'abandono da casa materna e paterna'). Mas a expressão 'navegável e navegado por milênios' não minimiza essa visão: ao contrário, reforça a ideia de um espaço doméstico, conhecido e percorrido há muito tempo. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-8",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar se dois termos do texto exercem a mesma função sintática",
+   "enunciado": "No antepenúltimo período do segundo parágrafo, “humanos” e “pessoas simbólico-desejantes” exercem, nas orações em que se inserem, a mesma função sintática.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O antepenúltimo período do segundo parágrafo é 'Como aquilo que une um humano a outro, que os faz humanos e, assim, os torna pessoas simbólico-desejantes'. Nas orações 'que os faz humanos' e 'os torna pessoas simbólico-desejantes', o pronome 'os' é objeto direto e os termos 'humanos' e 'pessoas simbólico-desejantes' atribuem-lhe uma qualidade, funcionando ambos como predicativo do objeto. Item certo."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-9",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Identificar o sujeito de uma oração do texto, inclusive elíptico",
+   "enunciado": "No segundo parágrafo, está elíptico o sujeito das orações “Fala por significações desejantes” e “Trata-se de um ente constituído na e pela linguagem”, sendo o sujeito de referência de ambas o termo “Cada pessoa”, que introduz o parágrafo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Fala por significações desejantes', o sujeito é de fato elíptico e retoma 'Cada pessoa'. Já 'Trata-se de um ente constituído na e pela linguagem' é construção impessoal: o verbo transitivo indireto 'tratar' com o 'se' índice de indeterminação não tem sujeito expresso nem elíptico, e por isso fica sempre no singular. O item erra ao atribuir sujeito elíptico às duas orações."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-10",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Entende-se do texto que a imagem associada ao ser humano do século XIX é essencialmente diversa da imagem associada ao ser humano desde o final do século XX, período em que ele deixa de preocupar-se com o mundo material ao seu redor.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto opõe o humano típico do século XIX, racional e consciente de suas necessidades materiais, à pessoa pensada desde o final do século XX, ambígua e movida por desejos. Mas afirma que essa pessoa 'Atende a necessidades materiais e a necessidades simbólicas' e que 'O desejo abarca a necessidade'. Logo, ela não deixa de se preocupar com o mundo material, e o item está errado."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-11",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Julgar a classificação morfológica ou o valor de uma palavra em trecho do texto",
+   "enunciado": "Em suas ocorrências no sexto período do segundo parágrafo, o vocábulo “que” classifica-se como pronome relativo e funciona, assim como o vocábulo “a”, em “a antecedem”, como elemento de coesão referencial.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No sexto período do segundo parágrafo, os dois 'que' ('que estaria meramente expressando' e 'que a antecedem') são pronomes relativos: retomam, respectivamente, o termo anterior ('mente racional e intencional' ou 'produto') e 'pensamentos', introduzindo orações adjetivas. O 'a' em 'a antecedem' é pronome oblíquo átono que retoma 'linguagem' (ou 'mente'). Todos funcionam como elementos de coesão referencial. Item certo."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-12",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "No texto, a linguagem é tratada como elemento com função mais abrangente que a de mera transmissão de ideias ou de expressão e comunicação de pensamentos, pois está envolvida na própria construção de desejos e pensamentos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto nega que a linguagem seja 'mera transmissão de ideias' ou 'simples produto da mente' que expressa pensamentos anteriores a ela, e a define como 'produção, como processo de produção de ideias desejantes' e como laço societário. Atribui-lhe, portanto, função mais abrangente, ligada à própria construção de desejos e pensamentos. Item certo."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-13",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre o propósito ou a postura do autor em trecho do texto",
+   "enunciado": "No último período do texto, o autor enfatiza a capacidade que tem o ser humano de expressar o objeto de seu desejo e destaca como esse seu desejo o aprisiona.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "O último período, 'Cada pessoa fala seus desejos e se torna sujeito desses desejos que a sujeitam', joga com o duplo sentido de 'sujeito' (agente e submetido). Pode-se ler que o autor destaca a expressão dos desejos e a sujeição da pessoa a eles, mas a ideia de 'expressar o objeto de seu desejo' e de 'aprisionamento' é formulação discutível, o que pode explicar a anulação."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-14",
+   "materia_topico": "Língua Portuguesa > Coesão e coerência",
+   "molde": "Julgar o efeito de sentido atribuído a um recurso coesivo (repetição, retomada, elipse) empregado no texto",
+   "enunciado": "No quinto e sexto períodos do segundo parágrafo, a repetição do trecho “Não uma linguagem como” é recurso usado para reforçar que a linguagem de um ente “enlaçado socialmente pela linguagem” (quarto período do segundo parágrafo) é diferente da linguagem do homem “que age movido por suas decisões voluntariosas com a finalidade de atender a essas necessidades”, mencionado no segundo período do primeiro parágrafo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A repetição de 'Não uma linguagem como' nos quinto e sexto períodos nega, com ênfase, a concepção de linguagem como mera transmissão de ideias da consciência ou produto da mente racional e intencional. Essa concepção corresponde ao humano do século XIX, 'volitivo e racional', que age movido por decisões voluntariosas, descrito no primeiro parágrafo. Assim, o recurso reforça a diferença entre essa visão e a linguagem do ente 'enlaçado socialmente pela linguagem'. Item certo."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-15",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "A expressão “a mesma boca” (quarto período) desfaz a ambiguidade quanto ao referente do pronome átono em “Costumo ouvi-lo outras manhãs” (terceiro período) e da expressão “o mesmo” em “o mesmo que ouvi há um ano” (quarto período) — que pode ser interpretado como “o pregão” ou “um vendedor de vassouras e espanadores” (ambos no segundo período).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Costumo ouvi-lo' e 'Era o mesmo que ouvi há um ano', tanto o pronome 'lo' quanto 'o mesmo' poderiam retomar 'o pregão' ou 'um vendedor'. Ao acrescentar 'e talvez fosse a mesma boca', o narrador refere-se separadamente ao vendedor (a 'boca'), o que mostra que 'o mesmo' e, por extensão, 'lo' retomam o pregão. A expressão desfaz, assim, a ambiguidade. Item certo."
+  }
+ ]
+}

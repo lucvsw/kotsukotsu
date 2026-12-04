@@ -1,0 +1,533 @@
+{
+ "lote": "fmt_015",
+ "grupos": [
+  {
+   "grupo": "g192",
+   "caderno": "9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8.pdf",
+   "materia": "Direito Financeiro e Tributário",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-38",
+     "numero": 38,
+     "formato": "ME",
+     "enunciado_extraido": "Agropecuária: taxas anuais de crescimento da produtividade e dos índices dos insumos, do produto e da produtividade total dos fatores (PTF) de 2000 a 2022 – Brasil e estado X (em %) estado regiões Brasil X taxa de trabalho (Y/L) 4,4 7,3 crescimento da terra (Y/A) 3,3 6,4 produtividade capital (Y/K) 2,2 4,0 trabalho (L) −0,9 −0,3 terra (A) 0,2 0,6 taxa de capital (K) 1,2 3,0 crescimento dos insumo (L + A + K) 0,6 3,3 índices produto (Y) 3,5 7,0 PTF 2,9 3,7 Gasques et al. Produção e infraestrutura agropecuária em Mato Grosso. In: Revista de Política Agrícola, v. 33, 2024 (com adaptações). O crescimento brasileiro nas duas últimas décadas foi fortemente influenciado pelo crescimento da produção agropecuária no País. Com base na tabela precedente e nos indicadores de desenvolvimento econômico, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "A PTF mostra que o crescimento do produto é explicado pelo crescimento dos insumos.",
+      "B": "O crescimento da produtividade da terra no estado X foi resultado de expansão de área, e não de ganhos de eficiência.",
+      "C": "O fato de a diferença entre o crescimento da PTF e o do produto ter sido menor no Brasil que no estado X indica que o uso dos insumos foi mais eficiente no Brasil.",
+      "D": "No período observado, o uso de insumos representou um forte fator de crescimento no estado X, embora a produtividade tenha sido a principal variável.",
+      "E": "A maior retração do trabalho no estado X reflete consequentemente uma maior produtividade do trabalho."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-38-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g193",
+   "caderno": "cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e-financas-publicasauditorcontabilfinancas-tipo-1.pdf",
+   "materia": "Direito Financeiro e Tributário",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--21",
+     "numero": 21,
+     "formato": "ME",
+     "enunciado_extraido": "Considerando-se a figura 1 apresentada, um indicador da perspectiva de processos internos é o(a):",
+     "alternativas_extraidas": {
+      "A": "número de funcionários treinados interfunções;",
+      "B": "percentual de redução de custos de armazenamento;",
+      "C": "taxa de capacitação e atualização dos colaboradores;",
+      "D": "percentual de reclamações na prestação do serviço final;",
+      "E": "percentual de redução do prazo de aquisições de insumos."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--21-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g194",
+   "caderno": "TCDF11_001_01.pdf",
+   "materia": "Direito Penal e Processual",
+   "contexto_extraido": "A respeito dos crimes contra a fé pública, dos crimes previstos na Lei de Licitações, bem como dos princípios e conceitos gerais de direito penal, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-71",
+     "numero": 71,
+     "formato": "CE",
+     "enunciado_extraido": "No quadro geral das teorias do delito, a consciência da ilicitude ora pertence à estrutura do dolo, ora, à estrutura da culpabilidade; no entanto, sua eventual ausência, desde que inevitável, conduz à isenção de pena.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCDF_2011-TCDF11_001_01-71-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g195",
+   "caderno": "cns301-auditor-de-controle-externo-planejamento-economiacns301-tipo-1.pdf",
+   "materia": "Direito Penal e Processual",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-28",
+     "numero": 28,
+     "formato": "ME",
+     "enunciado_extraido": "Em junho de 2023, a Comissão Arns entregou ao ministro da Justiça e Segurança Pública o relatório “Pará: sem justiça não há paz”, fruto de uma expedição no Sul e Sudeste do Pará, território marcado por uma criminalidade crônica. Os principais tipos de conflitos territoriais registrados foram: a ação ilegal e predatória de grileiros, garimpeiros e madeireiros; a atuação de milícias rurais organizadas para a prática de crimes violentos na região; o excesso de uso da força policial em ações de desapropriação; e a invasão de terras públicas não destinadas, entre outros.\n\nA respeito do enfrentamento do quadro de insegurança e violência, assinale a opção que descreve de modo pertinente uma possível ação para reafirmar o poder público e fortalecer a sociedade civil na região.",
+     "alternativas_extraidas": {
+      "A": "O estabelecimento de protocolos públicos para o uso da força policial nos casos de desocupação forçada, pelos governos federal e estadual.",
+      "B": "O levantamento e a sistematização de um banco de dados dos casos de conflito fundiário judicializados, pela assembleia legislativa estadual.",
+      "C": "A criação e supervisão de comissões de mediação e apoio para resolução negociada de conflitos relativos à posse fundiária, pelo tribunal de contas estadual.",
+      "D": "O confisco de armamentos ilegais presentes em assentamentos e entre milícias rurais, pelo Instituto Nacional de Colonização e Reforma Agrária (INCRA).",
+      "E": "A repressão às invasões em Unidades de Conservação e Terras Indígenas, por parte do Greenpeace Brasil e outras organizações não governamentais."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-28-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g196",
+   "caderno": "SAEBSEI12_001_01.pdf",
+   "materia": "Economia Internacional",
+   "contexto_extraido": "Produto interno bruto a preços de mercado . . . . . . . . . . . . 1.500 Exportações de bens e serviços não-fatores . . . . . . . . . . . . . . 300 Importações de bens e serviços não-fatores . . . . . . . . . . . . . . 500 Impostos indiretos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 350 Depreciação . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200 Subsídios . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 80 Saldo do balanço de pagamentos na conta capital e financeira 50 Transferências unilaterais correntes . . . . . . . . . . . . . . . . . . . . . 10 Saldo do balanço de pagamentos em transações correntes . . !30 Com base na tabela acima, que apresenta, em unidades monetárias, os dados econômicos de determinado país, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-62",
+     "numero": 62,
+     "formato": "CE",
+     "enunciado_extraido": "Desconsiderando-se eventuais erros e omissões, é correto afirmar que esse país acumulou 20 unidades monetárias em reservas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-62-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-63",
+     "numero": 63,
+     "formato": "CE",
+     "enunciado_extraido": "Nesse país, o produto nacional líquido a custo de fatores é 1.200.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-63-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-63-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g197",
+   "caderno": "SEGER13_003_06.pdf",
+   "materia": "Economia Internacional",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEGER_ES_12-SEGER13_003_06-68",
+     "numero": 68,
+     "formato": "ME",
+     "enunciado_extraido": "O risco-Brasil é um conceito que busca expressar de forma objetiva o risco de crédito a que investidores estrangeiros estão submetidos quando investem no país. Um dos indicadores mais utilizados no mercado financeiro para a mensuração desse risco é o emerging markets bond index + Brazil (EMBI + BR), calculado pelo banco J.P. Morgan. O gráfico abaixo ilustra o comportamento do EMBI + BR, medido como a média ponderada do retorno dos títulos da dívida externa brasileira, em relação ao retorno de papéis de prazo equivalente emitidos pelo Tesouro dos Estados Unidos, tomados como livres de risco, e da taxa de câmbio reais-dólares americanos, entre 2000 e 2011. A partir das informações do texto e do gráfico acima apresentados, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "A queda persistente do risco-Brasil a partir de 2003 gerou uma melhor percepção dos investidores em relação às perspectivas macroeconômicas do país, razão pela qual foi acompanhada de uma elevação da taxa de câmbio, em virtude da forte saída de capital especulativo.",
+      "B": "Em média, os prêmios de risco exigidos pelos investidores estrangeiros para o financiamento da dívida externa brasileira foram menores, no período entre 2010 e 2011, que os exigidos entre 2002 e 2003.",
+      "C": "Como o Brasil não emite títulos vinculados à variação cambial, não há relação entre a taxa de câmbio e o risco-Brasil.",
+      "D": "Quando o risco-Brasil aumenta, aumentam as despesas do país com o pagamento de juros sobre o estoque da dívida externa já contratada.",
+      "E": "O aumento do risco-Brasil, a partir de meados de 2002, refletiu a incerteza dos investidores em relação à capacidade de o país honrar seus débitos, em razão do reflexo da crise asiática, que ampliou a aversão ao risco em relação aos países emergentes."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEGER_ES_12-SEGER13_003_06-68-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g198",
+   "caderno": "MATRIZ_039_CAESB_016_00_Com Justificativas_OK.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-43",
+     "numero": 43,
+     "formato": "ME",
+     "enunciado_extraido": "Suponha uma economia com governo que apresente a composição do valor adicionado tal como apresentado na tabela a seguir, relativa aos produtos a custo de fatores e a preços de mercado, por setores de atividade produtiva, na qual os valores são dados em unidades monetárias. composição do valor setores adicionado primário indústria serviços salários 50 75 99 aluguéis 7 22 18 juros 3 4 17 lucros 15 30 25 depreciação 5 23 7 tributos indiretos 20 35 25 subsídios 6 14 10 tributos diretos 40 45 15 transferências 8 13 9 Com base nas informações precedentes, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "O produto interno líquido a preço de mercado é $ 415.",
+      "B": "A carga tributária nessa economia é de aproximadamente 27%.",
+      "C": "O produto interno bruto a custo de fatores é $ 315.",
+      "D": "Se a renda líquida enviada ao exterior for igual a $ 20, a renda nacional será igual a $ 350.",
+      "E": "O somatório do custo dos fatores produtivos é igual ao produto nacional líquido a custo de fatores."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM_JUSTIFICATIVAS_OK-43-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g199",
+   "caderno": "701_POLC_AL_004_01.PDF",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "Com relação à economia brasileira e ao setor público brasileiro, julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-POLC_AL_22-701_POLC_AL_004_01-120",
+     "numero": 120,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando a matriz tributária brasileira estabelecida após a Constituição Federal de 1988, observa-se que a maior parcela da carga tributária total advém de tributos sobre a renda, o que contribuiu para a redução dos níveis de desigualdade no Brasil, haja vista que o imposto de renda possui tabela progressiva.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-POLC_AL_22-701_POLC_AL_004_01-120-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-POLC_AL_22-701_POLC_AL_004_01-120-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g200",
+   "caderno": "9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "A secretaria de fazenda de determinado estado está conduzindo um estudo para avaliar os efeitos de um imposto específico sobre o mercado de transporte urbano. O objetivo é analisar como a tributação afeta o bem-estar social, a eficiência alocativa e a arrecadação pública.\n\nNessa situação, o mercado é competitivo, a demanda é dada por Qd = 120 − 2P e a oferta é dada por Qs = 4P.\n\nO referido imposto específico corresponde a R$ 6 por unidade transacionada.\n\nO gráfico a seguir representa o comportamento do mercado antes e depois da aplicação desse imposto.\n\nNo equilíbrio sem imposto, o preço é P = 20 e a quantidade demandada é Q = 80. Com o imposto, o preço pago pelo consumidor é Pc = 23, o preço recebido pelo produtor é Pp = 17, e Q = 74.",
+   "questoes": [
+    {
+     "id": "CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-6",
+     "numero": 6,
+     "formato": "ME",
+     "enunciado_extraido": "Na situação apresentada no texto 4A1-I, o imposto específico citado",
+     "alternativas_extraidas": {
+      "A": "provoca redução da quantidade transacionada e aumento do preço recebido pelo produtor.",
+      "B": "provoca aumento da quantidade transacionada e redução do preço pago pelo consumidor.",
+      "C": "provoca aumento da quantidade transacionada e do preço recebido pelo produtor.",
+      "D": "não provoca nenhuma alteração no equilíbrio de mercado.",
+      "E": "provoca redução da quantidade transacionada e aumento do preço pago pelo consumidor."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-6-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-7",
+     "numero": 7,
+     "formato": "ME",
+     "enunciado_extraido": "Assinale a opção que corresponde à arrecadação gerada pelo imposto específico instituído na situação apresentada no texto 4A1-I.",
+     "alternativas_extraidas": {
+      "A": "R$ 222",
+      "B": "R$ 360",
+      "C": "R$ 444",
+      "D": "R$ 480",
+      "E": "R$ 600"
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-7-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-8",
+     "numero": 8,
+     "formato": "ME",
+     "enunciado_extraido": "Com base nas informações e no gráfico do texto 4A1-I, é correto afirmar que a perda de peso morto gerada pelo referido imposto pode ser calculada como",
+     "alternativas_extraidas": {
+      "A": "a diferença entre o preço pago pelo consumidor e o preço recebido pelo produtor.",
+      "B": "a área de um triângulo delimitado pelas curvas de demanda e oferta, com vértices obtidos pelo P(Q = 74) e os dois vértices relativos ao P(Q = 80).",
+      "C": "a diferença entre arrecadação e excedente do consumidor.",
+      "D": "a soma dos excedentes do consumidor e do produtor.",
+      "E": "a área entre as curvas de demanda e oferta no intervalo Q = 0 e Q = 74."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-8-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFA_PR_25-9A9608A616856A6A1D56FC902BFB9123EF6D7FADBAF60956903E32D73001B8C8-8-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g201",
+   "caderno": "CAMARA14_001_01.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "Para que seja capaz de cumprir suas funções, o Estado moderno precisa de uma ampla base tributária, que permita a arrecadação de recursos suficientes para o financiamento de suas múltiplas atribuições. A respeito desse assunto, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_CD_14_AT-CAMARA14_001_01-147",
+     "numero": 147,
+     "formato": "CE",
+     "enunciado_extraido": "No desenvolvimento de um sistema tributário, é inevitável o debate acerca dos critérios a partir dos quais os ônus do financiamento público são distribuídos. Nesse sentido, o uso de uma tabela progressiva de imposto de renda pode combinar os conceitos de equidade horizontal e vertical.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_CD_14_AT-CAMARA14_001_01-147-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_CD_14_AT-CAMARA14_001_01-147-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g202",
+   "caderno": "nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-52",
+     "numero": 52,
+     "formato": "ME",
+     "enunciado_extraido": "Em relação aos motivos do processo de privatização, iniciado no início dos anos 80, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) As empresas estatais apresentavam elevados déficits financeiros. ( ) Estado não tinha capacidade para realizar a atualização tecnológica das empresas públicas, mesmo com um quadro tecnológico mundial estável. ( ) A dívida estatal era elevada e a privatização era vista como uma saída para alavancar receitas.\n\nAs afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "V, V e V.",
+      "B": "V, V e F.",
+      "C": "V, F e V.",
+      "D": "F, V e V.",
+      "E": "F, F e V."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-52-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g203",
+   "caderno": "area-economico-financeira-contratacoescns102-tipo-1.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-15",
+     "numero": 15,
+     "formato": "ME",
+     "enunciado_extraido": "O gráfico a seguir apresenta a evolução dos resultados nominal e primário do governo federal no Brasil, sob a ótica das Necessidades de Financiamento do Setor Público (NFSP), com dados mensais desde janeiro de 2020 até dezembro de 2023.\n\nCom base no exposto, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) A componente de juros da dívida justifica a linha de resultado nominal sempre acima da linha de resultado primário. ( ) O resultado de dezembro de 2023 sugere um impacto no resultado nominal equivalente ao de junho de 2020, início da pandemia. ( ) Não há evidências de superávit primário em 2022. As afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "V – V – V.",
+      "B": "F – F – F.",
+      "C": "V – V – F.",
+      "D": "V – F – F.",
+      "E": "F – F – V."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-15-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g204",
+   "caderno": "area-economico-financeira-contratacoescns102-tipo-1.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-20",
+     "numero": 20,
+     "formato": "ME",
+     "enunciado_extraido": "O gráfico a seguir apresenta o comportamento recente da dívida pública do governo federal e dos governos subnacionais (estados e municípios) no Brasil.\n\nCom base no exposto, avalie se as assertivas a seguir são verdadeiras (V) ou falsas (F):\n\n( ) Verifica-se uma tendência comum para o endividamento do setor público, independente da esfera de governo. ( ) A dívida pública do governo federal segue uma tendência estacionária. ( ) Verifica-se o impacto da pandemia na elevação do endividamento dos estados e municípios.\n\nAs assertivas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "V – V – V.",
+      "B": "F – F – F.",
+      "C": "F – F – V.",
+      "D": "F – V – V.",
+      "E": "F – V – F."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-20-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g205",
+   "caderno": "TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Economia_(ANJU-ECO)_Tipo_1.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-56",
+     "numero": 56,
+     "formato": "ME",
+     "enunciado_extraido": "A curva de Laffer pode ser descrita pelo seguinte gráfico:",
+     "alternativas_extraidas": {
+      "A": "Receita Alíquota (%) 0 100",
+      "B": "Receita Alíquota (%)",
+      "C": "Receita Alíquota (%) 0 100 50",
+      "D": "Receita Alíquota (%)",
+      "E": "Receita Alíquota (%) x 100"
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-56-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g206",
+   "caderno": "393_EBSERHADMINISTRATIVA005__PAG_5.PDF",
+   "materia": "Economia do Trabalho",
+   "contexto_extraido": "O gráfico seguinte mostra a distribuição percentual da população ocupada, com dezesseis anos de idade ou mais, de acordo com as categorias que compõem o trabalho formal no Brasil.\n\nIBGE, pesquisa nacional por amostra de domicílios contínua 2012-2016 Considerando as informações apresentadas, julgue o item subsequente.",
+   "questoes": [
+    {
+     "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVA005__PAG_5-96",
+     "numero": 96,
+     "formato": "CE",
+     "enunciado_extraido": "A recessão pela qual passou o país impactou negativamente a formalidade no mercado de trabalho entre 2012 e 2016, com a diminuição de postos com carteira assinada e o aumento de trabalhadores por conta própria que contribuem para a previdência social.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVA005__PAG_5-96-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g207",
+   "caderno": "analista-legislativo-economistae2cns04-tipo-1.pdf",
+   "materia": "Economia do Trabalho",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-31",
+     "numero": 31,
+     "formato": "ME",
+     "enunciado_extraido": "Considere a seguinte curva de possibilidade de produção de um país.\n\nNo eixo horizontal está representada a quantidade de produção da indústria e no eixo vertical da agricultura.\n\nA partir desse gráfico é correto concluir que o",
+     "alternativas_extraidas": {
+      "A": "ponto X gera uma quantidade eficiente para X indústria, mas não para X agricultura.",
+      "B": "ponto Y gera uma quantidade eficiente para X indústria, mas não para X agricultura.",
+      "C": "ponto Z, apesar de factível, significa que os dois setores não utilizam todos os insumos disponíveis.",
+      "D": "ponto W indica que há desemprego, pois nem toda oferta de trabalho é empregada.",
+      "E": "ponto Z não é atingível, mesmo com uma ampliação dos fatores de produção disponíveis."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-31-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g208",
+   "caderno": "038_ANM_016_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "O seguinte gráfico diz respeito a uma série temporal simulada.\n\nInternet: <kaggle.com>.\n\nAs configurações mostradas nos seguintes gráficos referem-se, respectivamente, às funções de autocorrelação (ACF) e de autocorrelação parcial (PACF) calculadas a partir daquela série temporal.\n\nidem. A partir dessas informações, considerando que nenhuma cointegração nos dados tenha sido detectada e que esses dados sejam estacionários do modo que se apresentam, julgue o item seguinte.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-74",
+     "numero": 74,
+     "formato": "CE",
+     "enunciado_extraido": "A série pode ser modelada como um AR(2).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-74-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g209",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "segmentada em três estratos, conforme a tabela a seguir. O desvio padrão refere-se a uma variável de interesse Y. A amostragem foi feita sem reposição.\n\ndesvio padrão estrato elementos da variável de interesse Y A 1, 2, 3, 4, 5, 6 5 B 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 3 C 17, 18, 19, 20 10 Tendo como referência as informações precedentes, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-109",
+     "numero": 109,
+     "formato": "CE",
+     "enunciado_extraido": "Os estratos com maiores números de elementos tendem a apresentar maiores variabilidades da variável de interesse.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-109-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-110",
+     "numero": 110,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que, na estimação da média populacional da variável de interesse Y da referida amostragem estratificada, o tamanho total da amostra seja igual a 10 e que o método para a alocação da amostra seja o da alocação ótima de Neyman. Nessa situação, a amostra será composta por três elementos do estrato A, três elementos do estrato B e quatro elementos do estrato C.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-110-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-111",
+     "numero": 111,
+     "formato": "CE",
+     "enunciado_extraido": "Se o tamanho total da amostra estratificada for igual a 6 e a alocação for uniforme, a probabilidade de a amostra do estrato C ser composta pelos elementos 17 e 18 será igual a 0,25.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-111-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-112",
+     "numero": 112,
+     "formato": "CE",
+     "enunciado_extraido": "Na amostragem aleatória estratificada, cada estrato constitui uma unidade amostral.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-112-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-112-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-113",
+     "numero": 113,
+     "formato": "CE",
+     "enunciado_extraido": "Na alocação proporcional ao tamanho dos estratos, se o tamanho total da amostra for igual a 5, a probabilidade de que os elementos 1, 5 e 6 sejam selecionados para essa amostra será igual a zero.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-113-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-113-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

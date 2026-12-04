@@ -1,0 +1,490 @@
+{
+ "lote": "pt_049",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que mostra uma impropriedade léxica, ou seja, um emprego inadequado da expressão “cerca de”.",
+   "alternativas": {
+    "A": "Havia cerca de três dúzias de convidados no final da festa.",
+    "B": "Chegaram cerca de 100 cartas no mesmo dia.",
+    "C": "Cerca de 18 lojas fecharam as portas mais cedo.",
+    "D": "Os cantores receberam cerca de uma centena de convites.",
+    "E": "A plantação produziu cerca de uma tonelada de legumes."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-11",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Muitas palavras portuguesas mostram o prefixo A- sem qualquer valor semântico, sendo equivalentes ao mesmo vocábulo sem esse prefixo.\n\nAssinale a palavra a seguir que exemplifica esse A protético.",
+   "alternativas": {
+    "A": "amostrar",
+    "B": "abraçar",
+    "C": "atenuar",
+    "D": "aguardar",
+    "E": "aparar"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-12",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto:\n\nA felicidade depende da habilidade que tenhamos naquelas atividades que consideramos importantes: somente se lhes damos um real valor aos pequenos detalhes cotidianos, poderemos ter instantes felizes. A felicidade absoluta não existe, e já que só podemos acessar os pequenos detalhes daquilo que nos interessa, devemos contentar-nos com isso. Por isso, a infelicidade é um sinal claro de nossa incompetência na arte de viver.\n\nSobre a estrutura e a significação desse texto, assinale a afirmativa inadequada.",
+   "alternativas": {
+    "A": "O tema do texto gira em torno do que consiste a felicidade e o que viria a ser o seu oposto.",
+    "B": "A afirmação de que “A felicidade absoluta não existe” é de cunho pessoal do autor do texto, representando uma opinião.",
+    "C": "O raciocínio utilizado na estruturação argumentativa é do tipo dedutivo.",
+    "D": "O conector “Por isso” mostra a preocupação com o caráter lógico da argumentação.",
+    "E": "A tese do texto é a de que a infelicidade é fruto de nossa incompetência na arte de viver."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-1",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O ex-ministro da Fazenda Delfim Netto declarou certa vez:\n\n“O capital é como água. Sempre flui por onde encontra menos obstáculos”.\n\nAssinale a afirmativa correta sobre os componentes e a estrutura desse pensamento.",
+   "alternativas": {
+    "A": "O segundo período é uma redundância do primeiro, já que expressam o mesmo pensamento.",
+    "B": "A comparação do primeiro período é explicada no segundo.",
+    "C": "O primeiro período expressa uma causa cuja consequência é expressa no segundo período.",
+    "D": "Enquanto o primeiro período é expresso em linguagem figurada, o segundo é expresso em linguagem lógica.",
+    "E": "O segundo período expressa uma conclusão do que é expresso no período anterior."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-2",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No livro bíblico do Eclesiastes, está presente a seguinte afirmação: “Quem fica olhando o vento jamais semeará, quem fica olhando as nuvens jamais ceifará”.\n\nEssa afirmação expressa o seguinte:",
+   "alternativas": {
+    "A": "a contemplação da natureza é essencial para a vida humana.",
+    "B": "o trabalho é fundamental para a sobrevivência.",
+    "C": "o pensamento deve levar o homem à ação.",
+    "D": "a ação é mais importante que o pensamento.",
+    "E": "o agir é sempre precedido do sonhar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-3",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O rei francês Luís XVI, ao falar da administração pública, declarou: “Cada vez que preencho um cargo, faço cem descontentes e um ingrato”.\n\nSobre essa afirmação, assinale a opção correta.",
+   "alternativas": {
+    "A": "Os “descontentes” se referem aos funcionários já nomeados para outros cargos.",
+    "B": "O “ingrato” se refere ao indivíduo que preenche o cargo.",
+    "C": "O “ingrato” referido está inserido entre os “descontentes”.",
+    "D": "“preencher um cargo” se refere ao ato de demitir o funcionário que ocupava anteriormente o cargo.",
+    "E": "O termo “cada vez” se refere a uma ação realizada com intensa frequência."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-4",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale o pensamento abaixo em que há uma explicação de algo dito anteriormente.",
+   "alternativas": {
+    "A": "Só os poetas e as mulheres sabem usar o dinheiro como ele merece ser usado.",
+    "B": "Todo trabalho do homem é para sua boca e, no entanto, seu apetite nunca está satisfeito.",
+    "C": "Quem não quer trabalhar também não há de comer.",
+    "D": "Para fazer fortuna, não é necessário ter talento; basta não ter correção.",
+    "E": "A economia moderna imita o paraquedas: só funciona quando está aberta."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-5",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O tema de todas as frases abaixo é o dinheiro; assinale aquela que mostra dele uma visão positiva.",
+   "alternativas": {
+    "A": "Nada é mais revolucionário do que dinheiro sobrando.",
+    "B": "Nada mais iníquo do que amar o dinheiro.",
+    "C": "É menor o prazer de quem gasta o dinheiro que a pena de quem trabalha para ganhá-lo.",
+    "D": "Não escondas o teu dinheiro debaixo de uma pedra para ele ficar ali escondido.",
+    "E": "O dinheiro deve ser apenas o mais poderoso de nossos escravos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-6",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As marcas de textualidade citadas no programa de Língua Portuguesa são a coesão, a coerência e a intertextualidade. Observe a seguinte declaração do apresentador Faustão:\n\n“Esse negócio de sucesso é bonito, mas você não vive em função disso. O cemitério está cheio de caras de sucesso. Quero uma vida mais simples do que um copo d’água”.\n\nAssinale a opção que exemplifica intertextualidade.",
+   "alternativas": {
+    "A": "Esse negócio de sucesso é bonito.",
+    "B": "...mas você não vive em função disso.",
+    "C": "O cemitério está cheio de caras de sucesso.",
+    "D": "Quero uma vida mais simples...",
+    "E": "...mais simples do que um copo d’água."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-8",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que, ao contrário das demais, se mostra inteiramente coerente.",
+   "alternativas": {
+    "A": "Todos estavam dispostos em fila única, lado a lado, até a esquina da rua.",
+    "B": "Empresta o teu dinheiro, mesmo que não o tenhas, pois isso salvará a tua alma.",
+    "C": "Uma mensagem oral não vale o papel em que foi escrita.",
+    "D": "Um bom atirador acerta o alvo antes de ter disparado.",
+    "E": "A gente sabe que o formulário simplificado do imposto de renda parece complicado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-9",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta uma frase que pode estar inserida entre os textos classificados como injuntivos.",
+   "alternativas": {
+    "A": "Cuide dos anúncios, que o dinheiro cuida de si mesmo.",
+    "B": "Vendeu a empresa. Deixou de ser rico, agora só tem dinheiro.",
+    "C": "Férias coletivas são o prenúncio de demissão.",
+    "D": "Na origem de toda riqueza há coisas que fazem tremer.",
+    "E": "O comércio é a escola do ludíbrio."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-10",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre os textos abaixo, assinale aquele que exemplifica o tipo propagandístico de texto.",
+   "alternativas": {
+    "A": "Ajude os Médicos sem Fronteira, que fazem o bem sem saber a quem.",
+    "B": "Compre o kit de vinhos franceses pelo preço de vinhos nacionais.",
+    "C": "Adquirindo o pacote de camisas Lacoste, você ganha duas camisas de graça.",
+    "D": "Viver neste condomínio é um privilégio; adquira logo o seu lote.",
+    "E": "Seja assinante do jornal Gazeta do Povo. A verdade a baixo preço."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-11",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Um problema só surge quando estão presentes todas as condições para solucioná-lo”.\n\nA maneira adequada de reproduzir esse pensamento, com correção e manutenção do sentido original, é:",
+   "alternativas": {
+    "A": "Só um problema surge quando estão presentes todas as condições para solucioná-lo.",
+    "B": "Quando estão presentes todas as condições para solucionar um problema só, é que ele surge.",
+    "C": "Um problema só surge quando estão presentes todas as condições para cuja solução.",
+    "D": "Um problema surge só quando estão presentes todas as condições para a sua solução.",
+    "E": "Quando estão presentes todas as condições para solucioná- lo, é que um problema surge."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-12",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que exemplifica a função conativa da linguagem.",
+   "alternativas": {
+    "A": "A sorte favorece a mente bem-preparada.",
+    "B": "Se você acha que tem 50% de chance de sucesso, vá atrás.",
+    "C": "Sucesso é uma palavra à procura de definição pessoal.",
+    "D": "Minha terra tem palmeiras onde cantavam os sabiás.",
+    "E": "A disciplina é a parte mais importante da vida militar."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-13",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que mostra, em sua estrutura, a preocupação com o paralelismo sintático.",
+   "alternativas": {
+    "A": "Os turistas decidiram sair pela manhã e voltar à noite.",
+    "B": "Os clientes compraram livros interessantes e de valor cultural.",
+    "C": "Os alunos saíram rapidamente e com desejo de brincar.",
+    "D": "As roupas dos filhos estavam sujas de lama e com rasgos.",
+    "E": "Os participantes correram com ânimo e ficaram cansados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-14",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma das características de um texto informativo é a sua preocupação com a exatidão dos dados; assinale a frase abaixo que mostra essa preocupação.",
+   "alternativas": {
+    "A": "Por volta das 9h todos os convidados já tinham saído.",
+    "B": "Chegaram à empresa cerca de 10 caminhões de carga.",
+    "C": "Muitos dos presentes dados eram de origem estrangeira.",
+    "D": "As eleições tiveram 36% de abstenções.",
+    "E": "Todos foram dormir pouco depois do jogo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-15",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo inteiramente correta em função de todos os aspectos da norma culta.",
+   "alternativas": {
+    "A": "O dinheiro é o pé de cabra do poder.",
+    "B": "Aprenda com as massas; depois ensine-as o necessário.",
+    "C": "O ensino à distância é preferível ao presencial.",
+    "D": "Os homens fazem as leis; as mulheres os costumes.",
+    "E": "Perto de 243 passageiros dormiram no aeroporto."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-45",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à prevenção do uso do Sistema Financeiro para atos ilícitos, em conformidade com a Lei nº 9.613/1998, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Na forma da Lei nº 9.613/1998, o Banestes tem de efetivar o registro de transações que ultrapassem os limites fixados pela autoridade competente, inclusive quando esse limite somente é alcançado pela soma de diversas transações do cliente com uma mesma pessoa, conglomerado ou grupo.",
+    "B": "A Banestes Distribuidora de Títulos e Valores Mobiliários não se inclui entre as pessoas jurídicas que precisam fazer comunicações referentes a transações que ultrapassem os limites fixados pela autoridade competente estabelecidas na Lei nº 9.613/1998.",
+    "C": "Os cadastros de clientes do Banestes requeridos pela Lei nº 9.613/1998 terão de ser eliminados imediatamente quando houver encerramento da conta desses clientes no Banestes.",
+    "D": "O Conselho de Controle de Atividades Financeiras (Coaf), atual Unidade de Inteligência Financeira (UIF), somente pode comunicar indícios de crimes de “lavagem” ou ocultação de valores às autoridades competentes após a existência de processo judicial.",
+    "E": "Somente se tiver autorização judicial é que o Conselho de Controle de Atividades Financeiras (Coaf), atual Unidade de Inteligência Financeira (UIF) pode requerer aos órgãos da Administração Pública as informações cadastrais bancárias e financeiras de pessoas envolvidas em atividades suspeitas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-1",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O ex-ministro da Fazenda Delfim Netto declarou certa vez:\n\n“O capital é como água. Sempre flui por onde encontra menos obstáculos”.\n\nAssinale a afirmativa correta sobre os componentes e a estrutura desse pensamento.",
+   "alternativas": {
+    "A": "O segundo período é uma redundância do primeiro, já que expressam o mesmo pensamento.",
+    "B": "A comparação do primeiro período é explicada no segundo.",
+    "C": "O primeiro período expressa uma causa cuja consequência é expressa no segundo período.",
+    "D": "Enquanto o primeiro período é expresso em linguagem figurada, o segundo é expresso em linguagem lógica.",
+    "E": "O segundo período expressa uma conclusão do que é expresso no período anterior."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-2",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No livro bíblico do Eclesiastes, está presente a seguinte afirmação: “Quem fica olhando o vento jamais semeará, quem fica olhando as nuvens jamais ceifará”.\n\nEssa afirmação expressa o seguinte:",
+   "alternativas": {
+    "A": "a contemplação da natureza é essencial para a vida humana.",
+    "B": "o trabalho é fundamental para a sobrevivência.",
+    "C": "o pensamento deve levar o homem à ação.",
+    "D": "a ação é mais importante que o pensamento.",
+    "E": "o agir é sempre precedido do sonhar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-3",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O rei francês Luís XVI, ao falar da administração pública, declarou: “Cada vez que preencho um cargo, faço cem descontentes e um ingrato”.\n\nSobre essa afirmação, assinale a opção correta.",
+   "alternativas": {
+    "A": "Os “descontentes” se referem aos funcionários já nomeados para outros cargos.",
+    "B": "O “ingrato” se refere ao indivíduo que preenche o cargo.",
+    "C": "O “ingrato” referido está inserido entre os “descontentes”.",
+    "D": "“preencher um cargo” se refere ao ato de demitir o funcionário que ocupava anteriormente o cargo.",
+    "E": "O termo “cada vez” se refere a uma ação realizada com intensa frequência."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-4",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale o pensamento abaixo em que há uma explicação de algo dito anteriormente.",
+   "alternativas": {
+    "A": "Só os poetas e as mulheres sabem usar o dinheiro como ele merece ser usado.",
+    "B": "Todo trabalho do homem é para sua boca e, no entanto, seu apetite nunca está satisfeito.",
+    "C": "Quem não quer trabalhar também não há de comer.",
+    "D": "Para fazer fortuna, não é necessário ter talento; basta não ter correção.",
+    "E": "A economia moderna imita o paraquedas: só funciona quando está aberta."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-5",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O tema de todas as frases abaixo é o dinheiro; assinale aquela que mostra dele uma visão positiva.",
+   "alternativas": {
+    "A": "Nada é mais revolucionário do que dinheiro sobrando.",
+    "B": "Nada mais iníquo do que amar o dinheiro.",
+    "C": "É menor o prazer de quem gasta o dinheiro que a pena de quem trabalha para ganhá-lo.",
+    "D": "Não escondas o teu dinheiro debaixo de uma pedra para ele ficar ali escondido.",
+    "E": "O dinheiro deve ser apenas o mais poderoso de nossos escravos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "lote": "fmt_018",
+ "grupos": [
+  {
+   "grupo": "g241",
+   "contexto": "A figura a seguir apresenta o posicionamento no plano cartesiano xOy de algumas antenas de celulares localizadas na Esplanada dos Ministérios, em Brasília, nos seguintes prédios públicos: Senado Federal (SF) e ministérios do Trabalho e Emprego (MTE), da Defesa (MD), do Meio Ambiente e Mudança do Clima (MMA) e da Ciência, Tecnologia e Inovação (MCTI), em unidades arbitrárias de comprimento. A partir dessas informações, julgue os itens que se seguem.\n\nFigura: plano cartesiano xOy, com o eixo x horizontal e o eixo y vertical. Pontos marcados, com linhas tracejadas até os eixos: MTE em \\(x = 5\\) e \\(y = 5\\), ou seja, \\((5, 5)\\); MD em \\(x = 2\\) e \\(y = 3\\), ou seja, \\((2, 3)\\); SF em \\(x = 8\\) e \\(y = 0{,}5\\), ou seja, \\((8; 0{,}5)\\); MMA em \\(x = -3\\) e \\(y = -1\\), ou seja, \\((-3, -1)\\); MCTI sobre o eixo y, em \\(y = -2\\), ou seja, \\((0, -2)\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-96",
+     "enunciado": "A reta que passa pelos pontos identificados por MTE e MCTI é perpendicular à reta que passa pelos pontos identificados por MD e SF.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-97",
+     "enunciado": "O coeficiente angular da equação da reta que passa pelos pontos identificados por MCTI e MD é inferior a 3.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-98",
+     "enunciado": "A distância entre as antenas localizadas no MTE e no MMA é inferior a 11 unidades de comprimento.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g242",
+   "contexto": "Estruturas sociais e políticas criadas no período colonial e mantidas em grande parte pelo regime monárquico não foram combatidas pela elite oligárquica republicana que ajudou a derrubar a Monarquia, pois, em grande parte, ela mesma se beneficiava dessas estruturas arcaicas.\n\nMarcos Napolitano. <b>História do Brasil República</b>: da queda da Monarquia ao fim do Estado Novo. São Paulo: Contexto, 2017, p.8 (com adaptações).\n\nTendo o fragmento de texto acima como referência inicial, julgue os itens subsequentes, acerca do processo histórico brasileiro relativo à colonização, ao Império e à República.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-49",
+     "enunciado": "O último expressivo acontecimento do Império foi a abolição da escravidão, em 1888, decisão que não rompia com as estruturas coloniais de exploração do trabalho e de discriminação, uma vez que não foi acompanhada de medidas que efetivamente propiciassem a incorporação dos antigos escravos à cidadania, o que explica, em larga medida, a manutenção do quadro de exclusão e desigualdade que se arrastou no período republicano.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g243",
+   "contexto": "Julgue os itens seguintes, relativos à Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC), de 1992.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-231",
+     "enunciado": "A UNFCCC prevê a obrigação de elaboração e atualização periódica de inventários nacionais de emissões de gases de efeito estufa.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-232",
+     "enunciado": "A Conferência das Partes, da qual se extrai a sigla COP, é o órgão supremo criado pela UNFCCC.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-233",
+     "enunciado": "O princípio de responsabilidades comuns, porém diferenciadas, consta tão somente no preâmbulo da UNFCCC e não gera obrigação interpartes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-234",
+     "enunciado": "Pelo princípio clássico da precaução, invocado na UNFCCC, as partes se comprometem a adotar medidas protetivas em face de peremptórias provas científicas de danos sérios e irreversíveis ao meio ambiente.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g244",
+   "contexto": "A crítica à política externa foi arma utilizada pela campanha republicana com o objetivo de desmoralizar o regime monárquico. As intervenções na região do rio da Prata e a Guerra do Paraguai foram temas atacados frequentemente por republicanos, a exemplo de Silva Jardim, Saldanha Marinho e Quintino Bocaiúva.\n\nRelativamente à queda do Império e à Primeira República (1889-1930), julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-46",
+     "enunciado": "Entre as transformações da política externa brasileira na Primeira República, quando emergiu a figura central de Rio Branco, destacam-se a aproximação com Washington, a sistemática solução das questões fronteiriças e os primeiros movimentos da diplomacia multilateral (Sociedade das Nações e Pan-Americanismo).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g245",
+   "contexto": "A tabela seguinte mostra dados de 2015 a respeito da realidade étnica e social do DF.\n\n| grupos de renda | população total (habitantes) absoluto | população negra (habitantes) absoluto | população negra (habitantes) % | população não negra (habitantes) absoluto | população não negra (habitantes) % |\n|---|---:|---:|---:|---:|---:|\n| alta | 375.002 | 123.024 | 32,81 | 251.978 | 67,19 |\n| média alta | 917.646 | 484.560 | 52,80 | 433.086 | 47,20 |\n| média baixa | 1.299.361 | 852.718 | 65,63 | 446.643 | 34,37 |\n| baixa | 314.289 | 223.305 | 71,05 | 90.984 | 28,95 |\n| total | 2.906.298 | 1.683.606 | 57,93 | 1.222.692 | 42,07 |\n\nCODEPLAN. <b>Pesquisa distrital por amostra de domicílios</b> – PDAD-DF, 2015 (com adaptações).\n\nConsiderando essa tabela, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-33",
+     "enunciado": "Os dados referidos na tabela indicam que a população negra no DF concentra-se principalmente no estrato de renda média baixa.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz a justificativa da banca (texto em azul), ignorada na transcrição."
+    },
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-34",
+     "enunciado": "Conforme os dados apresentados, a população não negra do DF é menor que a população negra e os padrões de distribuição das faixas de renda entre essas populações são considerados equivalentes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz a justificativa da banca (texto em azul), ignorada na transcrição."
+    },
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-35",
+     "enunciado": "A participação expressiva da população negra no DF é resultado dos fluxos migratórios internos no território brasileiro e reflexo da composição étnica da população brasileira como um todo, uma vez que o Brasil possui um dos maiores contingentes de negros fora da África.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz a justificativa da banca (texto em azul), ignorada na transcrição."
+    }
+   ]
+  },
+  {
+   "grupo": "g246",
+   "contexto": "Figura: curva de Lorenz de um país hipotético. Eixo horizontal: % acumulada da população, de 0% a 100%, em intervalos de 10%. Eixo vertical: % acumulada da renda, de 0% a 100%, em intervalos de 10%. O ponto A é a origem (0%, 0%) e o ponto B é o canto superior direito (100%, 100%). A reta tracejada AB é a diagonal. A curva de Lorenz, em linha contínua, parte de A, fica abaixo da diagonal e termina em B, passando pelo ponto C, situado em cerca de 80% da população acumulada e cerca de 40% da renda acumulada (linhas tracejadas partem de C até os eixos: uma vertical até o eixo horizontal em cerca de 80% e uma horizontal até o eixo vertical em 40%). A região sombreada entre a diagonal AB e a curva de Lorenz é indicada pela letra grega α (seta apontando para a região sombreada). A região abaixo da curva de Lorenz, entre a curva e o eixo horizontal, é indicada pela letra grega β (seta apontando para essa região).\n\nCiro Biderman. Paulo Arvate. <b>Economia do setor público no Brasil</b>. Rio de Janeiro: Elsevier, 2004, p. 354 (com adaptações).\n\nCom base na figura acima, que representa uma curva de Lorenz de determinado país hipotético e na teoria relativa à distribuição de renda, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FUB2009-FUB_009_9-87",
+     "enunciado": "A área hachurada α da figura, situada entre a curva de Lorenz e a curva de perfeita desigualdade, pode ser denominada área de igualdade.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_FUB2009-FUB_009_9-88",
+     "enunciado": "Na figura apresentada, o ponto C mostra que aproximadamente 80% das pessoas detêm 50% da renda, ou seja, os 20% mais ricos detêm 64% da renda desse país. A reta AB representa uma situação hipotética de perfeita igualdade, ou seja, aquela em que a renda de cada indivíduo é igual à renda média da sociedade.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Na figura, o ponto C aparenta estar em cerca de 40% da renda, não 50%, mas o texto foi copiado como na prova."
+    }
+   ]
+  },
+  {
+   "grupo": "g247",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-27",
+     "enunciado": "Texto:\n\nO Índice de Desenvolvimento Humano (IDH) compara indicadores de países nos itens riqueza, alfabetização, educação, esperança de vida, natalidade e outros, com o intuito de avaliar o bem-estar de uma população, especialmente das crianças. Varia de zero a um e é divulgado pelo Programa das Nações Unidas para o Desenvolvimento (Pnud) em seu relatório anual.\n\nDisponível em: https://www.ipea.gov.br/desafios/index.php?id=2144:catid=28&option=com_content Acesso: 21 jan. 2024\n\n<b>Figura 1 – Esperança de vida ao nascer (unidade: anos)</b>\n\nFigura: gráfico de linha com pontos, referente ao Paraná. Eixo vertical: anos, de 0 a 80 em intervalos de 10. Eixo horizontal: anos de 2000 a 2010 (um ponto por ano). A esperança de vida parte de cerca de 72 anos em 2000 e cresce de forma lenta e contínua até cerca de 76 anos em 2010.\n\nDisponível em: https://cidades.ibge.gov.br/brasil/pr/pesquisa/10086/76551?tipo=grafico&indicador=76559. Acesso: 21 jan. 2024\n\n<b>Figura 2 – Taxa de mortalidade (unidade: ‰)</b>\n\nFigura: gráfico de linha com pontos, referente ao Paraná. Eixo vertical: ‰, de 0 a 20 em intervalos de 2. Eixo horizontal: anos de 2000 a 2010 (um ponto por ano). A taxa de mortalidade parte de cerca de 19‰ em 2000 e diminui de forma contínua até cerca de 12‰ em 2010.\n\nDisponível em: https://cidades.ibge.gov.br/brasil/pr/pesquisa/10086/76551?tipo=grafico&indicador=76559. Acesso: 21 jan. 2024\n\nCom base no indicador apresentado no texto, julgue as variáveis socioeconômicas paranaenses listadas a seguir.\n\nI A evolução dos dados da figura 1, indica a necessidade de políticas públicas específicas nas áreas de saúde e previdenciária.\n\nII Os dados apresentados no espaço temporal em ambos os gráficos, contribuem para melhoria do IDH no Estado do Paraná.\n\nIII A variação dos dados da figura 2, ocorre pela diminuição da taxa de natalidade em virtude da adoção de métodos anticoncepcionais.\n\nEstá correto o que se afirma em",
+     "alternativas": {
+      "A": "II, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "precisa_imagem": true,
+     "obs": "Valores dos gráficos lidos aproximadamente."
+    }
+   ]
+  },
+  {
+   "grupo": "g248",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-67",
+     "enunciado": "A região Norte, em especial o Vale do Madeira, teve a sua economia baseada no extrativismo e, como decorrência da sua formação social, o trabalho indígena, escravo ou não, foi largamente utilizado. No entanto, no início do século XX, ocorreu uma alteração nesse quadro relativo à mão de obra, com a não utilização de indígenas.\n\nO fator que justificou tal alteração foi:",
+     "alternativas": {
+      "A": "o fim da escravidão no Brasil no final do século XIX, atraindo a mão de obra imigrante para a região;",
+      "B": "a política oficial dos governos republicanos de forçar a migração do sul para o norte do país;",
+      "C": "a seca prolongada no nordeste, que forçou a migração deste contingente populacional para a região norte;",
+      "D": "a decadência do café do Vale do Paraíba levando a população camponesa dessa área para o norte do país;",
+      "E": "os investimentos do capital japonês na borracha da região norte, trazendo a mão de obra oriental para o Brasil."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g249",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-21",
+     "enunciado": "Analise o mapa a seguir.\n\nFigura: mapa em tons de cinza da região Centro-Oeste e Sudeste, com rios e divisas. No alto à esquerda está Vila Real do Senhor Bom Jesus de Cuiabá e, à direita, Vila Boa (Goiás). À esquerda ficam Corumbá (atual) e o Rio Paraguai; no centro, Camapuã, e rios como Taquari, Aquidauana, Miranda, Verde, Pardo, Anhanduí, Paranaíba, Rio Grande, Tietê, Paranapanema, Paraná, Ivaí e Iguaçu. À direita aparecem MINAS GERAIS, Franca (atual), Porto Feliz e São Paulo (próximo à costa, junto ao OCEANO ATLÂNTICO), além de SÃO PAULO e GOVERNO DE BUENOS AIRES ao sul/sudoeste. Uma linha contínua liga São Paulo a Vila Real de Cuiabá, passando por Franca e Vila Boa (caminho terrestre). Linhas pontilhadas partem de Porto Feliz, seguem pelo rio Tietê e pelos rios Pardo, Camapuã/Coxim e Taquari, Aquidauana e Miranda até o rio Paraguai e Cuiabá (rotas monçoeiras).\n\nO mapa acima ilustra a rota das monções do sul. A linha contínua entre São Paulo e a Vila Real de Cuiabá indica o caminho terrestre, ao passo que as linhas pontilhadas indicam as rotas monçoeiras percorridas no século XVIII.\n\nA respeito do impacto da rede monçoeira no oeste luso-americano no final do período colonial, analise as afirmativas a seguir.\n\nI. O movimento monçoeiro foi uma continuação do bandeirismo paulista que, nos séculos XVI e XVII, percorreram os territórios ocidentais e atravessaram a região onde se formariam os estados de Mato Grosso e Mato Grosso do Sul.\n\nII. O mapa ilustra os itinerários das monções do sul estabelecidas em função das descobertas auríferas do rio Cuiabá, no início do século XVIII, a cargo da expedição liderada por Artur de Sá e Menezes, então governador e capitão geral do Rio, São Paulo e Minas.\n\nIII. No século XVIII, as monções do sul permitiram a efetivação do povoamento da região que hoje corresponde a Mato Grosso, contribuíram para a ampliação territorial da América Portuguesa e exerceram importante papel no desenvolvimento do mercado interno e no escoamento do ouro dos territórios a oeste.\n\nAssinale:",
+     "alternativas": {
+      "A": "se somente a afirmativa I estiver correta.",
+      "B": "se somente a afirmativa II estiver correta.",
+      "C": "se somente as afirmativas I e III estiverem corretas.",
+      "D": "se somente as afirmativas II e III estiverem corretas.",
+      "E": "se todas as afirmativas estiverem corretas."
+     },
+     "precisa_imagem": true,
+     "obs": "Mapa histórico detalhado; descrição textual aproximada, o recorte deve ser mantido."
+    }
+   ]
+  },
+  {
+   "grupo": "g250",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-64",
+     "enunciado": "A ideia de que “a Amazônia é uma <u>grande planície</u>, ocupada por uma floresta tropical úmida, impenetrável” é um dos muitos mitos relacionados à região.\n\nFigura: mapa de relevo do estado de Rondônia, em traços simples. Rótulos: \"Planície Amazônica\" no alto e \"Vale do Rio Guaporé\" no canto inferior esquerdo. Duas unidades geomorfológicas estão numeradas: 1, na porção central-oeste do estado, e 2, um pouco mais à direita e abaixo, na porção central do estado.\n\n(Disponível em http://historiacacoal.blogspot.com.br/2011/03/relevo-ro.html)\n\nEm Rondônia, o exemplo que contradiz a afirmativa é a existência das unidades geomorfológicas numeradas no mapa a seguir, que correspondem, respectivamente:",
+     "alternativas": {
+      "A": "à Chapada dos Parecis e à Serra do Cachimbo;",
+      "B": "à Serra dos Pacaás Novos e ao Planalto Rebaixado da Amazônia;",
+      "C": "ao Planalto Residual do Guaporé e à Chapada dos Parecis;",
+      "D": "à Serra dos Pacaás Novos e à Chapada dos Parecis;",
+      "E": "à Serra do Cachimbo e à Serra dos Pacaás Novos."
+     },
+     "precisa_imagem": true,
+     "obs": "A resposta depende da posição das áreas 1 e 2 no mapa; o recorte deve ser mantido."
+    }
+   ]
+  },
+  {
+   "grupo": "g251",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-39",
+     "enunciado": "As três imagens a seguir retratam obras de Mario Cravo Júnior, artista baiano que, em 2013, foi homenageado por seus 90 anos com uma exposição no Palacete das Artes (Salvador).\n\nFigura: três fotografias em preto e branco de esculturas. Figura 1: Cruz Latina (Sta Cruz de Cabrália, 2000), escultura de formas geométricas puras e lisas junto ao mar. Figura 2: Fonte da Rampa do Mercado (Salvador, 1970), escultura branca de formas curvas e arredondadas. Figura 3: Exu Mola de Jipe (São Paulo, 1953), escultura metálica de figura humanizada com membros abertos, diante de um prédio.\n\nAs afirmativas a seguir apresentam características formais e poéticas presentes nas obras de Mario Cravo Júnior. Analise-as.\n\nI. As formas puras e despojadas são capazes de oferecer uma síntese visual do seu universo social e cultural.\n\nII. A monumentalidade define a escala da obra em relação ao entorno urbanístico e lhe confere um sentido de grandeza.\n\nIII. A sensualidade geométrica das formas germinantes, dos núcleos e óvulos indicam, poeticamente, vida e crescimento.\n\nAssinale:",
+     "alternativas": {
+      "A": "se somente a afirmativa I estiver correta.",
+      "B": "se somente a afirmativa II estiver correta.",
+      "C": "se somente a afirmativa III estiver correta.",
+      "D": "se somente as afirmativas I e II estiverem corretas.",
+      "E": "se todas as afirmativas estiverem corretas."
+     },
+     "precisa_imagem": true,
+     "obs": "Questão sobre imagens de obras de arte; as fotografias devem ser mantidas."
+    }
+   ]
+  },
+  {
+   "grupo": "g252",
+   "contexto": "Após as experiências históricas do século passado, na psicanálise, no estruturalismo lévi-straussiano, na semiologia e no pós-estruturalismo, não há mais plausibilidade para se pensar em um humano típico do século XIX. Um ser volitivo e racional, plenamente consciente de suas necessidades materiais e que age movido por suas decisões voluntariosas com a finalidade de atender a essas necessidades. Tudo muito coerente, porém ficcional. A pessoa que pensamos desde o final do século XX é bem diversa. Muito mais ambígua e inconsistente em seu agir no mundo, um agir reativo ao seu meio em confronto com suas vivências culturais. Atende a necessidades materiais e a “necessidades” simbólicas, isto é, a desejos. Pensamos a pessoa como um animal simbólico e desejante, uma estrutura movida por algo bem mais complexo do que aquela simples e plena consciência racional. Movimenta-se por algo que vai além de suas necessidades biológicas. O desejo abarca a necessidade.\n\nCada pessoa é uma entidade eminentemente simbólica, deseja por meio do simbólico. Movimenta-se por seus desejos, fala seus desejos, deseja mediante a expressão simbólica. Fala por significações desejantes. Trata-se de um ente constituído na e pela linguagem, enlaçado socialmente pela linguagem. Não uma linguagem como mera transmissão de ideias que já estariam na consciência individual. Não uma linguagem como um simples produto da mente racional e intencional que estaria meramente expressando e comunicando pensamentos que a antecedem, mas linguagem como <i>produção</i>, como processo de produção de ideias desejantes. Uma linguagem considerada como laço societário. Como aquilo que une um humano a outro, que os faz humanos e, assim, os torna pessoas simbólico-desejantes. São sujeitos sujeitados à linguagem. Cada pessoa fala seus desejos e se torna sujeito desses desejos que a sujeitam.\n\nCarlos Alvarez Maia. <b>História, ciência e linguagem</b>: o dilema do relativismo-realismo. Rio de Janeiro: Mauad Editora, 2015, p. 11.\n\nEm relação às ideias e a aspectos linguísticos e textuais do texto precedente, julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-10",
+     "enunciado": "Entende-se do texto que a imagem associada ao ser humano do século XIX é essencialmente diversa da imagem associada ao ser humano desde o final do século XX, período em que ele deixa de preocupar-se com o mundo material ao seu redor.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

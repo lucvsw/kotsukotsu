@@ -1,0 +1,538 @@
+{
+ "lote": "pt_060",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-11",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o fragmento a seguir.\n\n“Não é mais possível aprender tudo de cor. Um homem instruído não é mais o homem que sabe muitas coisas; é o homem que sabe onde buscar informações.”\n\nEsse pensamento mostra",
+   "alternativas": {
+    "A": "um progresso nos métodos de pesquisa.",
+    "B": "uma mudança radical na área do conhecimento.",
+    "C": "uma crítica ao conhecimento moderno.",
+    "D": "uma apreciação positiva do ensino tradicional.",
+    "E": "uma desvalorização da educação atual."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-12",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Se o átomo fosse do tamanho de uma bola de futebol e seu núcleo estivesse no Cristo Redentor, no Rio de Janeiro, os elétrons estariam em órbita em Salvador. Por isso somos formados por espaços vazios.”\n\nNo intuito de explicar algo, o autor da frase apela para:",
+   "alternativas": {
+    "A": "uma relação entre a Física e a Natureza.",
+    "B": "uma exemplificação que apela para o absurdo.",
+    "C": "uma alusão a outras realidades científicas.",
+    "D": "uma comparação ou analogia.",
+    "E": "uma referência a conhecimentos dos leitores."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-13",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta o pensamento que se apoia em uma analogia que <u><b>não</b></u> aparece explicada.",
+   "alternativas": {
+    "A": "As carreiras, como os foguetes, nem sempre são lançadas conforme o programado.",
+    "B": "A inteligência é como ferro: sem usar, enferruja.",
+    "C": "Os funcionários públicos são como livros: os mais úteis ficam no alto.",
+    "D": "A beleza é como uma flor, ou mais propriamente, uma rosa.",
+    "E": "A vida é como uma bicicleta de muitas marchas; a maioria delas nunca são usadas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-14",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta a frase que está gramaticalmente correta.",
+   "alternativas": {
+    "A": "Ainda devem haver muitos concursos este ano.",
+    "B": "Chegaram ao Brasil um milhão de vacinas.",
+    "C": "Agora, já são uma e dez da tarde.",
+    "D": "Entraram no teatro, sentando-se na última fila.",
+    "E": "Entre mim e ti não há qualquer comunicação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-52",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma empresa mediu o tempo (em minutos) para a realização de mesma tarefa para dois grupos de funcionários. Os resultados da média (𝑋̅) e do desvio-padrão (S) de cada grupo foram os seguintes: Grupo A: 𝑋̅ = 12 min e S = 3 min � Grupo B: 𝑋̅ = 10 min e S = 2,5 min � Com esses resultados, é correto afirmar que",
+   "alternativas": {
+    "A": "o Grupo B apresentou maior dispersão absoluta.",
+    "B": "a dispersão absoluta do grupo A é maior do que a do grupo B, mas em termos relativos a dispersão do grupo B é maior.",
+    "C": "a dispersão absoluta do grupo A é maior do que o do grupo B, mas em termos relativos os dois grupos não diferem quanto aos graus de dispersão.",
+    "D": "tanto a dispersão absoluta quanto a relativa são maiores para o grupo B.",
+    "E": "tanto a dispersão absoluta quanto a relativa são maiores para o grupo A."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-52-0.png"
+   ]
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a charge a seguir.\n\nSobre a charge, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O personagem da esquerda está numa consulta médica.",
+    "B": "O personagem da esquerda está confirmando as palavras do outro, em função de seu procedimento.",
+    "C": "O diálogo mostra que o motivo da consulta médica é a surdez do personagem no sofá.",
+    "D": "Os livros na estante servem para identificar como um escritório o ambiente focalizado.",
+    "E": "O personagem da direita está lendo um livro para o outro, que não está escutando o que o outro lê."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-epe24-ape-economia-de-energiacns001-tipo-1-1-0.png"
+   ]
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que mostra um texto propagandístico apoiado na sedução.",
+   "alternativas": {
+    "A": "Viaje pela Cometa: os preços são mais baratos!",
+    "B": "É mais rápido reservar hotel pela Trivago!",
+    "C": "Fique perfumado com desodorante Apolo!",
+    "D": "Chegue mais rápido com carros da Movida!",
+    "E": "Computadores LEX: a nova tecnologia!"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que se enquadra entre os textos argumentativos, apresentando uma tese e argumentos.",
+   "alternativas": {
+    "A": "A inflação é o primeiro remédio miraculoso do Estado mal administrado. O segundo é a guerra.",
+    "B": "Ignoro que armas serão usadas na III Guerra Mundial, mas na Quarta serão paus e pedras.",
+    "C": "O governo deve dar prioridade à sua dívida social e não à financeira, como já dizia Betinho.",
+    "D": "A guerra nada mais é do que apressar uma transformação por meios técnicos.",
+    "E": "Nada mais fácil do que fazer planejamento de um país sem incluir gente."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O célebre economista Roberto Campos declarou:\n\nEnquanto os socialistas gostam de falar das imperfeições do mercado, os liberais têm medo das imperfeições do governo.\n\nSobre a estruturação e o significado da frase, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A frase opõe os antônimos “gostam” a “têm medo”.",
+    "B": "Uma oposição da frase é mercado X governo.",
+    "C": "Os dois segmentos da frase estão em perfeito paralelismo.",
+    "D": "A segunda oração do texto explica a oração anterior.",
+    "E": "A expressão “têm medo” poderia ser substituída por “se previnem contra”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a comparação realizada <u><b>não</b></u> é explicada.",
+   "alternativas": {
+    "A": "A lei é como uma cerca – quando a gente é forte, a gente passa por baixo; quando é fraca, passa por cima.",
+    "B": "Candidato é como animal no cio: deve falar pouco e agir muito.",
+    "C": "Políticos são como fraldas: precisam ser trocados regularmente e pela mesma razão.",
+    "D": "Tentar fazer o governo trabalhar é como tentar pregar um botão numa torta de queijo.",
+    "E": "A política é como um charco e as pessoas têm de andar com lenço no nariz, por causa do mau cheiro."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um dos empregos mais frequentes dos pronomes possessivos é sua utilização para dar ideia de posse de algo.\n\nAssinale a frase que exemplifica esse uso.",
+   "alternativas": {
+    "A": "Não é permitido fazer em nome de outro o que não podemos fazer em nosso nome.",
+    "B": "Não pergunte o que o seu país pode fazer por você.",
+    "C": "Empregarei os meus parentes enquanto puder, mas não desprezarei os demais.",
+    "D": "Qualquer plano só é válido até o momento em que seu inimigo faz o primeiro movimento.",
+    "E": "É preciso combater o inimigo com nossas próprias armas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que seria mais adequado o emprego de “ao invés de”, em lugar de “em vez de”.",
+   "alternativas": {
+    "A": "Alguns países, em vez de desaparecer em função de seu mau governo, viveram graças a ele.",
+    "B": "Em vez de prometer e não cumprir, seria melhor fazer coisas não prometidas, mas necessárias.",
+    "C": "O banquete oferecia vinhos franceses em vez de vinhos nacionais.",
+    "D": "A família tradicional usa telefone fixo em vez de telefone celular.",
+    "E": "Em vez de viajar à Europa, os estudantes preferiram conhecer o interior do país."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que focaliza a política como algo positivo.",
+   "alternativas": {
+    "A": "Política é a arte de governar com o máximo de promessas e o mínimo de realizações.",
+    "B": "A política é a arte do possível.",
+    "C": "As promessas políticas de ontem são os impostos de hoje.",
+    "D": "Tudo para o povo, nada pelo povo; é máxima política de profunda significação.",
+    "E": "Política e politicagem estão sempre unidas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-1",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a charge a seguir.\n\nSobre a charge, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O personagem da esquerda está numa consulta médica.",
+    "B": "O personagem da esquerda está confirmando as palavras do outro, em função de seu procedimento.",
+    "C": "O diálogo mostra que o motivo da consulta médica é a surdez do personagem no sofá.",
+    "D": "Os livros na estante servem para identificar como um escritório o ambiente focalizado.",
+    "E": "O personagem da direita está lendo um livro para o outro, que não está escutando o que o outro lê."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-1-0.png"
+   ]
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-2",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que mostra um texto propagandístico apoiado na sedução.",
+   "alternativas": {
+    "A": "Viaje pela Cometa: os preços são mais baratos!",
+    "B": "É mais rápido reservar hotel pela Trivago!",
+    "C": "Fique perfumado com desodorante Apolo!",
+    "D": "Chegue mais rápido com carros da Movida!",
+    "E": "Computadores LEX: a nova tecnologia!"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-3",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que se enquadra entre os textos argumentativos, apresentando uma tese e argumentos.",
+   "alternativas": {
+    "A": "A inflação é o primeiro remédio miraculoso do Estado mal administrado. O segundo é a guerra.",
+    "B": "Ignoro que armas serão usadas na III Guerra Mundial, mas na Quarta serão paus e pedras.",
+    "C": "O governo deve dar prioridade à sua dívida social e não à financeira, como já dizia Betinho.",
+    "D": "A guerra nada mais é do que apressar uma transformação por meios técnicos.",
+    "E": "Nada mais fácil do que fazer planejamento de um país sem incluir gente."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-4",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O célebre economista Roberto Campos declarou:\n\nEnquanto os socialistas gostam de falar das imperfeições do mercado, os liberais têm medo das imperfeições do governo.\n\nSobre a estruturação e o significado da frase, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A frase opõe os antônimos “gostam” a “têm medo”.",
+    "B": "Uma oposição da frase é mercado X governo.",
+    "C": "Os dois segmentos da frase estão em perfeito paralelismo.",
+    "D": "A segunda oração do texto explica a oração anterior.",
+    "E": "A expressão “têm medo” poderia ser substituída por “se previnem contra”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-5",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a comparação realizada <u><b>não</b></u> é explicada.",
+   "alternativas": {
+    "A": "A lei é como uma cerca – quando a gente é forte, a gente passa por baixo; quando é fraca, passa por cima.",
+    "B": "Candidato é como animal no cio: deve falar pouco e agir muito.",
+    "C": "Políticos são como fraldas: precisam ser trocados regularmente e pela mesma razão.",
+    "D": "Tentar fazer o governo trabalhar é como tentar pregar um botão numa torta de queijo.",
+    "E": "A política é como um charco e as pessoas têm de andar com lenço no nariz, por causa do mau cheiro."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-6",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um dos empregos mais frequentes dos pronomes possessivos é sua utilização para dar ideia de posse de algo.\n\nAssinale a frase que exemplifica esse uso.",
+   "alternativas": {
+    "A": "Não é permitido fazer em nome de outro o que não podemos fazer em nosso nome.",
+    "B": "Não pergunte o que o seu país pode fazer por você.",
+    "C": "Empregarei os meus parentes enquanto puder, mas não desprezarei os demais.",
+    "D": "Qualquer plano só é válido até o momento em que seu inimigo faz o primeiro movimento.",
+    "E": "É preciso combater o inimigo com nossas próprias armas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-7",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que seria mais adequado o emprego de “ao invés de”, em lugar de “em vez de”.",
+   "alternativas": {
+    "A": "Alguns países, em vez de desaparecer em função de seu mau governo, viveram graças a ele.",
+    "B": "Em vez de prometer e não cumprir, seria melhor fazer coisas não prometidas, mas necessárias.",
+    "C": "O banquete oferecia vinhos franceses em vez de vinhos nacionais.",
+    "D": "A família tradicional usa telefone fixo em vez de telefone celular.",
+    "E": "Em vez de viajar à Europa, os estudantes preferiram conhecer o interior do país."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-8",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética – EPE",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que focaliza a política como algo positivo.",
+   "alternativas": {
+    "A": "Política é a arte de governar com o máximo de promessas e o mínimo de realizações.",
+    "B": "A política é a arte do possível.",
+    "C": "As promessas políticas de ontem são os impostos de hoje.",
+    "D": "Tudo para o povo, nada pelo povo; é máxima política de profunda significação.",
+    "E": "Política e politicagem estão sempre unidas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Consideramos estas verdades como evidentes por si: que todos os homens são criados iguais; que são dotados pelo seu Criador de certos direitos inalienáveis; que entre esses direitos estão a vida, a liberdade e a procura da felicidade.” Thomas Jefferson, Declaração de Independência dos EUA. (1776) Sobre a significação e a estruturação desse segmento, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os três direitos citados ao final do texto são todos os direitos inalienáveis dos homens.",
+    "B": "O fato de a forma verbal “Consideramos” estar no plural indica que são vários os autores do texto.",
+    "C": "O termo “estas verdades” se refere a algo dito anteriormente, que não está registrado neste segmento.",
+    "D": "Ao afirmar que “todos os homens são criados iguais”, o texto indica que todos os homens têm os mesmos direitos.",
+    "E": "Ao dizer que as verdades citadas são “evidentes por si”, o autor do texto indica que elas necessitam de demonstração."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“O direito de voto para eleger representantes é o direito básico pelo qual os demais são protegidos. Retirar esse direito equivale a reduzir a pessoa à escravidão, pois escravidão consiste em estar sujeito à vontade de outrem.” <b>Thomas Paine.</b> Dissertação sobre os Primeiros Princípios do Governo. (1795) Sobre a significação ou a estruturação desse fragmento textual, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O termo “para eleger representantes” poderia ser adequadamente substituído por “para a eleição de representantes”.",
+    "B": "Ao dizer que o direito de voto é “o direito básico”, o autor indica que a democracia é o melhor dos regimes.",
+    "C": "O termo “os demais” se refere a todas as demais pessoas.",
+    "D": "O termo “são protegidos” poderia ser passado para a voz ativa com a forma “pelo qual se protegiam”.",
+    "E": "A parte final do texto mostra o entendimento pessoal que o autor do texto dá à palavra “escravidão”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“As leis são como as teias de aranha: as simples mosquinhas e as pequenas borboletas se prendem nelas, enquanto as grandes varejeiras malfazejas as rompem e passam através.” Sobre esse fragmento textual, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A condenação expressa no texto se utiliza de linguagem lógica.",
+    "B": "O autor condena certas leis que não se dirigem a reais problemas da sociedade.",
+    "C": "O fragmento textual acima condena os privilégios de uma classe social sobre outras.",
+    "D": "No segmento “se prendem nelas”, o pronome pessoal “elas” se refere às “simples mosquinhas”.",
+    "E": "Segundo o texto, as leis são como teias de aranha porque servem para prender todos os que cometem crimes."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir têm as leis como tema; assinale a frase que mostra uma visão positiva das leis.",
+   "alternativas": {
+    "A": "Em meio às armas, calam-se as leis.",
+    "B": "Existem leis, mas não quem as proveja.",
+    "C": "O mais corrupto dos Estados tem o maior número de leis.",
+    "D": "A quem poderá ser aprazível uma cidade, se não lhe agradam as leis?",
+    "E": "A lei é a razão humana, enquanto governa todos os povos da Terra."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

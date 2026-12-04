@@ -1,0 +1,534 @@
+{
+ "lote": "pt_050",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Valores democráticos Deu no Datafolha: para 62% dos brasileiros, a democracia “é sempre melhor que qualquer outra forma de governo”. Folgo em saber que a imagem da democracia vai bem, mas a frase é verdadeira?\n\nEu não faria uma afirmação tão forte. Como Churchill, acho melhor limitar a comparação ao universo do conhecido. \"Ninguém pretende que a democracia seja perfeita ou sem defeito. Tem‐se dito que a democracia é a pior forma de governo, salvo todas as demais que têm sido experimentadas de tempos em tempos\", proclamou o estadista britânico.\n\nCom efeito, não há necessidade de transformar a democracia num valor religioso. Ela deve ser defendida por suas virtudes práticas. Para descobri‐las, precisamos listar seus defeitos.\n\nJá desde Platão sabemos que ela é sensível à ação dos demagogos. E, quanto mais avançamos no conhecimento do cérebro e da psicologia humana, descobrimos novas e mais sutis maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão na hora de fazer suas escolhas. É verdade que, com a prática, os cidadãos aprendem a defender‐se, mas, de modo geral, são os marqueteiros que têm a vantagem.\n\nOutro ponto sensível e delicado é o levantado pelo economista Bryan Caplan. A democracia até tende a limitar o radicalismo nas situações em que os eleitores se dividem bastante sobre um tema, mas ela se revela impotente nos assuntos em que vieses cognitivos estão em operação, como é o caso da fixação de políticos e eleitores por criar empregos, mesmo que eles reduzam a eficiência econômica.\n\nSe a democracia se presta a manipulações e não evita que a maioria tome decisões erradas, por que ela é boa? Bem, além de promover a moderação em parte das controvérsias, ela oferece um caminho para grupos antagônicos disputarem o poder de forma institucionalizada e pouco violenta. É menos do que sonhavam os iluministas, mas dado o histórico de nossa espécie, isso não é pouco.\n\n(<b>Hélio Schwartsman</b>, Folha de São Paulo, 01/04/2014)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-13",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“...como é o caso da fixação de políticos e eleitores por criar empregos, <u>mesmo que</u> eles reduzam a eficiência econômica”.\n\nA substituição conveniente do conectivo sublinhado, sem a alteração formal de qualquer outro elemento, é",
+   "alternativas": {
+    "A": "“contanto que”.",
+    "B": "“apesar de”.",
+    "C": "“sem que”.",
+    "D": "“embora”.",
+    "E": "“caso”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-17",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“<u>Se</u> a democracia se presta a manipulações e não evita que a maioria tome decisões erradas, <u>por que</u> ela é boa? Bem, <u>além de</u> promover a moderação em parte das controvérsias, ela oferece um caminho <u>para</u> grupos antagônicos disputarem o poder de forma institucionalizada e pouco violenta. É menos do que sonhavam os iluministas, <u>mas</u> dado o histórico de nossa espécie, isso não é pouco”.\n\nA alternativa que indica corretamente o valor semântico de um dos conectivos sublinhados é",
+   "alternativas": {
+    "A": "<u>Se</u> – concessão.",
+    "B": "<u>por que</u> – explicação.",
+    "C": "<u>além de</u> – adição.",
+    "D": "<u>para</u> – finalidade.",
+    "E": "<u>mas</u> – conclusão."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Marque a opção em que se errou no emprego de palavras homônimas ou parônimas, sublinhadas nas frases, retiradas do romance O Mulato, de Aluísio Azevedo.",
+   "alternativas": {
+    "A": "“Raimundo aproximou-se do cadáver e, por mera curiosidade descobriu-lhe o rosto — estava lívido, com os raros dentes à mostra, os olhos <u>mal</u> fechados, mostrando um branco baço, cor de sebo; / “...com uma dorzinha de vergonha assistiam-lhe considerações mais favoráveis ao primo; chegava até a doer- se de haver feito um juízo tão <u>mau</u> do pobre rapaz.”",
+    "B": "“Pois olha: se tivesse de assistir ao teu casamento com um cabra, juro-te, por esta luz que está nos alumiando, que te preferia uma boa morte, minha neta! <u>porque</u> serias a primeira que na família sujava o sangue! “ / “Ele quer saber o <u>porquê</u>, e eu dou-lhe a razão com franqueza! Pois bem! Vejam! este homem deixa de fazer uma viagem, que, para me iludir, fingiu que ia fazer, e, depois de andar por aí a esconder-se de todos, falta à sua palavra de honra, e...”",
+    "C": "“Falou do Cais da Sagração, “também não estava concluído”, dos Quartéis, “iam entrar em <u>conserto</u>”, na igreja de Santo Antônio, “nunca chegaram a terminá-la, mas se o conseguissem, seria um belo templo!” / “Os anuns passavam de uma para outra árvore, cortando o silêncio da tarde, com os seus gemidos prolongados e agudíssimos; do fundo tenebroso da floresta vinham de espaço a espaço o gargalhar das raposas e os gritos sensuais dos macacos e saguis. Era já o <u>concerto</u> da noite.”",
+    "D": "“— Qual! apressou-se o fazendeiro a responder. Não estão <u>acostumadas</u> com pessoas de fora...” / “Tratava uma enorme unha no dedo mínimo, com a qual <u>costumava</u> pentear o bigode, feito de longos fios, tingidos e lisos, que lhe velavam a boca.”",
+    "E": "“A um canto da varanda resmungava a criada, <u>cozendo</u> trapos.” / “A criadagem de Manuel e Maria Bárbara, contava, além de Brígida e Benedito, de uma cafuza já idosa, chamada Mônica, que amamentara Ana Rosa e lavava a roupa da casa, e mais de uma preta só para engomar, e outra só para <u>coser</u> quitutes.”"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-6",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o início de uma descrição, em que alguns artigos estão destacados.\n\n“<u>Um</u> casal dirigia-se a <u>um</u> restaurante do centro da cidade para comemorar 20 anos de casados; <u>o</u> restaurante estava repleto, mas havia ainda algumas mesas disponíveis; logo que se sentaram numa delas, <u>um</u> garçom aproximou-se e entregou-lhes <u>o</u> cardápio”.\n\nSobre um desses artigos, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "“Um casal” mostra o artigo indefinido para indicar nenhuma importância narrativa.",
+    "B": "o termo “o restaurante” mostra o artigo definido por já haver sido citado anteriormente.",
+    "C": "o elemento “um restaurante” mostra o artigo indefinido para mostrar que se trata de um restaurante qualquer, sem sofisticação.",
+    "D": "“um garçom” mostra um emprego inadequado do artigo indefinido.",
+    "E": "“o cardápio” traz um artigo definido por ser um elemento inesperado na situação narrada."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-15",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a substituição do adjetivo sublinhado por uma oração adjetiva de valor semântico equivalente foi feita de forma adequada.",
+   "alternativas": {
+    "A": "O estilo é um modo muito simples de dizer coisas <u>complicadas</u> / que se complicam.",
+    "B": "Serviço de emergência <u>disponível</u> só com 24 horas de antecedência / que se mostra disposto.",
+    "C": "Meu animal <u>favorito</u> é o bife / que me favorece.",
+    "D": "Moda, afinal, são apenas epidemias <u>induzidas</u> / que se induzem.",
+    "E": "O poder não satisfaz, é como a droga que sempre exige doses <u>maiores</u> / que são mais perigosas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-16",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O adjetivo pode ser substituído por algumas outras palavras ou estruturas de valor equivalente.\n\nAssinale a frase em que a adjetivação relacionada ao substantivo sublinhado é realizada por meio de uma oração desenvolvida.",
+   "alternativas": {
+    "A": "O <u>homem</u> que se vende recebe sempre mais do que vale.",
+    "B": "Os <u>lutadores</u> determinados a vencer são adversários difíceis.",
+    "C": "Não confie nas <u>mulheres</u> de mais de quarenta anos.",
+    "D": "Os <u>livros</u> escritos no Romantismo são sentimentais.",
+    "E": "As <u>frutas</u> alimentam o corpo e a alma."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-6",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o início de uma descrição, em que alguns artigos estão destacados.\n\n“<u>Um</u> casal dirigia-se a <u>um</u> restaurante do centro da cidade para comemorar 20 anos de casados; <u>o</u> restaurante estava repleto, mas havia ainda algumas mesas disponíveis; logo que se sentaram numa delas, <u>um</u> garçom aproximou-se e entregou-lhes <u>o</u> cardápio”.\n\nSobre um desses artigos, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "“Um casal” mostra o artigo indefinido para indicar nenhuma importância narrativa.",
+    "B": "o termo “o restaurante” mostra o artigo definido por já haver sido citado anteriormente.",
+    "C": "o elemento “um restaurante” mostra o artigo indefinido para mostrar que se trata de um restaurante qualquer, sem sofisticação.",
+    "D": "“um garçom” mostra um emprego inadequado do artigo indefinido.",
+    "E": "“o cardápio” traz um artigo definido por ser um elemento inesperado na situação narrada."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-15",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a substituição do adjetivo sublinhado por uma oração adjetiva de valor semântico equivalente foi feita de forma adequada.",
+   "alternativas": {
+    "A": "O estilo é um modo muito simples de dizer coisas <u>complicadas</u> / que se complicam.",
+    "B": "Serviço de emergência <u>disponível</u> só com 24 horas de antecedência / que se mostra disposto.",
+    "C": "Meu animal <u>favorito</u> é o bife / que me favorece.",
+    "D": "Moda, afinal, são apenas epidemias <u>induzidas</u> / que se induzem.",
+    "E": "O poder não satisfaz, é como a droga que sempre exige doses <u>maiores</u> / que são mais perigosas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-16",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O adjetivo pode ser substituído por algumas outras palavras ou estruturas de valor equivalente.\n\nAssinale a frase em que a adjetivação relacionada ao substantivo sublinhado é realizada por meio de uma oração desenvolvida.",
+   "alternativas": {
+    "A": "O <u>homem</u> que se vende recebe sempre mais do que vale.",
+    "B": "Os <u>lutadores</u> determinados a vencer são adversários difíceis.",
+    "C": "Não confie nas <u>mulheres</u> de mais de quarenta anos.",
+    "D": "Os <u>livros</u> escritos no Romantismo são sentimentais.",
+    "E": "As <u>frutas</u> alimentam o corpo e a alma."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As opções a seguir apresentam frases em que há um termo sublinhado que estabelece relações de coesão com outro termo anterior.\n\nAssinale a frase em que a identificação desse termo anterior está <u><b>equivocada</b></u>.",
+   "alternativas": {
+    "A": "Na prosperidade nossos amigos nos conhecem, mas na adversidade somos nós que <u>os</u> conhecemos. / os = nossos amigos.",
+    "B": "Aquilo <u>que</u> nos agrada em nossos amigos é a atenção que eles nos dedicam. / que = aquilo.",
+    "C": "Quanto mais velho você fica, mais fácil é chutar a <u>sua</u> idade. / sua = você.",
+    "D": "Vou lhe dizer um grande segredo, meu caro. Não espere o juízo final. <u>Ele</u> se realiza todos os dias. / ele = o juízo final.",
+    "E": "O Natal é a época <u>em que</u> as pessoas ficam sem dinheiro antes de ficarem sem amigos. / em que = Natal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que o adjetivo sublinhado mostra uma função sintática <u><b>diferente</b></u> das demais.",
+   "alternativas": {
+    "A": "Por fora bela viola, por dentro pão <u>bolorento</u>.",
+    "B": "Tiradentes, <u>heroico</u>, tentou organizar uma revolução.",
+    "C": "Um rosto <u>bonito</u> altera-se depressa.",
+    "D": "Eu não podia acreditar que existem múmias tão <u>lindas</u>.",
+    "E": "Um homem belo é um homem <u>insignificante</u>."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-7",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as frases abaixo há um termo sublinhado que serve de elemento de coesão com um termo anterior.\n\nAssinale a frase em que esse antecedente está corretamente identificado.",
+   "alternativas": {
+    "A": "Não é filósofo quem sabe onde está o tesouro, mas quem trabalha e <u>o</u> desenterra / onde.",
+    "B": "A personalidade do homem determina antecipadamente o grau de <u>sua</u> fortuna / personalidade.",
+    "C": "Pode-se dar os primeiros impulsos nos negócios; depois <u>eles</u> mesmos nos arrastam / impulsos.",
+    "D": "Quem compra e mente em <u>seu</u> bolso sente / quem.",
+    "E": "As cadeias de ouro são mais fortes que <u>as</u> de ferro / fortes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-6",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As marcas de textualidade citadas no programa de Língua Portuguesa são a coesão, a coerência e a intertextualidade. Observe a seguinte declaração do apresentador Faustão:\n\n“Esse negócio de sucesso é bonito, mas você não vive em função disso. O cemitério está cheio de caras de sucesso. Quero uma vida mais simples do que um copo d’água”.\n\nAssinale a opção que exemplifica intertextualidade.",
+   "alternativas": {
+    "A": "Esse negócio de sucesso é bonito.",
+    "B": "...mas você não vive em função disso.",
+    "C": "O cemitério está cheio de caras de sucesso.",
+    "D": "Quero uma vida mais simples...",
+    "E": "...mais simples do que um copo d’água."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-7",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as frases abaixo há um termo sublinhado que serve de elemento de coesão com um termo anterior.\n\nAssinale a frase em que esse antecedente está corretamente identificado.",
+   "alternativas": {
+    "A": "Não é filósofo quem sabe onde está o tesouro, mas quem trabalha e <u>o</u> desenterra / onde.",
+    "B": "A personalidade do homem determina antecipadamente o grau de <u>sua</u> fortuna / personalidade.",
+    "C": "Pode-se dar os primeiros impulsos nos negócios; depois <u>eles</u> mesmos nos arrastam / impulsos.",
+    "D": "Quem compra e mente em <u>seu</u> bolso sente / quem.",
+    "E": "As cadeias de ouro são mais fortes que <u>as</u> de ferro / fortes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-8",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que, ao contrário das demais, se mostra inteiramente coerente.",
+   "alternativas": {
+    "A": "Todos estavam dispostos em fila única, lado a lado, até a esquina da rua.",
+    "B": "Empresta o teu dinheiro, mesmo que não o tenhas, pois isso salvará a tua alma.",
+    "C": "Uma mensagem oral não vale o papel em que foi escrita.",
+    "D": "Um bom atirador acerta o alvo antes de ter disparado.",
+    "E": "A gente sabe que o formulário simplificado do imposto de renda parece complicado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-9",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta uma frase que pode estar inserida entre os textos classificados como injuntivos.",
+   "alternativas": {
+    "A": "Cuide dos anúncios, que o dinheiro cuida de si mesmo.",
+    "B": "Vendeu a empresa. Deixou de ser rico, agora só tem dinheiro.",
+    "C": "Férias coletivas são o prenúncio de demissão.",
+    "D": "Na origem de toda riqueza há coisas que fazem tremer.",
+    "E": "O comércio é a escola do ludíbrio."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-10",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre os textos abaixo, assinale aquele que exemplifica o tipo propagandístico de texto.",
+   "alternativas": {
+    "A": "Ajude os Médicos sem Fronteira, que fazem o bem sem saber a quem.",
+    "B": "Compre o kit de vinhos franceses pelo preço de vinhos nacionais.",
+    "C": "Adquirindo o pacote de camisas Lacoste, você ganha duas camisas de graça.",
+    "D": "Viver neste condomínio é um privilégio; adquira logo o seu lote.",
+    "E": "Seja assinante do jornal Gazeta do Povo. A verdade a baixo preço."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-11",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Um problema só surge quando estão presentes todas as condições para solucioná-lo”.\n\nA maneira adequada de reproduzir esse pensamento, com correção e manutenção do sentido original, é:",
+   "alternativas": {
+    "A": "Só um problema surge quando estão presentes todas as condições para solucioná-lo.",
+    "B": "Quando estão presentes todas as condições para solucionar um problema só, é que ele surge.",
+    "C": "Um problema só surge quando estão presentes todas as condições para cuja solução.",
+    "D": "Um problema surge só quando estão presentes todas as condições para a sua solução.",
+    "E": "Quando estão presentes todas as condições para solucioná- lo, é que um problema surge."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-12",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que exemplifica a função conativa da linguagem.",
+   "alternativas": {
+    "A": "A sorte favorece a mente bem-preparada.",
+    "B": "Se você acha que tem 50% de chance de sucesso, vá atrás.",
+    "C": "Sucesso é uma palavra à procura de definição pessoal.",
+    "D": "Minha terra tem palmeiras onde cantavam os sabiás.",
+    "E": "A disciplina é a parte mais importante da vida militar."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-13",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que mostra, em sua estrutura, a preocupação com o paralelismo sintático.",
+   "alternativas": {
+    "A": "Os turistas decidiram sair pela manhã e voltar à noite.",
+    "B": "Os clientes compraram livros interessantes e de valor cultural.",
+    "C": "Os alunos saíram rapidamente e com desejo de brincar.",
+    "D": "As roupas dos filhos estavam sujas de lama e com rasgos.",
+    "E": "Os participantes correram com ânimo e ficaram cansados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-14",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma das características de um texto informativo é a sua preocupação com a exatidão dos dados; assinale a frase abaixo que mostra essa preocupação.",
+   "alternativas": {
+    "A": "Por volta das 9h todos os convidados já tinham saído.",
+    "B": "Chegaram à empresa cerca de 10 caminhões de carga.",
+    "C": "Muitos dos presentes dados eram de origem estrangeira.",
+    "D": "As eleições tiveram 36% de abstenções.",
+    "E": "Todos foram dormir pouco depois do jogo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-15",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo inteiramente correta em função de todos os aspectos da norma culta.",
+   "alternativas": {
+    "A": "O dinheiro é o pé de cabra do poder.",
+    "B": "Aprenda com as massas; depois ensine-as o necessário.",
+    "C": "O ensino à distância é preferível ao presencial.",
+    "D": "Os homens fazem as leis; as mulheres os costumes.",
+    "E": "Perto de 243 passageiros dormiram no aeroporto."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-banestes22-cns103-analista-economico-financeiro-gestao-financeiracns103-45",
+   "banca": "FGV",
+   "orgao": "Banco do Estado do Espírito Santo - BANESTES 2022",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à prevenção do uso do Sistema Financeiro para atos ilícitos, em conformidade com a Lei nº 9.613/1998, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Na forma da Lei nº 9.613/1998, o Banestes tem de efetivar o registro de transações que ultrapassem os limites fixados pela autoridade competente, inclusive quando esse limite somente é alcançado pela soma de diversas transações do cliente com uma mesma pessoa, conglomerado ou grupo.",
+    "B": "A Banestes Distribuidora de Títulos e Valores Mobiliários não se inclui entre as pessoas jurídicas que precisam fazer comunicações referentes a transações que ultrapassem os limites fixados pela autoridade competente estabelecidas na Lei nº 9.613/1998.",
+    "C": "Os cadastros de clientes do Banestes requeridos pela Lei nº 9.613/1998 terão de ser eliminados imediatamente quando houver encerramento da conta desses clientes no Banestes.",
+    "D": "O Conselho de Controle de Atividades Financeiras (Coaf), atual Unidade de Inteligência Financeira (UIF), somente pode comunicar indícios de crimes de “lavagem” ou ocultação de valores às autoridades competentes após a existência de processo judicial.",
+    "E": "Somente se tiver autorização judicial é que o Conselho de Controle de Atividades Financeiras (Coaf), atual Unidade de Inteligência Financeira (UIF) pode requerer aos órgãos da Administração Pública as informações cadastrais bancárias e financeiras de pessoas envolvidas em atividades suspeitas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--1",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto jornalístico a seguir (texto 1). “A operação saída para este longo final de semana, que começa com o dia de Nossa Senhora de Aparecida, e a coincidência com a festa de ontem à noite provocaram um grande colapso circulatório no Rio de Janeiro durante toda a tarde, de modo que as principais vias de saída da cidade não puderam suportar os mais de quinhentos mil automóveis que se previa que sairiam, e o caos durou até as primeiras horas da madrugada.” Esse pequeno texto mostra um conjunto de problemas de escritura; o problema identificado abaixo que NÃO ocorre nesse texto, é:",
+   "alternativas": {
+    "A": "poderia haver uma separação de termos com o auxílio de pontos após “tarde” e “sairiam”;",
+    "B": "alguns adjetivos são supérfluos, como “grande”, já que nada acrescenta ao texto;",
+    "C": "algumas expressões ou termos podem ser retirados sem prejuízo do texto, como “a coincidência com” e “da cidade”;",
+    "D": "trata-se de um período extremamente longo, que poderia ter esse problema reduzido com a substituição de termos ou eliminação de elementos inúteis;",
+    "E": "o texto mostra muitas orações subordinadas, como “que começa com o dia de Nossa Senhora de Aparecida” ou “que se previa que sairiam” que poderiam ser substituídas por termos de menor extensão."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--2",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A linguagem que empregamos nos textos que produzimos pode ser do registro formal ou do registro informal, segundo o ambiente comunicativo. A frase abaixo que se enquadra no registro informal, é:",
+   "alternativas": {
+    "A": "Segunda-feira, os pilotos darão a partida para mais uma etapa do campeonato;",
+    "B": "Repentinamente, o mau tempo se espalhou por quase todos os estados brasileiros;",
+    "C": "O candidato compreendeu as razões pelas quais ele não foi aprovado no concurso;",
+    "D": "A despeito das intensas investigações, a polícia não chegou a localizar as armas roubadas do arsenal;",
+    "E": "Por mais que a gente combata a corrupção, parece que esse mal sempre reaparece, tão arraigado está entre nós."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

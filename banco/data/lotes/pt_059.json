@@ -1,0 +1,536 @@
+{
+ "lote": "pt_059",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\n\nLeia o texto abaixo, sobre <u>gestão e governança</u>. A governança não se confunde com gestão: enquanto a <u>gestão executa atividades e processos, a governança</u> direciona, define políticas, estabelece prioridades e supervisiona resultados, garantindo que os objetivos organizacionais da empresa sejam alcançados de forma ética e eficiente . Ela envolve a definição de responsabilidades, a alocação de recursos e a criação de mecanismos de controle de atividades e monitoramento.",
+  "T2": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\n\nUm Analista de Negócios de TI desempenha um papel crucial em unir a tecnologia e os objetivos empresariais. Este profissional é responsável por garantir que as soluções de TI estejam alinhadas com as necessidades e objetivos empresariais, promovendo assim eficiência e inovação. Dentro da categoria de alinhamento entre TI e negócios, o Analista de Negócios de TI (IT BA) identifica áreas de melhoria, documenta requisitos e garante que as soluções tecnológicas sejam implementadas de forma eficaz para aprimorar os processos estruturais das empresas modernas.",
+  "T3": "Atenção: as questões 04 e 05 devem ser respondidas a partir do fragmento a seguir.\n\n“Um povo só se deixa guiar quando lhe apontam um futuro; um chefe é um comerciante de esperanças.” Napoleão Bonaparte"
+ },
+ "questoes": [
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-10",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Nas opções a seguir, assinale aquela que traz uma função diferente do conectivo <u><b>de</b></u>.",
+   "alternativas": {
+    "A": "objetivos organizacionais da empresa.",
+    "B": "definição de responsabilidades.",
+    "C": "alocação de recursos.",
+    "D": "criação de mecanismos.",
+    "E": "controle de atividades."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-12",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Entre os adjetivos que aparecem nas opções abaixo, assinale aquele que mostra uma opinião do enunciador, indicando uma qualidade.",
+   "alternativas": {
+    "A": "papel crucial.",
+    "B": "objetivos empresariais.",
+    "C": "soluções tecnológicas.",
+    "D": "processos estruturais.",
+    "E": "empresas modernas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-22",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A presença de escravos africanos, em Mato Grosso, é decorrente do desenvolvimento da mineração, a partir da primeira metade do século XVIII. Desde o começo, a escravidão foi acompanhada por diversas modalidades de resistência ao trabalho compulsório, entre as quais a fuga e a organização de quilombos.\n\nAssinale a opção que indica os dois quilombos mato-grossenses mais importantes dos séculos XVIII e XIX.",
+   "alternativas": {
+    "A": "Piolho e Carucango.",
+    "B": "Quariterê e Rio Manso.",
+    "C": "Palmares e Piolho.",
+    "D": "Carucango e Quariterê.",
+    "E": "Aldeia da Carlota e Palmares."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-23",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que descreve corretamente um dos objetivos da Comissão de Linhas Telegráficas Estratégicas de Mato Grosso ao Amazonas (CLTEMTA), mais conhecida como Comissão Rondon (1907-1915).",
+   "alternativas": {
+    "A": "Estender uma linha telegráfica entre as cidades de Cuiabá e Porto Velho.",
+    "B": "Facilitar o trânsito de mercadorias por meio de um sistema ferroviário para o Amazonas.",
+    "C": "Ampliar o conhecimento da região e demarcar os territórios indígenas das tribos já pacificadas.",
+    "D": "Combater as tribos rebeldes, obrigando-as a se submeterem às normas do Estado Republicano.",
+    "E": "Desenvolver núcleos de povoamento ao longo das linhas telegráficas para incentivar a colonização do oeste brasileiro."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-25",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sobre as unidades geomorfológicas do Estado de Mato Grosso, analise as afirmativas a seguir.\n\nI. A chapada do Guimarães é formada por terrenos cristalinos recobertos parcialmente por lavas vulcânicas fortemente erodidas. II. O planalto e a chapada dos Parecis estendem-se no sentido leste-oeste, exercendo a função de divisor de águas entre a Bacia Amazônica e a do rio Paraguai. III. O Pantanal mato-grossense é uma extensa planície de acumulação, com topografia plana, na qual, durante o verão, o fluxo das águas que vertem para o rio Paraguai supera sua capacidade de escoamento.\n\nAssinale:",
+   "alternativas": {
+    "A": "se somente a afirmativa I estiver correta.",
+    "B": "se somente a afirmativa III estiver correta.",
+    "C": "se somente as afirmativas I e II estiverem corretas.",
+    "D": "se somente as afirmativas I e III estiverem corretas.",
+    "E": "se somente as afirmativas II e III estiverem corretas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Abaixo estão cinco frases de pessoas diferentes do emissor, devidamente identificadas.\n\nAssinale a opção em que a informação sobre a autoria alheia de uma frase é omitida.",
+   "alternativas": {
+    "A": "Foi então que o policial falou: — Esteja preso!",
+    "B": "Como diz o ditado popular “Quem não chora, não mama!”",
+    "C": "Pedro me disse que ele precisava sair rapidamente.",
+    "D": "As pessoas ainda acreditam em “Quem viver, verá!”",
+    "E": "Com as queimadas, a frase “Minha terra tem palmeiras”, de Gonçalves Dias, não vai ser verdadeira."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases listadas a seguir mostram objetividade.\n\nAssinale a frase em que o acréscimo feito tem valor subjetivo.",
+   "alternativas": {
+    "A": "Os pais dos alunos se opuseram ao fechamento da escola / Os pais dos alunos se opuseram, através dos jornais, ao fechamento da escola.",
+    "B": "Tóquio, assim como Londres, possui mais de cinco milhões de habitantes / Tóquio, assim como Londres, possui na atualidade mais de cinco milhões de habitantes.",
+    "C": "O governo nigeriano não pretende aumentar os impostos / o governo nigeriano não pretende mais aumentar os impostos este ano.",
+    "D": "O réu foi condenado à prisão perpétua após o julgamento / o réu, finalmente, foi condenado à prisão perpétua após o julgamento.",
+    "E": "As tarifas telefônicas vão ter aumento de 50% / as tarifas telefônicas vão ter aumento, assim como os Correios, de 50%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Das frases listadas a seguir, a única que mostra construção integral com a linguagem culta, é:",
+   "alternativas": {
+    "A": "Não sabia que a gente tinha tantas armas nucleares. Para que precisamos delas?",
+    "B": "O que diminui a criminalidade não é o tamanho da pena e sim a certeza da punição.",
+    "C": "Enquanto não tiver financiamento público, as mulheres vão continuar tendo dificuldades para suas campanhas.",
+    "D": "Me disseram que a história não é escrita por covardes.",
+    "E": "Você não fez o que devia e vai ter de se virar para prestar contas do dinheiro."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que está inserida no campo dos textos argumentativos.",
+   "alternativas": {
+    "A": "No domínio científico, o cientista quer demonstrar a correção de sua descoberta.",
+    "B": "No domínio político, um membro de um partido tenta levar um adversário a mudar de opinião.",
+    "C": "No domínio jurídico, o advogado procura mostrar que seu cliente é inocente.",
+    "D": "No domínio artístico, o pintor procura novas soluções para a elaboração das imagens.",
+    "E": "No domínio comercial, o negociante procura lucro como se vê nas campanhas publicitárias."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Abaixo há um grupo de frases de valor argumentativo.\n\nAssinale a frase que faz um apelo às emoções no sentido de convencer.",
+   "alternativas": {
+    "A": "Não deixe para amanhã o que pode fazer hoje.",
+    "B": "Não se deve prestar falso testemunho.",
+    "C": "Não fume na cama: o incêndio se aproxima!",
+    "D": "Só se deve abrir a boca ao ter certeza.",
+    "E": "Casa arrombada, tranca na porta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto argumentativo:\n\nO que o Mestre diz toca todas as cordas do ser humano; ele não apresenta nunca uma ideia apoiada somente no intelecto, mas veste essa ideia de forma a que o coração a sinta, para que a imaginação a forme e que a vontade passe a ter um desejo intenso de a realizar.\n\nNesse caso, a argumentação do Mestre",
+   "alternativas": {
+    "A": "apela somente para a emoção.",
+    "B": "apela somente para a inteligência.",
+    "C": "apela para a intimidação e a emoção.",
+    "D": "apela somente para a intimidação.",
+    "E": "apela para a inteligência e a emoção."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que se insere entre os textos injuntivos.",
+   "alternativas": {
+    "A": "O deus do mundo é o prazer.",
+    "B": "Cedo ou tarde o prazer cobra o seu preço.",
+    "C": "O que não se parece a nada não existe.",
+    "D": "Gosto de quem sonha com o impossível.",
+    "E": "No princípio era o Verbo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que indica um desejo, uma esperança.",
+   "alternativas": {
+    "A": "A marquesa estava deslumbrante na festa.",
+    "B": "Os ministros ainda estão em Brasília.",
+    "C": "Se somente ele tivesse sido eleito!",
+    "D": "O tempo não está esplêndido?",
+    "E": "Como neva nos Estados Unidos nesta época."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que <u><b>não</b></u> mostra uma palavra depreciativa.",
+   "alternativas": {
+    "A": "Eles moram num barraco na margem do rio.",
+    "B": "Os turistas chegaram num calhambeque antigo.",
+    "C": "Nem todos os filósofos apreciam a natureza.",
+    "D": "Eles só tinham uns níqueis no bolso.",
+    "E": "A roupa do secretário estava um lixo!"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a concordância verbal ou nominal está correta.",
+   "alternativas": {
+    "A": "Elas cantaram alto a noite inteira.",
+    "B": "Todos os convidados estavam meios tontos.",
+    "C": "Para mim chegar na hora vai ser difícil.",
+    "D": "Todos estavam bastantes cansados.",
+    "E": "Chegou os garçons para a festa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-1",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“O mais perto que uma pessoa chega da perfeição é quando preenche uma ficha de emprego”.\n\nO autor da frase pretende dizer que aqueles que se apresentam como candidatos a um emprego",
+   "alternativas": {
+    "A": "valorizam bastante o seu currículo.",
+    "B": "procuram mostrar os estudos realizados.",
+    "C": "mostram conhecer a empresa que oferece emprego.",
+    "D": "apresentam documentos falsos.",
+    "E": "destacam os pontos pertinentes ao emprego pretendido."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-2",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta o pensamento que se mostra <u><b>incoerente</b></u>.",
+   "alternativas": {
+    "A": "Todo êxito encobre uma abdicação.",
+    "B": "Você não pode dizer quem está nadando nu até a maré baixar.",
+    "C": "Cinco reais no bolso valem mais do que um amigo na corte.",
+    "D": "Não mexa no que está quieto.",
+    "E": "Um contrato verbal não vale o papel em que está escrito."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-3",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Dai a um homem a possessão segura de uma rocha preta, e ele a transformará em jardim. Dai-lhe, ao contrário, o arrendamento de um jardim por dez anos, e ele o transformará num deserto. A magia da propriedade converte a areia em ouro”.\n\nO autor desse pensamento defende a ideia de que",
+   "alternativas": {
+    "A": "a agricultura é meio de morte e não meio de vida.",
+    "B": "nem todas as terras são boas para agricultura.",
+    "C": "os títulos de propriedade produzem milagres.",
+    "D": "quem não é proprietário quer o mal do dono.",
+    "E": "nem todos os agricultores conhecem a terra."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-4",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Nesse pensamento, Napoleão destaca uma qualidade indispensável para um governante ou um chefe. Assinale a opção que a apresenta.",
+   "alternativas": {
+    "A": "A capacidade de fazer progredir um país.",
+    "B": "A possibilidade de criar sonhos.",
+    "C": "O talento de enganar o povo com falsas promessas.",
+    "D": "A marca de investir na educação para um futuro melhor.",
+    "E": "A força de estruturar um governo de forte autoridade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-5",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "A respeito da estruturação do pensamento de Napoleão, assinale a opção que se mostra adequada.",
+   "alternativas": {
+    "A": "A conjunção “quando“ tem valor de condição.",
+    "B": "O ponto-e-vírgula equivale à conjunção “porque”.",
+    "C": "A palavra “comerciante” critica os maus governantes.",
+    "D": "A última oração do texto não tem ligação com a anterior.",
+    "E": "Os pronomes “se” e “lhe” referem-se a termos distintos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-6",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o texto publicitário a seguir.\n\n“Nós damos importância à discrição. Os clientes não apreciam agências que deixam vazar os seus segredos. Não gostam de agências que se creditam pelo sucesso deles. Ficar entre o cliente e a luz de cena é falta de educação”.\n\nAssinale a opção que indica o produto que seu autor está tentando vender.",
+   "alternativas": {
+    "A": "A segurança do serviço prestado.",
+    "B": "A proteção oferecida aos clientes.",
+    "C": "A discrição do trabalho realizado.",
+    "D": "A própria agência de publicidade.",
+    "E": "O máximo destaque dado ao cliente."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-7",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que <u><b>não</b></u> poderia ser empregada em defesa do meio ambiente.",
+   "alternativas": {
+    "A": "A flor não nasceu para decorar a casa, embora o morador pense o contrário.",
+    "B": "À natureza cabe a maior parte do sucesso dos homens.",
+    "C": "Procura na natureza e, se souberes encontrar, acharás o que procurares.",
+    "D": "Ponha o pé com cuidado sobre a crosta terrestre – ela é fina.",
+    "E": "A rosa vive uma hora e o cipreste cem anos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-8",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Na bolsa global, a todo ciclo de oba-oba corresponde um surto de epa-epa.” Maria da Conceição Tavares Considerando o contexto, as duas onomatopeias desse pensamento têm os seguintes valores:",
+   "alternativas": {
+    "A": "surpresa / alegria.",
+    "B": "alegria / espanto.",
+    "C": "espanto /comemoração.",
+    "D": "comemoração / tristeza.",
+    "E": "tristeza / surpresa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-9",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o fragmento a seguir.\n\n“Casais sem filhos sabem exatamente como você deve educar os seus.”\n\nEssa frase",
+   "alternativas": {
+    "A": "critica as pessoas que interferem na vida alheia.",
+    "B": "revela admiração pelas pessoas competentes em educação.",
+    "C": "mostra ironia, pois um casal inexperiente não pode ensinar.",
+    "D": "indica surpresa pelo inesperado do fato.",
+    "E": "demonstra desprezo, já que os ensinamentos devem ser falhos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-10",
+   "banca": "FGV",
+   "orgao": "Empresa de Pesquisa Energética - EPE",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“O professor medíocre expõe. O bom professor explica. O professor superior demonstra. O grande professor inspira.”\n\nNesse pensamento, vê-se que o melhor de todos os professores",
+   "alternativas": {
+    "A": "ensina de modo a não deixar qualquer dúvida.",
+    "B": "cobra de seus alunos reais ensinamentos de valor.",
+    "C": "faz com que seus alunos estudem.",
+    "D": "produz desejo de conhecimento em seus alunos.",
+    "E": "prova tudo o que é ensinado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

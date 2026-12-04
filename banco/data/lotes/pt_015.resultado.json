@@ -1,0 +1,397 @@
+[
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-2",
+  "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+  "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Extrapolação: o texto não liga os mapas do século XVIII às independências",
+  "explicacao": "O texto diz que o Tratado de Madrid (1750) delimitou os territórios de Portugal e Espanha e que os mapas do período foram feitos por expedições que visavam urbanizar os indígenas e facilitaram fortalezas, registros fiscais e o reconhecimento de vias de comunicação. Em nenhum momento afirma que esses mapas subsidiaram a independência dos países colonizados. O item extrapola o texto e está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "Trecho omitido no texto extraído (2º parágrafo): 'Além disso, o uso dos mapas históricos exige conhecimentos variados. Eles são classificados segundo critérios como o suporte material, a linguagem gráfica e o público destinatário.'",
+   "enunciado": "2 Entende-se da leitura do texto que o Tratado de Madrid definiu as fronteiras da ocupação territorial da América do Sul, o que fomentou a produção dos mapas que seriam usados para subsidiar a independência dos países colonizados por Portugal e Espanha.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "O Tratado de Madrid (1750) redefiniu os limites das possessões de Portugal e Espanha na América do Sul, substituindo a linha de Tordesilhas pelo princípio do uso (uti possidetis). Em interpretação de texto, só se pode atribuir ao texto o que ele afirma, sem acrescentar relações causais, como a independência das colônias, que não constem dele."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-3",
+  "materia_topico": "Língua Portuguesa > Coesão e coerência",
+  "molde": "Julgar o efeito de sentido atribuído a um recurso coesivo (repetição, retomada, elipse) empregado no texto",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Paralelismo sintático com 'Há...' realçando oposição",
+  "explicacao": "O quarto e o quinto períodos começam com a mesma estrutura ('Há representações oficiais, feitas no período colonial, no Império e na República.' / 'Há desenhos feitos à mão pelos moradores ou produzidos com a ajuda de sistemas de navegação por satélite [...]'). O paralelismo destaca o contraste entre os mapas oficiais, produzidos pelo Estado, e os desenhos feitos pelos próprios moradores. O item está correto.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "Texto-base igual ao de 'textos', com o trecho do 2º parágrafo omitido na extração ('exige conhecimentos variados. Eles são classificados segundo critérios como').",
+   "enunciado": "3 A repetição do predicado com o verbo haver, no quarto e no quinto período do primeiro parágrafo, estabelece, na estrutura textual, um paralelismo sintático que põe em relevo a oposição de sentido entre as expressões nominais que compõem cada um dos predicados.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Paralelismo sintático é a repetição de uma mesma estrutura gramatical em partes sucessivas do texto, o que gera ritmo e coesão e pode pôr em evidência contrastes ou semelhanças entre os termos. O verbo 'haver' no sentido de existir é impessoal e costuma iniciar enumerações paralelas. Avalie a relação de sentido entre os termos que completam cada predicado."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-4",
+  "materia_topico": "Língua Portuguesa > Ortografia e acentuação",
+  "molde": "Julgar o emprego do hífen em palavra formada por prefixação segundo o Acordo Ortográfico",
+  "tipo_cobranca": "Exceção à regra",
+  "conceito_chave": "Hífen obrigatório antes de 'h'; a perda do 'h' vale só para exceções como 'co-'",
+  "explicacao": "Pelo Acordo Ortográfico de 1990, prefixos e falsos prefixos como 'etno-' seguidos de palavra iniciada por 'h' pedem hífen: 'etno-histórico', como 'pré-história' e 'anti-higiênico'. A junção com perda do 'h' é exceção restrita a poucos prefixos, como 'co-' ('coabitar', 'coerdeiro'), e não se estende a 'etno-'. Por isso a forma sem hífen e sem 'h' não é correta, e o item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "4 O vocábulo 'etno-históricos' pode ser corretamente grafado, de acordo com as regras ortográficas vigentes, sem o hífen, desde que seja eliminada a letra h, assim como ocorre com a palavra coabitar.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Pelo Acordo Ortográfico de 1990, usa-se hífen quando o prefixo termina em vogal e o segundo elemento começa com 'h' (anti-higiênico, pré-história); prefixos e falsos prefixos como 'etno-' seguem essa regra. Há poucas exceções em que o 'h' cai e o prefixo se une sem hífen, como em 'coabitar' (co- + habitar), por tradição de uso."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-5",
+  "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+  "molde": "Julgar se uma palavra do texto tem o sentido indicado no item",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Uso 'contracolonial': mapas coloniais usados a favor dos indígenas",
+  "explicacao": "Segundo a historiadora, os mapas do século XVIII foram feitos por expedições que 'visavam urbanizar os indígenas' e serviram à construção de fortalezas e à instalação de registros fiscais, ou seja, a fins coloniais. Hoje, digitalizados e catalogados, esses mesmos mapas servem para demarcar terras indígenas, uso oposto ao original. É esse o sentido de 'contracolonial', e o item está correto.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "5 A abordagem 'contracolonial', mencionada pela historiadora Íris Kantor, corresponde à utilização dos documentos cartográficos históricos com fins antagônicos aos definidos em sua elaboração original.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Contracolonial, em sentido amplo, refere-se a práticas e leituras que se opõem à lógica da colonização ou revertem os usos de instrumentos coloniais. Documentos produzidos a serviço da dominação, como mapas, podem ser relidos com outros objetivos. Para interpretar, compare a finalidade original do documento com o uso atual descrito no texto."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-6",
+  "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+  "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+  "tipo_cobranca": "Reescrita, correção gramatical e sentido",
+  "conceito_chave": "'A fim de' (finalidade) x 'afim'; mudança do sujeito de 'facilitar'",
+  "explicacao": "A locução de finalidade é 'a fim de', separada; 'afim' é adjetivo (semelhante, próximo), o que torna a reescrita incorreta. Além disso, 'além de que auxiliaram' passa a ter como sujeito as expedições, enquanto no original quem facilitou as construções e o reconhecimento das vias foram os mapas ('além de terem facilitado'). Há erro gramatical e mudança de sentido, por isso o item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "6 Mantêm-se a correção gramatical e a coerência das ideias do texto caso o comentário da historiadora no segundo período do segundo parágrafo seja assim reestruturado: A confecção dos mapas foi realizada nesse período, por expedições militares e científicas constituídas afim de urbanizar os indígenas, além de que auxiliaram na construção de fortalezas, na instalação de registros fiscais e no reconhecimento das vias de comunicação terrestres e fluviais.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "'A fim de' é locução prepositiva de finalidade e se escreve separada, enquanto 'afim' é adjetivo que significa semelhante, próximo. Em reescrita de frases, também se deve conferir se a mudança de estrutura preserva o sujeito de cada verbo e a relação de sentido entre as orações, pois a troca do sujeito altera a coerência."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-7",
+  "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+  "molde": "Julgar se uma palavra do texto tem o sentido indicado no item",
+  "tipo_cobranca": "Troca de conceito vizinho",
+  "conceito_chave": "Topônimo = nome próprio de lugar",
+  "explicacao": "Topônimos são nomes próprios de lugares (rios, serras, aldeias, povoados). O texto diz que a presença ou ausência desses nomes nos mapas permite reconstituir as sucessivas formas de ocupação de uma área e que o método exige conhecer a história das línguas indígenas, o que confirma que se trata de nomes. A representação do relevo não é o sentido da palavra, e o item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "A contagem de períodos do item (sexto período do 2º parágrafo) só confere com o texto da imagem, que inclui a frase omitida na extração.",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "7 O autor do texto emprega o vocábulo 'topônimos' (sexto período do segundo parágrafo) para designar a representação do relevo das regiões nos mapas bidimensionais.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Topônimo é o nome próprio de lugar (cidades, rios, serras, povoados), e seu estudo é a toponímia. Não deve ser confundido com termos da representação cartográfica, como relevo, escala ou legenda. Em interpretação de texto, o significado de um termo técnico deve ser deduzido também do contexto em que aparece."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-8",
+  "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+  "molde": "Julgar a justificativa apresentada para a concordância nominal ou verbal de um termo do texto",
+  "tipo_cobranca": "Reescrita, correção gramatical e sentido",
+  "conceito_chave": "Núcleos ligados por 'ou' com ideia de exclusão: verbo no singular",
+  "explicacao": "No penúltimo período, o sujeito de 'possibilita' é 'a presença ou ausência de topônimos nos mapas', com dois núcleos ligados por 'ou'. Como os termos são antônimos e se excluem (ou há presença, ou há ausência), o verbo concorda no singular. A justificativa do item, a coordenação alternativa, está correta.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "8 A concordância verbal na primeira oração do penúltimo período do texto se justifica pelo fato de o sujeito estar estruturado por coordenação alternativa.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Quando o sujeito composto vem ligado por 'ou', o verbo concorda no singular se a conjunção indicar exclusão ou alternativa entre os termos, ou no plural se houver ideia de soma ou os termos se aplicarem a todos. A coordenação alternativa é a que liga elementos por 'ou', indicando alternância ou escolha entre eles."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-9",
+  "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+  "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Toponímia e contato linguístico na reconstituição da ocupação",
+  "explicacao": "O texto diz que a presença ou ausência de topônimos nas famílias de mapas permite reconstituir as sucessivas formas de ocupação de uma área e que esse método 'requer o conhecimento da história das línguas indígenas e suas interações com as línguas dos colonizadores'. Daí se infere que o estudo linguístico dos nomes de lugar, considerando as línguas em contato, dá suporte a essa reconstituição, como afirma o item.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "A menção à 'estrutura morfológica dos vocábulos' vai além do que o texto diz literalmente, mas o gabarito a aceita como inferência a partir da análise dos topônimos.",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "9 Infere-se da leitura do texto que os estudos linguísticos dão suporte à reconstituição das sucessivas formas de ocupação de uma área geográfica, por meio da análise da relação entre as línguas faladas pelos povos envolvidos nos contatos linguísticos e a estrutura morfológica dos vocábulos presentes nas famílias de mapas históricos.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Inferir é concluir algo que o texto sugere sem declarar. Estudos linguísticos, como a toponímia e a história das línguas em contato, ajudam a reconstituir formas de ocupação de um território, porque os nomes de lugar guardam marcas dos povos que os criaram. Verifique se a conclusão decorre do que o texto diz sobre o método."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-10",
+  "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+  "molde": "Julgar caso de concordância verbal (inclusive silepse) em trecho do texto",
+  "tipo_cobranca": "Reescrita, correção gramatical e sentido",
+  "conceito_chave": "Sujeito com expressão partitiva ('grande quantidade de'): verbo no singular ou no plural",
+  "explicacao": "O sujeito posposto de 'saem' é 'grande quantidade de tartarugas', cujo núcleo é 'quantidade'. Com expressões partitivas ou coletivas seguidas de especificador no plural, o verbo pode concordar com o núcleo, no singular ('sai'), ou com o especificador, no plural ('saem'). A flexão no singular é, portanto, facultativa, como afirma o item.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "Texto-base legível em 'textos'; a imagem confirma o texto extraído (inclusive 'V. Rev.ma').",
+   "enunciado": "10 No trecho 'Nos meses de outubro e novembro, saem do mar e do rio do Pará grande quantidade de tartarugas, que vêm criar nos areais de algumas ilhas que pelo meio deste Tocantins estão lançadas', é facultada a flexão do verbo da primeira oração na terceira pessoa do singular, em concordância com o núcleo do sujeito posposto.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Quando o sujeito é uma expressão partitiva ou coletiva seguida de especificador no plural (como 'grande quantidade de', 'maioria de', 'parte de'), a gramática normativa admite concordância com o núcleo, no singular, ou com o termo plural. Considera-se também que o sujeito posposto ao verbo pode influenciar essa escolha."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-11",
+  "materia_topico": "Língua Portuguesa > Termos da oração",
+  "molde": "Julgar a função sintática ou o papel de um termo ou trecho no período",
+  "tipo_cobranca": "Classificação ou enquadramento",
+  "conceito_chave": "Adjunto adnominal de termo elíptico e predicativo com verbo de ligação 'parecer'",
+  "explicacao": "Item anulado pela banca. Em 'a [carne] de carneiro', 'de carneiro' é adjunto adnominal do substantivo elíptico 'carne'. Em 'que mais parecem de carne que de pescado', 'parecer' é verbo de ligação e 'de carne' e 'de pescado' funcionam como predicativos do sujeito, que é o pronome relativo 'que' (retomando 'guisados'), e não o próprio termo 'guisados'. Essa imprecisão na descrição pode ter motivado a anulação.",
+  "gabarito_confere": "incerto",
+  "confianca": "media",
+  "observacao": "Item anulado; a justificativa da banca não está disponível, e o motivo apontado na explicação é hipótese.",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "11 No trecho 'A carne é como a de carneiro, e se fazem dela os mesmos guisados, que mais parecem de carne que de pescado', o segmento 'de carneiro' vincula-se sintaticamente ao termo elíptico 'carne' como adjunto adnominal, enquanto os segmentos 'de carne' e 'de pescado' vinculam-se sintaticamente ao termo 'guisados' como predicativos do sujeito.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Adjunto adnominal é o termo preposicionado que modifica um substantivo, inclusive elíptico (a carne de carneiro). Predicativo do sujeito é o termo que atribui característica ao sujeito por meio de verbo de ligação, como parecer. Distinguir a função exige identificar o verbo, seu tipo e o termo a que cada segmento se liga."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-12",
+  "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+  "molde": "Julgar a identificação de figura de linguagem (metáfora, metonímia, ironia etc.) em trecho do texto",
+  "tipo_cobranca": "Troca de conceito vizinho",
+  "conceito_chave": "Metáfora militar aplicada às tartarugas (escudos = cascos)",
+  "explicacao": "A expressão é de fato metafórica, mas se refere às tartarugas: Vieira descreve sua chegada como a de um exército (sentinelas, vanguarda, 'todo o exército das tartarugas'), e os 'escudos às costas' são os cascos. Os pescadores ficam escondidos em 'emboscada' e não são o referente da expressão. O item erra o referente da metáfora.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "12 Ao descrever a captura de tartarugas para consumo alimentar, na região do Pará, o autor recorre à linguagem metafórica pelo uso da expressão 'toda a multidão do exército com os escudos às costas', para se referir aos artefatos usados pelos pescadores na emboscada.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Metáfora é a comparação implícita entre elementos, sem conectivo, e para interpretá-la é preciso identificar o referente, ou seja, a que ser ou coisa a expressão realmente se refere no texto. O exército de escudos, por exemplo, tem de ser compreendido a partir da descrição que o autor faz da cena, por quem aparece e o que faz."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-13",
+  "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+  "molde": "Julgar a classificação do texto quanto ao gênero textual e suas características",
+  "tipo_cobranca": "Classificação ou enquadramento",
+  "conceito_chave": "Carta: interlocução, tratamento honorífico e dêixis espacial",
+  "explicacao": "O texto é uma carta (gênero epistolar) dirigida ao padre provincial, a quem o autor se dirige com o tratamento honorífico 'V. Rev.ma' ('a razão [...] é a que direi a V. Rev.ma'), marca da função conativa, centrada no destinatário. Os locativos 'cá', 'aqui' e 'deste Tocantins' são dêiticos que situam o remetente em relação ao interlocutor distante. O item está correto.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "A predominância da função conativa é discutível num trecho em grande parte descritivo, mas o gabarito oficial a aceita pela interpelação ao destinatário.",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "13 O texto pertence ao gênero epistolar, em que se sobressai a função conativa da linguagem, evidenciada pela interpelação do interlocutor por meio de expressão honorífica, bem como pelo uso de referenciação locativa orientada deiticamente pela relação com o interlocutor.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "O gênero epistolar compreende cartas e se caracteriza por remetente, destinatário e referências situadas no espaço e no tempo. A função conativa (apelativa) é centrada no receptor e aparece em vocativos, pronomes e formas de tratamento. Dêiticos locativos, como 'aqui' e 'cá', se orientam pelo ponto em que o autor está em relação ao interlocutor."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-14",
+  "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+  "molde": "Julgar afirmação sobre a finalidade ou a estrutura argumentativa do texto",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "A carta relata e explica, sem denunciar dano ambiental",
+  "explicacao": "A carta relata a viagem pelo Tocantins e explica, com curiosidade e certa admiração, por que as praias se chamam 'da viração', descrevendo a chegada das tartarugas e o modo de pescá-las. Não há denúncia de destruição ambiental nem crítica às práticas de indígenas e colonizadores. O item atribui ao texto uma finalidade que ele não tem e está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "14 A missiva em questão cumpre a dupla função de reportar os acontecimentos referentes à expedição em que se engaja o autor e de denunciar a destruição do meio ambiente causada pelas práticas adotadas pelos habitantes do território — indígenas e colonizadores — na captura de tartarugas.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "Uma carta pode ter funções variadas, como relatar fatos, descrever, explicar e persuadir. Para identificar a finalidade, observe o que o autor realmente faz no trecho: se informa, se explica ou se critica. Só se pode dizer que há denúncia ou crítica quando o texto as expressar, por tom e escolhas de vocabulário."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-15",
+  "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+  "molde": "Julgar a classificação das orações de um período e as relações de sentido que estabelecem",
+  "tipo_cobranca": "Classificação ou enquadramento",
+  "conceito_chave": "'Por' + infinitivo (causal) x 'por que' = preposição + relativo (oração adjetiva)",
+  "explicacao": "Em 'por correr nelas vento fresco', 'por' introduz oração reduzida de infinitivo com valor causal. Já em 'a razão por que os portugueses lhe deram este nome', 'por que' equivale a 'pela qual': a preposição acompanha o pronome relativo 'que', e a oração é subordinada adjetiva restritiva de 'razão'. Como só a primeira ocorrência introduz oração causal, o item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": {
+   "contexto": "",
+   "enunciado": "15 No período 'Parecerá que se chamam assim por correr nelas vento fresco; mas a razão por que os portugueses lhe deram este nome é a que direi a V. Rev.ma.', a preposição 'por' introduz oração subordinada adverbial causal nas duas ocorrências.",
+   "alternativas": [],
+   "descricao_figura": ""
+  },
+  "conteudo": "A preposição 'por' pode introduzir oração reduzida de infinitivo com valor causal (por correr vento fresco). Já em 'razão por que', a preposição integra o pronome relativo 'por que' (= pelo/pela qual), e a oração que o segue é subordinada adjetiva. Oração subordinada adverbial causal exprime a causa do fato da oração principal."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-16",
+  "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+  "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+  "tipo_cobranca": "Inversão de causa, efeito ou sentido da relação",
+  "conceito_chave": "As telhas de cerâmica marcam a desigualdade, não o empenho dos proprietários",
+  "explicacao": "A observação de que as telhas de cerâmica eram algo 'que nenhuma casa de trabalhador poderia ter' sublinha o contraste social entre a escola e as moradias dos trabalhadores. O texto atribui a conquista da escola à insistência do pai da narradora no cumprimento da promessa feita à santa, e a homenagem ao proprietário que 'nunca havia posto os pés ali' reforça o distanciamento dos donos da terra. Não se infere, portanto, valorização da educação por parte deles.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Em interpretação, detalhes descritivos, como o material de uma construção, podem servir a contrastes sociais ou a caracterização de ambientes, e não necessariamente a um juízo de valor sobre a instituição. Convém identificar o que o próprio texto afirma como causa de cada acontecimento e a quem atribui os méritos."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-17",
+  "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+  "molde": "Julgar a identificação do foco narrativo ou da função da linguagem predominante no texto",
+  "tipo_cobranca": "Classificação ou enquadramento",
+  "conceito_chave": "Narrador-personagem em 1ª pessoa não é recurso argumentativo de veracidade",
+  "explicacao": "O foco narrativo é de fato em primeira pessoa ('meu pai', 'minha mãe', 'tivéssemos'), com narradora-personagem. Mas o trecho é predominantemente narrativo e descritivo, e o uso da primeira pessoa não basta para caracterizar ênfase na função emotiva. Em texto literário, o ponto de vista de personagem é recurso de construção narrativa, parcial e subjetivo, e não recurso argumentativo que confira veracidade aos fatos. Por isso o item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "Sem justificativa oficial; a explicação reconstrói o raciocínio provável da banca.",
+  "transcricao": null,
+  "conteudo": "Foco narrativo em primeira pessoa é o do narrador-personagem, marcado por flexões verbais e pronomes. A função emotiva da linguagem centra-se no emissor e em suas emoções e opiniões, mas a primeira pessoa não basta por si para caracterizá-la, e em textos literários o ponto de vista interno é recurso narrativo, que nem sempre serve como argumento de veracidade."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-18",
+  "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+  "molde": "Julgar se palavras ou expressões do texto retomam o mesmo referente",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Cadeia coesiva pronominal e desinencial retomando 'irmã mais velha'",
+  "explicacao": "No sexto período, 'seu pai falecido' é o pai da irmã mais velha (Antônio Peixoto), 'ela' é quem quase caiu, 'seus irmãos' são os irmãos dela, 'a' em 'a amparassem' é ela, e 'desabasse', na 3ª pessoa do singular, tem como sujeito elíptico a mesma personagem. Todos esses elementos retomam a 'irmã mais velha' citada no período anterior, como diz o item.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Elementos coesivos são palavras que retomam ou antecipam termos do texto: pronomes (seu, ela, a), sujeitos elípticos e flexões verbais de pessoa e número. Para verificar a referência, localize o antecedente e confira se a concordância de pessoa e número coincide com ele. O pronome 'a' é oblíquo e funciona como objeto direto."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-19",
+  "materia_topico": "Língua Portuguesa > Pontuação",
+  "molde": "Julgar a função atribuída ao emprego de um sinal de pontuação (aspas, travessão, parênteses, dois-pontos) em trecho do texto",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Ponto e vírgula separando itens de enumeração; vírgula antes de 'e' marcando ruptura",
+  "explicacao": "Depois dos dois-pontos, o ponto e vírgula separa os blocos da enumeração dos moradores ('as mulheres de lenço na cabeça; os homens de chapéu e enxada na mão; as crianças rindo da novidade'), cada um com sua caracterização. Os termos sobre a escola ('um pequeno prédio de três salas, e sem o tal banheiro que ninguém tinha mesmo') são ligados por vírgula e 'e'; a vírgula antes do 'e' marca que o segundo termo não continua simplesmente o primeiro, mas acrescenta uma observação de outra natureza, irônica. O gabarito considera correta essa descrição.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "A parte final do item ('ausência de continuidade de sentido') é interpretativa; o gabarito oficial a aceita.",
+  "transcricao": null,
+  "conteudo": "Na enumeração, a vírgula separa itens simples, e o ponto e vírgula separa blocos mais extensos ou já internamente pontuados. Os dois-pontos introduzem enumeração, explicação ou citação. A conjunção 'e' liga o último termo de uma série e dispensa a vírgula, em geral. Observe o que cada trecho enumera."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-20",
+  "materia_topico": "Língua Portuguesa > Termos da oração",
+  "molde": "Julgar a função sintática ou o papel de um termo ou trecho no período",
+  "tipo_cobranca": "Classificação ou enquadramento",
+  "conceito_chave": "Complemento nominal: termo paciente de nome derivado de verbo transitivo",
+  "explicacao": "Os três nomes são derivados de verbos transitivos e os termos preposicionados indicam o alvo da ação: cumprir a promessa ('cumprimento da promessa'), prometer a construção ('promessa de construção') e construir a escola ('construção da escola'). Como têm valor passivo (são o que é cumprido, prometido e construído), funcionam como complementos nominais, e não como adjuntos adnominais. O item está correto.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Complemento nominal é o termo preposicionado que completa o sentido de um substantivo, adjetivo ou advérbio, indicando o alvo ou o paciente da ação, e normalmente se liga a nomes derivados de verbos transitivos. Já o adjunto adnominal modifica ou especifica o substantivo sem receber ação, sendo em geral agente ou posse."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-21",
+  "materia_topico": "Língua Portuguesa > Coesão e coerência",
+  "molde": "Julgar o efeito de sentido atribuído a um recurso coesivo (repetição, retomada, elipse) empregado no texto",
+  "tipo_cobranca": "Inversão de causa, efeito ou sentido da relação",
+  "conceito_chave": "Anáfora como recurso estilístico intencional (ironia, gradação)",
+  "explicacao": "A repetição de 'se não tivésseis' é anáfora intencional: acumula os infortúnios de Cândido e satiriza a lógica de Pangloss, que transforma qualquer desgraça em etapa necessária do 'melhor dos mundos possíveis'. Longe de indicar descuido estético, a repetição é o próprio motor do efeito irônico do trecho. O item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Anáfora é a repetição de palavra ou expressão no início de segmentos sucessivos, recurso de ênfase, ritmo e coesão. Em sátira e ironia, a repetição pode ser deliberada para acumular exemplos e ressaltar o absurdo de um raciocínio. É preciso distinguir redundância involuntária de repetição estilística e comparar o efeito em cada texto."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-22",
+  "materia_topico": "Língua Portuguesa > Pontuação",
+  "molde": "Julgar se a substituição de um sinal de pontuação por outro mantém a correção do texto",
+  "tipo_cobranca": "Reescrita, correção gramatical e sentido",
+  "conceito_chave": "Ponto e vírgula entre itens extensos de enumeração",
+  "explicacao": "No texto de Voltaire, as vírgulas separam uma série de orações condicionais paralelas ('se não tivésseis sido expulso [...], se não tivésseis sido submetido [...]'); em enumeração de itens longos, o ponto e vírgula pode substituí-las sem alterar o sentido. No terceiro período do texto de Machado, as vírgulas isolam termos de natureza diferente, como adjunto adverbial e oração adjetiva explicativa ('ao som de todas as cítaras, que uniam as suas notas [...]'), e o ponto e vírgula romperia essa sequência. O item está correto.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "A contagem de períodos do texto de Machado depende de considerar as reticências como fim de período; a conclusão vale para os períodos candidatos.",
+  "transcricao": null,
+  "conteudo": "O ponto e vírgula pode separar itens longos de uma enumeração, sobretudo quando já há vírgulas internas, e marca pausa maior que a vírgula. Substituir vírgulas por ponto e vírgula só é neutro se mantiver a relação sintática e semântica entre os termos. Quando a vírgula separa elementos que dependem uns dos outros, a troca pode quebrar a sequência do enunciado."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-23",
+  "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+  "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Adão e Eva são personagens de narrativa ficcional encaixada, não de fato real",
+  "explicacao": "No conto de Machado, a história de Adão e Eva é narrada pelo juiz de fora durante um jantar, e ele próprio admite: 'creio que nada disso aconteceu'. Adão e Eva são, portanto, personagens bíblicos recriados numa narrativa ficcional, e não protagonistas de uma narrativa real. O item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Denotação é o sentido literal, e conotação o figurado ou simbólico. Nomes próprios podem ter valor referencial (designam seres) ou simbólico, conforme o contexto. Em ficção, personagens bíblicos, como Adão e Eva, podem ser recriados dentro de uma narrativa inventada, e a classificação depende de como o texto os emprega."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-24",
+  "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+  "molde": "Julgar afirmação que compara as ideias ou o tratamento do tema em dois textos",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Paródia da lógica justificadora: otimismo de Pangloss e o doce do juiz",
+  "explicacao": "Em Voltaire, Pangloss justifica toda desgraça porque, sem ela, Cândido não estaria comendo cidras com pistaches; em Machado, o juiz Veloso conclui que, se Adão e Eva não tivessem perdido o paraíso, não estariam saboreando o doce. Nos dois casos, a lógica de um homem letrado distorce a realidade para justificá-la, e o texto expõe essa distorção com ironia. O item está correto.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Efeito crítico em textos irônicos costuma vir do contraste entre a realidade e o raciocínio de um personagem. Voltaire e Machado de Assis usam a sátira para expor lógicas que justificam males ou fatos por consequências triviais. Para comparar dois textos, identifique em cada um o personagem, o argumento e o alvo da crítica."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-25",
+  "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+  "molde": "Julgar a classificação das orações de um período e as relações de sentido que estabelecem",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Oração condicional contrafactual com subjuntivo",
+  "explicacao": "Os dois últimos períodos usam orações condicionais com 'se' e subjuntivo ('se não tivésseis sido expulso [...], não comeríeis aqui cidras'; 'se tivesse acontecido, não estaríamos aqui saboreando este doce'). Em ambos, a ação final, comer ou saborear, é apresentada como dependente de circunstâncias anteriores, o que produz efeito semelhante. O item está correto.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Oração subordinada adverbial condicional, em geral iniciada por 'se' e com verbo no subjuntivo, indica condição para que o fato da oração principal ocorra. Para comparar dois períodos, identifique a conjunção, o modo verbal e a relação que a oração estabelece com a principal, notando se ela expressa dependência de circunstâncias."
+ },
+ {
+  "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-26",
+  "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+  "molde": "Julgar afirmação que compara as ideias ou o tratamento do tema em dois textos",
+  "tipo_cobranca": "Compreensão e inferência de texto",
+  "conceito_chave": "Ficção não se define pela ocorrência real dos fatos",
+  "explicacao": "O texto de Machado não é realista por relatar fatos que 'efetivamente ocorreram': trata-se de ficção, e a história de Adão e Eva é contada pelo juiz, que diz crer que 'nada disso aconteceu'. A justificativa do item para distinguir as duas narrativas é falsa, por isso o item está errado.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Narrativa realista procura representar a realidade verossimilmente, enquanto a fabulosa envolve elementos maravilhosos ou fantasiosos. Ficção, entretanto, não equivale a relato de fatos efetivamente ocorridos: um conto pode ser realista sem que seus fatos tenham acontecido. Atenção ao que o texto diz sobre a veracidade do que narra."
+ }
+]

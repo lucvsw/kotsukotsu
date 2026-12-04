@@ -1,0 +1,406 @@
+{
+ "lote": "da_023",
+ "materia_esperada": "Direito Administrativo",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-22",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, agente público do Estado Alfa, em fiscalização de rotina por diversos estabelecimentos comerciais, verificou que a loja ABC não estava cumprindo uma série de normas legais, o que já havia sido apurado em inspeção anterior. Dessa forma, o referido servidor público lavrou, em observância às formalidades legais, auto de infração, com a aplicação de uma multa de mil reais em detrimento da entidade. Os sócios do estabelecimento, contudo, se recusaram a efetuar o pagamento da multa, mesmo após os seus recursos não terem sido providos, em decisão definitiva, na esfera administrativa.\n\nNesse cenário, considerando o entendimento doutrinário e jurisprudencial dominante, é correto afirmar que a Administração Pública",
+   "alternativas": {
+    "A": "não poderá, por conta própria, executar o valor da multa, pressupondo a atuação do Poder Judiciário, em um cenário de exceção ao atributo da presunção relativa de veracidade e de legitimidade do ato administrativo.",
+    "B": "não poderá, por conta própria, executar o valor da multa, pressupondo a atuação do Poder Judiciário, em um cenário de exceção ao atributo da autoexecutoriedade do ato administrativo.",
+    "C": "não poderá, por conta própria, executar o valor da multa, pressupondo a atuação do Poder Judiciário, em um cenário de exceção ao atributo da coercibilidade do ato administrativo.",
+    "D": "poderá, por conta própria, executar o valor da multa, independentemente da atuação do Poder Judiciário, em razão do atributo da autoexecutoriedade do ato administrativo.",
+    "E": "poderá, por conta própria, executar o valor da multa, independentemente da atuação do Poder Judiciário, em razão do atributo da coercibilidade do ato administrativo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-39",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei n. 8.027/90, que dispõe sobre normas de conduta dos servidores públicos civis da União, das Autarquias e das Fundações Públicas, estabelece que, a falta sujeita às penas de advertência e suspensão, prescreve",
+   "alternativas": {
+    "A": "em um ano.",
+    "B": "em dois anos.",
+    "C": "em três anos.",
+    "D": "em quatro anos.",
+    "E": "em cinco anos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-40",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Segundo a Lei Complementar n. 125/07, a Superintendência do Desenvolvimento do Nordeste (SUDENE) tem natureza",
+   "alternativas": {
+    "A": "fundacional.",
+    "B": "de empresa pública.",
+    "C": "de sociedade de economia mista.",
+    "D": "de autarquia especial.",
+    "E": "de consórcio público."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-49",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Tramitam no Estado Beta cinco processos administrativos em que são estudadas as contratações de parcerias público-privadas, para diferentes finalidades. Atento às disposições da Lei nº 11.079/2004, a única alternativa abaixo que contém um caso em que, cumpridos os demais requisitos legais, em regra, é possível que o Estado Beta legalmente celebre parceria público-privada é a contratação:",
+   "alternativas": {
+    "A": "que tenha como objeto único o fornecimento de mão de obra;",
+    "B": "que tenha como objeto único o fornecimento e a instalação de equipamentos;",
+    "C": "que tenha como objeto único a execução de obra pública;",
+    "D": "cujo valor seja de um milhão de reais;",
+    "E": "cujo prazo de vigência, compatível com a amortização dos investimentos realizados, seja de trinta anos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-50",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em outubro de 2022, José, presidente da autarquia estadual Delta, no exercício da função, de forma dolosa, percebeu vantagem econômica direta, consistente em propina no valor de vinte mil reais, para facilitar a locação de bem imóvel de seu primo João, que concorreu dolosamente para o ato ilícito, pela autarquia em que ocupa cargo de gestão, por preço superior ao valor de mercado. No caso em tela, foi cometido ato de improbidade administrativa por:",
+   "alternativas": {
+    "A": "José e João, que estão sujeitos, entre outras, à sanção de suspensão dos direitos políticos até catorze anos;",
+    "B": "José, que está sujeito, entre outras, à sanção de suspensão dos direitos políticos até oito anos;",
+    "C": "José, na qualidade de agente público, mas não por João, que é particular e deve responder no âmbito da responsabilidade civil;",
+    "D": "João, pois concorreu e se beneficiou do ato ímprobo, e está sujeito, entre outras, à sanção de pagamento de multa civil equivalente ao triplo do valor do acréscimo patrimonial;",
+    "E": "José e João, que estão sujeitos, entre outras, à proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, direta ou indiretamente, ainda que por intermédio de pessoa jurídica da qual sejam sócios majoritários, pelo prazo não superior a oito anos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-51",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Alfa vai iniciar processo licitatório, sob o regime jurídico da Lei nº 14.133/2021, que envolverá determinados serviços especiais. Sabe-se que, em regra, a licitação é conduzida por agente de contratação, pessoa designada pela autoridade competente, entre servidores efetivos da Administração Pública estadual, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação. Nesse contexto, no caso em tela, de acordo com a nova Lei de Licitações, observados os requisitos legais, o agente de contratação:",
+   "alternativas": {
+    "A": "não poderá ser substituído por comissão de licitação, que foi extinta pelo novo diploma normativo, nem poderá ser auxiliado por equipe de apoio, pois responderá individualmente pelos atos que praticar;",
+    "B": "será auxiliado por equipe de apoio composta por cinco membros e responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação da equipe;",
+    "C": "não poderá ser substituído por comissão de licitação ou de contratação, por ausência de previsão legal, mas poderá ser auxiliado por equipe de apoio, se se tratar de contratação de grande complexidade, caso haja autorização da autoridade competente;",
+    "D": "não poderá ser substituído por comissão de contratação, mas será auxiliado por servidor designado pela autoridade competente, e responderá solidariamente com seu auxiliar por todos os atos praticados, salvo se este expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão;",
+    "E": "poderá ser substituído por comissão de contratação formada por, no mínimo, três membros, que responderão solidariamente por todos os atos praticados pela comissão, ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-52",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a doutrina de Direito Administrativo, em tema de controle da Administração Pública, especificamente no que tange aos meios de controle, é correto afirmar que a chamada supervisão ministerial ou tutela administrativa:",
+   "alternativas": {
+    "A": "é também designada como controle finalístico;",
+    "B": "ocorre no âmbito da mesma pessoa jurídica;",
+    "C": "decorre do poder hierárquico, em razão do escalonamento vertical entre supervisor e supervisionado;",
+    "D": "se baseia no poder de polícia, que incide sobre os órgãos da Administração Pública;",
+    "E": "independe de norma legal que a estabeleça e ocorre no âmbito de uma mesma entidade da administração indireta."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-53",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Município Ômega editou lei municipal dispondo sobre o processo administrativo em nível municipal. Sabe-se que, em matéria de competência administrativa, o diploma legal municipal repetiu a redação da lei do processo administrativo federal. Dessa forma, ficou estabelecido que um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial. Nesse contexto, é correto afirmar que tal delegação:",
+   "alternativas": {
+    "A": "é irrevogável;",
+    "B": "pode ter por objeto a edição de atos de caráter normativo;",
+    "C": "pode ter por objeto a decisão de recursos administrativos;",
+    "D": "aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes;",
+    "E": "pode ter por objeto as matérias de competência exclusiva do órgão ou autoridade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-54",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em matéria de controle das contratações, consoante dispõe a Lei nº 14.133/2021, as contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estarem subordinadas ao controle social, sujeitar-se-ão à(s) seguinte(s) linha(s) de defesa: I. Primeira linha de defesa: integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade; II. Segunda linha de defesa: integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade; III. Terceira linha de defesa: integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas. A(s) linha(s) de defesa está(ão) corretamente indicada(s) em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente III;",
+    "C": "somente I e II;",
+    "D": "somente I e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-36",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ao estudar a classificação dos atos administrativos, à luz da orientação do Supremo Tribunal Federal, Josiane verificou que é correto indicar como um ato administrativo complexo",
+   "alternativas": {
+    "A": "a decisão plenária de certo Tribunal de Contas.",
+    "B": "a determinação de ressarcimento ao erário pelo Tribunal de Contas, após o devido processo administrativo.",
+    "C": "o registro de aposentadoria de servidores públicos ocupantes de cargo efetivo junto ao respectivo Tribunal de Conta.",
+    "D": "a desconsideração da personalidade jurídica em sede administrativa, realizada pelo Tribunal de Contas em determinado processo administrativo.",
+    "E": "o reconhecimento de ilegalidade de determinada verba remuneratória paga a servidor público, por decisão do Tribunal de Contas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-27",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Município Alfa, no Estado de Santa Catarina, publicou edital de licitação visando à celebração de vultoso contrato administrativo. As sociedades empresárias Beta, Charlie e Delta, interessadas em participar do certame público em consórcio, buscaram maiores informações sobre a temática.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº 14.133/2021, avalie as afirmativas a seguir.\n\nI. O edital deverá estabelecer para o consórcio acréscimo de dez por cento a trinta por cento sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação. II. O licitante vencedor é obrigado a promover, antes da celebração do contrato, a constituição e o registro do consórcio, nos termos da legislação de regência. III. É vedado a estipulação, no edital de licitação, de limite máximo para o número de empresas consorciadas.\n\nNesse cenário, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-28",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Durante atividade fiscalizatória exercida regularmente pela autoridade pública competente, descobriu-se que a empresa pública Alfa, integrante da Administração Indireta do Estado Beta, estava em descumprimento a um requisito de transparência previsto na legislação de regência.\n\nNesse cenário, os requisitos de transparência apresentados a seguir estão elencados na Lei nº 13.303/2016, <u><b>à exceção de um</b></u>. Assinale-o.",
+   "alternativas": {
+    "A": "Elaboração de carta anual, subscrita pelos membros do Conselho de Administração, com a explicitação dos compromissos de consecução de objetivos de políticas públicas pela empresa pública, pela sociedade de economia mista e por suas subsidiárias, em atendimento ao interesse coletivo ou ao imperativo de segurança nacional que justificou a autorização para suas respectivas criações, com definição clara dos recursos a serem empregados para esse fim, bem como dos impactos econômico-financeiros da consecução desses objetivos, mensuráveis por meio de indicadores objetivos.",
+    "B": "Divulgação tempestiva e atualizada de informações relevantes, em especial as relativas a atividades desenvolvidas, estrutura de controle, fatores de risco, dados econômico-financeiros, comentários dos administradores sobre o desempenho, políticas e práticas de governança corporativa e descrição da composição e da remuneração da administração.",
+    "C": "Elaboração e divulgação da política de transações com partes relacionadas, em conformidade com os requisitos de competitividade, conformidade, transparência, equidade e comutatividade, que deverá ser revista, no mínimo, semestralmente e aprovada pelo Conselho Fiscal.",
+    "D": "Divulgação, em nota explicativa às demonstrações financeiras, dos dados operacionais e financeiros das atividades relacionadas à consecução dos fins de interesse coletivo ou de segurança nacional.",
+    "E": "Elaboração e divulgação de política de divulgação de informações, em conformidade com a legislação em vigor e com as melhores práticas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-56",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os atos de improbidade administrativa são ações ou omissões dolosas que violam os deveres de honestidade, probidade e boa- fé.\n\nConsiderando as disposições da Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021, a respeito dos referidos atos, é correto afirmar que",
+   "alternativas": {
+    "A": "constitui ato de improbidade administrativa que causa prejuízo ao erário deixar a Assembleia Legislativa de apreciar o parecer prévio de Contas do Governador emitido pelo Tribunal de Contas Estadual, no prazo de 60 dias a contar do seu recebimento.",
+    "B": "constitui ato de improbidade administrativa que causa prejuízo ao erário deixar a Câmara Municipal de apreciar o parecer prévio de Contas do Prefeito Municipal emitido pelo Tribunal de Contas do Município, no prazo de 30 dias a contar do seu recebimento.",
+    "C": "constitui ato de improbidade administrativa que atenta contra os princípios da administração pública deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades",
+    "D": "constitui ato de improbidade administrativa que importa enriquecimento ilícito deixar o Tribunal de Contas de proferir provimento final em tomada de contas especial no prazo de 5 anos a contar do fato gerador, desde que o valor não supere o limite de alçada.",
+    "E": "constitui ato de improbidade administrativa que causa prejuízo ao erário deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades ou permitir a mudança em situação de fato ou de direito."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-45",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sob a perspectiva do serviço público, o princípio contábil que determina que a autonomia patrimonial tem origem na destinação social do patrimônio e a responsabilização pela obrigatoriedade da prestação de contas pelos agentes públicos é o princípio da:",
+   "alternativas": {
+    "A": "entidade;",
+    "B": "oportunidade;",
+    "C": "compreensibilidade;",
+    "D": "prudência;",
+    "E": "transparência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-54",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Epaminondas, servidor público estadual, ao refletir sobre a possibilidade de concorrer a um mandato eletivo, procurou um advogado e pediu orientação a respeito da sistemática constitucional de acumulação de cargos públicos. A esse respeito, é correto afirmar que o servidor público:",
+   "alternativas": {
+    "A": "em qualquer caso que exija o afastamento para o exercício de mandato eletivo, terá o tempo de serviço contado para todos os efeitos legais, exceto para promoção por merecimento;",
+    "B": "pode acumular qualquer cargo público, desde que haja compatibilidade de horários e seja observado o teto remuneratório constitucional;",
+    "C": "pode acumular, dentre outros, dois cargos de natureza técnica ou científica, desde que haja compatibilidade de horários e seja observado o teto remuneratório constitucional;",
+    "D": "não pode acumular nenhum cargo público, ainda que haja compatibilidade de horários e seja observado o teto remuneratório constitucional;",
+    "E": "no exercício de mandato eletivo federal, estadual ou municipal, deverá ficar sempre afastado do cargo, emprego ou função junto à administração pública direta ou indireta."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-58",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei Federal nº 11.079/04 institui normas gerais para licitação e contratação de parceria público-privada no âmbito da Administração Pública. De acordo com tal lei, é <u>vedada</u> a celebração de contrato de parceria público-privada:",
+   "alternativas": {
+    "A": "para a concessão de serviços públicos ou de obras públicas de que trata a Lei nº 8.987/95, quando envolver, adicionalmente à tarifa cobrada dos usuários, contraprestação pecuniária do parceiro público ao parceiro privado;",
+    "B": "que preveja o compartilhamento com a Administração Pública de ganhos econômicos efetivos do parceiro privado decorrentes da redução do risco de crédito dos financiamentos utilizados pelo parceiro privado;",
+    "C": "que contenha cláusula dispondo sobre a repartição de riscos entre as partes, inclusive os referentes a caso fortuito, força maior, fato do príncipe e álea econômica extraordinária;",
+    "D": "para a prestação de serviços de que a Administração Pública seja a usuária direta ou indireta, ainda que envolva execução de obra ou fornecimento e instalação de bens;",
+    "E": "que tenha como objeto único o fornecimento de mão de obra, o fornecimento e instalação de equipamentos ou a execução de obra pública."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-59",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Fortes chuvas, imprevisíveis para esta época do ano, assolaram determinado município do interior do Estado, dando causa a estado de emergência e de calamidade pública, com a destruição parcial de alguns bairros. Em razão de alagamentos, enchentes e desmoronamentos, a Defesa Civil interditou diversas pontes e vias públicas. Caracterizada a urgência de atendimento de situação que podia ocasionar prejuízo ou comprometer a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, o Prefeito realizou diversas contratações diretas não precedidas de licitação. Para que tais contratações estejam revestidas de legalidade, devem ter sido efetivadas mediante processo administrativo de:",
+   "alternativas": {
+    "A": "dispensa de licitação e possuir valor global de até 20% (vinte por cento) do limite previsto para obras e serviços de engenharia da modalidade convite, bem como não podem ser referentes a parcelas de uma mesma obra ou serviço ou ainda para obras e serviços da mesma natureza e no mesmo local que possam ser realizadas conjunta e concomitantemente;",
+    "B": "dispensa de licitação e se referir somente aos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 180 (cento e oitenta) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, vedada a prorrogação dos respectivos contratos;",
+    "C": "dispensa de licitação e estar de acordo com o preço de mercado, se referindo somente aos bens necessários ao atendimento da situação de urgência e para obras e serviços que possam ser concluídas no prazo máximo de 90 (noventa) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, vedada a prorrogação dos respectivos contratos;",
+    "D": "inexigibilidade de licitação e o valor de cada contrato deve estar de acordo com o preço de mercado, não podendo ultrapassar 10% (dez por cento) do limite previsto para obras e serviços de engenharia da modalidade convite, sendo o prazo máximo de 90 (noventa) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, permitida uma prorrogação dos respectivos contratos;",
+    "E": "inexigibilidade de licitação e o valor de cada contrato deve estar de acordo com o preço de mercado, se referindo a parcelas de obras e serviços que possam ser concluídas no prazo máximo de 180 (cento e oitenta) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, vedada a prorrogação dos respectivos contratos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-31",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Tribunal de Justiça do Estado Alfa pretende adquirir, mediante licitação, milhares de rolos de papel higiênico, com o objetivo de os distribuir para todos os cartórios e gabinetes dos juízos em âmbito estadual. Em síntese, busca-se a aquisição de bens comuns, sendo certo que será adotado, na licitação, o critério de julgamento do menor preço.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que o Tribunal de Justiça do Estado Alfa adotará a seguinte modalidade de licitação:",
+   "alternativas": {
+    "A": "diálogo competitivo.",
+    "B": "credenciamento.",
+    "C": "pré-qualificação.",
+    "D": "pregão.",
+    "E": "leilão."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-34",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em dezembro de 2024, João, estagiário voluntário da 1ª Vara da Comarca Alfa, revelou, a terceira pessoa, circunstância de que tinha ciência em razão das atribuições da função exercida junto ao Poder Judiciário e que deveria permanecer em segredo, propiciando beneficiamento por informação privilegiada. Após um breve período de investigação, apurou-se que João não agiu com dolo. Na verdade, o estagiário, atuando de maneira imprudente, acabou por revelar os fatos sigilosos.\n\nNesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que João",
+   "alternativas": {
+    "A": "não praticou ato de improbidade administrativa, já que exerce a função pública na qualidade de estagiário voluntário.",
+    "B": "praticou ato de improbidade administrativa que atenta contra os princípios da Administração Pública.",
+    "C": "praticou ato de improbidade administrativa que importa enriquecimento ilícito.",
+    "D": "praticou ato de improbidade administrativa que causa prejuízo ao erário.",
+    "E": "não praticou ato de improbidade administrativa, por não ter agido com dolo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

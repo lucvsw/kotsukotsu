@@ -1,0 +1,372 @@
+{
+ "lote": "fmt_028",
+ "grupos": [
+  {
+   "grupo": "g399",
+   "contexto": "Julgue os seguintes itens, referentes a técnicas de mapeamento de processos e a aspectos de gestão de projetos.",
+   "questoes": [
+    {
+     "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-58",
+     "enunciado": "Lacuna existente entre o desenho de processos e sua implementação em sistemas pode ser suprida com o uso da notação BPMN (<i>Business Process Modeling Notation</i>), composta pelo diagrama BPD (<i>business process diagram</i>).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g400",
+   "contexto": "Turing, Russell e Gödel disputaram, no parque da cidade, em um domingo à tarde, partidas de futebol e de vôlei. O quadro a seguir mostra os quantitativos de membros de cada família presentes no parque, distribuídos por gênero.\n\n| família | masculino | feminino |\n|---|---:|---:|\n| Turing | 5 | 7 |\n| Russell | 6 | 5 |\n| Gödel | 5 | 9 |\n\nA partir dessa tabela, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-57",
+     "enunciado": "Considere que, em eventual sorteio de brindes, um nome tenha sido retirado, ao acaso, do interior de uma urna que continha os nomes de todos os familiares presentes no evento. Nessa situação, sabendo-se que o sorteado não é uma mulher da família Gödel, a probabilidade de ser uma mulher da família Russel será superior a 20%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-58",
+     "enunciado": "A quantidade de maneiras distintas de se formar um time de vôlei com seis integrantes, sendo três homens da família Turing e três mulheres da família Gödel, é superior a 700.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g401",
+   "contexto": "Considerando a proposição \\(P\\): “Nos processos seletivos, se o candidato for pós-graduado ou souber falar inglês, mas apresentar deficiências em língua portuguesa, essas deficiências não serão toleradas”, julgue os itens seguintes acerca da lógica sentencial.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-18",
+     "enunciado": "A tabela verdade associada à proposição \\(P\\) possui mais de 20 linhas.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g402",
+   "contexto": "No desenvolvimento de uma nova terapia para determinado tipo de doença, pesquisadores submeteram dois grupos distintos de pacientes a dois tipos de tratamento. No tratamento 1, a pessoa deveria tomar os medicamentos X e Y, enquanto, no tratamento 2, a pessoa deveria tomar o medicamento X ou Y. Ao analisar os resultados desse estudo, cujos dados são apresentados na tabela abaixo, observou-se que alguns desses pacientes não seguiram as recomendações médicas e cometeram erros na administração de seus medicamentos.\n\n| tratamento | total de pacientes | número de pacientes que tomaram o medicamento X | número de pacientes que tomaram o medicamento Y |\n|---:|---:|---:|---:|\n| 1 | 20 | 18 | 15 |\n| 2 | 20 | 15 | 13 |\n\nCom base nas informações acima e considerando que o uso do medicamento X sempre provoca sonolência, enquanto o uso do medicamento Y sempre provoca náuseas ou tontura, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-46",
+     "enunciado": "Se um dos participantes do tratamento sentiu náuseas, tontura e sonolência, então ele, necessariamente, participou do tratamento 1.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-47",
+     "enunciado": "Considere que o estudo só seja válido se cada participante tiver pelo menos um ascendente, até o terceiro grau, com a mesma doença estudada. Considere, ainda, que, após a realização do estudo, tenha sido descoberto que um dos participantes do estudo tinha pelo menos um ascendente até o terceiro grau sem a doença estudada. Nesse caso, essas informações seriam suficientes para inviabilizar o estudo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-48",
+     "enunciado": "Se apenas um dos pacientes que fizeram o tratamento 1 não tomaram nenhum dos dois medicamentos, então 6 pacientes no tratamento 1 não realizaram corretamente a administração de seus medicamentos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Questão anulada pela banca (sem gabarito)."
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-49",
+     "enunciado": "Se um dos participantes do tratamento seguiu corretamente as recomendações médicas e não sentiu sonolência nem tontura, então ele participou do tratamento 2.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-50",
+     "enunciado": "Se dois indivíduos forem escolhidos aleatoriamente entre os quarenta participantes dos tratamentos, então a probabilidade de pelo menos um deles ter tomado o medicamento Y será superior a 0,71.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g403",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-43",
+     "enunciado": "Considerando todas as possíveis valorações V ou F das proposições simples \\(P\\) e \\(Q\\), a quantidade de valorações V na tabela-verdade da proposição \\((P \\wedge Q) \\vee (\\sim Q) \\to [P \\vee (\\sim Q)]\\) é igual a",
+     "alternativas": {
+      "A": "1.",
+      "B": "2.",
+      "C": "3.",
+      "D": "4.",
+      "E": "0."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g404",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-94",
+     "enunciado": "Suponha que uma indústria produza três produtos — calças, camisas e camisetas — e que apresente custos totais conjuntos de R$ 80.000,00. Suponha, ainda, que os custos conjuntos sejam distribuídos aos produtos, tendo-se como base de rateio o volume de vendas no mercado conforme a tabela a seguir.\n\n|  | preço de venda | quantidade produzida/vendida | receita total de vendas |\n|---|---:|---:|---:|\n| calças | R$ 120,00 | 500 | R$ 60.000,00 |\n| camisas | R$ 80,00 | 600 | R$ 48.000,00 |\n| camisetas | R$ 40,00 | 800 | R$ 32.000,00 |\n\nDe acordo com a situação hipotética e a tabela apresentadas, assinale a opção em que são indicados, respectivamente, os custos conjuntos unitários dos três produtos.",
+     "alternativas": {
+      "A": "R$ 68,57; R$ 45,71 e R$ 22,86",
+      "B": "R$ 45,32; R$ 32,75 e R$ 32,80",
+      "C": "R$ 52,47; R$ 32,75 e R$ 22,86",
+      "D": "R$ 68,57; R$ 45,71 e R$ 32,80",
+      "E": "R$ 52,47, R$ 45,71 e R$ 22,86"
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g405",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-36",
+     "enunciado": "A ferramenta de qualidade denominada diagrama de Ishikawa permite a obtenção direta e imediata",
+     "alternativas": {
+      "A": "de uma síntese do escopo do projeto a ser desenvolvido.",
+      "B": "da priorização dos principais problemas existentes na organização.",
+      "C": "dos limites superiores e inferiores nos quais se espera que o processo trabalhe.",
+      "D": "das possíveis causas que geram determinado efeito problema.",
+      "E": "da descrição do processo mapeado da organização."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g406",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-27",
+     "enunciado": "| \\(P\\) | \\(Q\\) | \\(R\\) | \\([P \\to q] \\wedge [Q \\vee R]\\) |\n|:---:|:---:|:---:|:---:|\n| V | V | V |  |\n| V | V | F |  |\n| V | F | V |  |\n| V | F | F |  |\n| F | V | V |  |\n| F | V | F |  |\n| F | F | V |  |\n| F | F | F |  |\n\nConsiderando que \\(P\\), \\(Q\\) e \\(R\\) sejam proposições lógicas simples, e que a tabela acima esteja preparada para a construção da tabela-verdade da proposição \\([P \\to Q] \\wedge [Q \\vee R]\\), assinale a opção que apresenta os elementos da coluna correspondente à proposição \\([P \\to Q] \\wedge [Q \\vee R]\\), tomados de cima para baixo.",
+     "alternativas": {
+      "A": "V, F, V, F, F, V, V e F",
+      "B": "V, F, F, V, F, V, F e F",
+      "C": "V, V, F, F, V, V, V e F",
+      "D": "V, F, V, F, F, V, F e F",
+      "E": "V, F, V, F, V, F, V e F"
+     },
+     "precisa_imagem": false,
+     "obs": "O cabeçalho da última coluna traz \"q\" minúsculo, como na prova (provável erro de impressão; o enunciado usa Q)."
+    }
+   ]
+  },
+  {
+   "grupo": "g407",
+   "contexto": "Figura: três desenhos de um brinquedo hexagonal. Peça A: hexágono dividido em seis triângulos iguais com vértice no centro; cinco triângulos são cinza (opacos) e apenas o triângulo superior direito é vazado (branco). Peça B: hexágono dividido em seis triângulos, cada um com o nome de uma cor; no sentido horário, a partir do triângulo superior esquerdo: azul, verde (superior direito), preto (direita), branco (inferior direito), vermelho (inferior esquerdo), amarelo (esquerda). Peça A sobre a peça B: a peça A cobre a peça B e o único triângulo visível, pelo vazado superior direito, mostra a cor verde.\n\nAs figuras acima ilustram um brinquedo que consiste em colocar a peça A sobre a peça B, de modo que a peça A permaneça fixa e a peça B gire em torno de seu eixo central, mostrando, a cada segundo(s), um triângulo diferente com o nome de uma cor.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-29",
+     "enunciado": "Se a rotação da peça B se der no sentido horário e, no instante \\(t = 0\\) s, o brinquedo mostrar a cor verde, então, nos instantes \\(t = 577\\) s e \\(t = 578\\) s, serão mostradas, respectivamente, as cores",
+     "alternativas": {
+      "A": "amarelo e vermelho.",
+      "B": "branco e preto.",
+      "C": "preto e verde.",
+      "D": "verde e azul.",
+      "E": "azul e amarelo."
+     },
+     "precisa_imagem": false,
+     "obs": "O texto-base é descrito em Figura: no contexto."
+    },
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-30",
+     "enunciado": "Considere que, no instante \\(t = 0\\) s, o brinquedo mostre a cor verde e, até o instante \\(t = 6\\) s, o movimento se dê no sentido horário. Considere, ainda, que, do instante \\(t = 6\\) s até \\(t = 12\\) s, o movimento seja no sentido anti-horário, e assim por diante. Nesse caso, nos instantes \\(t = 633\\) s e \\(t = 634\\) s, o brinquedo mostrará, respectivamente, as cores",
+     "alternativas": {
+      "A": "vermelho e amarelo.",
+      "B": "amarelo e azul.",
+      "C": "azul e verde.",
+      "D": "preto e branco.",
+      "E": "branco e vermelho."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g408",
+   "contexto": "| \\(P\\) | \\(Q\\) | \\(R\\) | \\(S\\) |\n|:---:|:---:|:---:|:---:|\n| V | V | V |  |\n| V | V | F |  |\n| V | F | V |  |\n| V | F | F |  |\n| F | V | V |  |\n| F | V | F |  |\n| F | F | V |  |\n| F | F | F |  |\n\nCom base na tabela apresentada acima, referente ao início da construção da tabela-verdade da proposição \\(S\\), composta de \\(P\\), \\(Q\\) e \\(R\\), que são proposições lógicas simples, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-16",
+     "enunciado": "Se \\(S = Q \\leftrightarrow (P \\vee R)\\), a coluna correspondente à proposição \\(S\\), depois de preenchida a tabela-verdade, mostrará, de cima para baixo e nesta mesma ordem, os seguintes elementos: V, F, F, F, V, V, F, V.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Na imagem a tabela não tem linha de cabeçalho; os rótulos P, Q, R, S foram acrescentados por exigência do formato de tabela."
+    },
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-17",
+     "enunciado": "Se \\(S = (P \\to Q) \\wedge (P \\to R)\\), a coluna correspondente à proposição \\(S\\), na tabela acima, conterá, de cima para baixo e na ordem em que aparecem, os seguintes elementos: V, F, F, F, V, V, V, V.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g409",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-16",
+     "enunciado": "A Figura 1 abaixo mostra uma tira retangular ABCD de papel com uma linha tracejada EF onde ela será dobrada. A linha EF faz 63° com o lado AB. A Figura 2 mostra que, após a dobra, o vértice C caiu sobre o segmento AB.\n\nFigura: Figura 1: retângulo alongado ABCD, com D no canto superior esquerdo, C no superior direito, A no inferior esquerdo e B no inferior direito. O ponto F está no lado superior DC e o ponto E no lado inferior AB, com F à esquerda de E, de modo que a linha tracejada EF é inclinada. O ângulo de 63° está marcado em E, entre o segmento EF e o lado AB (do lado de A).\n\nFigura: Figura 2: tira após a dobra. D no canto superior esquerdo, A no inferior esquerdo; a parte direita foi dobrada ao longo de EF. O vértice C caiu sobre o lado AB, no ponto C' (entre A e E), e B foi para B', abaixo de E. O contorno da figura dobrada é D, F, C', B', E; a linha tracejada FE é a dobra. O retângulo original (parte dobrada) aparece em pontilhado, com C e B no lado direito. O ângulo \\(x\\) está marcado em F, entre o segmento FD (parte do lado superior) e o segmento FC'.\n\nO ângulo \\(x\\) assinalado na Figura 2 mede",
+     "alternativas": {
+      "A": "54°.",
+      "B": "56°.",
+      "C": "58°.",
+      "D": "60°.",
+      "E": "63°."
+     },
+     "precisa_imagem": true,
+     "obs": "Figuras descritas em texto; a geometria exata depende do desenho."
+    }
+   ]
+  },
+  {
+   "grupo": "g410",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-23",
+     "enunciado": "A figura abaixo mostra um quadrado ABCD dividido em quadrados pequenos, todos iguais.\n\nFigura: quadrado ABCD desenhado girado de 45° (em forma de losango), com A no vértice superior, B no esquerdo, C no inferior e D no direito, dividido por linhas paralelas aos lados em quadrados pequenos iguais. Há uma região sombreada em cinza, com contorno em traço grosso, com formato de seta ou âncora: uma ponta em triângulo junto ao vértice A, uma haste vertical central e, na parte de baixo, uma base horizontal com duas abas que se estendem para a esquerda e para a direita.\n\nAssinale a opção que indica a porcentagem que a área da região sombreada representa da área do quadrado ABCD.",
+     "alternativas": {
+      "A": "46%.",
+      "B": "48%.",
+      "C": "50%.",
+      "D": "52%.",
+      "E": "54%."
+     },
+     "precisa_imagem": true,
+     "obs": "A região sombreada depende da quadrícula, que não pode ser reproduzida só com texto."
+    }
+   ]
+  },
+  {
+   "grupo": "g411",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-19",
+     "enunciado": "A figura a seguir ilustra um quadrado inscrito em uma circunferência que, por sua vez, está inscrita em um outro quadrado, de modo que os vértices do quadrado menor coincidem com os pontos médios dos lados do quadrado maior.\n\nFigura: quadrado grande, circunferência inscrita nele (tangente aos lados nos pontos médios) e quadrado menor inscrito na circunferência, com vértices nos pontos médios dos lados do quadrado grande (topo, direita, base e esquerda).\n\nConsidere os possíveis percursos sobre essa figura plana formados exclusivamente pela união de segmentos de reta e por arcos dessa circunferência com 90°.\n\nAs opções a seguir apresentam, em linha tracejada, cinco desses percursos. Assinale aquela em que o percurso é o menor dos cinco.",
+     "alternativas": {
+      "A": "Figura: percurso tracejado que vai do canto superior esquerdo do quadrado grande, pelo lado superior, até o ponto médio do topo; segue pelo arco da circunferência até o ponto médio do lado direito; e desce pelo lado direito do quadrado grande até o canto inferior direito.",
+      "B": "Figura: percurso tracejado que começa no ponto médio do lado esquerdo e sobe pelo arco até o ponto médio do topo; segue em linha reta (lado do quadrado menor) até o ponto médio do lado direito; e continua pelo arco até o ponto médio da base.",
+      "C": "Figura: percurso tracejado que vai do canto superior esquerdo do quadrado grande, pelo lado superior, até o ponto médio do topo; segue em linha reta (lado do quadrado menor) até o ponto médio do lado direito; e continua pelo arco até o ponto médio da base.",
+      "D": "Figura: percurso tracejado que vai do canto superior esquerdo do quadrado grande, pelo lado superior, até o ponto médio do topo; segue em linha reta (lado do quadrado menor) até o ponto médio do lado direito; e desce pelo lado direito do quadrado grande até o canto inferior direito.",
+      "E": "Figura: percurso tracejado que vai do ponto médio do topo pelo arco até o ponto médio do lado direito; segue em linha reta (lado do quadrado menor) até o ponto médio da base; e continua pelo lado inferior do quadrado grande até o canto inferior direito."
+     },
+     "precisa_imagem": true,
+     "obs": "As alternativas são desenhos, sem texto na prova; as descrições foram feitas a partir da imagem. As letras do extraído estavam vazias."
+    }
+   ]
+  },
+  {
+   "grupo": "g412",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-20",
+     "enunciado": "Uma partícula está imóvel sobre o ponto (2,3) no plano cartesiano quando começa a fazer deslocamentos sucessivos. O 1º desses deslocamentos é de 16 unidades de comprimento (u.c.) no sentido positivo do eixo \\(x\\), o que faz com que a partícula vá para o ponto (18,3). O 2º movimento é de 15 u.c. no sentido positivo do eixo \\(y\\), o que faz com que a partícula vá do ponto (18,3) para o ponto (18,18), conforme ilustrado na figura a seguir.\n\nFigura: plano cartesiano com eixo \\(y\\) marcado de 2 em 2 (2 a 18) e eixo \\(x\\) marcado de 2 em 2 (2 a 18). Um ponto em (2,3); uma seta horizontal tracejada vai dele até o ponto (18,3); dali uma seta vertical tracejada sobe até o ponto (18,18).\n\nOs deslocamentos vão se sucedendo respeitando as seguintes regras:\n\nI. o comprimento de cada deslocamento é 1 u.c. menor do que o do deslocamento imediatamente anterior, até que o comprimento seja nulo e a partícula pare;\n\nII. o sentido de cada deslocamento faz 90° no sentido anti-horário com o sentido do deslocamento imediatamente anterior, isto é\n\n(→ ↑ ← ↓ → ↑ ... )\n\nA distância em linha reta entre o ponto inicial e o ponto final dessa sequência de movimentos é a raiz quadrada de",
+     "alternativas": {
+      "A": "108.",
+      "B": "113.",
+      "C": "123.",
+      "D": "128.",
+      "E": "133."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g413",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-23",
+     "enunciado": "A figura a seguir ilustra duas urnas onde estão depositadas bolas brancas e pretas.\n\nFigura: duas urnas lado a lado. Urna 1: 5 bolas, sendo 2 brancas e 3 pretas. Urna 2: 6 bolas, sendo 5 brancas e 1 preta.\n\nUm dado comum e honesto será lançado. Se o resultado desse lançamento for 1, 2, 3 ou 4, uma bola será sorteada, ao acaso, da Urna 1. Se o resultado do lançamento for 5 ou 6, uma bola será sorteada, ao acaso, da Urna 2.\n\nNessas condições, após o lançamento aleatório do dado e a subsequente extração ao acaso da bola de uma das urnas, a probabilidade de que essa bola seja preta",
+     "alternativas": {
+      "A": "é maior que 55%.",
+      "B": "está entre 45% e 55%.",
+      "C": "está entre 35% e 45%.",
+      "D": "está entre 25% e 35%.",
+      "E": "é menor que 25%."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g414",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-24",
+     "enunciado": "A tabela a seguir apresenta as idades (em anos) de 16 crianças divididas em 4 grupos de 4 alunos.\n\n| Grupo 1 | 6 | 7 | 8 | 9 |\n|---|---:|---:|---:|---:|\n| Grupo 2 | 7 | 7 | 7 | 9 |\n| Grupo 3 | 6 | 7 | 7 | 8 |\n| Grupo 4 | 5 | 7 | 8 | 8 |\n\nCom base nessas informações, avalie as afirmações.\n\nI. A média das idades é maior no Grupo 1 que no Grupo 2.\n\nII. A mediana das idades é maior no Grupo 1 que no Grupo 3.\n\nIII. O grupo 4 é o que apresenta maior desvio-padrão.\n\nEstá correto o que se afirma em",
+     "alternativas": {
+      "A": "II, apenas.",
+      "B": "III, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "precisa_imagem": false,
+     "obs": "A tabela da prova não tem cabeçalho; a primeira linha de dados foi usada como linha de cabeçalho do Markdown."
+    }
+   ]
+  },
+  {
+   "grupo": "g415",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-29",
+     "enunciado": "A figura ilustra um diagrama composto por 25 células que devem ser preenchidas com números inteiros e positivos de acordo com as seguintes regras:\n\n1. Escolha números inteiros e positivos para as 4 células cinza.\n\n2. O valor das demais células é dado pela soma das duas células imediatamente acima (se houver) e também das duas células imediatamente à esquerda (se houver).\n\nFigura: diagrama de 5 linhas por 5 colunas de células circulares. As 4 células cinza são as duas primeiras da linha 1 e as duas primeiras da linha 2 (canto superior esquerdo); as demais são brancas e vazias.\n\nConsidere o diagrama a seguir totalmente preenchido em que alguns dos números foram ocultos.\n\nFigura: o mesmo diagrama 5 por 5, com as 4 células cinza no canto superior esquerdo. Estão visíveis apenas três números: 34 na linha 4, coluna 4; 53 na linha 4, coluna 5; e 32 na linha 5, coluna 3. As demais células estão em branco (ocultas).\n\nA soma dos números escolhidos para as 4 células cinzas é igual a",
+     "alternativas": {
+      "A": "11.",
+      "B": "12.",
+      "C": "13.",
+      "D": "14.",
+      "E": "15."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g416",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-69",
+     "enunciado": "Seja o seguinte diagrama do fluxo circular:\n\nFigura: diagrama com quatro caixas retangulares dispostas em losango: \"Mercado de Bens e Serviços\" (em cima), \"Empresas\" (à esquerda), \"Famílias\" (à direita) e \"Mercado de Fatores de Produção\" (embaixo). Quatro setas ligam as caixas em ciclo: de Famílias para Mercado de Bens e Serviços, de Mercado de Bens e Serviços para Empresas, de Empresas para Mercado de Fatores de Produção, e de Mercado de Fatores de Produção para Famílias.\n\nAssinale a opção que relaciona corretamente os quadrantes acima.",
+     "alternativas": {
+      "A": "As famílias vão até o mercado de fatores de produção e vendem trabalho, terra e capital em troca de salários, aluguéis e lucro.",
+      "B": "As empresas vão até o mercado de fatores de produção e compram bens e serviços em troca de salários, aluguéis e lucro.",
+      "C": "As famílias são donas de todos os fatores de produção, mas consomem apenas uma parte dos bens e serviços que as empresas produzem, o que gera excesso de oferta.",
+      "D": "As setas destacadas no diagrama acima, reportam de forma completa, o fluxo de renda, de fatores de produção e de bens e serviços.",
+      "E": "O diagrama reportado acima está errado, visto que as famílias são detentoras das empresas e, portanto, não há interação independente entre esses agentes."
+     },
+     "precisa_imagem": true,
+     "obs": "A direção da seta superior esquerda foi inferida como a de um ciclo consistente com as outras três setas."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "lote": "fmt_017",
+ "grupos": [
+  {
+   "grupo": "g222",
+   "contexto": "| renda familiar (\\(R\\)) (em salários mínimos) | percentual (%) |\n|---|---:|\n| \\(0 < R \\leq 1\\) | 40 |\n| \\(1 < R \\leq 3\\) | 50 |\n| \\(R > 3\\) | 10 |\n| total | 100 |\n\nA tabela acima, resultado de um estudo socioeconômico, mostra a distribuição percentual da renda familiar mensal dos estudantes do ensino médio em determinado município brasileiro. Considerando essas informações e a tabela acima, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_003_05-95",
+     "enunciado": "A distribuição de renda apresenta assimetria à direita (ou positiva), o que sugere que a mediana populacional é inferior à média das rendas.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_003_05-96",
+     "enunciado": "O terceiro quartil dessa distribuição de renda é superior a três salários mínimos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_003_05-97",
+     "enunciado": "O intervalo de classe \\(1 < R \\leq 3\\) possui a maior densidade de frequência e, portanto, é denominado classe modal.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g223",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-32",
+     "enunciado": "| auditoria | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---:|---:|---:|---:|---:|---:|\n| tempo | 60 | 90 | 30 | 40 | 50 | 90 |\n\nConsiderando que a tabela acima mostra o tempo, em minutos, gasto para a realização de auditorias em seis balanços contábeis, assinale a opção correta a respeito de medidas de variabilidade.",
+     "alternativas": {
+      "A": "O desvio padrão amostral foi inferior a 30 minutos.",
+      "B": "A amplitude total, que representa a diferença entre as observações nas extremidades do conjunto de dados, foi igual a 30 minutos.",
+      "C": "O desvio médio absoluto em torno da média amostral foi superior a 25 minutos.",
+      "D": "A variância amostral desse conjunto de dados foi inferior a 600 \\(\\text{minutos}^2\\).",
+      "E": "O coeficiente de variação, que representa a amplitude entre o quartil superior e o inferior, foi igual a 80 minutos."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g224",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-35",
+     "enunciado": "| estrato | tamanho do estrato | tamanho da amostra | desvio padrão da variável de interesse |\n|---|---:|---:|---:|\n| 1 | 50.000 | 100 | 8 |\n| 2 | 100.000 | 200 | 2 |\n\nA tabela acima descreve um processo de amostragem do tipo aleatória estratificada. Com base nessas informações, assinale a opção correta.",
+     "alternativas": {
+      "A": "A fração amostral no estrato 2 é superior à fração amostral no estrato 1.",
+      "B": "Com respeito ao tamanho da amostra retirada de cada estrato, o plano amostral apresentado considera a alocação ótima de Neyman.",
+      "C": "Na amostragem em tela, retira-se uma amostra aleatória simples de cada estrato.",
+      "D": "O objetivo da estratificação é formar subgrupos heterogêneos, de modo a maximizar o desvio padrão da variável de interesse em cada estrato.",
+      "E": "No plano amostral apresentado, para o cálculo da estimativa da média populacional, é necessário utilizar um fator de expansão para corrigir os vícios na estimação provocados pela estratificação."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g225",
+   "contexto": "Em dado relatório de avaliação da qualidade do transporte aéreo, considerou-se a relação entre o nível de estresse de controladores de tráfego aéreo e a ocorrência de incidentes aeronáuticos. Para o estudo, foram selecionados ao acaso 251 controladores de tráfego aéreo, que foram separados em dois grupos, de acordo com seus níveis de estresse. A tabela a seguir mostra a quantidade de incidentes registrados dentro de cada grupo.\n\nocorrência de incidentes\n\n| nível de estresse | sim | não | total |\n|---|---:|---:|---:|\n| baixo | 1 | 40 | 41 |\n| alto | 10 | 200 | 210 |\n\nTendo como referência as informações acima, julgue o item a seguir, considerando que o logaritmo natural da razão de chances (<i>odds ratio</i>) é representado por \\(\\ln(\\hat{\\omega})\\), e que sua distribuição amostral é gaussiana.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-93",
+     "enunciado": "O erro padrão de \\(\\ln(\\hat{\\omega})\\) é inferior a 1.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g226",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-41",
+     "enunciado": "A tabela a seguir mostra os dados de cinco amostras de notas de jurados acerca dos desfiles de seis escolas de samba da cidade X numa determinada noite:\n\nESCOLAS (colunas A a F) e JURADOS (linhas 1 a 5)\n\n| JURADOS | A | B | C | D | E | F |\n|---|---:|---:|---:|---:|---:|---:|\n| 1 | 10 | 9 | 10 | 8 | 6 | 8 |\n| 2 | 9 | 9 | 9 | 8 | 9 | 8 |\n| 3 | 8 | 7 | 10 | 6 | 6 | 7 |\n| 4 | 10 | 10 | 10 | 7 | 9 | 9 |\n| 5 | 8 | 10 | 10 | 7 | 7 | 8 |\n\nDos 5 jurados, o que deu notas com menor desvio padrão foi o",
+     "alternativas": {
+      "A": "1.",
+      "B": "2.",
+      "C": "3.",
+      "D": "4.",
+      "E": "5."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g227",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-30",
+     "enunciado": "O boxplot ou diagrama de caixas é um método utilizado para a análise exploratória de variáveis quantitativas ou ordinais muito utilizados na prática.\n\nDentro das diversas medidas estatísticas fornecidas por esse gráfico, constam",
+     "alternativas": {
+      "A": "a mediana, a média e os possíveis valores discrepantes.",
+      "B": "o 1º quartil, o 2º quartil e o 3º quartil.",
+      "C": "a mediana, a moda e os possíveis valores discrepantes.",
+      "D": "o 1º quartil, a média e o 3º quartil.",
+      "E": "a média, os quartis e os possíveis valores discrepantes."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g228",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-23",
+     "enunciado": "Mauro possui dois mapas do estado de Mato Grosso. No mapa \\(M_1\\), o estado está representado na escala 1 : 1.250.000. No mapa \\(M_2\\), a representação é feita na escala 1 : 500.000.\n\nCom relação às áreas cobertas pelas representações do estado nos mapas, é correto concluir que a área em \\(M_1\\) é",
+     "alternativas": {
+      "A": "6,25 vezes menor que a área em \\(M_2\\).",
+      "B": "2,50 vezes menor que a área em \\(M_2\\).",
+      "C": "1,25 vezes menor que a área em \\(M_2\\).",
+      "D": "2,50 vezes maior que a área em \\(M_2\\).",
+      "E": "6,25 vezes maior que a área em \\(M_2\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g229",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-27",
+     "enunciado": "Os tabuleiros utilizados para jogos de damas e de xadrez são objetos quadrados divididos em linhas e colunas formando uma matriz 8 x 8. Cada uma das casas do tabuleiro corresponde a posições na matriz. As linhas (\\(L\\)) são numeradas de 1 a 8, de cima para baixo e as colunas (\\(C\\)) são numeradas de 1 a 8, da esquerda para a direita, conforme ilustra a figura a seguir.\n\nFigura: tabuleiro quadrado 8 x 8 com as colunas numeradas de 1 a 8 acima, da esquerda para a direita, e as linhas numeradas de 1 a 8 à esquerda, de cima para baixo. As casas alternam as cores branca e preta como num tabuleiro de xadrez; a casa da linha 1, coluna 1 é branca, a da linha 1, coluna 2 é preta, e assim sucessivamente (a casa é branca quando \\(L+C\\) é par e preta quando é ímpar).\n\nCada casa do tabuleiro tem uma única cor definida como segue:\n\n\\[ \\text{cor da casa} = \\begin{cases} \\text{branca, se } L+C \\text{ é par} \\\\ \\text{preta, se } L+C \\text{ é ímpar} \\end{cases} \\]\n\nSe, na definição das cores das casas do tabuleiro apresentada acima, ambas as operações de adição fossem trocadas por operações de multiplicação, o tabuleiro passaria a ter",
+     "alternativas": {
+      "A": "8 casas brancas e 56 casas pretas.",
+      "B": "16 casas brancas e 48 casas pretas.",
+      "C": "24 casas brancas e 40 casas pretas.",
+      "D": "36 casas brancas e 28 casas pretas.",
+      "E": "48 casas brancas e 16 casas pretas."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g230",
+   "contexto": "Figura: duas ilustrações lado a lado de uma locomotiva vista de lado. À esquerda, o esboço da locomotiva com três áreas pintáveis indicadas pelas letras A (parte superior do corpo), B (faixa intermediária do corpo) e C (parte inferior do corpo), e duas posições de decalque: \"Decalque 01\" (parte superior, perto da cabine) e \"Decalque 02\" (parte inferior); legenda: \"Possíveis decalques: EXPRESS ou BRASIL S.A.\". À direita, \"Um Exemplo Possível\": locomotiva com as áreas A e C em cinza e a área B em branco, com o decalque \"EXPRESS\" na posição 01 e o decalque \"BRASIL S.A.\" na posição 02.\n\nUm concurso foi aberto para decidir as cores das locomotivas de trens que circularão em uma ferrovia que ligará Recife a João Pessoa. Existem seis opções de cores: branco, cinza, amarelo, vermelho, verde e azul. Cada participante do concurso também poderá escolher onde colocar cada um dos dois decalques (\"<i>EXPRESS</i>\" e \"<i>BRASIL S.A.</i>\"), nas posições indicadas na figura precedente, obedecendo-se à premissa de que, se um decalque for escolhido para a posição \"Decalque 01\", o outro necessariamente será colocado na posição \"Decalque 02\". Existem três áreas possíveis de serem pintadas, indicadas na figura precedente pelas letras A, B e C; e cada área deve ser pintada com uma única cor. É permitido pintar as três áreas distintas com uma mesma cor, e o lado esquerdo da locomotiva será espelhado em cores e decalques em relação ao lado direito. À direita da figura anterior é apresentado um exemplo possível para a pintura da locomotiva. Nesse exemplo, a locomotiva foi pintada com a cor cinza nas áreas A e C, e com a cor branca na área B. Além disso, foi escolhido o decalque \"<i>EXPRESS</i>\" para a posição \"Decalque 01\", ficando, consequentemente, o decalque \"<i>BRASIL S.A.</i>\" na posição \"Decalque 02\".\n\nCom base nessas informações, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-26",
+     "enunciado": "O número de maneiras de se pintar essa locomotiva e de se colocarem seus decalques de tal forma que a cor branca sempre apareça nas áreas A e C é superior a 18.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "O recorte traz no topo uma tabela-verdade (P, Q, R) de outra questão, ignorada. A figura da locomotiva foi descrita, mas a posição exata das áreas A, B e C é visual."
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-27",
+     "enunciado": "O número de maneiras distintas de colocar os decalques e de pintar a locomotiva com três cores diferentes é superior a 220.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Mesma figura do contexto; tabela-verdade no topo do recorte ignorada."
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-28",
+     "enunciado": "É inferior a 150 o número de possibilidades de se pintar essa locomotiva utilizando-se sempre a cor verde ou a cor vermelha na área B e colocando-se o decalque \"<i>EXPRESS</i>\" na posição \"Decalque 01\".",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Mesma figura do contexto; tabela-verdade no topo do recorte ignorada."
+    }
+   ]
+  },
+  {
+   "grupo": "g231",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-99",
+     "enunciado": "Uma empresa está analisando suas demonstrações financeiras para o ano de 2024, as quais são explicitadas na tabela a seguir, e deseja entender melhor seus custos e despesas operacionais.\n\n| componente | $ |\n|---|---:|\n| receita bruta de vendas | 800.000 |\n| devoluções e abatimentos | 50.000 |\n| receita líquida de vendas | 750.000 |\n| custo das mercadorias vendidas (CMV) | 400.000 |\n| despesas administrativas | 60.000 |\n| despesas de vendas | 40.000 |\n| despesas com <i>marketing</i> | 30.000 |\n| outras despesas operacionais | 20.000 |\n\nCom base nas informações apresentadas, assinale a opção em que é corretamente apresentado o valor total dos custos e despesas operacionais da empresa.",
+     "alternativas": {
+      "A": "$ 400.000",
+      "B": "$ 450.000",
+      "C": "$ 500.000",
+      "D": "$ 550.000",
+      "E": "$ 600.000"
+     },
+     "precisa_imagem": false,
+     "obs": "Recorte cortado à direita; a tabela com os valores foi transcrita do PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g232",
+   "contexto": "Durante determinada Semana Estadual de Conciliação, iniciativa promovida pelo TJPA, foram realizados 320 casamentos, distribuídos em quatro localidades, conforme tabela a seguir. Uma cópia de cada uma das 320 certidões de casamento foi armazenada em um arquivo, inicialmente vazio.\n\n| localidade | número |\n|---|---:|\n| Parauapebas | 82 |\n| Ananindeua | 34 |\n| Redenção | 110 |\n| Belém | 94 |\n\nCom base nessas informações, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-49",
+     "enunciado": "As chances de se tirar do referido arquivo, de maneira aleatória, uma cópia de uma certidão de um casamento que não aconteceu em Redenção é inferior a 70%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-50",
+     "enunciado": "A probabilidade de se tirar do arquivo em questão, de maneira aleatória, uma cópia de uma certidão de um casamento que aconteceu em Parauapebas corresponde a mais de 83% da probabilidade de se tirar uma cópia de uma certidão de casamento que aconteceu em Belém.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g233",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-35",
+     "enunciado": "No Balanço Orçamentário de uma entidade do setor público, no quadro principal, são apresentados créditos adicionais autorizados nos últimos quatro meses do exercício anterior ao de referência e reabertos no exercício de referência.\n\nTais créditos devem ser classificados, no Balanço Orçamentário, como",
+     "alternativas": {
+      "A": "Refinanciamento.",
+      "B": "Receitas Correntes.",
+      "C": "Receitas de Capital.",
+      "D": "Operações de Crédito.",
+      "E": "Saldos de Exercícios Anteriores."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g234",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-70",
+     "enunciado": "Considere o seguinte gráfico que contrapõe o VPL de um projeto (eixo vertical) contra diferentes taxas de desconto (eixo horizontal).\n\nFigura: gráfico de linha intitulado \"VPL (em R$) x Taxa de Desconto (em %)\". Eixo vertical (VPL, em R$) com marcas em -4000, -2000, 0, 2000, 4000 e 6000; eixo horizontal (taxa de desconto) com marcas de 0% a 7%, de 1 em 1 ponto percentual. A curva é uma reta decrescente, com os seguintes pontos:\n\n| Taxa de desconto | VPL (R$) |\n|---|---:|\n| 0% | 5000 |\n| 1% | 4000 |\n| 2% | 3000 |\n| 3% | 2000 |\n| 4% | 1000 |\n| 5% | 0 |\n| 6% | -1000 |\n| 7% | -2000 |\n\nCom relação aos métodos de avaliação de projetos, analise os itens a seguir.\n\nI. A TIR é maior que 4% e única.\nII. Se o custo de oportunidade for igual a 7%, então o projeto deve ser rejeitado.\nIII. Se ocorrer um gasto extra no ano inicial e não previsto para esse projeto, igual a R$2.000, então o projeto será inviável para taxas mínimas de atratividade superiores a 3%.\n\nEstá correto o que se afirma em",
+     "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "precisa_imagem": false,
+     "obs": "Valores do gráfico lidos da imagem (reta passando por 5000 em 0% e -2000 em 7%, cruzando o zero em 5%)."
+    }
+   ]
+  },
+  {
+   "grupo": "g235",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--70",
+     "enunciado": "Considere o seguinte gráfico do Valor Presente Líquido (VPL) de um projeto de investimento em função da taxa de juros (i) utilizada para obter o VPL de um fluxo de caixa:\n\nFigura: gráfico de uma curva decrescente e convexa. Eixo vertical (VPL) com marcas de R$400,00 a (R$400,00), de 100 em 100 reais, passando por R$0,00. Eixo horizontal (TAXA DE JUROS (i)) com marcas de 0% a 32%, de 2 em 2 pontos percentuais. A curva parte de cerca de R$300,00 em 0%, cai rapidamente, cruza o eixo horizontal (VPL = 0) entre 8% e 10% e continua decrescendo, ficando em torno de (R$350,00) em 32%.\n\nConsiderando o comportamento apresentado no gráfico, assinale a afirmativa correta.",
+     "alternativas": {
+      "A": "O projeto deve ser rejeitado para qualquer taxa mínima de atratividade, pois o VPL máximo é inferior ao investimento inicial.",
+      "B": "A Taxa Interna de Retorno (TIR) do projeto é aquela em que a taxa de juros corresponde ao VPL máximo.",
+      "C": "Se o custo de oportunidade for maior que 10%, o projeto deve ser aceito.",
+      "D": "O projeto é viável para qualquer taxa de juros, já que o VPL é sempre positivo.",
+      "E": "A TIR do projeto está entre 8% e 10%, pois nesse intervalo o VPL cruza o eixo horizontal (VPL = 0)."
+     },
+     "precisa_imagem": true,
+     "obs": "Valores da curva são aproximados (leitura visual); o ponto de cruzamento exato com o eixo depende da imagem."
+    }
+   ]
+  },
+  {
+   "grupo": "g236",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-65",
+     "enunciado": "Arnaldo acabou de abrir uma empresa e está avaliando a viabilidade de um novo projeto que requer um investimento inicial de R$ 500.000,00. O projeto tem uma vida útil de 5 anos e prevê gerar os seguintes fluxos de caixa anuais:\n\n- 1º ano: R$ 100.000,00\n- 2º ano: R$ 100.000,00\n- 3º ano: R$ 100.000,00\n- 4º ano: R$ 100.000,00\n- 5º ano: R$ 300.000,00\n\nArnaldo estabeleceu uma taxa mínima de atratividade (TMA) de 10% ao ano para investimentos desse tipo. O Valor Presente Líquido (VPL) do projeto é igual a\n\n(Para efetuar os cálculos, considere a tabela a seguir)\n\n| \\(x\\) | \\(\\dfrac{100.000}{(1{,}10)^{x}}\\) |\n|---:|---:|\n| 1 | 90.909,09 |\n| 2 | 82.644,63 |\n| 3 | 75.1331,48 |\n| 4 | 68.301,35 |\n| 5 | 62.097,65 |",
+     "alternativas": {
+      "A": "R$ 200.000,00",
+      "B": "R$ 90.478,41",
+      "C": "R$ 3.279,50",
+      "D": "R$ 136.363,64",
+      "E": "R$ 183.013,45"
+     },
+     "precisa_imagem": false,
+     "obs": "Questão anulada (sem gabarito oficial). O valor da linha x = 3 aparece na prova como '75.1331,48' (erro tipográfico da prova), copiado como está."
+    }
+   ]
+  },
+  {
+   "grupo": "g237",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-50",
+     "enunciado": "A tabela a seguir apresenta cinco projetos que têm o mesmo propósito, a mesma taxa de atratividade e durações diferentes.\n\n| Projetos | VPL (Unidades monetárias) | Duração (anos) | Taxa de Juros por Período (%) |\n|---|---:|---:|---:|\n| I | 650 | 5 | 10 |\n| II | 500 | 4 | 10 |\n| III | 450 | 3 | 10 |\n| IV | 300 | 2 | 10 |\n| V | 170 | 1 | 10 |\n\nSob o ponto de vista do valor presente líquido anualizado, assinale a opção que indica o projeto mais interessante.",
+     "alternativas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "III.",
+      "D": "IV.",
+      "E": "V."
+     },
+     "precisa_imagem": false,
+     "obs": "Gabarito oficial E parece compatível apenas após cálculo do VPL anualizado; transcrição fiel à imagem."
+    }
+   ]
+  },
+  {
+   "grupo": "g238",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeiracns101-tipo-1-46",
+     "enunciado": "Considere as duas estruturas a termo de taxa de juros (ETTJs), uma de taxa nominal (R) e uma de taxa real (r) apresentadas na tabela a seguir. Suponha que há prêmio de risco (não vale a Hipótese das Expectativas).\n\n| Prazo | R (a.a) | r (a.a) |\n|---|---:|---:|\n| 1 ano | 10,0% | 4,5% |\n| 2 anos | 11,0% | 5,1% |\n| 3 anos | 11,5% | 5,4% |\n| 4 anos | 11,8% | 5,5% |\n| 5 anos | 12,0% | 5,5% |\n\nNesse caso, assinale a afirmativa correta.",
+     "alternativas": {
+      "A": "Como a curva da taxa nominal é crescente, a previsão do mercado é que haja aumento da taxa básica de juros.",
+      "B": "A taxa a termo nominal, entre 2 anos e 1 ano, é dada por \\(\\dfrac{(1+11{,}0\\%)^2}{(1+4{,}5\\%)^1} - 1\\).",
+      "C": "As duas ETTJs são incompatíveis entre si, pois as duas são crescentes. Não pode haver taxa nominal e taxa real crescentes ao mesmo tempo.",
+      "D": "A inflação implícita de 4 anos, ao ano, é dada por \\(\\dfrac{(1+11{,}8\\%)}{(1+5{,}5\\%)} - 1\\).",
+      "E": "Como a curva da taxa real é crescente, a previsão do mercado é que haja aumento da taxa básica de juros."
+     },
+     "precisa_imagem": false,
+     "obs": "Na alternativa B a prova traz (1+4,5%) elevado a 1, copiado como está."
+    }
+   ]
+  },
+  {
+   "grupo": "g239",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeiracns101-tipo-1-48",
+     "enunciado": "O gráfico a seguir apresenta o Valor Presente Líquido (VPL) dos projetos A e B em função da taxa de desconto utilizada, sendo R a taxa de juros de mercado para estes projetos.\n\nFigura: gráfico com eixo vertical \"VPL\" e eixo horizontal \"Taxa de desconto\". Duas retas decrescentes: a do Projeto A (tracejada) é mais inclinada e começa mais alto no eixo vertical; a do Projeto B (contínua) é menos inclinada e começa mais baixo no eixo vertical. As retas se cruzam em um ponto acima do eixo horizontal, à direita do ponto R (marcado no eixo horizontal, próximo ao eixo vertical); antes do cruzamento (inclusive em R) a reta de A está acima da de B. A reta de A cruza o eixo horizontal (VPL = 0) em um ponto rotulado \"Projeto A\" e a reta de B cruza o eixo horizontal mais à direita, em um ponto rotulado \"Projeto B\".\n\nEm relação ao caso, assinale a afirmativa correta.",
+     "alternativas": {
+      "A": "Se os projetos são mutuamente excludentes, o Projeto B deve ser escolhido, pois tem maior TIR.",
+      "B": "Se os projetos são mutuamente excludentes, o Projeto A deve ser escolhido, pois tem maior VPL.",
+      "C": "O projeto B é mais sensível às variações da taxa de juros do que o Projeto A.",
+      "D": "O gráfico está errado, pois a Taxa de Desconto de cada projeto deveria ser R no ponto em que o VPL é zero.",
+      "E": "Ambos os projetos não devem ser realizados."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g240",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-AGER_MT_23-813_AGER_MT_007_01-46",
+     "enunciado": "A figura a seguir representa a pirâmide etária brasileira em dois anos diferentes, 2012 e 2021.\n\nFigura: pirâmide etária intitulada \"População residente, segundo o sexo e os grupos de idade (%)\". Homens à esquerda e Mulheres à direita do eixo central (0,0); eixo horizontal de 6,0 a 0,0 (homens) e de 0,0 a 6,0 (mulheres), com marcas em 2,0 e 4,0. Grupos de idade no eixo vertical, de \"0 a 4 anos\" (base) a \"80 anos ou mais\" (topo), de 5 em 5 anos. Para cada grupo há duas barras por sexo: barra escura para 2012 e barra clara para 2021. Leitura geral: nas idades mais jovens (0 a 19 anos) as barras de 2012 são maiores que as de 2021 (por exemplo, perto de 4,0 a 4,4 em 2012 contra cerca de 3,4 a 4,0 em 2021 entre 10 e 19 anos); entre 20 e 34 anos as barras são próximas, com 2012 um pouco maior; a partir de cerca de 35 a 39 anos, e de forma crescente nas faixas mais velhas, as barras de 2021 (claras) passam a ser maiores que as de 2012 (escuras), tanto para homens quanto para mulheres. Legenda: 2012 (quadrado escuro), 2021 (quadrado claro). Fonte: Internet: <educa.ibge.gov.br> (com adaptação).\n\nConsiderando as informações precedentes, assinale a opção correta.",
+     "alternativas": {
+      "A": "A proporção de pessoas acima de 40 anos de idade aumentou de 2012 a 2021.",
+      "B": "O número de homens desempregados na faixa etária de 20 a 59 anos de idade aumentou de 2012 a 2021.",
+      "C": "O salário médio pago a mulheres na faixa etária de 20 a 29 anos de idade tornou-se mais próximo daquele pago a homens em 2021 se comparado a 2012.",
+      "D": "O número total de anos de estudo realizado por homens é maior que o das mulheres tanto em 2012 quanto em 2021.",
+      "E": "O número de casamentos entre homens e mulheres aumentou de 2012 a 2021, especialmente entre a população com 30 anos de idade ou mais."
+     },
+     "precisa_imagem": true,
+     "obs": "Valores da pirâmide são leitura visual aproximada; a imagem é necessária para conferir a figura. O recorte corta o fim de algumas linhas (fonte e alternativas C e E); completadas a partir do texto extraído."
+    }
+   ]
+  }
+ ]
+}

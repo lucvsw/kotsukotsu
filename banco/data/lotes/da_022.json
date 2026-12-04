@@ -1,0 +1,364 @@
+{
+ "lote": "da_022",
+ "materia_esperada": "Direito Administrativo",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-54",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Após os devidos procedimentos, as autoridades competentes da União realizaram uma contratação direta para a aquisição de bens produzidos no país. Tais bens envolvem, cumulativamente, alta complexidade tecnológica e defesa nacional.\n\nDiante dessa situação hipotética, à luz do disposto na Lei nº 14.133/2021, é correto afirmar que, preenchidos os requisitos estabelecidos em lei, o Poder Público poderá celebrar tal avença com prazo",
+   "alternativas": {
+    "A": "de dez anos.",
+    "B": "de vinte anos.",
+    "C": "de vinte e cinco anos.",
+    "D": "de trinta anos.",
+    "E": "indeterminado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-55",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os agentes competentes de certo órgão federal, para fins de elaboração de um edital destinado à realização de um contrato de obra e serviços de engenharia, estão analisando as normas atinentes aos documentos que podem ser exigidos para fins de habilitação dos licitantes, na forma da Lei nº 14.133/2021, temática em relação à qual é correto afirmar que",
+   "alternativas": {
+    "A": "a apresentação de documentos que comprovem implementação de programa de integridade (compliance) deve constar das exigências atinentes à demonstração da habilitação jurídica.",
+    "B": "a demonstração de capacidade operacional na execução de obras e serviços similares de complexidade tecnológica e operacional equivalente ou superior é vedada com relação à qualificação técnico profissional e técnico operacional.",
+    "C": "os documentos atinentes ao balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis dos 2 (dois) últimos exercícios sociais são exigíveis no âmbito da habilitação econômico- financeira.",
+    "D": "a documentação comprobatória do atingimento de valores mínimos de faturamento anterior, assim como de índices de rentabilidade ou lucratividade, pode ser exigida com relação a habilitação econômico-financeira.",
+    "E": "as certidões que demonstrem a regularidade perante a Fazenda federal, estadual e/ou municipal e aquelas atinentes à regularidade relativa à Seguridade Social e ao FGTS e de regularidade perante a Justiça do Trabalho, são as únicas exigíveis no âmbito da habilitação fiscal, social e trabalhista."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-56",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No exercício de suas atribuições, Geraldo foi instado a se manifestar sobre o direito do contratado à extinção de contratos administrativos regularmente firmados com a Administração Pública nas seguintes situações:\n\nI. suspensão de execução do contrato, por ordem escrita da Administração, por prazo superior a 3 (três) meses; II. repetidas suspensões que totalizam 90 (noventa) dias úteis, mediante o pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações e outras previstas.\n\nNesse contexto, à luz da Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": {
+    "A": "não pode ser reconhecido ao contratado o direito à extinção do contrato em nenhuma das situações descritas, na medida em que é vedada a invocação da exceção do contrato não cumprido nos contratos administrativos.",
+    "B": "o pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações, na situação descrita no item II, afasta o direito do contratado à extinção do contrato administrativo.",
+    "C": "o contratado tem direito à extinção do contrato em ambas as situações descritas, ainda que decorram de ato ou fato que o contratado tenha praticado, do qual tenha participado ou para o qual tenha contribuído.",
+    "D": "o direito de extinção ao contrato é reconhecido somente na situação descrita no item II, não sendo admitido nas hipóteses de calamidade pública, de grave perturbação da ordem interna ou de guerra.",
+    "E": "em ambas as hipóteses deve ser assegurado ao contratado o direito de optar pela suspensão do cumprimento das obrigações assumidas até a normalização das aludidas situações, admitindo-se o restabelecimento do equilíbrio econômico-financeiro da avença, na forma da lei."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-57",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei nº 14.133/2021 prevê que, a critério da autoridade competente, em cada caso, poderá ser exigida, mediante previsão no edital, prestação de garantia nas contratações de obras, serviços e fornecimentos, sendo correto afirmar acerca das nuances da prestação de garantias no âmbito da mencionada norma que",
+   "alternativas": {
+    "A": "a opção sobre qual modalidade de garantia será prestada, entre aquelas previstas em lei, cabe à autoridade competente que exigiu a respectiva prestação.",
+    "B": "o título de capitalização custeado por pagamento único, com resgate pelo valor total, não está previsto como uma modalidade de garantia.",
+    "C": "caso haja opção pela fiança bancária, o edital deverá prever prazo de 1 (um) mês após a formalização do contrato para a sua prestação.",
+    "D": "a garantia prestada pelo contratado será liberada ou restituída após a fiel execução do contrato ou após a sua extinção por culpa exclusiva da Administração e, quando em dinheiro, atualizada monetariamente.",
+    "E": "nas contratações de obras e serviços de engenharia de grande vulto, poderá ser exigida a prestação de garantia, na modalidade seguro-garantia, com cláusula de, em percentual equivalente a até 50% (cinquenta por cento) do valor inicial do contrato."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-58",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Alcançada a fase de encerramento de procedimento licitatório realizado na modalidade concorrência para a contratação de serviços contínuos com dedicação exclusiva de mão de obra pela Administração Pública, observou-se a existência de vício no respectivo procedimento licitatório.\n\nNesse contexto, à luz do disposto na Lei nº 14.133/2021, a autoridade competente deve",
+   "alternativas": {
+    "A": "realizar a homologação do certame, que é ato suficiente para sanar eventuais vícios existentes.",
+    "B": "proceder à anulação do certame, independentemente da gravidade do vício, tendo em conta o princípio da legalidade.",
+    "C": "promover a revogação do certame, na hipótese de vício insanável, mediante a observância da ampla defesa e do contraditório.",
+    "D": "determinar o retorno dos autos para o saneamento de irregularidades, caso o vício verificado assim possibilite.",
+    "E": "adjudicar o objeto ao licitante vencedor sob condição de saneamento de eventual vício por meio da formalização do contrato."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-59",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Caso um órgão ou entidade autárquica ou fundacional da União objetive realizar uma contratação direta para a realização de uma obra e serviço de engenharia, cuja licitação é considerada dispensável em razão do respectivo valor, nos termos do Art. 75, I, da Lei nº 14.133/2021, à luz da IN SEGES/ME Nº 67, de 8 de julho de 2021 e suas alterações, é correto afirmar que",
+   "alternativas": {
+    "A": "o valor da contratação deverá ser tomado isoladamente, pois não é possível para tal finalidade considerar o somatório da despesa realizada com objetos de mesma natureza ou daquele gasto no exercício financeiro pela respectiva unidade gestora.",
+    "B": "é dispensada a realização de estudo técnico preliminar, análise de riscos e projeto básico; ainda que pertinentes à contratação, bem como a juntada de parecer jurídico e pareceres técnicos, se for o caso, para demonstrar o atendimento dos requisitos exigidos.",
+    "C": "a partir da data e horário estabelecidos, o procedimento será automaticamente aberto pelo sistema para o envio de lances públicos e sucessivos por período nunca inferior a 24 (vinte e quatro) horas, exclusivamente por meio do sistema eletrônico.",
+    "D": "caso o procedimento reste fracassado o órgão ou entidade administrativa deverá, necessariamente, valer-se de proposta obtida na pesquisa de preços que serviu de base ao procedimento para a respectiva contratação, sendo vedada a republicação do procedimento.",
+    "E": "o fornecedor somente poderá oferecer valor inferior ou maior percentual de desconto em relação ao último lance por ele ofertado e registrado pelo sistema, observado o intervalo mínimo de diferença de valores ou de percentuais entre os lances, que incidirá tanto em relação aos lances intermediários quanto em relação ao lance que cobrir a melhor oferta."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-60",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considerando as normas constantes da Lei nº 14.133/2021, com relação à contratação de serviços com alocação de mão de obra, é correto afirmar que",
+   "alternativas": {
+    "A": "não poderão ser objeto de execução por terceiros as atividades materiais acessórias, instrumentais ou complementares aos assuntos que constituam área de competência legal do órgão ou da entidade.",
+    "B": "nos contratos relativos aos serviços contínuos com regime de dedicação exclusiva de mão de obra, não é cabível a repactuação para fins de manutenção do equilíbrio econômico-financeiro do contrato.",
+    "C": "é vedada a inclusão no edital e no contrato da exigência de caução, fiança bancária ou contratação de seguro-garantia com cobertura para verbas rescisórias inadimplidas, nas hipóteses de contratação de serviços contínuos com regime de dedicação exclusiva de mão de obra.",
+    "D": "o edital para tal contratação, entre outros aspectos, poderá exigir que percentual mínimo da mão de obra responsável pela execução do respectivo objeto seja constituído por mulheres vítimas de violência doméstica.",
+    "E": "o contratado não pode ser compelido a apresentar comprovação do cumprimento das obrigações trabalhistas e com o Fundo de Garantia do Tempo de Serviço (FGTS) em relação aos empregados diretamente envolvidos na execução do contrato, ainda que o contrato tenha por objeto serviços contínuos com dedicação exclusiva de mão de obra."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-61",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Governador do Estado Alfa pretende celebrar dois contratos administrativos. Desta forma, visando à tomada de uma decisão informada, o agente político solicitou à Procuradoria do Estado a confecção de um parecer versando sobre a viabilidade ou não de se proceder à pactuação direta.\n\nO primeiro contrato diz respeito à contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização.\n\nPor sua vez, o segundo contrato está atrelado à contratação que tem por objeto bens de origem nacional, necessários à manutenção de equipamentos, a serem adquiridos do fornecedor original desses equipamentos durante o período de garantia técnica, sendo certo que a condição de exclusividade é indispensável para a vigência da garantia.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": {
+    "A": "a licitação é inexigível para a celebração do primeiro contrato. Por outro lado, a licitação deverá ser realizada para a pactuação do segundo contrato, não sendo hipótese de contratação direta.",
+    "B": "a licitação deverá ser realizada para a celebração do primeiro contrato, não sendo hipótese de contratação direta. Por outro lado, no segundo contrato a licitação é dispensável.",
+    "C": "a licitação é inexigível para a celebração do primeiro contrato. Por outro lado, no segundo contrato a licitação é dispensável.",
+    "D": "a licitação é dispensável para a celebração do primeiro e do segundo contratos.",
+    "E": "a licitação é inexigível para a celebração do primeiro e do segundo contratos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-62",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Governador do Estado Alfa, em uma reunião com secretários estaduais visando à implementação de políticas públicas que foram objeto de promessas de campanha, foi informado sobre a existência de um determinado regime de contratação de obras e serviços de engenharia em que o contratado é responsável por elaborar e desenvolver o projeto executivo, executar obras e serviços de engenharia, fornecer bens ou prestar serviços especiais e realizar montagem, teste, pré-operação e as demais operações necessárias e suficientes para a entrega final do objeto.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que se está diante de uma",
+   "alternativas": {
+    "A": "empreitada por preço global.",
+    "B": "contratação semi-integrada.",
+    "C": "contratação por tarefa.",
+    "D": "contratação integrada.",
+    "E": "empreitada integral."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-63",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, cientista, tomou conhecimento de que a Administração Pública do Estado Alfa publicou edital de licitação para a escolha de trabalho científico, cujo critério de julgamento será o de melhor técnica, sendo certo que o vencedor fará jus à concessão de um prêmio.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que se está diante da seguinte modalidade de licitação:",
+   "alternativas": {
+    "A": "diálogo competitivo.",
+    "B": "tomada de preço.",
+    "C": "credenciamento.",
+    "D": "concurso.",
+    "E": "convite."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-64",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Jonas, sócio da sociedade empresária ABC, interessado em celebrar um contrato administrativo com o Estado Alfa, pediu à sua equipe jurídica a elaboração de um estudo versando sobre as regras aplicáveis à formalização das avenças administrativas.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é <u><b>incorreto</b></u> afirmar que",
+   "alternativas": {
+    "A": "a recusa injustificada do adjudicatário em assinar o contrato ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração caracterizará o descumprimento total da obrigação assumida e o sujeitará às penalidades legalmente estabelecidas e à imediata perda da garantia de proposta em favor do órgão ou entidade licitante.",
+    "B": "a Administração convocará regularmente o licitante vencedor para assinar o termo de contrato ou para aceitar ou retirar o instrumento equivalente, dentro do prazo e nas condições estabelecidas no edital de licitação, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas na Lei de Licitações e Contratos Administrativos.",
+    "C": "a Administração deverá, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo de cinco dias, contado da data da intimação, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições propostas pelo licitante vencedor.",
+    "D": "o prazo de convocação poderá ser prorrogado uma vez, por igual período, mediante solicitação da parte durante seu transcurso, devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.",
+    "E": "decorrido o prazo de validade da proposta indicado no edital sem convocação para a contratação, ficarão os licitantes liberados dos compromissos assumidos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-65",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No curso de um processo licitatório realizado pelo Estado Alfa, três sociedades empresárias, em igualdade de condições, apresentaram propostas com idêntico valor, não sendo possível alcançar o desempate por meio dos critérios estabelecidos para tanto na legislação de regência.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que será assegurada preferência, sucessivamente, aos bens e serviços produzidos ou prestados por:",
+   "alternativas": {
+    "A": "empresas estabelecidas no território do Estado Alfa; empresas brasileiras; empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País; e empresas que comprovem a prática de mitigação, nos termos da legislação que institui a Política Nacional sobre a Mudança do Clima.",
+    "B": "empresas brasileiras; empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País; empresas estabelecidas no território do Estado Alfa; e empresas que comprovem a prática de mitigação, nos termos da legislação que institui a Política Nacional sobre a Mudança do Clima.",
+    "C": "empresas brasileiras; empresas estabelecidas no território do Estado Alfa; empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País; e empresas que comprovem a prática de mitigação, nos termos da legislação que institui a Política Nacional sobre a Mudança do Clima.",
+    "D": "empresas estabelecidas no território do Estado Alfa; empresas brasileiras; empresas que desenvolvam ações de equidade entre homens e mulheres no ambiente de trabalho; e empresas que desenvolvam programa de integridade, conforme orientações dos órgãos de controle.",
+    "E": "empresas brasileiras; empresas estabelecidas no território do Estado Alfa; empresas que desenvolvam ações de equidade entre homens e mulheres no ambiente de trabalho; e empresas que desenvolvam programa de integridade, conforme orientações dos órgãos de controle."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-66",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Após a observância de todas as formalidades legais, a autoridade competente aplicou à sociedade empresária XYZ a sanção atrelada à declaração de inidoneidade para licitar e para contratar com o Poder Público. Irresignados, os sócios da entidade pretendem impugnar a decisão proferida.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que",
+   "alternativas": {
+    "A": "eventual recurso interposto pela sociedade empresária XYZ será dirigido à autoridade que tiver proferido a decisão recorrida, que, se não a reconsiderar no prazo de dez dias úteis, encaminhará o recurso com sua motivação à autoridade superior, a qual deverá proferir sua decisão no prazo máximo de quinze dias úteis contado do recebimento dos autos.",
+    "B": "a sociedade empresária XYZ não poderá apresentar pedido de reconsideração, tampouco poderá interpor recurso na esfera administrativa, em razão da gravidade da sanção aplicada, cabendo, apenas, o emprego da via jurisdicional.",
+    "C": "a sociedade empresária XYZ poderá apresentar pedido de reconsideração, no prazo de quinze dias úteis contado da data da intimação e decidido no prazo máximo de vinte dias úteis contado do seu recebimento.",
+    "D": "eventual pedido de reconsideração ou recurso interposto em face da decisão proferida não disporá de efeito suspensivo.",
+    "E": "a sociedade empresária XYZ poderá interpor recurso no prazo de dez dias úteis contado da data da intimação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-67",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A sociedade empresária XYZ praticou ato fraudulento na execução do contrato administrativo celebrado com o Estado Alfa. Após a observância do contraditório e da ampla defesa, a autoridade competente aplicou à entidade privada, além da multa, uma outra sanção, que se mostrou adequada.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que se aplicou, em detrimento da sociedade empresária XYZ, a sanção de",
+   "alternativas": {
+    "A": "declaração de inidoneidade para licitar ou contratar, no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de três anos e máximo de oito anos.",
+    "B": "declaração de inidoneidade para licitar ou contratar, no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de três anos e máximo de seis anos.",
+    "C": "declaração de inidoneidade para licitar ou contratar, no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de três anos.",
+    "D": "impedimento de licitar e contratar, no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de três anos e máximo de oito anos.",
+    "E": "impedimento de licitar e contratar, no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de três anos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-68",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Lucas, agente público, foi convidado a palestrar em uma universidade sobre o controle dos contratos administrativos. Na ocasião, o palestrante afirmou que as contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estar subordinadas ao controle social, submetem-se a três linhas de defesa.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, assinale a afirmativa correta acerca dessas linhas de defesa.",
+   "alternativas": {
+    "A": "A primeira linha de defesa é integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade; a segunda linha de defesa é composta pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade; a terceira linha de defesa, por sua vez, é integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas.",
+    "B": "A primeira linha de defesa é integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade; a segunda linha de defesa é composta pelo órgão central de controle interno da Administração e pelo tribunal de contas; a terceira linha de defesa, por sua vez, é integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade.",
+    "C": "A primeira linha de defesa é integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas; a segunda linha de defesa é composta por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade; a terceira linha de defesa, por sua vez, é integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade.",
+    "D": "A primeira linha de defesa é integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas; a segunda linha de defesa é composta pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade; a terceira linha de defesa, por sua vez, é integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade.",
+    "E": "A primeira linha de defesa é integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade; a segunda linha de defesa é composta por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade; a terceira linha de defesa, por sua vez, é integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-69",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Administração Pública do Estado Alfa publicou edital de chamamento público, que é um procedimento destinado a selecionar organização da sociedade civil para firmar parceria por meio de termo de colaboração ou de fomento, no qual se garanta a observância dos princípios da isonomia, da legalidade, da impessoalidade, da moralidade, da igualdade, da publicidade, da probidade administrativa, da vinculação ao instrumento convocatório, do julgamento objetivo e dos que lhes são correlatos.\n\nNesse cenário, considerando as disposições da Lei nº 13.019/2014, que estabelece o regime jurídico das parcerias entre a administração pública e as organizações da sociedade civil, é correto afirmar que",
+   "alternativas": {
+    "A": "as propostas serão julgadas por uma comissão de seleção constituída pelo respectivo conselho gestor ou por uma comissão previamente designada, se o projeto não envolver a transferência de recursos financeiros.",
+    "B": "será impedida de participar da comissão de seleção pessoa que, nos últimos três anos, tenha mantido relação jurídica com, ao menos, uma das entidades participantes do chamamento público.",
+    "C": "será obrigatoriamente justificada a seleção de proposta que não for a mais adequada ao valor de referência constante do chamamento público.",
+    "D": "a administração pública, após homologar o resultado do chamamento público, deverá divulgá-lo no diário oficial, em jornal de grande circulação e na sua página oficial na internet.",
+    "E": "a homologação do resultado do chamamento público gera direito para a organização da sociedade civil à celebração da parceria."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-70",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Instrução Normativa IN SGD/ME Nº 94/2022 dispõe sobre o processo de contratação de soluções de Tecnologia da Informação e Comunicação (TIC) pelos órgãos e entidades integrantes do Sistema de Administração dos Recursos de Tecnologia da Informação (SISP) do Poder Executivo Federal. Em complemento, a Instrução Normativa prevê que a fase de Gestão do Contrato se iniciará com a assinatura do contrato e com a nomeação do Gestor e da Equipe de Fiscalização do Contrato.\n\nNesse cenário, considerando as disposições da Instrução Normativa IN SGD/ME Nº 94/2022, é correto afirmar que",
+   "alternativas": {
+    "A": "a Equipe de Planejamento da Contratação será automaticamente destituída após o cumprimento do contrato pelo contratado.",
+    "B": "os papéis de fiscais não poderão ser acumulados pelo mesmo servidor, salvo quanto aos papéis de Fiscal Requisitante e Técnico, em casos excepcionais, mediante justificativa fundamentada nos autos, aprovados pelo Comitê de Governança Digital do órgão ou entidade.",
+    "C": "o encargo de gestor ou fiscal poderá ser recusado pelo servidor, desde que demonstre ao superior hierárquico as deficiências ou limitações que possam impedir o cumprimento do exercício das atribuições.",
+    "D": "os Fiscais Técnico, Requisitante e Administrativo do Contrato não poderão ser os mesmos servidores que realizaram o planejamento da contratação, em observância ao princípio da segregação de funções.",
+    "E": "a autoridade máxima da Área de Tecnologia da Informação e Comunicação (TIC) não poderá ser indicada para os papéis de fiscais, salvo em casos excepcionais, mediante justificativa fundamentada nos autos, aprovados pelo Comitê de Governança Digital do órgão ou entidade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

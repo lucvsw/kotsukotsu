@@ -1,0 +1,534 @@
+{
+ "lote": "pt_071",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Texto 1 – Alterar o ECA independe da situação carcerária (O Globo, Opinião, 23/06/2015)\n\nNas unidades de internação de menores infratores reproduzem- se as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação, leniência com iniciativas que visem à correição, falhas graves nos procedimentos de reinclusão social etc. Um levantamento do Conselho Nacional do Ministério Público mostra que, em 17 estados, o número de internos nos centros para jovens delinquentes supera o total de vagas disponíveis; conservação e higiene são peças de ficção em 39% das unidades e, em 70% delas, não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual.\n\nAssim como os presídios, os centros não regeneram. Muitos são, de fato, e também a exemplo das carceragens para adultos, locais que pavimentam a entrada de réus primários no mundo da criminalidade. Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária, aí incluída a melhoria das condições das unidades socioeducativas para os menores de idade. Nunca, no entanto, como argumento para combater a adequação da legislação penal a uma realidade em que a violência juvenil se impõe cada vez mais como ameaça à segurança da sociedade.\n\nO raciocínio segundo o qual as más condições dos presídios desaconselham a redução da maioridade penal consagra, mais do que uma impropriedade, uma hipocrisia. Parte de um princípio correto – a necessidade de melhorar o sistema penitenciário do país, uma unanimidade – para uma conclusão que dele se dissocia: seria contraproducente enviar jovens delinquentes, supostamente ainda sem formação criminal consolidada, a presídios onde, ali sim, estariam expostos ao assédio das facções.\n\nFalso. A realidade mostra que ações para melhorar as condições de detentos e internos são indistintamente inexistentes. A hipocrisia está em obscurecer que, se o sistema penitenciário tem problemas, a rede de “proteção” ao menor consagrada no Estatuto da Criança e do Adolescente também os tem. E numa dimensão que implica dar anteparo a jovens envolvidos em atos violentos, não raro crimes hediondos, cientes do que estão fazendo e de que, graças a uma legislação paternalista, estão a salvo de serem punidos pelas ações que praticam.\n\nPreservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse. As condições dos presídios (bem como dos centros de internação) e a violência de jovens delinquentes são questões distintas, e pedem, cada uma em seu âmbito específico, soluções apropriadas. No caso da criminalidade juvenil, o correto é assegurar a redução do limite da inimputabilidade, sem prejuízo de melhorar o sistema penitenciário e a rede de instituições do ECA. Uma ação não invalida a outra. Na verdade, as duas são necessárias e imprescindíveis."
+ },
+ "questoes": [
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-10",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que mostra uma troca indevida entre parônimos (palavras semelhantes, mas de diferentes significados).",
+   "alternativas": {
+    "A": "Os emigrantes ilegais são hoje uma preocupação flagrante nos países da Europa e nos Estados Unidos.",
+    "B": "Os cidadãos, se infringem as leis, são punidos.",
+    "C": "Nas sessões do Congresso, discutem-se fatos importantes para a vida da população.",
+    "D": "A discrição é uma qualidade importante nos advogados.",
+    "E": "As tarefas legais não podem ser mal executadas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-55",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Termo de Ajustamento de Gestão (TAG) é instrumento consensual que visa à regularização de atos e procedimentos dos jurisdicionados, considerados, pelo Tribunal de Contas, como irregulares, ilegítimos ou contrários aos princípios do Direito Público.\n\nNos termos da Lei Orgânica do TCE-SC, é correto afirmar, em relação ao TAG, que",
+   "alternativas": {
+    "A": "é vedada a celebração de TAG quando houver celebração prévia de acordo de não persecução cível ou acordo de leniência, nos termos da legislação de regência.",
+    "B": "é vedada a celebração de TAG caso estejam previamente configurados o desfalque, desvio de dinheiro, bens e valores públicos.",
+    "C": "o TAG poderá ser proposto apenas pelos titulares de Poderes e respectivos órgãos e entidades por ele controlados, do Estado ou dos Municípios, desde que não limite a competência discricionária do gestor.",
+    "D": "a assinatura do Termo de Ajustamento de Gestão não suspenderá a aplicação de penalidades ou sanções, relativas às irregularidades abrangidas pelo Termo, mas modulará os efeitos a curto e médio prazo.",
+    "E": "o não cumprimento das obrigações previstas no Termo de Ajustamento de Gestão pelas autoridades signatárias enseja sua revogação, cabendo ao corpo instrutivo analisar a oportunidade e a relevância do prosseguimento da instrução, incluindo ou não a aplicação de multa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-98",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considere duas séries temporais 𝑦𝑡 e 𝑥𝑡, ambas integradas de ordem 1, isto é, 𝑦𝑡∼𝐼(1) e 𝑥𝑡∼𝐼(1). Suponha que exista a relação de longo prazo 𝑢𝑡= 𝑦𝑡−𝛽𝑥𝑡 e que 𝑢𝑡∼𝐼(0). Com base nesses elementos, analise as afirmativas a seguir.\n\nA estacionariedade de 𝑢𝑡 implica que 𝑦𝑡 e 𝑥𝑡 são I. cointegradas, de modo que existe uma relação de equilíbrio de longo prazo entre elas. II. Se 𝑦𝑡 e 𝑥𝑡 são cointegradas, então a estimação de um modelo apenas em primeiras diferenças é sempre preferível, porque preserva tanto a dinâmica de curto prazo quanto a informação de longo prazo. III. Em um mecanismo de correção de erros para Δ𝑦𝑡, o coeficiente do termo 𝑢𝑡−1 deve ser estatisticamente diferente de zero para que se conclua que 𝑦𝑡 reage a desvios do equilíbrio de longo prazo. IV. Se o coeficiente do termo de correção de erros for negativo e significativo na equação de Δ𝑦𝑡, isso indica que desvios positivos em relação ao equilíbrio no período anterior tendem a ser parcialmente corrigidos no período corrente.\n\nEstão corretas apenas as afirmativas",
+   "alternativas": {
+    "A": "I e II.",
+    "B": "II, III e IV.",
+    "C": "II e III.",
+    "D": "I e IV.",
+    "E": "I, III e IV."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em cada texto a seguir, retirado do jornal O Globo, ocorrem processos de dar precisão e segurança ao que se transmite; a opção em que NÃO há marcas dessa estratégia é:",
+   "alternativas": {
+    "A": "“O Surfe: historiador revela como o ritual religioso dos antigos polinésios virou esporte nos EUA”;",
+    "B": "“O ensino atual de literatura está afastando os jovens dos livros, alerta o influente crítico francês Tzvetan Todorov”;",
+    "C": "“O acidente com a carreta numa estrada de Minas causou a morte de cerca de 10 pessoas e parece ter sido causado por imperícia do motorista”;",
+    "D": "“Após dois adiamentos e um repasse de R$ 25 bilhões do caixa do BNDES, a Petrobrás anunciou que investirá US$ 174 bi até 2013. O volume é 55% maior do que o registrado no programa anterior”;",
+    "E": "“Um mês antes do Carnaval, a ocupação dos hotéis cariocas já chega a 77%, segundo a Associação Brasileira da Indústria de Hotéis do Rio. Apesar da crise, os números são melhores que os de 2008, quando a taxa de ocupação era de 67% nesse mesmo período”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre os diversos tipos de frases há as interrogativas e, entre essas, há aquelas que são chamadas de interrogações retóricas; a pergunta retórica abaixo cuja resposta está contida na pergunta é:",
+   "alternativas": {
+    "A": "Você pode fechar a janela, por favor?",
+    "B": "Esse político está falando a verdade?",
+    "C": "O senhor poderia falar mais alto?",
+    "D": "Eu já não tinha dito isso?",
+    "E": "Quem nunca sentiu medo?"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Abaixo estão frases retiradas de jornais diversos; de cada uma dessas frases foi indicada uma inferência. A frase em que a inferência é adequada é:",
+   "alternativas": {
+    "A": "Em função das chuvas, os rios amazonenses inundaram suas margens / A pesca nos rios amazonenses vai ser mais farta;",
+    "B": "O time do Flamengo comprou mais um jogador / O Flamengo vai ganhar o campeonato brasileiro;",
+    "C": "As férias escolares acabam no próximo domingo, no Rio / O trânsito vai começar a ficar mais difícil no Rio;",
+    "D": "Para treinamento, escoteiros dirigiram o trânsito no centro de Belo Horizonte / Os policiais estão em greve;",
+    "E": "O Carnaval este ano foi menos violento / Poucos turistas vieram para o Carnaval."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma das formas mais simples de argumentar consiste de duas frases, uma das quais é a conclusão da outra, chamada premissa. A opção abaixo em que a ordem das frases é a de conclusão (C) seguida da premissa (P) é:",
+   "alternativas": {
+    "A": "O leite está transbordando da leiteira / O leite deve ter fervido;",
+    "B": "É possível que Pedro seja eleito senador / Pedro tem muitos eleitores no interior do Estado;",
+    "C": "Meu primo está bem empregado / Meu primo acaba de comprar um carro luxuoso;",
+    "D": "A guerra Rússia x Ucrânia registrou novos combates ontem / A Rússia deve estar enfrentando dificuldades econômicas;",
+    "E": "Minha mulher nunca sofreu um acidente com o carro / Minha mulher é boa motorista."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sempre que, num raciocínio, passamos de uma premissa a uma conclusão (ou vice-versa), assumimos como verdadeira uma ideia intermediária. Essa ideia intermediária está corretamente indicada na seguinte opção:",
+   "alternativas": {
+    "A": "A esposa foi vista pelo irmão dele no cinema, com outro; ele vai separar-se / O irmão dele diz a verdade;",
+    "B": "As pesquisas eleitorais indicam a vitória de Putin; os russos estão perdidos / As pesquisas mostram interesses políticos;",
+    "C": "É conveniente estacionar o carro; há um barulho na traseira / Foram comprados pneus recauchutados;",
+    "D": "Fiz o exercício e encontrei a mesma resposta do professor; acertei mais esse / O professor nem sempre acerta;",
+    "E": "Meu celular despertou; tenho que levantar rápido / Meu gerente é muito exigente quanto a horário."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em algumas frases, os seus autores jogaram com o significado polissêmico de palavras; a opção em que essa estratégia foi empregada é:",
+   "alternativas": {
+    "A": "Os espelhos fariam muito bem em refletir um pouco antes de mostrar as imagens;",
+    "B": "Saudade é a presença da ausência;",
+    "C": "Originalidade não consiste apenas em fazer as coisas de forma diferente, mas também em fazê-las melhor;",
+    "D": "Há três maneiras de fazer as coisas: a maneira errada, a maneira certa e uma maneira melhor;",
+    "E": "Eu quase nada sei, mas desconfio de muita coisa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe agora o raciocínio a seguir. 1. Uma pesquisa mostra que os camelôs vendem mais barato; 2. A presença de camelôs na rua é conveniente. Esse raciocínio pode ser refutado porque:",
+   "alternativas": {
+    "A": "a premissa não é geralmente verdadeira;",
+    "B": "a conclusão nada tem a ver com a premissa;",
+    "C": "a conclusão deixa de considerar outros fatores;",
+    "D": "a premissa se apoia em dados falsos;",
+    "E": "a premissa e a conclusão não mostram relação lógica."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considerando que as premissas de um raciocínio podem ser fatos, julgamentos, testemunhos de autoridade ou exemplos, a opção em que a premissa deve ser classificada como julgamento é:",
+   "alternativas": {
+    "A": "Como o estudo da Prefeitura comprovou o perigo de morar nessa encosta, devemos fazer a transferência dos moradores;",
+    "B": "Como o Ibope mostrou a vitória do candidato X, é perda de tempo votar em Y;",
+    "C": "Muitos acidentes ocorrem nesse cruzamento, por isso é urgente o conserto do sinal de trânsito;",
+    "D": "É mais interessante fazer turismo no Nordeste que na Europa, pois devemos ser mais patriotas em nossos gastos;",
+    "E": "Pedro não se deu bem na prova do concurso, por isso devemos estudar muito mais."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-9",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Abaixo estão frases com raciocínios indutivos; a opção em que a conclusão apontada é fruto de uma generalização é:",
+   "alternativas": {
+    "A": "O computador do TSE tem alta capacidade de contabilização, por isso deve encerrar as eleições em pouco tempo;",
+    "B": "O livro sobre citações de autores célebres é grosso e bem encadernado, além de caro, por isso não deve vender muito;",
+    "C": "Um cachorro salvou a vida de seu dono, avisando-o sobre o risco de desabamento da casa; vou providenciar a adoção de um cachorro para cá;",
+    "D": "Na escola de meu filho mediram a altura de meninos e meninas e chegaram à conclusão de que as mulheres estão crescendo mais do que os homens;",
+    "E": "Os táxis passaram a adotar a política dos supermercados, ou seja, oferecendo preços mais baratos e aumentando o número de clientes, o que se mostrou uma política de sucesso."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-10",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A frase abaixo que mostra um raciocínio falso, classificado como círculo vicioso, é:",
+   "alternativas": {
+    "A": "Ayrton Senna foi, sem dúvida, o melhor corredor brasileiro de todos os tempos, pois nenhum outro conseguiu igualar-se a ele;",
+    "B": "Todos os nossos problemas desapareceriam se aumentássemos o tamanho da casa onde moramos;",
+    "C": "Não é conveniente para a Prefeitura cancelar esse próximo feriado, pois os cariocas gostam muito de praia;",
+    "D": "Não acredito que você esteja lembrando-me esses fatos; a mim, que sou historiador;",
+    "E": "Estatísticas mostram que mais de 80% dos eleitores preferem votar em pessoas mais velhas, o que favorece os idosos nas próximas eleições."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-11",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre os raciocínios abaixo, aquele que mostra uma <u>falha</u> por apoiar-se numa falsa analogia, é:",
+   "alternativas": {
+    "A": "Os médicos são profissionais diferentes, pois parecem não preocupar-se demais com os seus ganhos;",
+    "B": "O novo atacante do Grêmio deve ser ótimo jogador, pois seu pai chegou a jogar na seleção;",
+    "C": "Os franceses são delicados cozinheiros e os alemães, disciplinados guerreiros, por isso não se entendem;",
+    "D": "A melhor universidade do país é a USP, pois é a que apresenta melhores condições de ensino;",
+    "E": "Se quisermos melhorar o aprendizado da Matemática, basta adotarem-se livros importados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-12",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Numa delegacia, uma mulher foi queixar-se do marido, que havia ido embora de casa. No depoimento, fez uma série de frases com vocábulos de conteúdo semântico negativo para trazer mais condenação ao marido. A frase abaixo em que o termo sublinhado NÃO tem conotação negativa é:",
+   "alternativas": {
+    "A": "Meu marido me <u>abandonou</u> na última sexta-feira;",
+    "B": "Ele <u>rabiscou</u> algumas explicações;",
+    "C": "As explicações foram dadas numa <u>folha</u> de papel;",
+    "D": "Ele <u>lambuzou</u> o verso da folha e grudou-a na mesa;",
+    "E": "Foi embora e <u>largou</u> até a porta aberta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-13",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Na escrita, ocorrem alguns processos de manipulação da realidade, como a reificação (tratamento de coisa dado ao homem) e a personalização, que dá características humanas a coisas ou animais. A opção abaixo que exemplifica uma personalização é:",
+   "alternativas": {
+    "A": "Seus sonhos se transformaram em pó;",
+    "B": "O mar de Copacabana já matou muitas crianças;",
+    "C": "A morte sai mais barata que a vida;",
+    "D": "Os imigrantes foram depositados num galpão;",
+    "E": "Os prisioneiros vieram empilhados num trem de carga."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-14",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as opções abaixo há uma frase que foi reescrita de modo a destacar-se um dos seus elementos; a opção em que essa reescritura foi feita de forma gramaticalmente <u>inadequada</u>, é:",
+   "alternativas": {
+    "A": "Eu trouxe a encomenda para meu irmão / A encomenda, eu lhe dei a meu irmão;",
+    "B": "O gerente entregou a chave ao porteiro / Ao porteiro, o gerente lhe entregou a chave;",
+    "C": "O jogador xingou a torcida ao sair de campo / Ao sair de campo, o jogador xingou a torcida;",
+    "D": "Nunca mais vi meu pai / Ver meu pai, nunca mais;",
+    "E": "Observei a camisa na vitrine / A camisa, eu a observei na vitrine."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-15",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a seguir o início de um texto. “’Há muita gente complicando a vida do prefeito, inclusive o próprio prefeito’, costuma dizer um vereador. Trata-se de uma revelação de caráter generalizado na Câmara.” A introdução desse texto deve ser identificada como:",
+   "alternativas": {
+    "A": "alusão histórica;",
+    "B": "interrogação;",
+    "C": "suspense;",
+    "D": "convite;",
+    "E": "citação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Considerando o conjunto do texto 1, o título “Alterar o ECA independe da situação carcerária” representa:",
+   "alternativas": {
+    "A": "uma opinião que se choca com a do autor do texto;",
+    "B": "um argumento favorável à redução da maioridade penal;",
+    "C": "um contra-argumento que é explicitado no corpo do texto;",
+    "D": "uma tese apoiada em argumentos de autoridade;",
+    "E": "um argumento que se apoia na intimidação do leitor."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Na progressão do texto 1 há uma série de segmentos em que a relação entre a situação de menores infratores e a de prisioneiros adultos é estabelecida; o segmento em que essa relação está <u>ausente</u> é:",
+   "alternativas": {
+    "A": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios...”;",
+    "B": "“Assim como os presídios, os centros não regeneram”;",
+    "C": "“...em 17 estados, o número de internos nos centros para jovens delinquentes supera o total de vagas disponíveis;”",
+    "D": "“Muitos são, de fato, e também a exemplo das carceragens para adultos, locais que pavimentam a entrada de réus primários no mundo da criminalidade”;",
+    "E": "“A realidade mostra que ações para melhorar as condições de detentos ou internos são indistintamente inexistentes”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Nas unidades de internação de menores infratores reproduzem- se as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação, leniência com iniciativas que visem à correição, falhas graves nos procedimentos de reinclusão social etc.”.\n\nNesse segmento do primeiro parágrafo do texto 1, o emprego da forma ETC. indica que:",
+   "alternativas": {
+    "A": "a enumeração inclui todas as mazelas dos presídios;",
+    "B": "além das falhas graves nos procedimentos de reinclusão social há outras falhas graves em outros procedimentos que foram esquecidas;",
+    "C": "mazelas de menor importância não foram citadas;",
+    "D": "problemas de maior relevância não foram citados por não ser esse o melhor momento para fazê-lo;",
+    "E": "a lista de elementos citados não inclui a totalidade das mazelas dos presídios para adultos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Na estruturação do texto 1, a função do primeiro parágrafo é:",
+   "alternativas": {
+    "A": "mostrar que a situação dos centros de internação de menores é caótica e que, por isso mesmo, não podem receber mais delinquentes;",
+    "B": "indicar uma crítica ao sistema penitenciário que antecipa a rejeição da redução da maioridade penal;",
+    "C": "denunciar falhas na rede de instituições do ECA, idênticas às dos adultos, a fim de que se negue força ao argumento de que a situação carcerária desaconselharia a redução da maioridade penal;",
+    "D": "apoiar a ideia de que a redução da maioridade penal não deve fazer com que menores delinquentes sejam internados junto a adultos;",
+    "E": "criticar o desapreço das autoridades diante de problemas carcerários que afetam tanto os menores quanto os adultos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A linguagem empregada no texto 1 exemplifica tanto a linguagem lógica como a linguagem figurada; o segmento em que ocorrem somente casos de linguagem lógica é:",
+   "alternativas": {
+    "A": "“...não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual”;",
+    "B": "“...locais que pavimentam a entrada de réus primários no mundo da criminalidade”;",
+    "C": "“Preservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse”;",
+    "D": "“No caso da criminalidade juvenil, o correto é assegurar a redução do limite da inimputabilidade...”;",
+    "E": "“...conservação e higiene são peças de ficção em 39% das unidades...”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "No texto 1 há um grupo de vocábulos com sentido negativo produzido pela presença do prefixo IM/IN/I; a opção em que esse prefixo apresenta esse sentido nos dois vocábulos é:",
+   "alternativas": {
+    "A": "inadiáveis / internação;",
+    "B": "infratores / instituições;",
+    "C": "impropriedade / indistintamente;",
+    "D": "inexistentes / implicar;",
+    "E": "iniciativas / inimputabilidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "No texto 1, há duas oportunidades em que o autor empregou dois pontos(:):\n\n1 – “...as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação...”;\n\n2 – “...para uma conclusão que dele se dissocia: seria contraproducente enviar jovens delinquentes...”.\n\nSobre essas duas ocorrências desses sinais de pontuação, a afirmação correta é:",
+   "alternativas": {
+    "A": "as duas ocorrências precedem enumerações;",
+    "B": "as duas ocorrências introduzem exemplificações;",
+    "C": "as duas ocorrências mostram explicações;",
+    "D": "só a primeira ocorrência introduz uma explicação;",
+    "E": "só a segunda ocorrência prepara uma explicitação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

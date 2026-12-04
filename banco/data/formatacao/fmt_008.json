@@ -1,0 +1,476 @@
+{
+ "lote": "fmt_008",
+ "grupos": [
+  {
+   "grupo": "g91",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Considerando a microeconomia, julgue os itens a seguir, conforme as condições e hipóteses apresentadas em cada item.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-63",
+     "numero": 63,
+     "formato": "CE",
+     "enunciado_extraido": "Para uma função utilidade do tipo ���, �� = �� + ���/�, em que � e � são as quantidades consumidas de cada um dos dois bens disponíveis na economia, a taxa marginal de substituição entre os bens � e � é alterada por transformações monotônicas na função utilidade.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-63-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-64",
+     "numero": 64,
+     "formato": "CE",
+     "enunciado_extraido": "Caso a função utilidade de um consumidor seja dada por � � + �, em que � e � são as quantidades ���, �� = � consumidas de cada um dos dois bens disponíveis na economia, o efeito-renda da demanda por � será nulo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-64-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-64-1.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-65",
+     "numero": 65,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando uma economia com apenas duas firmas que produzem o mesmo produto � e que possuem custo marginal de produção igual a 50, suponha que a demanda pelo produto � � nessa economia seja dada pela função � = 300 − � , em que � é o preço do produto e � é a quantidade consumida do produto. Nesse contexto, se �� é a quantidade produzida do produto � pela firma 1 e �� é a quantidade produzida do produto � pela firma 2, no equilíbrio de Cournot, o preço será igual a � = 300 − ���� �� .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-65-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-65-1.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-66",
+     "numero": 66,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que uma empresa possua uma função de produção Cobb-Douglas dada por � , � = � �, em que e representam, respectivamente, as quantidades de capital e trabalho necessárias para a produção do produto , sendo α e β constantes positivas. Nesse caso, a elasticidade de escala é igual a α + β.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-66-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-66-1.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-68",
+     "numero": 68,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando-se que a função de custo total de uma firma seja dada por = 2� −180�� + 7200� + 540, em que � é a quantidade produzida do produto, é correto afirmar que, nesse caso, o estágio racional de produção se inicia para um nível de produto igual a 15 unidades.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-68-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-68-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g92",
+   "caderno": "701_POLC_AL_004_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Julgue os itens a seguir, a respeito da teoria microeconômica.",
+   "questoes": [
+    {
+     "id": "CEB-POLC_AL_22-701_POLC_AL_004_01-113",
+     "numero": 113,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando-se que o custo total (CT) de uma firma possa ser calculado por ����� = 100 + 4��� −5�, é correto afirmar que o custo marginal (CMg) será dado por �� ��� = 8��� −5.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-POLC_AL_22-701_POLC_AL_004_01-113-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-POLC_AL_22-701_POLC_AL_004_01-113-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g93",
+   "caderno": "059_SEFAZRJANALISTA_CG_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-60",
+     "numero": 60,
+     "formato": "ME",
+     "enunciado_extraido": "Se a função utilidade (u) do consumidor for descrita pela equação � � 5��/���/�, então, sendo �� � 2 o preço do bem �, �� � 10 o preço do bem y, e � 100 a riqueza do consumidor, a cesta ótima do consumidor será dada por",
+     "alternativas_extraidas": {
+      "A": "� � 25 e � � 5.",
+      "B": "� � 30 e � � 10.",
+      "C": "� � 35 e � � 15.",
+      "D": "� � 40 e � � 20.",
+      "E": "� � 45 e � � 25."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-60-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g94",
+   "caderno": "065_SUSEP_002_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Considerando uma empresa com tecnologia dada pela função de produção ���, �� = ��,���,�, em que � e � representam, respectivamente, as quantidades de capital e de trabalho necessárias para a produção do produto �, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-111",
+     "numero": 111,
+     "formato": "CE",
+     "enunciado_extraido": "A elasticidade de escala da função de produção � é igual a 1, tendo tal função de produção retornos constantes de escala.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_002_01-111-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-112",
+     "numero": 112,
+     "formato": "CE",
+     "enunciado_extraido": "A taxa marginal de substituição técnica entre � e � dessa �∙� empresa é igual � .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_002_01-112-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_002_01-112-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g95",
+   "caderno": "065_SUSEP_002_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Com base na teoria do consumidor, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-113",
+     "numero": 113,
+     "formato": "CE",
+     "enunciado_extraido": "Para uma função utilidade ���, � = Min �4�, 2 �, em que � e correspondem às quantidades consumidas de cada um dos dois bens disponíveis na economia, cujos preços são dados por � = , caso � passe a ser o dobro de , o efeito-substituição será nulo e toda variação na demanda pelos bens decorrerá do efeito-renda.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_002_01-113-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g96",
+   "caderno": "065_SUSEP_002_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Os moradores de determinada região têm função utilidade dada por ���, � = −4� + , em que � representa a quantidade de horas de música ao vivo produzidas por um bar da região e , a quantidade de dinheiro ganho por esses moradores, de forma que mais horas de música ao vivo gera menos utilidade e mais dinheiro gera mais utilidade. O bar tem função lucro dada por ��� = 20� −��. Com base nessa situação hipotética, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-117",
+     "numero": 117,
+     "formato": "CE",
+     "enunciado_extraido": "Caso aos moradores seja garantido o direito ao silêncio e o bar seja impedido de compensá-los pelo desconforto gerado, então a quantidade de horas de música produzida será a mesma da quantidade produzida na situação em que se viabilize a possibilidade de negociação e se atribua ao bar o direito de executar tais músicas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_002_01-117-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-118",
+     "numero": 118,
+     "formato": "CE",
+     "enunciado_extraido": "Caso o bar tenha direito conferido pela prefeitura local para disponibilizar música ao vivo para os seus clientes e os moradores não tenham meios de negociar por menos horas de música, haverá 20 horas de música ao vivo, o que excede a quantidade eficiente.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_002_01-118-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_002_01-118-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g97",
+   "caderno": "990_TCEPR_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-64",
+     "numero": 64,
+     "formato": "ME",
+     "enunciado_extraido": "A imposição de um tributo tem um efeito duplo sobre o equilíbrio de mercado de concorrência perfeita: varia o preço, mas também a quantidade transacionada. Esse duplo efeito implica que ambos, consumidores e produtores, paguem uma parcela do total de tributos recolhidos pelo Estado. Normalmente, a capacidade de repasse da carga tributária de um agente para o outro vai depender da capacidade de reação do primeiro agente à variação do preço causada pelo tributo. Considerando-se um bem cuja demanda seja uma curva decrescente em função do preço, se � indica a elasticidade-preço da oferta desse bem, é correto afirmar que o produtor consegue repassar a totalidade dos tributos aos consumidores quando se observa",
+     "alternativas_extraidas": {
+      "A": "0 � � � 1.",
+      "B": "� � 0.",
+      "C": "� →∞.",
+      "D": "1 � � � 2.",
+      "E": "� � 1."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-64-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g98",
+   "caderno": "990_TCEPR_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Modelos de oligopólio são elaborados com a intenção de explicar como as relações entre grandes competidores dentro de um mercado afetam a quantidade produzida, o preço final do produto e o bem-estar dos agentes. Dois modelos simples que oferecem percepções interessantes sobre o tema são o duopólio de Cournot e o duopólio de Stackelberg.\n\nConsidere que duas firmas, A e B, produzam certo produto com custo marginal constante e igual a 5 unidades monetárias por unidade produzida para as duas firmas, bem como que a demanda do mercado seja tal que os consumidores se dispõem a pagar \n � 8 � 0,01��� � ��� quando as firmas A e B produzem as quantidades �� e ��, respectivamente. Assuma que a informação é geral e perfeita entre todos os agentes.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-66",
+     "numero": 66,
+     "formato": "ME",
+     "enunciado_extraido": "Considerando-se que as firmas mencionadas no texto 3A3-I estarão no duopólio de Cournot se decidirem simultaneamente o quanto produzir, é correto afirmar que, nesse caso, a produção total será de",
+     "alternativas_extraidas": {
+      "A": "200 unidades, sendo 125 da firma A e 75 da firma B.",
+      "B": "300 unidades, sendo 150 de cada firma.",
+      "C": "300 unidades, sendo 200 da firma A e 100 da firma B.",
+      "D": "200 unidades, sendo 100 de cada firma.",
+      "E": "250 unidades, sendo 125 de cada firma."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-66-0.png"
+     ]
+    },
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-67",
+     "numero": 67,
+     "formato": "ME",
+     "enunciado_extraido": "Se as firmas mencionadas no texto 3A3-I estiverem em um duopólio de Stackelberg, em que a firma A seja a líder, então a produção total das duas firmas será",
+     "alternativas_extraidas": {
+      "A": "igual à observada no duopólio de Cournot, e a firma A produzirá a maior parte.",
+      "B": "menor que a observada no duopólio de Cournot, e a firma A produzirá a maior parte.",
+      "C": "maior que a observada no duopólio de Cournot, e a firma B produzirá a maior parte.",
+      "D": "menor que a observada no duopólio de Cournot, e a firma B produzirá a maior parte.",
+      "E": "maior que a observada no duopólio de Cournot, e a firma A produzirá a maior parte."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-67-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-67-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g99",
+   "caderno": "2DF32B284D7EA83F64088E4846E3569EAA7DB4486BB4B0CB28B36791657C6892.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Em relação à teoria da produção, ao equilíbrio da firma e à economia do bem-estar, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-2DF32B284D7EA83F64088E4846E3569EAA7DB4486BB4B0CB28B36791657C6892-59",
+     "numero": 59,
+     "formato": "CE",
+     "enunciado_extraido": "Uma função de produção Cobb-Douglas ���, �� � ∙�� ∙�� tem rendimentos decrescentes de escala se � 1.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-2DF32B284D7EA83F64088E4846E3569EAA7DB4486BB4B0CB28B36791657C6892-59-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g100",
+   "caderno": "cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-33",
+     "numero": 33,
+     "formato": "ME",
+     "enunciado_extraido": "Considere os dados abaixo dos pontos A e B de uma curva de demanda: � Ponto A: Preço = 4; Quantidade = 120 � Ponto B: Preço = 6; Quantidade = 90 Do ponto A para o ponto B dessa curva de demanda, a elasticidade- preço dessa demanda será igual a",
+     "alternativas_extraidas": {
+      "A": "0, ou seja, será perfeitamente inelástica nesse trecho.",
+      "B": "-0,5, ou seja, será inelástica nesse trecho.",
+      "C": "-1, ou seja, apresentará elasticidade unitária.",
+      "D": "- 2, ou seja, será elástica nesse trecho.",
+      "E": "- 3/5, ou seja, será elástica nesse trecho."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-33-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g101",
+   "caderno": "analista-legislativo-economistae2cns04-tipo-1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-33",
+     "numero": 33,
+     "formato": "ME",
+     "enunciado_extraido": "Suponha, em um cenário inicial, as seguintes funções oferta e demanda de um mercado de refrigerantes em uma cidade: � Oferta: Qs = 1 + 2P � Demanda: Qd = 4 - P Qs e Qd são as quantidades ofertadas e demandadas de refrigerantes (em milhares de latinhas) e P é o preço médio de mercado dos refrigerantes (em R$).\n\nAgora assuma um novo cenário em que ocorra um choque positivo de demanda que desloque a curva de demanda paralelamente em 3 unidades (em milhares de latinhas). O preço de equilíbrio no cenário inicial e a quantidade ofertada de equilíbrio no novo cenário são, respectivamente, iguais a",
+     "alternativas_extraidas": {
+      "A": "1 e 2.",
+      "B": "1 e 5.",
+      "C": "2 e 1.",
+      "D": "2 e 3.",
+      "E": "1 e 3."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-33-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g102",
+   "caderno": "analista-legislativo-economistae2cns04-tipo-1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-34",
+     "numero": 34,
+     "formato": "ME",
+     "enunciado_extraido": "Considere dois pontos A e B de uma curva de demanda, dados por: � A: Preço = 2, Quantidade = 100. � B: Preço = 1, Quantidade = 200.\n\nAs elasticidades pelo método do ponto médio, considerando o ponto A e o ponto B como iniciais, respectivamente, serão iguais a",
+     "alternativas_extraidas": {
+      "A": "–1 e –1.",
+      "B": "–2 e –1.",
+      "C": "–1 e –2.",
+      "D": "–2 e –2.",
+      "E": "–0,5 e –0,5."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-34-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g103",
+   "caderno": "nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-39",
+     "numero": 39,
+     "formato": "ME",
+     "enunciado_extraido": "Com relação às curvas de custo, analise as afirmativas a seguir.\n\nI. O valor da integral entre 0 e q da curva de custo marginal fornece o custo total de produzir q unidades. II. Se o custo marginal é a razão entre a variação de custo e a variação de quantidade produzida (�q), então o custo marginal da primeira unidade produzida é igual ao custo variável médio dessa mesma primeira unidade. III. A curva de custo total médio é decrescente quando ela está acima da curva de custo marginal e é crescente quando está abaixo da curva de custo marginal.\n\nAssinale:",
+     "alternativas_extraidas": {
+      "A": "se somente a afirmativa I estiver correta.",
+      "B": "se somente a afirmativa II estiver correta.",
+      "C": "se somente a afirmativa III estiver correta.",
+      "D": "se somente as afirmativas II e III estiverem corretas.",
+      "E": "se todas as afirmativas estiverem corretas."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-39-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g104",
+   "caderno": "assessoramento_legislativo_economia_do_trabalho_renda_e_previdenciae4cns14_tipo_1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_economia_do_trabalho_renda_e_prev-71",
+     "numero": 71,
+     "formato": "ME",
+     "enunciado_extraido": "Suponha que uma empresa opere com uma função de produção de Cobb-Douglas dada por f(l, k) = lakb, em que l é o insumo trabalho, k é o insumo capital e os parâmetros a e b são não negativos.\n\nSuponha ainda que � O preço do trabalho seja dado pelo salário w e o custo do capital seja dado pela taxa de juros r. � Seja p o preço do produto dado pelo mercado e y, o nível de produção da empresa.\n\nAssim, a função custo que é obtida quando a empresa escolhe a quantidade de insumos com o objetivo de minimizá-lo será",
+     "alternativas_extraidas": {
+      "A": "inversamente proporcional a y e diretamente proporcional a l e k.",
+      "B": "linearmente crescente em relação a w, r e y.",
+      "C": "não depende dos rendimentos de escala da tecnologia.",
+      "D": "crescente mais do que linearmente em relação a y, quando a + b < 1.",
+      "E": "decrescente em relação a w, r e y, quando a + b = 0."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_legislativo_economia_do_trabalho_renda_e_prev-71-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g105",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Não classificada",
+   "contexto_extraido": "transmissão estão associados os custos de material ( �), de mão de obra ( �), de transporte ( �), de infraestrutura ( �) e de importação de componentes ( �), os quais estão relacionados conforme o sistema a seguir. O conjunto de todas as soluções ( �, �, �, � e �) desse sistema é denotado por !, e !� ⊆! é o subconjunto das soluções viáveis, ou seja, soluções com �, �, �, � e � assumindo valores positivos.\n\n� � 2 � � � � � � � � 0 # � � 3 � � � � 2 � � 2 � � 0 2 � � 3 � � � � 2 � � � � 0 Considerando a situação hipotética precedente, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-101",
+     "numero": 101,
+     "formato": "CE",
+     "enunciado_extraido": "O subconjunto !� é infinito.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-101-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-102",
+     "numero": 102,
+     "formato": "CE",
+     "enunciado_extraido": "O conjunto ! é um espaço vetorial de dimensão 4, pelo menos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-102-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-103",
+     "numero": 103,
+     "formato": "CE",
+     "enunciado_extraido": "Os custos (1, 1, 2, 2, 1) e (2, 1, 3, 3, 2) pertencem ao conjunto !.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-103-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-103-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

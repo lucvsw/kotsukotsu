@@ -1,0 +1,547 @@
+{
+ "lote": "pt_058",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "A charge a seguir refere-se às questões 01 e 02.",
+  "T2": "A partir do fragmento a seguir, responda às questões 03 a 08 Os sete erros que devem ser evitados em tempos de seca O primeiro desses “erros” era “usar água da chuva para beber, tomar banho e cozinhar”. Segundo o aviso, “A água da chuva armazenada em casa não pode ser usada para beber, tomar banho e cozinhar porque ela contém uma alta concentração de poluentes atmosféricos, que podem causar mal à saúde. Essa água só é indicada para consumo com tratamento químico, feito somente por especialistas, não bastando ferver ou filtrar. Por isso, é melhor usá-la apenas na limpeza da casa”.",
+  "T3": "A parti do fragmento a seguir, responda às questões 09 a 11.\n\nGuardar água em vasilhame de material de limpeza Não adianta lavar mil vezes. Nunca reutilize galões de material de limpeza ou de qualquer outro produto que tenha substância química para guardar água para consumo. A água pode ser contaminada e causar problemas à saúde.",
+  "T4": "A partir do fragmento a seguir, responda às questões 12 a 14.\n\nDeixar recipientes com água no chão Nunca deixe as garrafas e galões usados para armazenar água no chão, local por onde passa insetos e naturalmente é mais sujo do que outras partes da casa. Prefira deixar os recipientes em locais mais altos, como bancadas ou em cima da mesa, do que em locais próximos ao chão, para evitar possível contaminação da água.",
+  "T5": "A partir do fragmento a seguir, responda às questões 15 a 19.\n\nDiminuir a higiene pessoal Deixar de escovar os dentes, de lavar a louça ou de dar descarga, acumulando sujeira no corpo e em casa, não são as melhores formas de economizar água, porque não adianta optar por isso em troco da saúde. O ideal é economizar usando um copo com água na escovação, diminuindo a louça usada para cozinhar (levar à panela à mesa em vez de usar um refratário) e usar água de reuso no vaso sanitário."
+ },
+ "questoes": [
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-17",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia com atenção o texto a seguir. Antes de mais nada, defendendo a natureza, o homem defende o homem: satisfaz, assim, o instinto de conservação da espécie. As numerosas agressões pelas quais se sente culpado em relação ao meio natural (em relação ao meio ambiente, como se tem o costume de dizer) não passam sem consequências funestas para a saúde e para a integridade de seu patrimônio hereditário. Lembremos que, por causa da poluição radioativa em função das explosões de bombas nucleares, todos os habitantes do planeta, sobretudo os jovens, trazem em seus esqueletos átomos de metal radioativo; por causa do uso abusivo de inseticidas, o leite de todas as mães contém certa dose do pernicioso DDT! Proteger a natureza é, portanto, em primeiro lugar realizar uma tarefa de higiene planetária. A respeito da estruturação e do significado desse texto, é correto afirmar que:",
+   "alternativas": {
+    "A": "o termo “antes de mais nada” mostra que o autor do texto vai apresentar inicialmente um argumento de menor importância;",
+    "B": "o advérbio “assim”, na linha 2, indica uma conclusão do que é dito anteriormente;",
+    "C": "os exemplos citados servem de argumentos para comprovar a tese do autor do texto;",
+    "D": "o termo “por causa de” é seguido por uma consequência de um fato antes de sua causa;",
+    "E": "o termo “portanto”, na penúltima linha, introduz uma explicação de uma informação anterior."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-18",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir. Câncer de pulmão e o fumo No início dos anos 1930, o câncer de pulmão assume um lugar de cada vez maior importância entre as causas de mortes. Estudos aprofundados mostraram de forma irretocável as relações existentes entre esse tipo de câncer e o hábito de fumar: 1. Se é certo que algumas pessoas, ainda que nunca tenham fumado, podem ser atingidas por esse mal, não é menos verdade que, entre os fumantes inveterados, a proporção de doentes é vinte vezes mais elevada que nos outros; 2. O câncer de pulmão é verificado de forma mais frequente entre os habitantes das grandes cidades do que nos que habitam a zona rural. O aumento da taxa de mortes se localiza sobretudo entre os fumantes de cigarros, porque sabemos que eles são mais numerosos nas cidades que no campo; 3. Finalmente, as pesquisas referentes ao câncer de pulmão entre os fumantes levaram ao estudo de outras doenças causadoras de mortes. Foi percebido que, entre estas últimas, duas atingiam particularmente os fumantes de cigarros: a bronquite e a trombose coronariana. Conclusão: De fato, o homem que fuma vinte cigarros por dia, ou mais, vê sua expectativa de vida diminuir cinco anos. Se ele fuma quarenta cigarros ou mais, a diferença pode atingir oito anos. Sobre esse texto, é correto afirmar que:",
+   "alternativas": {
+    "A": "os três parágrafos numerados (1, 2 e 3) são apresentados partindo do menos importante para o mais importante;",
+    "B": "o início do parágrafo com o nº 2 traz inicialmente um contra- argumento;",
+    "C": "o parágrafo com o nº 3 introduz uma opinião do autor do texto e não proveniente dos estudos citados;",
+    "D": "a conclusão do texto introduz elementos que apelam para a sedução do fumante;",
+    "E": "os argumentos que apoiam a tese do texto são argumentos de autoridade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-19",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A frase abaixo que mostra uma forma <u>inadequada</u> do termo sublinhado é:",
+   "alternativas": {
+    "A": "Trabalho duro nunca matou ninguém, mas <u>por que</u> arriscar?;",
+    "B": "Se disserem que o crime não compensa, você tem que lembrar que é <u>porque</u>, quando compensa, não é crime;",
+    "C": "É de justiça, e não de caridade, que o mundo precisa, mas <u>por</u> <u>quê</u>?;",
+    "D": "Tem gente que se acha honesta só <u>porque</u> não sabia da mamata;",
+    "E": "Não sei <u>porque</u> dizem que a justiça é cega."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-20",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todas as opções abaixo mostram frases interrogativas; aquela que mostra valor exclamativo é:",
+   "alternativas": {
+    "A": "É progresso se um canibal usa garfo e faca?",
+    "B": "Quem diria que o Flamengo ia perder o jogo?",
+    "C": "Se essa é a idade da informação, por que ninguém sabe nada?",
+    "D": "Por que me dão um corpo se tenho que mantê-lo fechado em uma maleta como um violino muito raro?",
+    "E": "Pergunte sempre a cada ideia: a quem serves?"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-1",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A charge é produzida com alusão",
+   "alternativas": {
+    "A": "à crise de energia no país.",
+    "B": "à perda de controle da inflação.",
+    "C": "ao aumento geral de preços.",
+    "D": "à falta grave de água.",
+    "E": "ao consumo exagerado de álcool."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-1-0.png"
+   ]
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-2",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A fala do primeiro personagem mostra o emprego de uma variação popular da língua portuguesa falada, o que é demonstrado",
+   "alternativas": {
+    "A": "pela utilização de vocábulos raros como “baita”.",
+    "B": "pelo emprego do vocativo “cara”.",
+    "C": "pela falta de pontuação.",
+    "D": "pela omissão de palavras como em “das duas uma”.",
+    "E": "pela referência a realidades populares como “mega-sena”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-2-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-2-1.png"
+   ]
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-3",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Segundo o aviso, o problema principal da água da chuva é",
+   "alternativas": {
+    "A": "o armazenamento deficiente.",
+    "B": "a utilização inadequada.",
+    "C": "a composição química.",
+    "D": "a falta de tratamento.",
+    "E": "o emprego generalizado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-4",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Ao colocar a frase “sete erros que devem ser evitados em tempos de seca” na voz passiva, o autor do texto obtém um efeito discursivo, que é",
+   "alternativas": {
+    "A": "não indicar o agente da ação verbal.",
+    "B": "obter um peso maior na ordem dada.",
+    "C": "direcionar o conselho para os leitores.",
+    "D": "provocar certo suspense sobre os conselhos.",
+    "E": "minimizar os problemas citados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-5",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "A frase que identifica o primeiro erro – “<u>Usar</u> água da chuva para <u>beber</u>, <u>tomar</u> banho e <u>cozinhar</u>” – emprega a forma verbal do infinitivo.\n\nCom isso, o autor do texto consegue um resultado conveniente para esse tipo de texto, que é",
+   "alternativas": {
+    "A": "não personalizar as ações.",
+    "B": "não situar as ações no tempo.",
+    "C": "não identificar os locais das ações.",
+    "D": "descrever as ações de forma precisa.",
+    "E": "citar as ações em sequência cronológica."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-6",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "“Essa água só é indicada para consumo com tratamento químico, feito somente por especialistas, <u>não bastando ferver ou filtrar</u>”.\n\nO segmento sublinhado mostra formas reduzidas; a forma reduzida do verbo “bastar” poderia ser adequadamente substituída por",
+   "alternativas": {
+    "A": "mas não basta ferver ou filtrar.",
+    "B": "pois não basta ferver ou filtrar.",
+    "C": "logo não bastaria ferver ou filtrar.",
+    "D": "quando não bastará ferver ou filtrar.",
+    "E": "caso não baste ferver ou filtrar."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-7",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "O texto mostra três ocorrências do pronome demonstrativo.\n\nI. “O primeiro <u>desses</u> ‘erros’...” II. “<u>Essa</u> água só é indicada para consumo...” III. “Por <u>isso</u> é melhor usá-la...”\n\nSobre essas ocorrências, assinale a afirmativa <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "Todas as ocorrências se referem a termos já citados anteriormente.",
+    "B": "Os erros referidos em I são os sete erros apontados.",
+    "C": "A água citada em II se refere à água da chuva armazenada em casa.",
+    "D": "Em III, o demonstrativo aponta o motivo de evitar-se a água em certos casos.",
+    "E": "Todas as ocorrências se referem a termos proximamente citados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-8",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "“A água da chuva armazenada em casa não pode ser usada <u>para</u> beber, tomar banho e cozinhar <u>porque</u> ela contém uma alta concentração de poluentes atmosféricos, que podem causar mal à saúde. Essa água só é indicada para consumo <u>com</u> tratamento químico, feito somente <u>por</u> especialistas, não bastando ferver ou filtrar. Por isso, é melhor usá-la apenas <u>na</u> limpeza da casa”.\n\nAssinale a opção que apresenta o conectivo sublinhado nesse segmento que tem um sinônimo <u><b>incorretamente</b></u> indicado.",
+   "alternativas": {
+    "A": "para = a fim de.",
+    "B": "porque = visto que.",
+    "C": "com = após.",
+    "D": "por = com.",
+    "E": "na = para a."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-9",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "A frase “Não adianta lavar mil vezes” mostra",
+   "alternativas": {
+    "A": "a tendência ao exagero como efeito expressivo.",
+    "B": "o aborrecimento com ações erradas, mas repetidas.",
+    "C": "o destaque do motivo do erro citado.",
+    "D": "a utilização de gíria para melhor efeito da mensagem.",
+    "E": "a ênfase numa ação útil, mas ineficiente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-10",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Sobre as formas destacadas nas frases “Nunca <u>reutilize</u> (1) galões de material de limpeza” e “outro produto que <u>tenha</u> (2) substância química para guardar água para consumo”, é correto afirmar que",
+   "alternativas": {
+    "A": "a forma 1 indica uma posição autoritária.",
+    "B": "as duas formas pertencem ao imperativo.",
+    "C": "a forma 1 indica ordem e a forma 2, conselho.",
+    "D": "a forma 2 indica possibilidade e não fato real.",
+    "E": "as duas formas interagem com os leitores."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-11",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "As opções a seguir apresentam formas sublinhadas que indicam o valor semântico de modo correto, <u><b>à exceção de uma</b></u>. Assinale-a.",
+   "alternativas": {
+    "A": "Vasilh<u>ame</u> = coletivo.",
+    "B": "<u>Re</u>utilize = ação repetida.",
+    "C": "Limp<u>eza</u> = ação de.",
+    "D": "Atmosfér<u>ico</u> = relativo a.",
+    "E": "Especial<u>ista</u> = adepto de."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-12",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "Nesse segmento há alguns problemas no emprego culto da língua.\n\nNa frase “Deixar recipientes com água no chão” há um problema de",
+   "alternativas": {
+    "A": "mau emprego de forma verbal.",
+    "B": "falta de concordância adequada.",
+    "C": "existência possível de ambiguidade.",
+    "D": "seleção de vocábulo inadequado.",
+    "E": "ausência de pontuação correta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-13",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "Já na frase “local por onde passa insetos e naturalmente é mais sujo do que outras partes da casa”, há um <u><b>erro</b></u> em",
+   "alternativas": {
+    "A": "nas duas formas verbais (passa / é), que deveriam estar no plural.",
+    "B": "na ausência da preposição “em” antes de “outras partes da casa”.",
+    "C": "na falta de vírgulas antes e depois de “naturalmente”.",
+    "D": "na falta de concordância da forma verbal “passa”.",
+    "E": "no mau emprego da forma “onde”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-14",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "“Prefira deixar os recipientes em locais mais altos, como bancadas ou em cima da mesa, do que em locais próximos ao chão, para evitar possível contaminação da água”.\n\nNesse segmento, uma substituição que está de acordo com a norma culta da língua é",
+   "alternativas": {
+    "A": "prefira / prefere.",
+    "B": "em cima / encima.",
+    "C": "do que / a.",
+    "D": "ao chão / do chão.",
+    "E": "da água / com água."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-15",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T5",
+   "comando": null,
+   "enunciado": "Um jornal apresentava a seguinte manchete:\n\n“Escolas de São Paulo vetam até escova de dente para economizar água.”\n\nRelacionando o fragmento com a manchete acima, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A manchete cita um fato que contraria a recomendação do texto.",
+    "B": "A manchete indica um meio correto de economizar água.",
+    "C": "O texto foi certamente produzido a partir do fato citado na manchete.",
+    "D": "O fato citado na manchete serve de exemplo para os leitores.",
+    "E": "O texto da manchete poderia servir de exemplo positivo para o texto."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-16",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T5",
+   "comando": null,
+   "enunciado": "“levar à panela à mesa em vez de usar um refratário”\n\nNesse segmento do texto, sobre o emprego da crase, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O emprego dos acentos graves estão corretos, embora por razões distintas.",
+    "B": "Só o primeiro caso de emprego da crase está correto.",
+    "C": "Nenhum dos acentos graves deveria ser empregado.",
+    "D": "Os empregos dos acentos estão corretos devido a motivos idênticos.",
+    "E": "Só o segundo caso do emprego da crase está correto."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-17",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T5",
+   "comando": null,
+   "enunciado": "Na frase “Escolas de São Paulo vetam <u>até</u> escova de dente para economizar água.”, o emprego do até mostra um modalizador, ou seja, um termo em que o enunciador do texto expressa uma opinião.\n\nNesse caso, a opinião é de que",
+   "alternativas": {
+    "A": "há um exagero na medida.",
+    "B": "mostra um cuidado exemplar na medida tomada.",
+    "C": "indica uma dúvida sobre o efeito pretendido.",
+    "D": "ocorrem inúmeros outros casos de economia de água.",
+    "E": "demonstra um apoio à medida tomada."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-18",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T5",
+   "comando": null,
+   "enunciado": "“levar à panela à mesa <u>em vez de</u> usar um refratário”\n\nSeria conveniente que não se confundisse a expressão sublinhada com “ao invés de”, como ocorre na seguinte frase",
+   "alternativas": {
+    "A": "“Os fregueses bebem suco se frutas em vez de água.”",
+    "B": "“Preferimos lanches em vez de grandes jantares.”",
+    "C": "“Muitos casais viajam em vez de ficar em casa.”",
+    "D": "“Comeram churrasco em vez de feijoada.”",
+    "E": "“Usam os celulares em vez de telefones fixos.”"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-19",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T5",
+   "comando": null,
+   "enunciado": "O verbo “economizar”, derivado de “economia”, é grafado com a letra Z. Assinale a opção que indica o verbo que também deve ser grafado com Z.",
+   "alternativas": {
+    "A": "fri___ar.",
+    "B": "parali___ar.",
+    "C": "pesqui___ar.",
+    "D": "bati___ar.",
+    "E": "repri___ar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-20",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a charge a seguir.\n\nSobre a charge, assinale a opção que indica a leitura <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "A imagem do chão seco intensifica a seca.",
+    "B": "O único pingo d’água indica falta de água.",
+    "C": "A gota de água também pode indicar uma lágrima.",
+    "D": "A ausência de água na torneira é uma crítica às autoridades.",
+    "E": "A cor clara do céu mostra a presença do sol intenso."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-20-0.png"
+   ]
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-21",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Analise o mapa a seguir.\n\nO mapa acima ilustra a rota das monções do sul. A linha contínua entre São Paulo e a Vila Real de Cuiabá indica o caminho terrestre, ao passo que as linhas pontilhadas indicam as rotas monçoeiras percorridas no século XVIII.\n\nA respeito do impacto da rede monçoeira no oeste luso- americano no final do período colonial, analise as afirmativas a seguir.\n\nI. O movimento monçoeiro foi uma continuação do bandeirismo paulista que, nos séculos XVI e XVII, percorreram os territórios ocidentais e atravessaram a região onde se formariam os estados de Mato Grosso e Mato Grosso do Sul. II. O mapa ilustra os itinerários das monções do sul estabelecidas em função das descobertas auríferas do rio Cuiabá, no início do século XVIII, a cargo da expedição liderada por Artur de Sá e Menezes, então governador e capitão geral do Rio, São Paulo e Minas. III. No século XVIII, as monções do sul permitiram a efetivação do povoamento da região que hoje corresponde a Mato Grosso, contribuíram para a ampliação territorial da América Portuguesa e exerceram importante papel no desenvolvimento do mercado interno e no escoamento do ouro dos territórios a oeste.\n\nAssinale:",
+   "alternativas": {
+    "A": "se somente a afirmativa I estiver correta.",
+    "B": "se somente a afirmativa II estiver correta.",
+    "C": "se somente as afirmativas I e III estiverem corretas.",
+    "D": "se somente as afirmativas II e III estiverem corretas.",
+    "E": "se todas as afirmativas estiverem corretas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-21-0.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+{
+ "lote": "fmt_027",
+ "grupos": [
+  {
+   "grupo": "g378",
+   "caderno": "cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-52",
+     "numero": 52,
+     "formato": "ME",
+     "enunciado_extraido": "Considere os dados da tabela a seguir relativos às vendas de três tipos suco na economia:\n\n<u>2021</u> <u>2022</u> Suco <u>P</u> <u>Q</u> <u>P</u> <u>Q</u> A 1 6 2 7 B 3 3 4 2 C 5 1 6 3 Na tabela, P = preço em R$ e Q = quantidade em milhões de caixas.\n\nTomando o ano de 2021 como base, e se baseando nos índices de Laspeyres correspondentes, as variações dos preços e das quantidades vendidas dos sucos entre 2021 e 2022 são, respectivamente, iguais a",
+     "alternativas_extraidas": {
+      "A": "–9,09% e +33,33%",
+      "B": "+30% e +28%.",
+      "C": "+50% e +40%.",
+      "D": "+100% e +100%.",
+      "E": "+150% e +140%."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-52-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g379",
+   "caderno": "cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-46",
+     "numero": 46,
+     "formato": "ME",
+     "enunciado_extraido": "A tabela a seguir informa os preços P e as quantidades Q de dois itens de alimentação consumidos por uma mesma unidade familiar em duas épocas distintas T1 e T2.\n\n<u>T1</u> <u>T2</u> <u>P (R$)</u> <u>Q (kg)</u> <u>P (R$)</u> <u>Q (kg)</u> <u>Arroz</u> 10 6 14 4 <u>Feijão</u> 9 4 12 3 Com base nessas informações e tomando-se T1 como base, o índice de preços de Laspeyres é",
+     "alternativas_extraidas": {
+      "A": "69,7.",
+      "B": "69,8.",
+      "C": "137,3.",
+      "D": "137,5.",
+      "E": "137,8."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-46-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g380",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-46",
+     "numero": 46,
+     "formato": "ME",
+     "enunciado_extraido": "Considere a matriz de análise estrutural apresentada na tabela a seguir, montada com o objetivo de se identificar as relações entre as variáveis de um cenário que se deseja construir.\n\n<u>y1</u> <u>y2</u> <u>y3</u> <u>y4</u> <u>y1</u> 0 1 1 2 <u>y2</u> 1 0 2 2 <u>y3</u> 3 4 0 1 y4 2 5 1 0 A partir das informações contidas na matriz, é correto concluir que a motricidade da variável y3, em relação às demais variáveis do cenário, é",
+     "alternativas_extraidas": {
+      "A": "1.",
+      "B": "2.",
+      "C": "3.",
+      "D": "4.",
+      "E": "8."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-46-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g381",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-66",
+     "numero": 66,
+     "formato": "ME",
+     "enunciado_extraido": "A tabela a seguir fornece a quantidade vendida e o preço para dois produtos.\n\nBens <u>Quantidade</u> <u>Preço (Reais)</u> <u>2018</u> <u>2019</u> <u>2020</u> <u>2018</u> <u>2019</u> <u>2020</u> 1 15 18 20 6 8 10 2 25 32 36 10 14 16 Considerando 2018 como o ano base, os índices de preço de Laspeyres são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "100; 138,24; 161,76.",
+      "B": "100; 128; 156.",
+      "C": "100; 134,5; 158,26.",
+      "D": "120; 142,58; 170,42.",
+      "E": "120; 138,24; 158,26."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-66-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g382",
+   "caderno": "agente-tecnico-economista-cns111-tipo-1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-12",
+     "numero": 12,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir ilustra dois retângulos, A e B, dispostos lado a lado de duas formas diferentes.\n\nNa Figura 1, o menor lado de B está encostado no maior lado de A, de modo que o maior lado de B, na sua parte inferior, está perfeitamente alinhado com o menor lado de A, na sua parte inferior, formando uma figura em L cujo perímetro é 32 cm. Na Figura 2, o maior lado de B está encostado no maior lado de A, de modo que o menor lado de B, na sua parte inferior, está perfeitamente alinhado com o menor lado de A, na sua parte inferior, formando uma nova figura cujo perímetro é 26 cm. No retângulo B, a diferença entre as medidas do maior lado e do menor lado vale",
+     "alternativas_extraidas": {
+      "A": "7,5 cm.",
+      "B": "6,0 cm.",
+      "C": "4,5 cm.",
+      "D": "3,0 cm.",
+      "E": "1,5 cm."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-12-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g383",
+   "caderno": "agente-tecnico-economista-cns111-tipo-1.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-57",
+     "numero": 57,
+     "formato": "ME",
+     "enunciado_extraido": "Considere as variáveis aleatórias discretas 𝑋 e 𝑌, cuja distribuição conjunta é dada pela tabela a seguir.\n\n𝑌\\𝑋 0 1 0 0,2 0,1 2 0,3 0,4 Com base nessa distribuição conjunta, a Var(𝑋) e a Cov(𝑋, 𝑌) são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "0,25 e 0,10.",
+      "B": "0,50 e 0,10.",
+      "C": "0,25 e 0,00.",
+      "D": "0,20 e 0,20.",
+      "E": "0,50 e 0,00."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-57-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g384",
+   "caderno": "101_IRBRCACDOBJ_002_01.pdf",
+   "materia": "Política Internacional",
+   "contexto_extraido": "Tendo em vista a grande relevância econômica e política do MERCOSUL para o Brasil, julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-169",
+     "numero": 169,
+     "formato": "CE",
+     "enunciado_extraido": "Apesar de ter sido assinado um Acordo-Quadro sobre o Meio Ambiente em 2001, o MERCOSUL não possui legislação ou políticas comuns que promovam efetivamente o desenvolvimento sustentável, o que pode ser agravado pelas posturas recentes do governo argentino.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-169-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g385",
+   "caderno": "assessoramento_em_orcamentos_orcamento_e_analise_economicae4cns02_tipo_1.pdf",
+   "materia": "Políticas Públicas",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-39",
+     "numero": 39,
+     "formato": "ME",
+     "enunciado_extraido": "A avaliação de políticas públicas tem como objeto de estudo as decisões políticas e os programas de ação dos governos.\n\nCom relação às teorias e modelos de análise contemporâneos de políticas públicas, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) No modelo de coligações de causa ou de interesse (Advocacy Coalition Framework - ACF), se analisa de que forma as questões são reconhecidas e os motivos que as levam a compor a agenda do governo. ( ) No modelo sequencial, as políticas públicas são tomadas como resultado de um processo que se desenvolve em etapas, em um ciclo político que se repete. ( ) No modelo do equilíbrio interrompido, o foco está voltado para a mudança de imagem da política pública.\n\nAs afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "F, V e F.",
+      "B": "F, V e V.",
+      "C": "V, F e F.",
+      "D": "V, V e F.",
+      "E": "V, F e V."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-39-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g386",
+   "caderno": "038_ANM_CG1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Considerando a proposição P: “Não prometo que você voltará, e, se voltar, não será o mesmo.”, julgue os itens seguintes, em relação a aspectos da lógica sentencial dessa proposição.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_CG1_01-47",
+     "numero": 47,
+     "formato": "CE",
+     "enunciado_extraido": "A tabela-verdade referente à proposição P possui mais de 15 linhas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_CG1_01-47-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_CG1_01-47-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g387",
+   "caderno": "038_ANM_CG4_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Considerando a proposição P: “Se o bem é bom, bonito e barato, eu gosto.”, julgue os itens que se seguem, relativos a aspectos da lógica sentencial dessa proposição.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_CG4_01-50",
+     "numero": 50,
+     "formato": "CE",
+     "enunciado_extraido": "A tabela-verdade da proposição P possui mais de 15 linhas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_CG4_01-50-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_CG4_01-50-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g388",
+   "caderno": "992_CAGEPA_009_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "O gráfico abaixo descreve uma economia que pode produzir diversas combinações dos produtos A e B conforme a fronteira de possibilidades de produção ilustrada.",
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-31",
+     "numero": 31,
+     "formato": "ME",
+     "enunciado_extraido": "Assinale a opção correta de acordo com os dados apresentados no texto 9A1.",
+     "alternativas_extraidas": {
+      "A": "Apenas a 4 é uma combinação de produção possível e eficiente.",
+      "B": "Apenas as combinações 1, 2 e 3 são combinações de produção possíveis e eficientes.",
+      "C": "Apenas as combinações 1, 2, 3 e 4 são combinações de produção possíveis e eficientes.",
+      "D": "Apenas a 5 é uma combinação de produção possível e eficiente.",
+      "E": "Todas as combinações são combinações de produção possíveis e eficientes."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAGEPA_24-992_CAGEPA_009_01-31-0.png"
+     ]
+    },
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-32",
+     "numero": 32,
+     "formato": "ME",
+     "enunciado_extraido": "Considerando os dados apresentados no texto 9A1, assinale a opção correta a respeito do custo de oportunidade de se produzir A ou B.",
+     "alternativas_extraidas": {
+      "A": "O deslocamento da combinação 2 para a combinação 5 requer a ocorrência de um avanço tecnológico na produção de A, deslocando-se a fronteira de possibilidades de produção para fora.",
+      "B": "O deslocamento da combinação 3 para a combinação 2 é resultado de uma contração da economia.",
+      "C": "O custo de oportunidade de se produzir A ou B é constante ao longo da fronteira de possibilidades de produção.",
+      "D": "O custo de oportunidade de se produzir B, calculado em termos do quanto se deixa de produzir de A, é maior na combinação 1 do que na combinação 3.",
+      "E": "O deslocamento da combinação 1 para a combinação 4 requer o uso mais eficiente dos fatores de produção."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAGEPA_24-992_CAGEPA_009_01-32-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g389",
+   "caderno": "893_DATAPREV_CG1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "P1: “Se houver resistência de populares ou depredação de patrimônio, a polícia agirá.” P2: “Se a polícia agir, a ambulância será necessária.” P3: “Não houve depredação de patrimônio, mas a ambulância foi necessária.” C: “Houve resistência de populares.” Tomando por referência as proposições precedentes, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-32",
+     "numero": 32,
+     "formato": "CE",
+     "enunciado_extraido": "A tabela-verdade da proposição P1 tem menos de 6 linhas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_CG1_01-32-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-DATAPREV_23-893_DATAPREV_CG1_01-32-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g390",
+   "caderno": "393_EBSERHADMINISTRATIVACB1__PAG_3.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Uma pesquisa revelou características da população de uma pequena comunidade composta apenas por casais e seus filhos. Todos os casais dessa comunidade são elementos do conjunto AcBcC, em que A = {casais com pelo menos um filho com mais de 20 anos de idade}; B = {casais com pelo menos um filho com menos de 10 anos de idade}; C = {casais com pelo menos 4 filhos}.\n\nConsiderando que n(P) indique a quantidade de elementos de um conjunto P, suponha que n(A) = 18; n(B) = 20; n(C) = 25; n(A1B) = 13; n(A1C) = 11; n(B1C) = 12 e n(A1B1C) = 8. O diagrama a seguir mostra essas quantidades de elementos. Com base nas informações e no diagrama precedentes, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-36",
+     "numero": 36,
+     "formato": "CE",
+     "enunciado_extraido": "Pelo menos 30 casais dessa comunidade têm 2 ou mais filhos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-36-0.png"
+     ]
+    },
+    {
+     "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-37",
+     "numero": 37,
+     "formato": "CE",
+     "enunciado_extraido": "Se um casal dessa comunidade for escolhido ao acaso, então a probabilidade de ele ter menos de 4 filhos será superior a 0,3.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-37-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-37-1.png"
+     ]
+    },
+    {
+     "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-38",
+     "numero": 38,
+     "formato": "CE",
+     "enunciado_extraido": "A referida comunidade é formada por menos de 180 pessoas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-38-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-38-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g391",
+   "caderno": "9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "No que concerne à lógica proposicional, julgue os itens que se seguem, considerando que as letras maiúsculas representem proposições simples e que os demais símbolos utilizados sejam os símbolos lógicos comuns.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-25",
+     "numero": 25,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que as primeiras três colunas da tabela-verdade da proposição lógica P → (R ˄ Q) sejam as apresentadas a seguir. Nesse caso, a última coluna dessa tabela-verdade apresentará valores V ou F, tomados de cima para baixo, na seguinte sequência: V - F - V - F - V - V - V - F.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-25-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-25-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g392",
+   "caderno": "727_MPC_SC_SERVIDOR_CB1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Considere as proposições P1, P2 e P3 a seguir e a conclusão C subsequente. P1: “Se o fiador toma uma decisão que prejudica as finanças do devedor, este fica sem condições de pagar a dívida.” P2: “Se o devedor fica sem condições de pagar a dívida, o fiador é chamado a quitar o débito.” P3: “Se o fiador é chamado a quitar o débito, suas finanças ficam prejudicadas.” C: “Se o fiador toma uma decisão que prejudica as finanças do devedor, as finanças do fiador ficam prejudicadas.” Tendo como referência essas proposições e a referida conclusão, julgue os itens a seguir, à luz da lógica sentencial.",
+   "questoes": [
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-26",
+     "numero": 26,
+     "formato": "CE",
+     "enunciado_extraido": "A tabela-verdade associada à proposição P1 tem 16 linhas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-26-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-26-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g393",
+   "caderno": "727_MPC_SC_SERVIDOR_CB1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "À luz da Lei Complementar Estadual nº. 297/2005, que dispõe sobre o quadro de pessoal, os cargos, as funções e os vencimentos dos servidores da Procuradoria-Geral junto ao TCE/SC, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-33",
+     "numero": 33,
+     "formato": "CE",
+     "enunciado_extraido": "O adicional de pós-graduação pode ser de 15%, 20% e 25%, porcentagens essas que correspondem, respectivamente, aos graus de especialização, de mestrado e de doutorado.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-33-0.png"
+     ]
+    },
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-34",
+     "numero": 34,
+     "formato": "CE",
+     "enunciado_extraido": "O cargo de provimento em comissão é destinado às atividades de direção, chefia e assessoramento, sendo declarado de livre nomeação e exoneração, podendo ser criado por lei ou outro meio legalmente previsto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-34-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-34-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g394",
+   "caderno": "701_POLC_AL_CB1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Considere os conectivos lógicos usuais e assuma que as letras maiúsculas representam proposições lógicas simples. Com base nessas informações, julgue os itens seguintes relativos à lógica proposicional.",
+   "questoes": [
+    {
+     "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-19",
+     "numero": 19,
+     "formato": "CE",
+     "enunciado_extraido": "Considere também que as primeiras três colunas da tabela-verdade da proposição lógica P ⇒ (Q ˄ R) sejam iguais a: Nesse caso, a última coluna dessa tabela-verdade apresenta exatamente três valores V.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-POLC_AL_22-701_POLC_AL_CB1_01-19-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g395",
+   "caderno": "059_SEFAZRJANALISTA_CG_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-43",
+     "numero": 43,
+     "formato": "ME",
+     "enunciado_extraido": "Assinale a opção correta no que se refere a um empréstimo contratado pelo sistema francês de amortização (tabela Price).",
+     "alternativas_extraidas": {
+      "A": "O valor da parcela é crescente devido à capitalização mensal dos juros.",
+      "B": "Os juros das parcelas são decrescentes ao longo do prazo do financiamento.",
+      "C": "As parcelas são iguais durante todo o período do financiamento, com redução gradual dos juros e aumento gradual da amortização.",
+      "D": "A amortização é igual durante todo o período do financiamento, com redução gradual dos juros e aumento gradual da amortização.",
+      "E": "Os juros incidentes sobre cada parcela são crescentes ao longo do tempo."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-43-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g396",
+   "caderno": "059_SEFAZRJANALISTA_CG_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "João foi jantar na casa de amigos e, ao perceber que seria servido bife, proferiu a seguinte afirmação: “Só como bife cozido ou bem passado.”.",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-49",
+     "numero": 49,
+     "formato": "ME",
+     "enunciado_extraido": "Com base no texto CG1A9, assinale a opção que apresenta o número de linhas da tabela-verdade associada à proposição expressa por João.",
+     "alternativas_extraidas": {
+      "A": "2",
+      "B": "4",
+      "C": "8",
+      "D": "16",
+      "E": "32"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-49-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g397",
+   "caderno": "B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "P: “Se sou livre, faço o que não quero.”",
+   "questoes": [
+    {
+     "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-28",
+     "numero": 28,
+     "formato": "ME",
+     "enunciado_extraido": "Considerando o texto CG1A6, assinale a opção que apresenta o número de linhas da tabela-verdade associada à proposição P.",
+     "alternativas_extraidas": {
+      "A": "4",
+      "B": "8",
+      "C": "16",
+      "D": "32",
+      "E": "64"
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-28-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g398",
+   "caderno": "848_SEFIN_CE_ANALISTA_CG1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "“P: Se me dá trabalho excessivo ou suja o meu carro, não levo as mudas das plantas.” Considerando a proposição P precedente, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-13",
+     "numero": 13,
+     "formato": "CE",
+     "enunciado_extraido": "A tabela-verdade associada à proposição P tem menos de dez linhas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-13-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

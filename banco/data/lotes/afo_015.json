@@ -1,0 +1,534 @@
+{
+ "lote": "afo_015",
+ "materia_esperada": "AFO e Orçamento Público",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-40",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A seguir, são apresentadas subdivisões da dívida pública. Com base na sua duração, marque 1 para dívida flutuante e 2 para dívida fundada:\n\n( ) Débitos de tesouraria. ( ) Depósitos. ( ) Serviços da dívida a pagar. ( ) Compromissos exigidos superior a 12 meses.\n\nA numeração correta na ordem apresentada é",
+   "alternativas": {
+    "A": "1 – 1 – 2 – 2.",
+    "B": "1 – 1 – 1 – 2.",
+    "C": "2 – 1 – 1 – 2.",
+    "D": "2 – 2 – 1 – 1.",
+    "E": "1 – 2 – 2 – 1."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-41",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sobre a sequência das etapas do processo orçamentário e as suas respectivas ocorrências econômicas, assinale a opção que apresenta a ordem correta.",
+   "alternativas": {
+    "A": "Previsão, arrecadação, recolhimento e lançamento.",
+    "B": "Lançamento, arrecadação, previsão e recolhimento.",
+    "C": "Lançamento, previsão, recolhimento e arrecadação.",
+    "D": "Previsão, lançamento, arrecadação e recolhimento.",
+    "E": "Previsão, arrecadação, lançamento e recolhimento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-42",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As receitas públicas são os ingressos de recursos financeiros arrecadados pelo Estado com a finalidade de atender às despesas públicas. Para tanto, são ordenadas segundo classificações.\n\nQuanto à classificação por afetação patrimonial, as receitas públicas são divididas em",
+   "alternativas": {
+    "A": "efetivas e não efetivas.",
+    "B": "ordinárias e extraordinárias.",
+    "C": "corrente e capital.",
+    "D": "originárias e derivadas.",
+    "E": "orçamentárias e extraorçamentárias."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-51",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com o intuito de aumentar taxa de escolaridade na região “X” do país, o Governo contemplou em seu orçamento ações vinculadas a programas educacionais na região. Essas ações serão financiadas por meio de recursos captados por meio da cobrança de impostos de características progressivas nas regiões mais ricas do país.\n\nEssas ações relacionam-se diretamente à função orçamentária",
+   "alternativas": {
+    "A": "alocativa.",
+    "B": "distributiva.",
+    "C": "estabilizadora.",
+    "D": "social.",
+    "E": "econômica."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-52",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O orçamento tradicional ou clássico é o documento que prevê a receita e autoriza as despesas, com ênfase",
+   "alternativas": {
+    "A": "nas metas.",
+    "B": "no gasto.",
+    "C": "no controle.",
+    "D": "no planejamento.",
+    "E": "no desempenho organizacional."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-53",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Relacione as técnicas orçamentárias listadas a seguir a suas respectivas explicações.\n\n( ) Tem como ênfase a eficiência e 1. orçamento considera toda despesa como nova. incremental ( ) Feito através de ajustes marginais nos 2. orçamento itens de receitas e despesas. programa ( ) Integra planejamento e orçamento 3. orçamento com objetivos e metas a alcançar. base zero ( ) Estimula o exercício da cidadania e o 4. orçamento compromisso da população com o participativo bem público.\n\nAssinale a opção que apresenta a relação correta, segundo a ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "1 – 3 – 2 – 4.",
+    "C": "2 – 4 – 3 – 1.",
+    "D": "3 – 1 – 2 – 4.",
+    "E": "3 – 1 – 4 – 2."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-54",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Lei nº 4.320/64, “todas as receitas e despesas constarão da Lei de Orçamento pelos seus totais, vedadas quaisquer deduções.”\n\nEssa vedação relaciona-se ao princípio orçamentário",
+   "alternativas": {
+    "A": "da clareza.",
+    "B": "do equilíbrio.",
+    "C": "do orçamento bruto.",
+    "D": "da uniformidade.",
+    "E": "da universalidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-55",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à Lei Orçamentária, assinale a opção que indica a <u><b>exceção</b></u> ao princípio da exclusividade contida na Constituição Federal.",
+   "alternativas": {
+    "A": "Abertura de créditos suplementares e especiais.",
+    "B": "Abertura de créditos especiais e extraordinários.",
+    "C": "Abertura de créditos suplementares e contratação de operações de crédito.",
+    "D": "Contratação de operações de crédito e abertura de créditos especiais.",
+    "E": "Contratação de operações de crédito e abertura de créditos extraordinários."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-56",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Lei nº 4.320/64, as autorizações de despesa não computadas ou insuficientemente dotadas na Lei de Orçamento são créditos adicionais.\n\nEm relação à abertura de créditos adicionais classificados como extraordinários, assinale a opção correta.",
+   "alternativas": {
+    "A": "São destinados ao reforço de dotação orçamentária.",
+    "B": "Em termos de gestão, refletem uma falha na programação.",
+    "C": "Por serem urgentes e inadiáveis, não estão sujeitos a limites.",
+    "D": "Serão abertos por decreto do Poder Executivo, que deles dará imediato conhecimento ao Poder Legislativo.",
+    "E": "Sua abertura depende da indicação prévia da fonte de recursos que garantirá os créditos necessários."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-57",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os créditos adicionais necessitam de recursos para pagamento das despesas.\n\nAssinale a opção que indica a fonte de recursos para créditos adicionais que <u><b>não</b></u> altera o orçamento anual.",
+   "alternativas": {
+    "A": "Superávit financeiro.",
+    "B": "Excesso de arrecadação.",
+    "C": "Operações de crédito.",
+    "D": "Recursos decorrentes de veto.",
+    "E": "Reserva de contingência."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-58",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O <u>plano plurianual,</u> considerando o mandato presidencial com início em 01/01/2019 e término em 31/12/2022, tem vigência de",
+   "alternativas": {
+    "A": "três anos, de 2019 a 2021.",
+    "B": "três anos, de 2020 a 2022.",
+    "C": "quatro anos, de 2019 e 2022.",
+    "D": "quatro anos, de 2020 a 2023.",
+    "E": "cinco anos, de 2019 a 2023."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-59",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à <u>lei orçamentária anual</u> analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O orçamento da seguridade social abrange todas as entidades e órgãos a ela vinculados, da administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público. ( ) O orçamento fiscal é referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público. ( ) O orçamento de investimento diz respeito a empresas em que a União, direta ou indiretamente, detém a maioria do capital social com direito a voto.\n\nAs afirmativas são, segundo a ordem apresentada, respectivamente,",
+   "alternativas": {
+    "A": "V – V – V.",
+    "B": "V – F – V.",
+    "C": "F – V – V.",
+    "D": "V – V – F.",
+    "E": "F – F – F."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-60",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O ciclo orçamentário compreende o período em que as atividades típicas do Orçamento Público são processadas.\n\nSobre a <u>fase de avaliação</u>, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Verifica a conformidade e propõe ações corretivas, com foco retrospectivo.",
+    "B": "Realiza estudos onde são definidas prioridades e fixados objetivos com foco retrospectivo.",
+    "C": "Analisa a conveniência, oportunidade e necessidade da execução das despesas autorizadas, com foco prospectivo.",
+    "D": "Estima recursos financeiros necessários à realização das políticas públicas inseridas no orçamento sob a ótima de programas, com foco prospectivo.",
+    "E": "Visa ao aperfeiçoamento da gestão e avalia os"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-63",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O orçamento público é uma área de estudo que interessa a várias disciplinas, o que garante ao orçamento suas diferentes naturezas: política, econômica, administrativa, jurídica, contábil, financeira. As variadas naturezas encaminham diferentes finalidades para os orçamentos públicos, inclusive evoluções nas finalidades ao longo do tempo.\n\nCom relação à evolução conceitual do orçamento público, analise os itens a seguir.\n\nI. As normas que disciplinam o orçamento público em cada país resultam de embates sociais e econômicos. II. Nem sempre o orçamento público esteve orientado para a administração. III. O orçamento público visto como o resultado do processo de avaliação de demandas e de escolha entre alternativas ressalta a sua natureza política.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, apenas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-64",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Orçamentos são regularmente elaborados por entes públicos em todos os lugares. O modelo de orçamento incremental pode ser estendido de maneira ampla a outros países a partir da teoria comparativa de processos orçamentários. Há várias diferenças significativas entre os processos orçamentários: tamanho, riqueza, previsibilidade e cultura política. Com base nas variáveis riqueza e previsibilidade, Wildavsky propõe que sejam considerados cinco processos orçamentários, indicados de forma esquemática no quadro a seguir.\n\nCom relação aos cinco processos apontados por Wildavsky, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Quando o processo orçamentário se desenvolve em ambiente que combina riqueza e previsibilidade elaboram-se orçamentos incrementais. ( ) Quando o processo orçamentário se desenvolve em países pobres, caracterizados pela falta de recursos e com ambientes e comportamentos imprevisíveis, os orçamentos são condicionados pelas receitas. ( ) A incerteza e a instabilidade política retiram as condições necessárias para o processo incremental e os orçamentos tornam-se repetitivos.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F, V e F.",
+    "B": "F, V e V.",
+    "C": "V, F e F.",
+    "D": "V, V e F.",
+    "E": "V, F e V."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-64-0.png"
+   ]
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-65",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com o Art. 36 da Lei nº 4.320/1964, consideram-se Restos a Pagar as despesas empenhadas, mas não pagas, até 31 de dezembro, distinguindo-se as processadas das não processadas.\n\nSobre os Restos a Pagar, sob a ótica da Lei de Responsabilidade Fiscal (LRF), destaca-se",
+   "alternativas": {
+    "A": "a obrigatoriedade, para o gestor público, de cancelar os valores inscritos em Restos a Pagar e não pagos, seja pela prescrição do direito ou pelo não cumprimento da fase da liquidação.",
+    "B": "a vedação, ao gestor público, de contrair obrigação de despesa nos últimos oito meses de mandato, sem lastro financeiro que permita o respectivo pagamento no exercício subsequente.",
+    "C": "a obrigatoriedade, para o gestor público, de efetuar o pagamento de despesa inscrita em Restos a Pagar, seja Processado ou não Processado, preferencialmente, no ano seguinte ao da sua inscrição, com base na liquidação da despesa, ou seja, a partir da entrega do objeto do empenho.",
+    "D": "a obrigatoriedade da prescrição das despesas inscritas em Restos a Pagar, após cinco anos a partir da liquidação da respectiva despesa.",
+    "E": "a vedação, ao gestor público, de contrair obrigação de despesa no último quadrimestre de mandato, sem lastro financeiro que permita o respectivo pagamento no exercício subsequente."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-66",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os Princípios Orçamentários visam a estabelecer diretrizes norteadoras básicas, a fim de conferir racionalidade, eficiência e transparência para os processos de elaboração, execução e controle do orçamento público. Válidos para os Poderes Executivo, Legislativo e Judiciário de todos os entes federativos – União, estados, Distrito Federal e municípios –, são estabelecidos e disciplinados por normas constitucionais, infraconstitucionais e pela doutrina.\n\nNesse sentido, integram o Manual de Contabilidade Aplicada ao Setor Público (MCASP) os princípios orçamentários cuja existência e aplicação derivem de normas jurídicas.\n\nEm relação ao tema, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Totalidade determina existência de orçamento único para cada ente federado com a finalidade de se evitarem múltiplos orçamentos paralelos dentro da mesma pessoa política.",
+    "B": "Exclusividade determina ao Poder Público fazer ou deixar de fazer somente aquilo que a lei expressamente autorizar.",
+    "C": "Publicidade determina registrar receitas e despesas na Lei Orçamentária Anual pelo valor total e bruto.",
+    "D": "Não-Vinculação da Receita de Impostos determina que a Lei Orçamentária Anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa.",
+    "E": "Universalidade determina existência de orçamento único para cada ente federado com a finalidade de se evitarem múltiplos orçamentos paralelos dentro da mesma pessoa política."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-67",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De iniciativa privativa do chefe do poder executivo, o projeto de lei do Plano Plurianual (PPA) é encaminhado às casas legislativas nos prazos estabelecidos nas constituições e nas leis orgânicas.\n\nCom relação ao PPA, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Na União, a data de encaminhamento e o período de apreciação do projeto de lei do PPA no Congresso Nacional são os mesmos do projeto da Lei Orçamentária Anual. ( ) Na União, diferentemente do que ocorre com outros projetos de leis do sistema orçamentário, o projeto de lei do PPA é objeto de discussão, apresentação e aprovação de emendas e votação no âmbito da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO) e, após, votação final em sessão do Congresso Nacional. ( ) Nos estados e municípios há a necessidade de uma comissão permanente, aos moldes da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO), para tratar das matérias orçamentárias.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F, V e F.",
+    "B": "F, V e V.",
+    "C": "V, F e F.",
+    "D": "V, V e F.",
+    "E": "V, F e V."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-68",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Na apreciação das matérias orçamentárias, os integrantes das casas Legislativas cumprem variada agenda que envolve estudos e análises, discussões e consultas, solicitações de informações e participação em audiências públicas realizadas com autoridades e especialistas com o objetivo de esclarecer a matéria em apreciação. A Constituição Federal de 1988 restabeleceu a capacidade legislativa de emendar o projeto de Lei Orçamentária Anual (LOA), particularmente com relação ao aumento ou à criação de novas despesas.\n\nAs emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem podem ser aprovadas caso",
+   "alternativas": {
+    "A": "indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, excluídas as que incidem sobre dotações para pessoal e seus encargos, serviço da dívida e transferências tributárias constitucionais para Estados, Municípios e Distrito Federal.",
+    "B": "decorra aumento de despesa global ou de cada órgão, fundo, projeto ou programa.",
+    "C": "anulem dotações que envolvem gastos com pessoal e encargos, serviço da dívida e transferências tributárias intergovernamentais.",
+    "D": "sejam compatíveis com o plano plurianual ou com a lei de diretrizes orçamentárias.",
+    "E": "indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, incluídas as que incidem sobre dotações para pessoal e seus encargos, serviço da dívida e transferências tributárias constitucionais para Estados, Municípios e Distrito Federal."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-74",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Emenda à Constituição do Estado Alfa foi aprovada e promulgada determinando que parcela das despesas fixadas na Lei Orçamentária Anual (LOA) estadual seria definida por meio do mecanismo do orçamento participativo, sendo obrigatória sua inclusão no projeto de LOA em atenção à participação popular como instrumento de democracia direta.\n\nAcerca desse cenário, à luz da Constituição Federal de 1988 e da jurisprudência do STF sobre o tema, tal previsão em Emenda à Constituição Estadual",
+   "alternativas": {
+    "A": "vincula o Poder Executivo a inserir a parcela fixada por participação popular na elaboração do projeto da LOA, bem como vincula a executar a parcela definida pelo mecanismo do orçamento participativo.",
+    "B": "vincula o Poder Executivo a inserir a parcela fixada por participação popular na elaboração do projeto da LOA, mas não vincula na execução da parcela definida pelo mecanismo do orçamento participativo.",
+    "C": "gera para o chefe do Poder Executivo a obrigação de apresentar ao Legislativo justificativa com as razões que impossibilitem a inserção da parcela fixada por participação popular na elaboração do projeto da LOA.",
+    "D": "ao configurar mecanismo de democracia direta, caso a parcela fixada por participação popular não seja inserida na elaboração do projeto da LOA, poderá se configurar crime de responsabilidade do chefe do Poder Executivo.",
+    "E": "ainda que configure instrumento de democracia direta, não é vinculante ao Poder Executivo na elaboração do projeto da LOA."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-75",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ao final do terceiro bimestre de certo ano, o Poder Executivo da União verificou que a realização da receita poderá não comportar o cumprimento das metas de resultado primário estabelecidas no Anexo de Metas Fiscais. Diante disso, notificou os demais Poderes da União e o Ministério Público para que tomassem as medidas de responsabilidade fiscal cabíveis em face dessa situação.\n\nDiante desse cenário, e à luz da Lei de Responsabilidade Fiscal e da jurisprudência do Supremo Tribunal Federal, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os Poderes e o Ministério Público promoverão, por ato próprio e nos montantes necessários, nos trinta dias subsequentes, limitação de empenho e movimentação financeira, segundo os critérios fixados pela lei orçamentária anual.",
+    "B": "No caso de os Poderes Legislativo e Judiciário e o Ministério Público não promoverem a limitação de empenho e movimentação financeira, é o Poder Executivo autorizado a limitar os valores financeiros destes segundo os critérios fixados pela lei de diretrizes orçamentárias.",
+    "C": "No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas.",
+    "D": "Poderão ser objeto de limitação as despesas destinadas ao pagamento do serviço da dívida.",
+    "E": "Poderão ser objeto de limitação as despesas relativas à inovação e ao desenvolvimento científico e tecnológico custeadas por fundo criado para tal finalidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-76",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em 2013, a Constituição do Estado Alfa foi emendada para prever que as emendas individuais ao projeto de lei orçamentária anual estadual (LOA) serão aprovadas no limite de 1,2% da receita corrente líquida estadual (RCL) prevista no projeto encaminhado pelo Poder Executivo, sendo que a metade deste percentual será destinada a ações e serviços públicos de saúde.\n\nDiante desse cenário, à luz da Constituição Federal de 1988 (CF/1988) e da jurisprudência do STF, tal Emenda Constitucional do Estado Alfa",
+   "alternativas": {
+    "A": "não poderia ter estabelecido tais emendas parlamentares individuais impositivas.",
+    "B": "contrariou o percentual da RCL previsto na atual CF/1988 para destinação a tais emendas parlamentares individuais.",
+    "C": "dispôs de modo diverso da atual CF/1988 acerca da destinação de metade dos recursos destas emendas parlamentares individuais a ações e serviços públicos de saúde.",
+    "D": "somente poderia ter previsto emendas parlamentares impositivas coletivas ou de bancadas.",
+    "E": "somente por lei ordinária, e não por emenda à Constituição Estadual, tal vinculação poderia ter sido feita."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-77",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Dívida Ativa da União configura o conjunto dos créditos devidos à Fazenda Pública Nacional por terceiros e que ainda não foram espontaneamente pagos.\n\nAcerca da classificação das espécies de créditos que se inserem na Dívida Ativa da União, à luz da Lei nº 4.320/1964, interpretada conforme a Constituição Federal de 1988, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "compõem a Dívida Ativa Tributária tanto os créditos provenientes de empréstimos compulsórios como os provenientes das taxas de ocupação.",
+    "B": "compõem a Dívida Ativa Tributária tanto os créditos provenientes de empréstimos compulsórios como os provenientes dos laudêmios.",
+    "C": "compõem a Dívida Ativa Tributária tanto os créditos provenientes de custas processuais como os provenientes dos foros.",
+    "D": "compõem a Dívida Ativa Não Tributária tanto os créditos provenientes de laudêmios como os provenientes das taxas de ocupação.",
+    "E": "compõem a Dívida Ativa Não Tributária tanto os créditos provenientes de meras multas tributárias como os provenientes das multas de trânsito."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-78",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Apurou-se que, em um período de 12 meses, a relação entre despesas correntes e receitas correntes no Estado Alfa ficou em 90%.\n\nDiante desse cenário, e à luz do atual texto da Constituição Federal de 1988, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O Tribunal de Contas Estadual fica proibido de conceder, a qualquer título, vantagem, aumento, reajuste ou adequação de remuneração a seus membros.",
+    "B": "A Defensoria Pública estadual fica proibida de criar cargo, emprego ou função que implique aumento de despesa.",
+    "C": "O Ministério Público Estadual fica proibido de alterar a sua estrutura de carreira se tal alteração implicar aumento de despesa.",
+    "D": "O Governador poderá, por decreto com vigência imediata, proibir a alteração de estrutura de carreira que implique aumento de despesa apenas do Poder Executivo, sem que o Legislativo possa alterar tal decisão.",
+    "E": "Ao Estado Alfa poderá ser concedida garantia por parte da União."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-79",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Presidente da República, após encaminhar ao Congresso Nacional o projeto da Lei Orçamentária Anual (LOA) de um certo ano, desejou fazer uma alteração no referido projeto. Este, contudo, já se encontrava na Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO).\n\nDiante desse cenário, à luz da Resolução do Congresso Nacional nº 1/2006, assinale a afirmativa correta acerca de tal modificação.",
+   "alternativas": {
+    "A": "A proposta de modificação do projeto de LOA enviada pelo Presidente da República ao Congresso Nacional somente será apreciada se recebida até a distribuição do Relatório Preliminar na CMO.",
+    "B": "A proposta de modificação do projeto de LOA enviada pelo Presidente da República ao Congresso Nacional somente será apreciada se recebida até a data da realização das audiências públicas na CMO.",
+    "C": "Os pedidos para correção da programação orçamentária do projeto de LOA, originários de órgãos do Executivo, somente serão examinados pelos Relatores se solicitados pelo Ministro de Estado da área correspondente, com a comprovação da ocorrência de erro ou omissão de ordem técnica ou legal.",
+    "D": "A mensagem do Presidente da República encaminhando as revisões do projeto de LOA será recebida no Congresso Nacional pelo Presidente da Câmara dos Deputados.",
+    "E": "A mensagem do Presidente da República encaminhando as revisões do projeto de LOA será remetida à CMO até 72 (setenta e duas) horas após a comunicação de seu recebimento às Casas do Congresso Nacional."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

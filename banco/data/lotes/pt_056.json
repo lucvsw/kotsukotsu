@@ -1,0 +1,524 @@
+{
+ "lote": "pt_056",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\n\nLeia o texto abaixo, sobre <u>gestão e governança</u>. A governança não se confunde com gestão: enquanto a <u>gestão executa atividades e processos, a governança</u> direciona, define políticas, estabelece prioridades e supervisiona resultados, garantindo que os objetivos organizacionais da empresa sejam alcançados de forma ética e eficiente . Ela envolve a definição de responsabilidades, a alocação de recursos e a criação de mecanismos de controle de atividades e monitoramento.",
+  "T2": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\n\nUm Analista de Negócios de TI desempenha um papel crucial em unir a tecnologia e os objetivos empresariais. Este profissional é responsável por garantir que as soluções de TI estejam alinhadas com as necessidades e objetivos empresariais, promovendo assim eficiência e inovação. Dentro da categoria de alinhamento entre TI e negócios, o Analista de Negócios de TI (IT BA) identifica áreas de melhoria, documenta requisitos e garante que as soluções tecnológicas sejam implementadas de forma eficaz para aprimorar os processos estruturais das empresas modernas.",
+  "T3": "TEXTO 1 – O mito da maioridade penal Marcelo Freixo, O Globo, 02/04/2015 “Quando falo sobre redução da maioridade penal, costumo dizer que a sociedade precisa decidir em que banco quer ver a juventude. Se no banco da escola ou no banco dos réus. Anteontem, o Congresso Nacional sinalizou que prefere a segunda opção. A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou a constitucionalidade da PEC que reduz a maioridade penal de 18 para 16 anos”.",
+  "T4": "TEXTO 2 - O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção. Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica. Os poderes públicos, inclusive o Judiciário, estão em dívida com a sociedade por conta da inobservância do estatuto em sua integralidade.\n\nReconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente. (Aloysio Nunes Ferreira, Época)."
+ },
+ "questoes": [
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-4",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o texto a seguir. Quem governa uma instituição pública ou privada é sempre objeto do ódio e das queixas dos governados. Os homens estão sempre descontentes porque estão sempre infelizes. Por isso ficam descontentes com o próprio Estado, e também por isso ficam descontentes com quem o governa... Entretanto, no que concerne ao ato de governar, infelizmente existem apenas duas alternativas realmente sensatas: ou abster-se do governo, seja ele público ou privado, ou administrá-lo totalmente em vantagem própria e não dos governados. Leopardi, Giácomo. Ensaísta italiano. As opções a seguir apresentam observações de caráter linguístico sobre o texto. Assinale a única observação <u><b>incorreta</b></u><b>.</b>",
+   "alternativas": {
+    "A": "Os adjetivos “pública ou privada” são de conteúdo subjetivo, expressando uma opinião do enunciador do texto.",
+    "B": "O segundo período do texto traz uma justificativa para o que é afirmado no período anterior.",
+    "C": "O termo “e também” traz uma redundância, que é normalmente aceita.",
+    "D": "As duas ocorrências de “por isso” mostram o mesmo antecedente.",
+    "E": "O termo “Entretanto” traz o valor de oposição."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-5",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os que trabalham em espaços profissionais em que inserem textos devem preocupar-se com a correção gramatical. Entre as frases a seguir, assinale a que se mostra integralmente correta.",
+   "alternativas": {
+    "A": "Vimos hoje aqui depois das aulas.",
+    "B": "Vieram ela e eu para a festa no mesmo táxi.",
+    "C": "Os policiais requiseram nossos documentos.",
+    "D": "Não restou nenhum segredo entre eu e meu advogado.",
+    "E": "As autoridades interviram nos problemas políticos surgidos na semana passada."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-6",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta o único texto coerente.",
+   "alternativas": {
+    "A": "Na Europa, nesta época, faz muito frio: vamos comprar roupas mais leves.",
+    "B": "A verdade é que ninguém pretende descobrir nada com essas investigações.",
+    "C": "A despeito dos altos preços dos restaurantes, não comemos fora durante a semana.",
+    "D": "Nessas situações há duas coisas a fazer: dirigir-se imediatamente a uma delegacia.",
+    "E": "Ela não sabia desde que momento de sua vida ela trazia aquela marca de nascença na testa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-7",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir mostram um termo sublinhado que se refere a um termo anterior, estabelecendo coesão na frase. Assinale a opção em que a identificação do antecedente do termo sublinhado está correta.",
+   "alternativas": {
+    "A": "A morte é um jeito de a natureza <u>lhe</u> dizer para pegar leve. / a natureza.",
+    "B": "Que apertada é a porta e que estreito o caminho <u>que</u> conduz à vida. / a porta.",
+    "C": "Todo homem deveria ser incendiário até os 25 anos de idade e bombeiro <u>daí</u> em diante. / 25 anos.",
+    "D": "O jovem não raciocina, age; o velho raciocina e põe os outros para agirem em <u>seu</u> lugar. / o jovem.",
+    "E": "Qual pode ser a vida que começa pelos gritos da mãe, <u>que</u> a dá, e os choros do filho que a recebe. / a vida."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-8",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As opções a seguir apresentam frases em que há a repetição de uma mesma palavra. Assinale aquela em que as palavras mostram sentidos <u><b>diferentes</b></u>.",
+   "alternativas": {
+    "A": "Morrer por uma causa não faz com que essa causa seja justa.",
+    "B": "Para mim, velho é aquele sujeito 15 anos mais velho do que eu.",
+    "C": "Depois dos 70, tudo se resume a remendar, remendar, remendar.",
+    "D": "Fala-se muito em loucuras da juventude; não sei, porém, porque nada se diz das loucuras da velhice.",
+    "E": "Quarenta anos é uma idade terrível. Porque é a idade em que chegamos a ser o que somos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-9",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Sobre a estruturação desse texto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O texto tem a finalidade de definir os dois processos.",
+    "B": "O texto pretende mostrar a superioridade da governança sobre a gestão.",
+    "C": "O texto pretende mostrar objetivamente a diferença entre gestão e governança.",
+    "D": "O texto pode ser definido como argumentativo, pois expõe opiniões do enunciador do texto.",
+    "E": "O texto indica uma série de atividades da governança em ordem cronológica, montando um texto narrativo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-11",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Pela sua estrutura, esse pequeno texto deve ser classificado, quanto ao seu tipo, como",
+   "alternativas": {
+    "A": "injuntivo.",
+    "B": "informativo.",
+    "C": "descritivo e narrativo.",
+    "D": "descritivo e expositivo.",
+    "E": "argumentativo e expositivo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-25",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em determinado período de monitoramento, a equipe responsável por um centro de processamento adotou a regra a seguir. “Se a taxa de ocupação dos servidores for superior a 80%, então as rotinas não prioritárias serão transferidas para o período noturno.” Considerando a lógica proposicional, essa regra é logicamente equivalente a",
+   "alternativas": {
+    "A": "A taxa de ocupação dos servidores é inferior a 80% ou as rotinas não prioritárias serão transferidas para o período noturno.",
+    "B": "A taxa de ocupação dos servidores é menor ou igual a 80% ou as rotinas não prioritárias serão transferidas para o período noturno.",
+    "C": "A taxa de ocupação dos servidores é menor ou igual a 80% e as rotinas não prioritárias serão transferidas para o período noturno.",
+    "D": "A taxa de ocupação dos servidores é superior a 80% ou as rotinas não prioritárias não serão transferidas para o período noturno.",
+    "E": "Se as rotinas não prioritárias forem transferidas para o período noturno, então a taxa de ocupação dos servidores será superior a 80%."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-26",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação às alterações processadas por determinada organização, considere verdadeiras as seguintes afirmações: � toda alteração classificada como emergencial foi implantada no mesmo dia em que foi autorizada; � toda alteração implantada no mesmo dia em que foi autorizada foi submetida a uma revisão posterior. Uma dessas alterações, denominada Alfa, não foi submetida a uma revisão posterior. Com base exclusivamente nessas informações, conclui-se necessariamente que a alteração Alfa",
+   "alternativas": {
+    "A": "não foi autorizada.",
+    "B": "foi autorizada, mas não foi implantada.",
+    "C": "não foi classificada como emergencial.",
+    "D": "foi implantada em dia posterior ao de sua autorização.",
+    "E": "foi classificada como emergencial, mas não foi implantada no mesmo dia em que foi autorizada."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-26-0.png"
+   ]
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-34",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No contexto da Inteligência Artificial (IA), os modelos de linguagem de grande porte (Large Language Models) pertencem à categoria dos modelos generativos. O funcionamento básico desses modelos, com objetivo de geração de textos, fundamenta-se em",
+   "alternativas": {
+    "A": "consultar um banco de dados fixo, contendo respostas pré- programadas por um humano que correspondam à entrada recebida.",
+    "B": "limitar-se à correção ortográfica e gramatical de textos já existentes, sendo incapazes de estruturar novas frases ou argumentos de forma autônoma.",
+    "C": "realizar buscas em tempo real em enciclopédias virtuais, para coletar trechos exatos de artigos acadêmicos que correspondam à pergunta do usuário.",
+    "D": "calcular estatisticamente a probabilidade de ocorrência das próximas palavras ou termos em uma sequência, baseando-se nos padrões identificados em seu treinamento.",
+    "E": "executar um escaneamento do disco rígido do computador do usuário, para identificar preferências pessoais e replicar o estilo de escrita do proprietário da máquina."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-56",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com relação ao controle da execução orçamentária, de acordo com a Lei nº 4320/1964, analise os itens a seguir. I. A legalidade dos atos de que resultem a arrecadação da receita ou a realização da despesa, o nascimento ou a extinção de direitos e obrigações. II. A fidelidade funcional dos agentes da administração, responsáveis por bens e valores públicos. III. O cumprimento do programa de trabalho expresso em termos monetários e em termos de realização de obras e prestação de serviços. O controle da execução orçamentária compreenderá",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-1",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Segundo o expresso no texto 1, depreende-se que o autor do texto:",
+   "alternativas": {
+    "A": "apoia a decisão da Comissão de Constituição e Justiça da Câmara;",
+    "B": "critica o sistema educacional, incapaz de manter as crianças na escola;",
+    "C": "desaprova a redução da maioridade penal de 18 para 16 anos;",
+    "D": "lamenta afetivamente o encaminhamento de menores para a prisão;",
+    "E": "aplaude a aprovação da constitucionalidade da PEC que reduz a maioridade penal."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-2",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "O autor do texto 1 apela para algumas estratégias argumentativas; a estratégia identificada de forma correta e adequada ao texto é:",
+   "alternativas": {
+    "A": "a criação de autoridade para os seus argumentos ao citar a Comissão de Constituição e Justiça da Câmara dos Deputados;",
+    "B": "o aumento da força de seus argumentos ao colocar as opiniões em primeira pessoa do singular;",
+    "C": "o apelo à intimidação do leitor, antecipando os perigos sociais de uma parte delinquente de nossa juventude;",
+    "D": "a utilização de um falso argumento “ou um ou outro”, ao dizer “no banco da escola ou no banco dos réus”;",
+    "E": "o uso de argumento apoiado em pública autoridade ao indicar a preferência do Congresso Nacional pela redução da maioridade penal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-3",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "“Se no banco da escola ou no banco dos réus. Anteontem, o Congresso Nacional sinalizou que prefere <u>a segunda opção</u>”.\n\nA forma correta dos demonstrativos na substituição do termo sublinhado é:",
+   "alternativas": {
+    "A": "esse/àquele;",
+    "B": "este/àquele;",
+    "C": "aquele a esse;",
+    "D": "aquele a este;",
+    "E": "esse a este."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "A charge abaixo, publicada no jornal O Dia (PI) em 1 de abril de 2015, produz humor apoiada numa figura de linguagem expressa graficamente, figura essa denominada:",
+   "alternativas": {
+    "A": "metáfora;",
+    "B": "metonímia;",
+    "C": "hipérbole;",
+    "D": "pleonasmo;",
+    "E": "catacrese."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4-1.png"
+   ]
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "A charge acima, do caricaturista Samuca, publicada no Diário de Pernambuco em 1 de abril de 2015, expõe um dos pontos de vista sobre a redução da maioridade penal, que pode ser expresso na seguinte frase:",
+   "alternativas": {
+    "A": "A infância abandonada pelos pais, que passam todo o dia fora de casa, acaba por cometer delitos que a levam para a cadeia;",
+    "B": "O fato de muitas crianças trocarem a sala de aula pelo campo de futebol pode ser o início de uma vida na ilegalidade;",
+    "C": "Crianças devem ser tratadas como tais e não serem passíveis de penas que atingem os adultos;",
+    "D": "O futebol, como outros esportes, pode servir de caminho para que as crianças não ingressem no mundo do crime;",
+    "E": "A redução da maioridade penal não deve atingir as crianças muito pequenas, que devem ocupar seu tempo em estudo e divertimento."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5-1.png"
+   ]
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-6",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Abaixo foram transcritos trechos de cartas de leitores de um jornal sobre a maioridade penal; a opção cujo posicionamento contraria especificamente uma afirmação do texto 1 é:",
+   "alternativas": {
+    "A": "“Ser a favor ou contra a redução da maioridade penal é um direito inalienável de cada cidadão, mas, alegar que a redução de 18 para 16 anos colocará a nossa juventude no sistema prisional é o mesmo que confundir alhos com bugalhos”.",
+    "B": "“O discurso contrário à redução da maioridade penal é o mesmo, assim como as justificativas para não adotá-la no país. Uma delas é a questão da precariedade do sistema penitenciário no Brasil”.",
+    "C": "“Preocupante que a CCJ tenha dado aval para que a proposta de redução da menoridade penal seja discutida e até votada no Congresso Nacional”.",
+    "D": "“Mandar adolescentes para a cadeia só irá piorar as coisas e aumentar ainda mais a violência e o crime na já conturbada sociedade brasileira”.",
+    "E": "“Ninguém acredita que essa redução da maioridade penal irá resolver a questão da segurança pública. Apenas acreditamos que homicidas serão, realmente, punidos”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-7",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Ao intitular o texto 1 como “O mito da maioridade penal” o autor do texto:",
+   "alternativas": {
+    "A": "antecipa um posicionamento sobre o tema abordado;",
+    "B": "mostra o tema como algo fora de época;",
+    "C": "destaca o tema como algo importante;",
+    "D": "considera o tema do ponto de vista literário;",
+    "E": "condena a discussão do tema."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-8",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "A UOL Cotidiano lista uma série de razões contra e a favor da redução da maioridade penal; a razão abaixo que NÃO está adequadamente expressa contra a redução é:",
+   "alternativas": {
+    "A": "a redução da maioridade penal fere uma das cláusulas pétreas (aquelas que não podem ser modificadas por congressistas) da Constituição de 1988;",
+    "B": "a inclusão de jovens a partir de 16 anos no sistema prisional brasileiro não iria contribuir para a sua reinserção na sociedade;",
+    "C": "a pressão para a redução da maioridade penal está baseada em dados estatísticos e não em casos isolados;",
+    "D": "em vez de reduzir a maioridade penal, o governo deveria investir em educação e em políticas públicas para proteger os jovens e diminuir a vulnerabilidade deles ao crime;",
+    "E": "a redução da maioridade penal iria afetar, preferencialmente, jovens negros, pobres e moradores de áreas periféricas do Brasil, na medida em que este é o perfil de boa parte da população carcerária brasileira."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-9",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "“O Brasil precisa alinhar a sua legislação à de países desenvolvidos como os Estados Unidos, onde, na maioria dos Estados, adolescentes acima de 12 anos de idade podem ser submetidos a processos judiciais da mesma forma que adultos”.\n\nSobre esse argumento, a afirmação correta é:",
+   "alternativas": {
+    "A": "mostra opinião contrária à redução da maioridade penal;",
+    "B": "indica a legislação de todos os estados americanos como parâmetro a ser seguido no Brasil;",
+    "C": "destaca os países desenvolvidos como exemplos onde a redução da maioridade penal não foi adotada;",
+    "D": "apela a um absurdo a fim de que a força de seu argumento seja intensificada;",
+    "E": "aponta um país considerado superior ao Brasil onde já se aplica a redução da maioridade penal para que sirva de exemplo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-10",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Em documento que circula pela Internet estão apontadas 18 razões para que não haja redução da maioridade penal; entre elas, a razão que se apoia em fator sem referência a valor ou desvalor intrínseco da redução é:",
+   "alternativas": {
+    "A": "a redução em foco esbarra no fato de o sistema prisional brasileiro não suportar mais pessoas;",
+    "B": "a redução da maioridade penal trata o efeito, mas não a causa;",
+    "C": "a redução da maioridade penal não afasta os adolescentes do crime;",
+    "D": "a redução pretendida afronta leis brasileiras e internacionais;",
+    "E": "a redução almejada não respeita os direitos de crianças e adolescentes."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-11",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "Argumentativamente falando, as palavras do enunciador do texto 2:",
+   "alternativas": {
+    "A": "condenam o ECA por seu excesso de benevolência;",
+    "B": "aplaudem o Governo por suas medidas educativas;",
+    "C": "criticam os poderes públicos por só aplicarem as leis estabelecidas pelo ECA;",
+    "D": "apoiam o ECA, mas reconhecem limitações em alguns casos;",
+    "E": "defendem incondicionalmente a redução da maioridade penal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-12",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "“O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção”.\n\nA inclusão de uma vírgula entre os dois segmentos (texto 2) faz supor a implícita existência de um conector entre eles; tal conector deveria representar:",
+   "alternativas": {
+    "A": "uma concessão, como “ainda que”;",
+    "B": "uma adversidade, como “porém”;",
+    "C": "uma conclusão, como “logo”;",
+    "D": "uma explicação , como “pois”;",
+    "E": "uma proporcionalidade, como “à medida que”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-13",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "“<u>Mesmo</u> quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, <u>mesmo</u> em casos em que isso não se justifica”.\n\nNesse segmento do texto 2 há duas ocorrências sublinhadas do vocábulo “mesmo”; sobre essas ocorrências, é correto afirmar que:",
+   "alternativas": {
+    "A": "ambas equivalem ao sentido de inclusão;",
+    "B": "só a primeira ocorrência indica concessão;",
+    "C": "só a segunda ocorrência indica concessão;",
+    "D": "só a primeira ocorrência indica inclusão;",
+    "E": "só a segunda ocorrência indica inclusão."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

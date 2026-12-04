@@ -1,0 +1,818 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "\"Ó Pangloss!\", exclamou Cândido, \"não tinhas adivinhado esta abominação; acabou-se, será preciso que afinal eu renuncie ao teu otimismo.\" \"O que é otimismo?\", dizia Cacambo. \"Lamentável!\", disse Cândido, \"é a fúria de sustentar que tudo está bem quando se está mal.\" (...) [O filósofo] Pangloss dizia às vezes a Cândido: \"Todos os acontecimentos estão encadeados no melhor dos mundos possíveis; pois, afinal, se não tivésseis sido expulso de um lindo castelo a grandes pontapés no traseiro pelo amor da senhorita Cunegunda, se não tivésseis sido submetido à Inquisição, se não tivésseis percorrido a América a pé, se não tivésseis dado um bom golpe de espada no barão, se não tivésseis perdido todos os vossos carneiros do bom país de Eldorado, não comeríeis aqui cidras recheadas de pistaches\".\n\nFrançois Marie Voltaire. Cândido, ou o otimismo.\n\nTradução de Mário Laranjeira. São Paulo:\n\nPenguin Classics Companhia da Letras, 2012, pp. 83 e 128.\n\nEva escutava impassível [a serpente]; Adão chegou, ouviu-os e confirmou a resposta de Eva; nada valia a perda do paraíso, nem a ciência, nem o poder, nenhuma outra ilusão da terra. Dizendo isto, deram as mãos um ao outro, e deixaram a serpente, que saiu pressurosa para dar conta ao Tinhoso... (...) E foi assim que Adão e Eva entraram no céu, ao som de todas as cítaras, que uniam as suas notas em um hino aos dois egressos da criação... Tendo acabado de falar, o juiz de fora estendeu o prato a D. Leonor para que lhe desse mais doce, enquanto os outros convivas olhavam uns para os outros, embasbacados; em vez de explicação, ouviam uma narração enigmática, ou, pelo menos, sem sentido aparente. Dona Leonor foi a primeira que falou:\n\n— Bem dizia eu que o Sr. Veloso estava logrando a gente. Não foi isso que lhe pedimos, nem nada disso aconteceu, não é, frei Bento?\n\n— Lá o saberá o Sr. Juiz – respondeu o carmelita sorrindo.\n\nE o juiz de fora, levando à boca uma colher de doce:\n\n— Pensando bem, creio que nada disso aconteceu; mas também, D. Leonor, se tivesse acontecido, não estaríamos aqui saboreando este doce, que está, na verdade, uma cousa primorosa.\n\nMachado de Assis. Adão e Eva. In: 50 contos de Machado de Assis.\n\nSão Paulo: Companhia das Letras, 2007, pp. 363-364. A partir da leitura comparativa entre o texto de Voltaire e o de Machado de Assis, julgue os itens a seguir, relativos a aspectos linguísticos e literários dos fragmentos.",
+  "t1": "Os ensaios da primeira parte deste livro tentam analisar alguns casos do que chamei redução estrutural, isto é, o processo por cujo intermédio a realidade do mundo e do ser se torna, na narrativa ficcional, componente de uma estrutura literária, permitindo que seja estudada em si mesma, como algo autônomo. O meu propósito é fazer uma crítica integradora, capaz de mostrar (não apenas enunciar teoricamente, como é hábito) de que maneira a narrativa se constitui a partir de materiais não literários, manipulados a fim de se tornarem aspectos de uma organização estética regida pelas suas próprias leis, não as da natureza, da sociedade ou do ser. No entanto, natureza, sociedade e ser parecem presentes em cada página, tanto assim que o leitor tem a impressão de estar em contato com realidades vitais, de estar aprendendo, participando, aceitando ou negando, como se estivesse envolvido nos problemas que eles suscitam.\n\nAntonio Candido. Prefácio. In: O discurso e a cidade.\n\nSão Paulo, Rio de Janeiro: Duas Cidades, Ouro sobre Azul, 2004, p. 9. Julgue os itens seguintes, acerca dos sentidos e estruturas linguísticas do texto de Antonio Candido.",
+  "t2": "[Na <b>Divina Comédia</b>] chega-se a uma experiência imediata da vida, uma experiência que sobrepuja todas as outras, a uma concepção do ser humano que tanto se espraia multiplamente, quanto penetra profundamente até as raízes do sentimento, um esclarecimento das suas emoções e paixões, que leva, sem inibições, à cálida participação e até à admiração da sua multiplicidade e grandeza. E, dentro desta participação imediata e admirada do ser humano, a indestrutibilidade do ser humano total, histórico e individual, baseada na ordem divina, dirige-se <i>contra</i> a ordem divina; põe a mesma a seu serviço e a obscurece. A figura do ser humano coloca-se à frente da figura de Deus. A obra de Dante tornou realidade a essência cristã-figural do homem e a destruiu na mesma realização; a poderosa moldura rompeu-se pela supremacia dos quadros que envolvia.\n\nErich Auerbach. <b>Mimesis</b>. A representação da realidade na literatura ocidental. São Paulo: Perspectiva, 2004, p. 175.\n\nJulgue os itens a seguir, relativos ao texto de Erich Auerbach sobre a <b>Divina Comédia</b>, obra do poeta italiano Dante Alighieri escrita no século XIV.",
+  "t3": "ATRIBUIR a FULANA DE TAL, matrícula nº 010.101- 0, Função de Confiança, nível FC-2, nos termos do artigo 3º da Lei Complementar nº 297/2005, com efeitos a partir de 1º de outubro de 2019.\n\nFlorianópolis, 1º de setembro de 2022.\n\n[NOME DA SIGNATÁRIA] Procuradora-Geral de Contas Considerando o texto CB1A1-I, constituído de uma portaria hipotética, e as disposições do Manual de Redação da Presidência da República (MRPR), julgue os itens seguintes.",
+  "t4": "Texto CB1A1-II A palavra “corrupção” tem origem nas palavras latinas corruptio e corrumpere, que indicam algo que foi corrompido, deturpado. Por ela ser um termo polissêmico, entendemos que a sua história conceitual é incerta. É usual o tratamento da corrupção sob uma perspectiva moralista, como algo resultante da falta de caráter dos indivíduos. Contudo, tal abordagem não apresenta validade científica, já que moral é um atributo individual, dotado de subjetividade e culturalmente circunscrito.\n\nA manifestação de práticas corruptas pode-se dar em ambientes públicos ou privados, a partir de numerosos tipos de ação e em variada magnitude. Em todos os casos, a corrupção sempre se materializa a partir de trocas entre os agentes. Em relação a quem participa da troca corrupta, em situações nas quais há participação de agentes públicos, distinguem-se três tipos de corrupção: a grande corrupção, a corrupção burocrática (a pequena corrupção) e a corrupção legislativa. A primeira normalmente se refere a atos da elite política que cria políticas econômicas que a beneficiem. A segunda tem a ver com atos da burocracia em relação aos superiores hierárquicos ou ao público. A terceira se relaciona à compra de votos dos legisladores.\n\nNas três formas, encontramos algum tipo de pagamento. Isso nos leva a concluir que a corrupção tem uma natureza essencialmente econômica: ela é uma troca socialmente indesejada. Com isso, queremos dizer que, apesar de não se configurar necessariamente como ilegal em todos os seus tipos, ela se configura como um jogo de soma zero entre a sociedade e os participantes do ato corrupto.\n\nLuiz Fernando Vasconcellos de Miranda. Corrupção: debate conceitual.\n\nIn: Cláudio André de Souza (org). Dicionário das eleições.\n\nCuritiba: Juruá, 2020, p. 209-210 (com adaptações). Com base nas ideias do texto CB1A1-II, julgue os itens a seguir.",
+  "t5": "O texto mais célebre de A República é sem dúvida a Alegoria da Caverna, em que Platão, utilizando-se de linguagem alegórica, discute o processo pelo qual o ser humano pode passar da visão habitual que tem das coisas, “a visão das sombras”, unidirecional, condicionada pelos hábitos e preconceitos que adquire ao longo de sua vida, até a visão do Sol, que representa a possibilidade de alcançar o conhecimento da realidade em seu sentido mais elevado e compreendê-la em sua totalidade. A visão do Sol representa não só o alcance da Verdade e, portanto, do conhecimento em sua acepção mais completa, já que o Sol é “a causa de tudo”, mas também, como diz Sócrates na conclusão dessa passagem: “Nos últimos limites do mundo inteligível, aparece-me a ideia do Bem, que se percebe com dificuldade, mas que não se pode ver sem se concluir que ela é a causa de tudo o que há de reto e de belo. Acrescento que é preciso vê-la se se quer comportar-se com sabedoria, seja na vida privada, seja na vida pública.”.\n\nDe acordo com este texto, a possibilidade de um indivíduo tornar-se justo e virtuoso depende de um processo de transformação pelo qual deve passar. Assim, afasta-se das aparências, rompe com as cadeias de preconceitos e condicionamentos e adquire o verdadeiro conhecimento. Tal processo culmina com a visão da forma do Bem, representada pela matéria do Sol. O sábio é aquele que atinge essa percepção. Para Platão, conhecer o Bem significa tornar-se virtuoso. Aquele que conhece a justiça não pode deixar de agir de modo justo.\n\nDanilo Marcondes. Textos básicos de ética: de Platão a Foucault.\n\n1ª ed. Rio de Janeiro: Jahar, 2007, p. 31 (com adaptações). Em relação às ideias, aos sentidos e aspectos linguísticos do texto precedente, julgue os itens subsecutivos.",
+  "t6": "Muito tem sido escrito e debatido sobre a afirmativa de que a “Internet é terra de ninguém”. Tal afirmativa não é de hoje, mas ainda alimenta uma sensação de impunidade ou de falsa responsabilidade do que é postado ou compartilhado na Internet e pelas redes sociais. A expressão fakes news, em particular, representa um estrangeirismo que mascara diversos crimes cometidos contra a honra, como injúria, calúnia e difamação. Sob um olhar semântico, dizer “compartilhei fake news de alguém” não carrega qualquer sentimento de culpa, ou se carrega, ela é mínima. Agora, dizer “cometi um crime contra honra” já traz outras implicações, não só de ordem jurídica, mas também de grande responsabilidade pessoal. Marcelo Hugo da Rocha e Fernando Elias José. Cancelado: a cultura do cancelamento e o prejulgamento nas redes sociais. Belo Horizonte, MG: Letramento, 2021, p. 36 (com adaptações). No que se refere às ideias, aos sentidos e às construções linguísticas do texto precedente, assim como a sua tipologia, julgue os itens a seguir.",
+  "t7": "A PETROBRAS responde por cerca de 80% dos combustíveis ofertados no Brasil. Para isso, muito foi investido em infraestrutura, com operações que consomem quase 100 bilhões de reais ao ano, conforme dados de 2021.\n\nO caminho do petróleo do poço até virar combustível no carro das pessoas é longo e complexo. Começa na procura: acertar onde furar e encontrar petróleo exige conhecimento técnico de geólogos e geofísicos e bastante investimento. E, mesmo com um time de experts do mais alto nível, achar petróleo não é certo.\n\nTransportar o petróleo do mar até as refinarias é também uma tarefa complexa, para a qual são utilizados dutos e navios. Em terra, ele é tratado em refinarias, que separam desse óleo as frações de gasolina, diesel e gás de cozinha, entre outros derivados. Os produtos são então disponibilizados às diversas distribuidoras que hoje atendem o mercado brasileiro, responsáveis por fazer chegar cada um deles aos consumidores finais.\n\nInternet: <duvidasgasolina.petrobras.com.br> (com adaptações). Considerando as ideias, os sentidos e aspectos linguísticos do texto precedente, julgue os itens subsequentes.",
+  "t8": "Alguns linguistas acreditam que o Homo erectus, há mais ou menos 1 milhão e meio de anos, já tinha uma linguagem. Os argumentos que eles dão são que o Homo erectus tinha um cérebro relativamente grande e usava ferramentas de pedra primitivas, porém bastante padronizadas. Essa hipótese pode ser verdadeira, mas pode também estar bem longe do correto.\n\nO uso de ferramentas certamente não requer linguagem. Chimpanzés usam galhos como ferramentas para caçar cupins, ou pedras para quebrar nozes. Obviamente, mesmo as ferramentas mais primitivas do Homo erectus (pedras lascadas) são muito mais sofisticadas que qualquer coisa usada por chimpanzés, mas ainda assim não há uma razão convincente para crer que essas pedras não pudessem ter sido produzidas sem linguagem.\n\nO tamanho do cérebro é igualmente problemático como indicador da presença de linguagem, porque ninguém tem uma boa ideia de quanto cérebro exatamente é necessário para a linguagem. Além disso, a capacidade para a linguagem pode ter permanecido latente no cérebro por milhões de anos, sem ter sido de fato colocada em uso.\n\nGuy Deutscher. O desenrolar da linguagem. Renato Basso e Guilherme Henrique May (Trad.).\n\nCampinas: Mercado de Letras, 2014, p. 28-29 (com adaptações). A respeito das ideias, dos sentidos e aspectos linguísticos do texto precedente, julgue os itens que se seguem.",
+  "t9": "As tecnologias de contar e escrever histórias não seguiram um caminho linear. A própria escrita foi inventada pelo menos duas vezes, primeiro na Mesopotâmia e depois nas Américas. Os sacerdotes indianos se recusavam a escrever as histórias sagradas por medo de perder o controle sobre elas. Professores carismáticos (como Sócrates) se recusaram a escrever. Algumas invenções posteriores foram adotadas somente de forma seletiva, como quando os eruditos árabes usaram o papel chinês, mas não demonstraram nenhum interesse por outra invenção chinesa, a impressão. As invenções relacionadas à escrita tinham muitas vezes efeitos colaterais inesperados. Preservar textos antigos significava manter vivas artificialmente as línguas. Desde então, passou-se a estudar línguas mortas e alguns textos acabaram sendo declarados sagrados.\n\nMartin Puchner. O mundo da escrita: como a literatura transformou a civilização.\n\nPedro Maia Soares (Trad.). São Paulo: Companhia das Letras, 2019, p. 18 (com adaptações). Julgue os itens seguintes, relativos à tipologia, aos sentidos e aspectos linguísticos do texto precedente.",
+  "t10": "Texto 1A1 A obrigatoriedade do fornecimento do DNA e a submissão daqueles ainda não condenados e em liberdade condicional à entrega de seu material genético foram assuntos bastante discutidos no cenário estadunidense. A grande abrangência dos crimes que autorizam a extração do DNA assim como a permanência da informação por tempo indeterminado no índice também são questões controversas. O foco é a privacidade e a intimidade do indivíduo.\n\nPrevê a Constituição estadunidense direito à inviolabilidade da intimidade e da privacidade da pessoa, de modo a obstar buscas e apreensões desarrazoadas e sem mandados pelo Estado. O propósito básico da quarta emenda constitucional estadunidense é proteger a privacidade e a segurança dos indivíduos contra invasões arbitrárias de autoridades governamentais. Assim, para surtir efeito, um mandado de busca e apreensão deve ser motivado por uma causa provável (suspeita individualizada da prática de um delito) e deferido, antes da execução, por um juiz imparcial.\n\nA coleta de sangue ou outro material biológico deve atender aos ditames da quarta emenda (procedida mediante mandado/decisão motivada), sob pena de ilegalidade. Ocorre que, para a inclusão do DNA no banco de dados nacional, nem sempre há suspeita individualizada da prática de crime: a coleta ocorre quando o sujeito já foi condenado, está detido ou está sendo processado por algum crime, mas o material será armazenado em banco de dados para esclarecer crimes futuros e não será necessariamente utilizado para o esclarecimento do crime atual — diferentemente, por exemplo, de um mandado de busca e apreensão com o fim de apreender drogas, em que há suspeita individualizada da existência de entorpecentes e de que o sujeito pratica mercancia, ocasião em que se expede mandado.\n\nEntão, para a coleta de sangue ou outro material biológico pelo Estado não representar uma ofensa a esse direito constitucional — que proíbe buscas e apreensões desarrazoadas —, é necessária a existência de uma necessidade especial ou um interesse do Estado predominante ao interesse do jurisdicionado. Essas são as exceções reconhecidas pela Corte Suprema estadunidense para que haja busca e apreensão sem mandado: quando houver uma razão especial, além da normal necessidade da aplicação da lei, ou quando os interesses do Estado superarem os do particular.\n\nInternet: <www.revistadoutrina.trf4.jus.br> (com adaptações). Em relação às ideias e a aspectos linguísticos do texto 1A1, julgue os itens que se seguem."
+ },
+ "questoes": [
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-21",
+   "topico": "Coesão e coerência",
+   "enunciado": "No texto de Voltaire, o emprego redundante da expressão 'se não tivésseis' (último período) sugere que, para o autor, a força estética da composição está em segundo plano, ao contrário do que ocorre no texto de Machado de Assis, marcado pela fluidez e pela espontaneidade da linguagem nos diálogos entre as personagens.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A repetição de 'se não tivésseis' é anáfora intencional: acumula os infortúnios de Cândido e satiriza a lógica de Pangloss, que transforma qualquer desgraça em etapa necessária do 'melhor dos mundos possíveis'. Longe de indicar descuido estético, a repetição é o próprio motor do efeito irônico do trecho. O item está errado.",
+   "conteudo_anterior": "Anáfora é a repetição de palavra ou expressão no início de segmentos sucessivos, recurso de ênfase, ritmo e coesão. Em sátira e ironia, a repetição pode ser deliberada para acumular exemplos e ressaltar o absurdo de um raciocínio. É preciso distinguir redundância involuntária de repetição estilística e comparar o efeito em cada texto.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-22",
+   "topico": "Pontuação",
+   "enunciado": "No último período do texto de Voltaire, a substituição das vírgulas pelo sinal de ponto e vírgula na enumeração dos infortúnios de Cândido não alteraria o sentido do texto, ao passo que, no terceiro período do primeiro parágrafo do texto de Machado, tal substituição prejudicaria a sequência enunciativa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No texto de Voltaire, as vírgulas separam uma série de orações condicionais paralelas ('se não tivésseis sido expulso [...], se não tivésseis sido submetido [...]'); em enumeração de itens longos, o ponto e vírgula pode substituí-las sem alterar o sentido. No terceiro período do texto de Machado, as vírgulas isolam termos de natureza diferente, como adjunto adverbial e oração adjetiva explicativa ('ao som de todas as cítaras, que uniam as suas notas [...]'), e o ponto e vírgula romperia essa sequência. O item está correto.",
+   "conteudo_anterior": "O ponto e vírgula pode separar itens longos de uma enumeração, sobretudo quando já há vírgulas internas, e marca pausa maior que a vírgula. Substituir vírgulas por ponto e vírgula só é neutro se mantiver a relação sintática e semântica entre os termos. Quando a vírgula separa elementos que dependem uns dos outros, a troca pode quebrar a sequência do enunciado.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-23",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No último período do texto de Voltaire, os vocábulos 'Cunegunda', 'Inquisição', 'América' e 'Eldorado' exercem função conotativa e alegórica, enquanto \"Adão\" e \"Eva\", no primeiro e no terceiro períodos do texto machadiano, têm caráter denotativo e literal, pois são nomes próprios dos protagonistas de uma narrativa real.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No conto de Machado, a história de Adão e Eva é narrada pelo juiz de fora durante um jantar, e ele próprio admite: 'creio que nada disso aconteceu'. Adão e Eva são, portanto, personagens bíblicos recriados numa narrativa ficcional, e não protagonistas de uma narrativa real. O item está errado.",
+   "conteudo_anterior": "Denotação é o sentido literal, e conotação o figurado ou simbólico. Nomes próprios podem ter valor referencial (designam seres) ou simbólico, conforme o contexto. Em ficção, personagens bíblicos, como Adão e Eva, podem ser recriados dentro de uma narrativa inventada, e a classificação depende de como o texto os emprega.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-24",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Os dois textos alcançam um efeito crítico realista semelhante: o questionamento da realidade deformada pela lógica das classes letradas, seja a do filósofo Pangloss em sua 'fúria de sustentar que tudo está bem quando se está mal', no texto de Voltaire, seja a do juiz Veloso, para quem a perda do paraíso vale o sabor de um doce, no texto de Machado de Assis.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em Voltaire, Pangloss justifica toda desgraça porque, sem ela, Cândido não estaria comendo cidras com pistaches; em Machado, o juiz Veloso conclui que, se Adão e Eva não tivessem perdido o paraíso, não estariam saboreando o doce. Nos dois casos, a lógica de um homem letrado distorce a realidade para justificá-la, e o texto expõe essa distorção com ironia. O item está correto.",
+   "conteudo_anterior": "Efeito crítico em textos irônicos costuma vir do contraste entre a realidade e o raciocínio de um personagem. Voltaire e Machado de Assis usam a sátira para expor lógicas que justificam males ou fatos por consequências triviais. Para comparar dois textos, identifique em cada um o personagem, o argumento e o alvo da crítica.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-25",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "A construção sintática com oração subordinada iniciada por conjunção condicional e ligada a verbo no subjuntivo no último período de ambos os textos tem um efeito semântico similar nas narrativas: demonstrar que o sucesso da ação final depende de determinadas circunstâncias.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os dois últimos períodos usam orações condicionais com 'se' e subjuntivo ('se não tivésseis sido expulso [...], não comeríeis aqui cidras'; 'se tivesse acontecido, não estaríamos aqui saboreando este doce'). Em ambos, a ação final, comer ou saborear, é apresentada como dependente de circunstâncias anteriores, o que produz efeito semelhante. O item está correto.",
+   "conteudo_anterior": "Oração subordinada adverbial condicional, em geral iniciada por 'se' e com verbo no subjuntivo, indica condição para que o fato da oração principal ocorra. Para comparar dois períodos, identifique a conjunção, o modo verbal e a relação que a oração estabelece com a principal, notando se ela expressa dependência de circunstâncias.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-26",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A narrativa de Voltaire é fabulosa, pois relata acontecimentos ocorridos em 'um lindo castelo' e no 'bom país de Eldorado'; já a de Machado é realista, pois os fatos relatados efetivamente ocorreram.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto de Machado não é realista por relatar fatos que 'efetivamente ocorreram': trata-se de ficção, e a história de Adão e Eva é contada pelo juiz, que diz crer que 'nada disso aconteceu'. A justificativa do item para distinguir as duas narrativas é falsa, por isso o item está errado.",
+   "conteudo_anterior": "Narrativa realista procura representar a realidade verossimilmente, enquanto a fabulosa envolve elementos maravilhosos ou fantasiosos. Ficção, entretanto, não equivale a relato de fatos efetivamente ocorridos: um conto pode ser realista sem que seus fatos tenham acontecido. Atenção ao que o texto diz sobre a veracidade do que narra.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-27",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Nos dois textos predomina o estilo sério e a tragicidade, o que se evidencia em 'se não tivésseis sido expulso de um lindo castelo a grandes pontapés no traseiro pelo amor da senhorita Cunegunda' (último período do texto de Voltaire) e em \"ouviam uma narração enigmática, ou, pelo menos, sem sentido aparente\" (quarto período do primeiro parágrafo do texto de Machado de Assis).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Os dois fragmentos têm tom irônico e cômico, e não sério ou trágico. Em Voltaire, a expulsão do castelo 'a grandes pontapés no traseiro' é burlesca e satiriza o otimismo de Pangloss. Em Machado, a 'narração enigmática' deixa os convivas embasbacados, e o desfecho, com o juiz elogiando o doce, é humorístico. O item está errado.",
+   "conteudo_anterior": "Tom e estilo são identificados pelo vocabulário, pelas situações e pelos recursos expressivos: ironia, humor e sátira se opõem ao tom sério e trágico. Em textos de Voltaire e Machado de Assis, é comum o uso do humor crítico para tratar de temas graves. Observe, em cada trecho citado, o efeito produzido no leitor.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-28",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Há uma equivalência entre o 'melhor dos mundos possíveis', mencionado por Pangloss (último período do texto de Voltaire), e o \"céu, ao som de todas as cítaras\", mencionado pelo juiz Sr. Veloso (terceiro período do primeiro parágrafo do texto de Machado de Assis): ambos remetem ao paraíso de delícias, simbolizado, nos dois textos, pela metáfora das iguarias.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O 'melhor dos mundos possíveis' é a tese otimista de Pangloss sobre o mundo real, com todas as suas desgraças, e não um paraíso. O 'céu' do texto de Machado é o destino de Adão e Eva na versão inventada pelo juiz, em que eles recusam a serpente. As iguarias (cidras e doce) não simbolizam o paraíso: são prazeres banais usados para justificar os acontecimentos. Não há a equivalência proposta, e o item está errado.",
+   "conteudo_anterior": "Interpretar equivalências entre expressões de dois textos exige verificar o que cada uma designa no seu contexto. O 'melhor dos mundos possíveis' é uma expressão associada ao otimismo filosófico (Leibniz), satirizado por Voltaire em Pangloss. O 'céu' e o 'paraíso' têm sentido religioso. Compare os referentes antes de afirmar identidade entre eles.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-29",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Uma das diferenças entre o personagem Pangloss, de Voltaire, e o juiz Sr. Veloso, de Machado de Assis, é o fato de que o primeiro justifica o acesso a uma iguaria por fatos que aconteceram, enquanto o segundo, por fatos que não ocorreram.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pangloss explica as cidras com pistaches pelos infortúnios que Cândido de fato sofreu (expulsão, Inquisição, perda dos carneiros). O juiz admite que sua história 'nada disso aconteceu' e diz que, se tivesse acontecido, não estariam saboreando o doce: justifica a iguaria pelo fato de sua versão não ter ocorrido. O item aponta corretamente essa diferença.",
+   "conteudo_anterior": "Na comparação entre personagens, deve-se identificar a premissa de cada um e se ela parte de fatos que realmente ocorreram na história contada ou de uma suposição. A lógica de Pangloss encadeia infortúnios vividos por Cândido; o juiz do conto de Machado conta uma história que ele mesmo diz ser inventada. Compare o tipo de fundamento.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-30",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Uma das semelhanças entre os personagens Pangloss, de Voltaire, e o juiz Sr. Veloso, de Machado de Assis, é o fato de que ambos justificam a ocorrência de acontecimentos graves ou sublimes em favor de causas leves e banais: 'cidras recheadas de pistaches' (último período do texto de Voltaire) e \"este doce, que está, na verdade, uma cousa primorosa\" (último período do texto de Machado de Assis).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Nos dois textos, acontecimentos graves ou sublimes (as desgraças de Cândido; a queda ou a salvação de Adão e Eva) são relacionados a um prazer trivial: as 'cidras recheadas de pistaches' e o doce 'primoroso'. Essa desproporção é o núcleo da ironia de ambos, como afirma o item.",
+   "conteudo_anterior": "Ironia e humor podem nascer da desproporção entre a gravidade de um acontecimento e a trivialidade da causa ou consequência apontada. Em Candido de Voltaire e no conto de Machado, os personagens relacionam grandes fatos a prazeres corriqueiros. Para comparar, identifique os fatos apontados e a justificativa de cada personagem.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-31",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto expõe um paradoxo: a produção literária deve ser autônoma, ou seja, deve distanciar-se da realidade, para que lhe seja possível alcançar a representação efetiva do mundo, da natureza, da sociedade e do ser, que só assim podem ser experimentados pelo leitor como \"realidades vitais\".",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Candido afirma que a narrativa transforma materiais não literários em uma organização estética 'regida pelas suas próprias leis, não as da natureza, da sociedade ou do ser'. 'No entanto', natureza, sociedade e ser parecem presentes em cada página, e o leitor sente estar em contato com 'realidades vitais'. É justamente pela autonomia da forma que a realidade se torna experimentável na obra, paradoxo que o item descreve corretamente.",
+   "conteudo_anterior": "Antonio Candido sustenta que a obra literária transforma elementos da realidade (natureza, sociedade, ser) em estrutura estética, com leis próprias e autonomia relativa, e que é essa organização que torna o mundo representado convincente. Paradoxo é a afirmação aparentemente contraditória que, examinada, revela sentido. Verifique como o texto articula autonomia e representação.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-32",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No segundo período, a vírgula empregada após \"crítica integradora\" destaca a enunciação do sentido dado pelo autor do texto a um ato crítico integrador, que, segundo ele, é aquele que resiste à manipulação dos dados externos, a fim de evitar uma representação distorcida da realidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Após a vírgula, o autor explica o que entende por crítica integradora: a que é 'capaz de mostrar' de que maneira a narrativa se constitui a partir de materiais não literários 'manipulados a fim de se tornarem aspectos de uma organização estética'. Quem manipula os dados externos é a própria narrativa, e a crítica busca revelar esse processo, não resistir a ele. O item distorce o sentido e está errado.",
+   "conteudo_anterior": "A vírgula pode isolar apostos, explicações e orações explicativas, destacando o trecho que esclarece o termo anterior. Em interpretação, é preciso identificar quem pratica cada ação: no pensamento de Candido, é a própria narrativa que organiza materiais não literários em estrutura estética. Verifique também a que o autor atribui a ação de manipular os dados externos.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-33",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Em \"a realidade do mundo e do ser se torna\" (primeiro período), a flexão do verbo no plural estaria de acordo com a previsão gramatical, visto que a concordância seria feita com os elementos coordenados da estrutura que forma o sujeito da oração, que são os determinantes da criação artística.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito de 'se torna' é 'a realidade do mundo e do ser', cujo único núcleo é 'realidade'. 'Do mundo' e 'do ser' são adjuntos coordenados que especificam esse núcleo, e não núcleos do sujeito. Por isso o verbo deve ficar no singular, e a flexão no plural seria incorreta.",
+   "conteudo_anterior": "Pela concordância verbal, o verbo concorda com o núcleo do sujeito. Termos preposicionados coordenados que apenas especificam um único substantivo (adjuntos adnominais) não são núcleos do sujeito e não levam o verbo ao plural. Para decidir, identifique o núcleo do sujeito e o que são os termos ligados por 'e'.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-34",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No segundo período, a condição atribuída à crítica integradora — \"capaz de mostrar\" — evidencia o estabelecimento de uma oposição entre teoria e prática, e aponta para a tentativa do crítico de revelar a dinâmica da transformação do não literário em literário que ocorre no processo da criação artística.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Ao dizer que a crítica integradora deve ser 'capaz de mostrar (não apenas enunciar teoricamente, como é hábito)', Candido opõe a demonstração concreta, na análise das obras, à mera formulação teórica. O que se quer mostrar é 'de que maneira a narrativa se constitui a partir de materiais não literários', ou seja, a transformação do não literário em literário. O item está correto.",
+   "conteudo_anterior": "Em textos críticos e teóricos, expressões como 'capaz de mostrar', seguidas de parênteses ou ressalvas, podem opor a demonstração concreta, feita na análise de obras, à simples formulação teórica. A crítica integradora, na leitura de Antonio Candido, articula elementos sociais e a forma literária mostrando como o não literário se torna elemento estético.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-35",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A expressão \"redução estrutural\" (primeiro período) refere-se à forma como a literatura promove o contato entre o leitor e a realidade a partir da reprodução exata, embora limitada, das leis vigentes no mundo e para o ser.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto define redução estrutural como o processo pelo qual a realidade do mundo e do ser se torna, na ficção, componente de uma estrutura literária que pode ser estudada como algo autônomo, regida por leis próprias e 'não as da natureza, da sociedade ou do ser'. Não se trata de reprodução exata das leis do mundo. O item contradiz a definição e está errado.",
+   "conteudo_anterior": "Para Antonio Candido, a literatura transforma a realidade (mundo e ser) em estrutura literária, que passa a ter leis próprias e pode ser estudada como algo autônomo, em um processo de 'redução estrutural'. Isso difere de copiar ou reproduzir a realidade e suas leis. Compare a definição do texto com o que o item afirma.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-36",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Apesar de não se caracterizar como uma narrativa ficcional, o texto de Auerbach sobre a Divina Comédia evidencia alguns recursos da composição literária, entre os quais se destaca a antítese, que se apresenta como fio condutor da análise da obra de Dante.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto de Auerbach é ensaio crítico, não narrativa ficcional, mas usa recursos literários, sobretudo a antítese: a indestrutibilidade do ser humano 'baseada na ordem divina' que se dirige 'contra a ordem divina'; a figura humana à frente da figura de Deus; a obra que realizou a essência cristã-figural 'e a destruiu na mesma realização'; a moldura rompida pelos quadros que envolvia. Essas oposições conduzem a análise, como afirma o item.",
+   "conteudo_anterior": "Antítese é a oposição de ideias ou termos contrários e pode servir de fio condutor a uma análise crítica. Ensaio crítico é texto não ficcional, mas pode se valer de recursos literários. Em Auerbach, a Divina Comédia de Dante é lida a partir da tensão entre a ordem divina e a plenitude da figura humana.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-37",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo o texto, a Divina Comédia, de Dante, produz \"uma experiência que sobrepuja todas as outras\", afirmação a partir da qual é possível inferir que a \"concepção do ser humano\" artisticamente plasmada pelo poeta italiano já se separava da experiência vital do período medieval e de sua estrutura social teocêntrica.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Item anulado pela banca. Segundo Auerbach, a concepção do ser humano em Dante é 'baseada na ordem divina' e, no mesmo movimento, volta-se contra ela e a obscurece: a obra realiza a essência cristã-figural e a destrói. Dizer que essa concepção 'já se separava' da experiência medieval teocêntrica simplifica essa tensão, o que torna a inferência discutível. O enunciado também tem falha de redação ('De acordo o texto').",
+   "conteudo_anterior": "Em Mimesis, Auerbach discute a Divina Comédia como obra que realiza a concepção cristã-figural do ser humano e, ao dar às figuras humanas vida plena, a ultrapassa. Para inferir algo do texto, é preciso verificar se a conclusão decorre do que ele diz sobre a relação entre a concepção do ser humano e a ordem divina medieval.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-38",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No segundo período, os vocábulos \"mesma\", em \"põe a mesma a seu serviço\", e \"a\", em \"a obscurece\", ambos classificados como pronomes, são empregados, respectivamente, em referência a diferentes objetos: à \"indestrutibilidade\" e à \"ordem divina\".",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito de 'dirige-se', 'põe' e 'obscurece' é 'a indestrutibilidade do ser humano total'. Essa indestrutibilidade se dirige contra a ordem divina, põe 'a mesma' (a ordem divina) a seu serviço e 'a' (a ordem divina) obscurece. Os dois pronomes têm o mesmo referente, e não referentes diferentes; o item está errado.",
+   "conteudo_anterior": "Pronomes como 'mesma' e 'a' podem funcionar como elementos de coesão referencial, retomando um termo anterior. Para identificar o referente, determine o sujeito dos verbos do período e procure o antecedente mais coerente de cada pronome. Dois pronomes diferentes podem ou não remeter ao mesmo termo.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-39",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No primeiro período, os vocábulos \"imediata\", \"multiplamente\", \"esclarecimento\", \"sem inibições\" e \"multiplicidade\" caracterizam-se como atributos da concepção de ser humano \"baseada na ordem divina\" (segundo período).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No primeiro período, esses termos descrevem a experiência imediata da vida e a figura humana plasmada por Dante, em sua multiplicidade, emoções e paixões vividas 'sem inibições'. É essa participação imediata no humano que, no segundo período, se dirige 'contra a ordem divina' e a obscurece. Os termos não são, portanto, atributos da concepção 'baseada na ordem divina', e o item está errado.",
+   "conteudo_anterior": "Atributos são palavras que caracterizam um ser ou conceito, e a caracterização depende do termo a que se ligam sintática e semanticamente. Em um período seguido de outro, convém verificar o que cada conjunto de termos qualifica: a experiência de vida, a figura humana retratada ou a concepção baseada na ordem divina.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-40",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Nas duas últimas orações do texto, identifica-se uma metáfora que sintetiza todo o argumento de Auerbach sobre o caráter realista da Divina Comédia, de Dante: a matéria vital da obra ultrapassou os poderosos limites que a própria realidade histórica lhe impunha.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'a poderosa moldura rompeu-se pela supremacia dos quadros que envolvia', a moldura representa o enquadramento cristão-figural da época de Dante e os quadros, as figuras humanas cheias de vida. A metáfora resume o argumento do texto: a matéria humana e vital da obra ultrapassou os limites que a ordem histórica lhe impunha. O item está correto.",
+   "conteudo_anterior": "Metáfora é a comparação implícita pela qual um termo é usado em lugar de outro. Para interpretar 'moldura' e 'quadros', identifique o que cada imagem representa no argumento do autor e como elas resumem o que ele diz sobre a obra de Dante e seu realismo, em relação aos limites da realidade histórica.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-1",
+   "topico": "Redação oficial",
+   "enunciado": "Na portaria em apreço, emprega-se um padrão oficial de linguagem que corresponde a um desenvolvimento da norma padrão denominado jargão burocrático, conforme preconizado pelo MRPR.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O MRPR afirma que não há propriamente um 'padrão oficial de linguagem', mas o uso da norma padrão nos atos e comunicações oficiais. O jargão burocrático não é um desenvolvimento dessa norma preconizado pelo manual; ao contrário, é tratado como vício a evitar, por prejudicar a clareza. Logo, o item está errado.",
+   "conteudo_anterior": "O Manual de Redação da Presidência da República (MRPR) indica que a redação oficial deve seguir a norma padrão da língua, com impessoalidade, clareza, concisão e formalidade. Ele não prevê 'padrão oficial de linguagem' à parte e trata o jargão burocrático, o excesso de formalismo e as expressões rebuscadas como vícios a evitar.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-2",
+   "topico": "Redação oficial",
+   "enunciado": "A portaria é um documento oficial que trata de questões de natureza administrativa, tais como: instruções sobre a organização e o funcionamento de serviço, questões de pessoal e outros atos da competência da autoridade que a expede.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A portaria é ato pelo qual a autoridade expede instruções sobre a organização e o funcionamento do serviço, trata de questões de pessoal e pratica outros atos de sua competência. A portaria do texto, que atribui função de confiança a uma servidora, é exemplo de ato de pessoal. O item descreve corretamente o documento.",
+   "conteudo_anterior": "Segundo o Manual de Redação da Presidência da República, a portaria é o instrumento pelo qual ministros ou outras autoridades expedem instruções sobre a organização e o funcionamento dos serviços e praticam outros atos de sua competência, como os relativos a pessoal. É ato administrativo de caráter interno, com numeração e data próprias.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-3",
+   "topico": "Redação oficial",
+   "enunciado": "Inexiste ementa nessa portaria porque o propósito comunicativo do documento apresentado é tratar de uma questão de pessoal.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A ementa resume o conteúdo de atos normativos para facilitar sua identificação, mas atos de pessoal (nomeação, designação, atribuição de função) dispensam esse elemento. Como a portaria apresentada trata de uma questão de pessoal, a falta de ementa se justifica, e o item está certo.",
+   "conteudo_anterior": "Pelo MRPR, a ementa é o resumo, em poucas linhas, do assunto do ato, e é obrigatória nos atos normativos. Os atos de pessoal, como nomeação, designação e dispensa, não a levam, mas atos de alcance mais amplo exigem ementa. É importante conhecer a estrutura de cada ato e a natureza do assunto.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-4",
+   "topico": "Redação oficial",
+   "enunciado": "A ausência de fecho na portaria em apreço justifica-se pelo fato de ser opcional o uso desse elemento em portaria emitida pela autoridade máxima do órgão, conforme previsto no MRPR.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O fecho ('Respeitosamente', 'Atenciosamente') é elemento das comunicações oficiais, como o ofício, que se dirigem a um destinatário. A portaria é ato normativo/administrativo e não tem fecho em nenhum caso. Portanto, a ausência de fecho não decorre de ele ser opcional para a autoridade máxima do órgão, e o item está errado.",
+   "conteudo_anterior": "Fecho é a frase de cortesia que encerra comunicações oficiais dirigidas a destinatário, como o ofício ('Atenciosamente' ou 'Respeitosamente'). Atos normativos como a portaria seguem estrutura própria: epígrafe, ementa quando houver, preâmbulo, texto, local, data e assinatura. Veja no MRPR a estrutura de cada tipo de documento.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-5",
+   "topico": "Redação oficial",
+   "enunciado": "Na indicação do dia na data de expedição do documento oficial, o MRPR admite tanto o uso de numeral ordinal quanto o de numeral cardinal, razão por que seria igualmente apropriado usar 01 em vez de “1º” na data de expedição da portaria em apreço.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo MRPR, o dia do mês na data é escrito em numeral cardinal sem zero à esquerda, salvo o primeiro dia, que se indica com o ordinal '1º'. Assim, '01' seria inadequado duas vezes: pelo zero à esquerda e pelo uso de cardinal no primeiro dia. O item está errado.",
+   "conteudo_anterior": "O MRPR dispõe que a data nos documentos oficiais é escrita com o dia do mês em numeral cardinal, sem zero à esquerda, exceto o primeiro dia, que se escreve com o ordinal (1º). O mês é indicado por extenso e com inicial minúscula, e o ano, por numeral sem ponto. Há regras próprias para cada elemento da data.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A incerteza da história conceitual da palavra ‘corrupção’ e a polissemia dessa palavra são associadas às mesmas causas no texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma: 'Por ela ser um termo polissêmico, entendemos que a sua história conceitual é incerta'. A polissemia é apresentada como causa da incerteza da história conceitual; as duas não são atribuídas a causas comuns. Por isso o item está errado.",
+   "conteudo_anterior": "Polissemia é a propriedade de uma palavra ter vários sentidos. Em interpretação de texto, relações de causa e consequência devem ser extraídas do que o texto estabelece: um mesmo fato pode ser causa de outro sem que ambos tenham a mesma origem. Identifique no texto a relação entre incerteza conceitual e polissemia da palavra 'corrupção'.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-7",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Por se fundamentar na moral, que é permeada de valores pessoais, subjetivos e culturais, a abordagem moralista da corrupção não tem validade científica, de acordo com o texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz que a abordagem moralista 'não apresenta validade científica, já que moral é um atributo individual, dotado de subjetividade e culturalmente circunscrito'. O item reproduz fielmente essa relação causal: a falta de validade científica decorre de a abordagem se apoiar na moral, que é pessoal, subjetiva e cultural. O item está certo.",
+   "conteudo_anterior": "Em interpretação de texto, relações entre a base de uma abordagem e sua validade devem ser retiradas do texto. A moral é atributo individual, subjetivo e culturalmente situado, e uma abordagem que depende de juízos morais enfrenta dificuldade de ser tratada como científica. Compare o que o texto diz sobre a abordagem moralista e seus fundamentos.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-8",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que a grande corrupção, a corrupção burocrática e a corrupção legislativa são trocas corruptas de iniciativa de agentes públicos que facilitam as transações de que participam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto classifica os três tipos de corrupção segundo quem participa da troca, em situações em que há participação de agentes públicos. Não diz que a iniciativa das trocas parte desses agentes nem que eles facilitam as transações. O item acrescenta ideias ausentes no texto e está errado.",
+   "conteudo_anterior": "Ao classificar tipos de corrupção (grande, burocrática, legislativa), o texto distingue quem participa da troca corrupta, o que não equivale a dizer quem toma a iniciativa ou facilita a transação. Em questões de interpretação, convém separar o que o texto diz do que se pode acrescentar por suposição.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com a perspectiva defendida no texto, embora haja tipos de corrupção que não configurem uma infração à lei, qualquer tipo de corrupção é uma troca socialmente indesejável.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo conclui que a corrupção 'é uma troca socialmente indesejada' e que, 'apesar de não se configurar necessariamente como ilegal em todos os seus tipos', ela é um jogo de soma zero entre a sociedade e os participantes. O item parafraseia corretamente essa ideia: há tipos não ilegais, mas todos são trocas socialmente indesejáveis.",
+   "conteudo_anterior": "Em interpretação de texto, é importante diferenciar ilegalidade de indesejabilidade social. Na abordagem do texto, a corrupção é tratada como troca em que a sociedade perde ('soma zero'), e nem toda corrupção é necessariamente ilegal. Verifique como o autor articula esses dois aspectos na conclusão.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-10",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O terceiro período do primeiro parágrafo transmite um juízo de valor negativo a respeito da abordagem moralista da corrupção.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O terceiro período ('É usual o tratamento da corrupção sob uma perspectiva moralista, como algo resultante da falta de caráter dos indivíduos') apenas constata que essa abordagem é comum. A avaliação negativa só aparece no período seguinte, introduzido por 'Contudo', que nega sua validade científica. Logo, o item está errado.",
+   "conteudo_anterior": "Juízo de valor é a avaliação positiva ou negativa de algo, expressa por termos valorativos. Constatar que uma abordagem é comum ou usual é diferente de julgá-la. Em interpretação, localize no período a marca de avaliação (adjetivos, advérbios, conectivos) e confira se o autor apenas descreve ou se também aprecia.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, a corrupção é tratada como um tema eminentemente político e, portanto, circunscrito aos atos do poder público.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que práticas corruptas podem ocorrer 'em ambientes públicos ou privados' e conclui que a corrupção 'tem uma natureza essencialmente econômica'. Portanto, não a trata como tema eminentemente político nem a restringe aos atos do poder público, e o item está errado.",
+   "conteudo_anterior": "Em interpretação de texto, o tema e o alcance de um conceito devem ser extraídos do que o autor afirma: se ele delimita o fenômeno a um âmbito (como o poder público) ou o apresenta em ambientes variados, e qual natureza lhe atribui (política, moral, econômica). Observe os trechos que qualificam a corrupção e onde ela ocorre.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-12",
+   "topico": "Termos da oração",
+   "enunciado": "No terceiro período do primeiro parágrafo, o termo “o tratamento da corrupção sob uma perspectiva moralista” desempenha a função de sujeito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'É usual o tratamento da corrupção sob uma perspectiva moralista', a ordem direta seria 'O tratamento da corrupção sob uma perspectiva moralista é usual'. 'Usual' é predicativo do sujeito e o termo indicado é o sujeito, posposto ao verbo de ligação. O item está certo.",
+   "conteudo_anterior": "Sujeito é o termo com o qual o verbo concorda e que, na voz ativa, pratica a ação. Em orações com verbo de ligação (ser, estar), o sujeito pode vir posposto, e o adjetivo que o qualifica é predicativo do sujeito. Para identificar a função, reordene o período na ordem direta (sujeito, verbo, complementos).",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-13",
+   "topico": "Colocação pronominal",
+   "enunciado": "Sem prejuízo da correção gramatical do texto, o pronome “se”, em “pode-se dar” (primeiro período do segundo parágrafo), poderia ser colocado em seguida ao verbo “dar”, reescrevendo-se o trecho da seguinte forma: pode dar-se.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em locução verbal com infinitivo e sem fator de próclise, o pronome átono pode ficar enclítico ao auxiliar ('pode-se dar') ou ao verbo principal ('pode dar-se'). As duas colocações são corretas e mantêm o sentido, por isso o item está certo.",
+   "conteudo_anterior": "Nas locuções verbais com verbo auxiliar e infinitivo, o pronome oblíquo átono pode, em regra, ficar enclítico ao auxiliar (pode-se dar) ou ao verbo principal (pode dar-se), desde que não haja palavra que atraia o pronome (palavra negativa, pronome relativo, certos advérbios), caso em que ocorre próclise.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-14",
+   "topico": "Pontuação",
+   "enunciado": "A oração “apesar de não se configurar necessariamente como ilegal em todos os seus tipos” (último parágrafo) está isolada entre vírgulas porque expressa sentido explicativo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Apesar de não se configurar necessariamente como ilegal em todos os seus tipos' é oração subordinada adverbial concessiva reduzida de infinitivo. Está entre vírgulas por estar intercalada, deslocada entre a conjunção 'que' e a oração principal 'ela se configura...', e não por ter sentido explicativo. O item está errado.",
+   "conteudo_anterior": "As vírgulas podem isolar orações intercaladas ou deslocadas, e é preciso classificar a oração para saber o motivo: oração explicativa, adjetiva restritiva, adverbial concessiva. A oração iniciada por 'apesar de' tem valor de concessão, isto é, exprime um fato contrário à expectativa, mas que não impede o da oração principal.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-15",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No trecho “A primeira normalmente se refere a atos da elite política que cria políticas econômicas que a beneficiem” (segundo parágrafo), a substituição da forma verbal “beneficiem” por beneficie manteria a correção gramatical do texto, mas alteraria seu sentido original, pois, nesse caso, o pronome relativo “que”, nas duas orações em que ele aparece no trecho, retomaria o termo “elite política”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O segundo 'que' vem logo após 'políticas econômicas' e o retoma; por isso o verbo vai ao plural ('beneficiem'), e o pronome 'a' retoma 'elite política'. Com 'beneficie', haveria erro de concordância com esse antecedente, e a leitura em que 'que' retomasse 'elite política' é incoerente, pois a elite estaria beneficiando a si mesma por meio do pronome não reflexivo 'a'. Logo, a troca não manteria a correção, e o item está errado.",
+   "conteudo_anterior": "Em orações adjetivas, o verbo concorda com o antecedente do pronome relativo 'que', que é, em regra, o substantivo imediatamente anterior. O modo subjuntivo é exigido em orações adjetivas que exprimem finalidade, possibilidade ou hipótese. Para avaliar a troca de flexão, identifique o antecedente de 'que' e o sentido da oração.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-16",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "No último período do texto, o predomínio de verbos flexionados no presente do modo indicativo evidencia a intenção do autor de exprimir hipóteses, conjecturas, estimativas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No último período ('queremos dizer que [...] ela se configura como um jogo de soma zero'), o presente do indicativo apresenta as afirmações como certas, conclusões do autor. Hipóteses, conjecturas e estimativas seriam marcadas pelo subjuntivo ou pelo futuro do pretérito, por exemplo. O item está errado.",
+   "conteudo_anterior": "O presente do indicativo é usado para fatos atuais, verdades gerais e afirmações que o autor apresenta como certas. Hipóteses, conjecturas e estimativas são geralmente expressas pelo futuro do pretérito, pelo subjuntivo ou por advérbios de dúvida (talvez, possivelmente). Observe os verbos e os advérbios do trecho antes de classificar a intenção.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-17",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Sem prejuízo da correção gramatical e da coerência das ideias do texto, o trecho “Em relação a quem participa da troca corrupta, em situações nas quais há participação de agentes públicos, distinguem-se três tipos de corrupção” (segundo parágrafo) poderia ser assim reescrito: Relativamente àqueles que participam da troca corrupta, em situações nas quais participam agentes públicos, três tipos diferentes de corrupção são identificados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A reescrita está correta: 'Relativamente àqueles' tem crase por fusão da preposição exigida por 'relativamente' com 'aqueles'; 'participam agentes públicos' concorda com o sujeito posposto; e 'três tipos diferentes de corrupção são identificados' é a passiva analítica correspondente à passiva sintética 'distinguem-se três tipos de corrupção'. A coerência das ideias é mantida, e o item está certo.",
+   "conteudo_anterior": "Em reescrita, é preciso conferir crase (preposição + artigo ou pronome 'aquele'), concordância verbal (com sujeito posposto) e voz verbal. 'Relativamente a' exige a preposição 'a'; diante de 'aqueles' ela se funde formando 'àqueles'. A voz passiva sintética (verbo + se) equivale à analítica (ser + particípio) e mantém o sentido.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-18",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No primeiro parágrafo, o vocábulo “polissêmico” diz respeito à multiplicidade de significados da palavra ‘corrupção’.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Polissêmico' é o termo que tem vários significados (poli- 'muitos' + sema 'significado'). No texto, diz-se que 'corrupção' é polissêmica, isto é, tem múltiplos sentidos, o que torna sua história conceitual incerta. O item está certo.",
+   "conteudo_anterior": "Polissemia é a propriedade de uma palavra ter vários significados (do grego poly, 'muitos', e sema, 'sinal, significado'). O adjetivo polissêmico qualifica o termo com essa propriedade. Distingue-se de sinonímia (palavras diferentes com sentido semelhante) e de homonímia (mesma forma, sentidos sem relação).",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-19",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No último período do primeiro parágrafo, a substituição de “Contudo” por Conquanto prejudicaria a coerência e a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Contudo' é conjunção coordenativa adversativa que inicia um período independente. 'Conquanto' é conjunção subordinativa concessiva, equivalente a 'embora', que exige verbo no subjuntivo e uma oração principal. Com a troca, o período ficaria sem oração principal, com verbo no indicativo ('apresenta'), e a relação de oposição entre os períodos se perderia. Por isso a substituição prejudicaria a correção e a coerência, e o item está certo.",
+   "conteudo_anterior": "'Contudo' é conjunção coordenativa adversativa e não altera a estrutura do período. 'Conquanto' é subordinativa concessiva (= embora), exige o verbo no subjuntivo e liga uma oração subordinada a uma principal. Ao trocar conjunções de classes diferentes, é preciso conferir se a estrutura sintática e o modo verbal continuam adequados.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-20",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "No trecho “distinguem-se três tipos de corrupção” (terceiro período do segundo parágrafo), o vocábulo “se” tem a função de indeterminar o sujeito da oração.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Distinguir' é verbo transitivo direto, e 'três tipos de corrupção' é o sujeito paciente, com o qual o verbo concorda no plural ('distinguem-se' = 'são distinguidos três tipos'). O 'se' é, portanto, partícula apassivadora, não índice de indeterminação do sujeito, que ocorre com verbo no singular sem sujeito paciente. O item está errado.",
+   "conteudo_anterior": "A partícula 'se' pode ser pronome apassivador, junto de verbo transitivo direto, com sujeito paciente e concordância com ele; ou índice de indeterminação do sujeito, junto de verbo intransitivo, transitivo indireto ou de ligação, com verbo na 3ª pessoa do singular. Para classificar, veja a transitividade do verbo e a concordância.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-1",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Dado o fato de o vocábulo “mas”, em sua primeira ocorrência no segundo período do primeiro parágrafo, ter sido empregado com sentidos adversativo, de oposição, os sentido originais do texto seriam mantidos caso ele fosse substituído por porém.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No segundo período ('A visão do Sol representa não só o alcance da Verdade [...] mas também, como diz Sócrates [...]'), o primeiro 'mas' integra a correlação aditiva 'não só... mas também', que soma ideias, sem oposição. Por isso não tem valor adversativo, e trocá-lo por 'porém' desfaria a correlação e alteraria o sentido. O item está errado.",
+   "conteudo_anterior": "'Mas' é conjunção adversativa e pode ser substituída por 'porém', 'contudo' ou 'todavia'. Já na correlação aditiva 'não só... mas também', o 'mas' faz parte de uma estrutura que soma elementos, sem valor de oposição. Para avaliar uma substituição, é preciso identificar a estrutura em que o conectivo aparece e a relação de sentido entre as partes.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que as visões de Sócrates e Platão convergem ao relacionar a justiça ao conhecimento do Bem.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Sócrates diz que é preciso ver a ideia do Bem 'se se quer comportar-se com sabedoria, seja na vida privada, seja na vida pública'. No segundo parágrafo, atribui-se a Platão a ideia de que 'conhecer o Bem significa tornar-se virtuoso' e que quem conhece a justiça não pode deixar de agir de modo justo. As duas visões convergem ao ligar a conduta justa ao conhecimento do Bem, e o item está certo.",
+   "conteudo_anterior": "A Alegoria da Caverna (A República, de Platão) representa o caminho do conhecimento da ignorância até o Bem, simbolizado pelo Sol. Em Platão, o conhecimento do Bem se relaciona à virtude e à justiça (intelectualismo moral, ligado a Sócrates). Em interpretação, compare o que o texto atribui a cada filósofo.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-3",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "O pronome “este”, na expressão “De acordo com este texto”, que inicia o segundo parágrafo, remete a toda a ideia contida no parágrafo anterior.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'De acordo com este texto', o demonstrativo retoma o texto de Platão discutido no primeiro parágrafo, a Alegoria da Caverna de A República, cujas ideias o segundo parágrafo passa a resumir. Não remete a toda a ideia do parágrafo anterior, que é o comentário do autor sobre a alegoria. O item está errado.",
+   "conteudo_anterior": "Os demonstrativos têm função dêitica ou anafórica: 'este' pode apontar para o que está próximo no texto, e a que parte exata ele remete depende do contexto. Em coesão referencial, verifique o referente no parágrafo anterior: um texto específico, uma ideia ou o parágrafo inteiro.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-4",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O termo “Alegoria”, empregado no texto precedente, alude à ideia de representação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Alegoria é a expressão de uma ideia por meio de imagens ou narrativas que a representam figuradamente. No texto, a caverna, as sombras e o Sol representam a ignorância, as aparências e o conhecimento da Verdade. O termo alude, portanto, à ideia de representação, e o item está certo.",
+   "conteudo_anterior": "Alegoria é a figura em que uma narrativa ou imagem representa outra ideia, em geral abstrata, como a filosófica ou moral, por meio de símbolos encadeados. A Alegoria da Caverna, de Platão, usa a caverna, as sombras e o Sol para representar o conhecimento e a ignorância. Considere o sentido etimológico de 'alegoria' (dizer outra coisa).",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Considerando-se as ideias de Platão e Sócrates apresentadas no texto, é possível concluir, se se acredita que pessoas que operam sua vivência unicamente a partir de redes sociais vivem de aparências, que tais pessoas não conhecem a Verdade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Segundo o texto, o processo de alcançar o verdadeiro conhecimento exige afastar-se das aparências e romper com preconceitos e condicionamentos. Se se admite a premissa de que certas pessoas vivem de aparências, conclui-se, pela lógica do texto, que elas não chegaram à visão do Sol, isto é, não conhecem a Verdade. O item está certo.",
+   "conteudo_anterior": "Inferir é concluir logicamente a partir das premissas do texto. Em Platão, o verdadeiro conhecimento exige superar as aparências sensíveis. Em questões que propõem uma premissa hipotética ('se se acredita que...'), a conclusão deve decorrer da relação entre a premissa e as ideias do texto, sem acrescentar outras.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-6",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "Seria mantida a correção gramatical do texto caso o trecho “pelo qual” (primeiro período do primeiro parágrafo) fosse substituído por porque.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'o processo pelo qual o ser humano pode passar', há preposição exigida por 'passar por' e pronome relativo. O equivalente seria 'por que', separado. 'Porque', junto, é conjunção causal ou explicativa e não pode substituir um pronome relativo. Por isso a troca prejudicaria a correção, e o item está errado.",
+   "conteudo_anterior": "'Por que' (separado) pode ser preposição + pronome relativo ou interrogativo (= pelo qual); 'porque' (junto) é conjunção causal ou explicativa; 'por quê' (com acento) vem no fim de frase; 'porquê' é substantivo. Para substituir 'pelo qual', verifique se a palavra continua funcionando como pronome relativo precedido de preposição.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-7",
+   "topico": "Pontuação",
+   "enunciado": "A supressão da vírgula empregada logo após o vocábulo “Assim”, que inicia o segundo período do segundo parágrafo, manteria a correção gramatical, embora alterasse o sentido original do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Com a vírgula, 'Assim' funciona como conector conclusivo ('portanto', 'dessa forma'), ligando o período ao anterior. Sem a vírgula, passaria a ser lido como advérbio de modo junto ao verbo ('desse modo se afasta das aparências'), o que altera o sentido. Para a banca, a estrutura continuaria gramatical, por isso considerou o item certo.",
+   "conteudo_anterior": "A vírgula após conectores e advérbios no início da frase pode indicar função de conector conclusivo ou explicativo, ligando-se ao período anterior ('assim', 'portanto'). Sem a vírgula, o termo pode ser lido como advérbio de modo que modifica o verbo, o que muda o sentido do período, ainda que a gramática seja mantida.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-8",
+   "topico": "Termos da oração",
+   "enunciado": "No último período do texto, o termo “Aquele” exerce a função sintática de sujeito da oração “que conhece a justiça”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Aquele que conhece a justiça não pode deixar de agir de modo justo', o sujeito da oração adjetiva 'que conhece a justiça' é o pronome relativo 'que', que retoma 'Aquele'. 'Aquele' é sujeito da oração principal, 'não pode deixar de agir de modo justo'. O item está errado.",
+   "conteudo_anterior": "Em períodos com pronome demonstrativo seguido de oração adjetiva ('Aquele que conhece...'), o sujeito da oração principal é 'aquele', enquanto o pronome relativo 'que' é sujeito da oração subordinada adjetiva. É importante identificar o verbo e a que oração cada termo pertence ao fazer a análise sintática.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-9",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "No texto, predomina o tipo textual dissertativo- argumentativo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto discute a ideia de que a 'Internet é terra de ninguém' e defende um ponto de vista: o termo 'fake news' mascara crimes contra a honra e atenua a sensação de culpa. Para isso, contrapõe as frases 'compartilhei fake news' e 'cometi um crime contra honra', estratégia argumentativa. Predomina, portanto, o tipo dissertativo-argumentativo, e o item está certo.",
+   "conteudo_anterior": "O texto dissertativo-argumentativo defende um ponto de vista com argumentos, contrapondo ideias e concluindo. O descritivo caracteriza seres, o narrativo conta fatos em sequência temporal, o expositivo explica sem necessariamente defender tese. Identifique o tipo predominante pela finalidade e pela estrutura do texto.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-10",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, as frases ‘compartilhei fake news de alguém’ e ‘cometi um crime contra honra’ são consideradas equivalentes, já que o compartilhamento de fake news pode ser crime.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto opõe as duas frases: dizer 'compartilhei fake news de alguém' quase não carrega culpa, enquanto dizer 'cometi um crime contra honra' traz implicações jurídicas e de responsabilidade pessoal. Embora o fato descrito possa ser o mesmo, o autor mostra justamente que, do ponto de vista semântico, as frases não são equivalentes. O item está errado.",
+   "conteudo_anterior": "Em interpretação de texto, comparações entre expressões podem servir para contrastá-las, e não para igualá-las: um mesmo fato pode ser designado por termos que carregam responsabilidades e efeitos distintos. Verifique se o autor aproxima as duas frases ou se as opõe, e por qual razão.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-11",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A palavra “Agora”, no início do último período, introduz no texto um marco temporal, correspondendo, em sentido, a Atualmente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Agora, dizer \"cometi um crime contra honra\" já traz outras implicações', 'Agora' não indica tempo. É um marcador discursivo que introduz contraste com o período anterior, equivalendo a 'Já', 'Por outro lado' ou 'Entretanto'. Substituí-lo por 'Atualmente' daria ao trecho um sentido temporal inexistente, e o item está errado.",
+   "conteudo_anterior": "'Agora' pode ter sentido temporal (no momento presente) ou funcionar como marcador discursivo, que introduz contraste, mudança de perspectiva ou continuação do raciocínio (equivalente a 'já', 'por outro lado'). Para decidir, observe a relação entre o período em que aparece e o anterior.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-12",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do emprego do trecho “um estrangeirismo que mascara diversos crimes” (terceiro período) que há outros estrangeirismos que não mascaram crimes ou a eles se associam.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'representa um estrangeirismo que mascara diversos crimes', o artigo indefinido 'um' e a oração adjetiva restritiva apresentam 'fake news' como um entre vários estrangeirismos, particularizado pelo fato de mascarar crimes. Daí se infere que há outros estrangeirismos que não mascaram crimes nem se associam a eles. O item está certo.",
+   "conteudo_anterior": "Inferência é a conclusão que decorre do que o texto sugere. O artigo indefinido 'um' pode indicar que o termo é um dentre vários de um conjunto, e a oração adjetiva restritiva ('que mascara diversos crimes') delimita, entre os elementos desse conjunto, apenas parte deles. Pondere o que esses recursos implicam sobre outros estrangeirismos.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-13",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Sem prejuízo dos sentidos originais e da correção gramatical do texto, o trecho “falsa responsabilidade do que é postado ou compartilhado” (segundo período) poderia ser substituído por falsa responsabilidade do que se posta ou se compartilha.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'O que é postado ou compartilhado' está na voz passiva analítica; 'o que se posta ou se compartilha' é a passiva sintética correspondente, com 'se' apassivador e verbos no singular, em concordância com o sujeito 'que'. A reescrita mantém a correção e o sentido, e o item está certo.",
+   "conteudo_anterior": "A voz passiva analítica (ser + particípio) pode ser reescrita como passiva sintética (verbo na 3ª pessoa + 'se'), em que o 'se' é apassivador e o verbo concorda com o sujeito paciente. Em orações com 'o que', o verbo da passiva sintética concorda com o termo ao qual o 'que' se refere. Verifique também se o sentido se mantém.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-14",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "No início do texto, a forma verbal “escrito” poderia ser corretamente substituída por escrevido.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O verbo 'escrever' não é abundante: seu único particípio na norma padrão é 'escrito', usado tanto com 'ter/haver' quanto com 'ser/estar'. A forma 'escrevido' não pertence à norma, de modo que a substituição em 'Muito tem sido escrito' seria incorreta. O item está errado.",
+   "conteudo_anterior": "Alguns verbos têm duas formas de particípio (abundantes, como aceitar: aceitado/aceito), mas a maioria tem apenas uma, e verbos terminados em -ever costumam ter particípio irregular em '-ito' (escrever: escrito, prescrever: prescrito). A norma padrão só admite as formas registradas na gramática.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-15",
+   "topico": "Pontuação",
+   "enunciado": "Feitas as devidas alterações de maiúsculas e minúsculas, o ponto final empregado logo após “ela é mínima” (penúltimo período do texto) poderia ser corretamente substituído por ponto e vírgula.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O penúltimo e o último períodos são independentes e contrastam ('ela é mínima. Agora, dizer...'). O ponto e vírgula pode separar orações coordenadas assim relacionadas, sobretudo quando a segunda já tem vírgula interna. Com a troca de 'Agora' para minúscula, a reescrita fica correta, e o item está certo.",
+   "conteudo_anterior": "O ponto e vírgula marca pausa maior que a da vírgula e menor que a do ponto, e pode separar orações coordenadas ou períodos relacionados quando há conexão de sentido entre eles, como contraste. A troca do ponto pelo ponto e vírgula exige ajuste de maiúscula e mantém a relação lógica entre as orações.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-16",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que achar petróleo não é uma certeza porque os erros na identificação do local de perfuração impedem o reconhecimento da localização exata do produto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que acertar onde furar exige conhecimento técnico e investimento e que, 'mesmo com um time de experts do mais alto nível, achar petróleo não é certo'. Não apresenta como causa dessa incerteza erros na identificação do local de perfuração. O item cria uma relação causal ausente no texto e está errado.",
+   "conteudo_anterior": "Em interpretação, para afirmar que o texto atribui uma causa a um fato, é preciso encontrar a relação causal explícita ou claramente implícita. No tema da prospecção de petróleo, o texto trata de conhecimento técnico, investimento e incerteza. Verifique se a causa citada no item é a que o texto apresenta.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-17",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A informação apresentada no primeiro período do segundo parágrafo é desenvolvida no restante do segundo parágrafo e no terceiro parágrafo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O primeiro período do segundo parágrafo afirma que o caminho do petróleo até o combustível no carro 'é longo e complexo'. O restante do parágrafo detalha a etapa de procura, e o terceiro parágrafo detalha o transporte, o refino e a distribuição. A informação inicial é, portanto, desenvolvida nos trechos indicados, e o item está certo.",
+   "conteudo_anterior": "Em interpretação, a estrutura do texto mostra como cada parágrafo se liga ao anterior: um período que anuncia uma ideia geral pode ser desenvolvido nas partes seguintes. Observe o tópico frasal e o que o restante do parágrafo e o parágrafo seguinte detalham, no caminho do petróleo até o combustível.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-18",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Se o trecho “A PETROBRAS responde por cerca de 80% dos combustíveis ofertados no Brasil” fosse reescrito como A PETROBRAS está à frente de aproximadamente 80% dos combustíveis que produz-se no Brasil, seriam mantidos os sentidos e a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A reescrita tem erros: o pronome relativo 'que' exige próclise, e o verbo deveria concordar com o sujeito paciente 'que' (= combustíveis), resultando em 'que se produzem'. Além disso, muda o sentido, pois 'combustíveis ofertados no Brasil' não equivale a 'combustíveis que se produzem no Brasil', e 'estar à frente de' não equivale exatamente a 'responder por'. O item está errado.",
+   "conteudo_anterior": "Na reescrita de frases, confira a colocação pronominal (o pronome relativo 'que' atrai o pronome oblíquo: 'que se produz'), a concordância do verbo com seu sujeito e a preservação do sentido. 'Responder por' significa ser responsável por, e 'ofertados' difere de 'produzidos'. Troca de termos com sentidos próximos pode alterar o sentido do período.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-19",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "No terceiro parágrafo, o trecho “que separam desse óleo as frações de gasolina, diesel e gás de cozinha, entre outros derivados” consiste em uma oração adjetiva restritiva, na medida em que delimita o tipo específico de refinarias a que se refere o texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'ele é tratado em refinarias, que separam desse óleo as frações de gasolina, diesel e gás de cozinha', a oração adjetiva vem isolada por vírgula e explica o que as refinarias fazem em geral. Não delimita um tipo específico de refinaria; é, portanto, explicativa, e não restritiva. O item está errado.",
+   "conteudo_anterior": "Oração adjetiva restritiva delimita o sentido do antecedente e não é separada dele por vírgula; a explicativa apenas acrescenta uma informação a respeito de todo o antecedente e vem entre vírgulas. A diferença está em saber se a oração seleciona um subconjunto do antecedente ou apenas o caracteriza como um todo.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-20",
+   "topico": "Termos da oração",
+   "enunciado": "No segundo parágrafo, as orações “onde furar” e “achar petróleo” desempenham a função sintática de sujeito nos períodos em que ocorrem.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Item anulado. 'Achar petróleo' é de fato oração subordinada substantiva subjetiva de 'não é certo'. Já 'onde furar' não é sujeito: integra a oração 'acertar onde furar', que, coordenada a 'encontrar petróleo', forma o sujeito de 'exige'. O provável motivo da anulação é a delimitação imprecisa das orações no enunciado, que permite ler 'onde furar' como parte do sujeito ou como complemento de 'acertar', tornando o julgamento ambíguo.",
+   "conteudo_anterior": "Oração subordinada substantiva subjetiva funciona como sujeito da oração principal (é certo que..., não é certo achar petróleo). Para identificar o sujeito, localize o verbo e pergunte 'quem ou o quê?' antes dele, verificando se o termo é uma oração ou parte de um período maior, e a relação entre as orações coordenadas.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-21",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O autor do texto contesta os argumentos usados por alguns linguistas que defendem a ideia de que o Homo erectus apresentava linguagem.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O autor apresenta os dois argumentos dos linguistas (cérebro grande e ferramentas padronizadas) e os contesta um a um: o uso de ferramentas 'certamente não requer linguagem', e o tamanho do cérebro 'é igualmente problemático como indicador'. Ele não nega que a hipótese possa ser verdadeira, mas contesta os argumentos que a sustentam. O item está certo.",
+   "conteudo_anterior": "Em interpretação de texto, é importante distinguir o que o autor afirma sobre o argumento de terceiros (apresentar, concordar, contestar). Quando ele expõe argumentos de outros e depois os discute, pode estar contestando-os. Identifique os conectivos de oposição ('mas', 'porém', 'certamente não') e o alvo de cada contestação.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-22",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O fato de que alguns animais, como chimpanzés, também utilizam ferramentas enfraquece o argumento de que se requer linguagem para usar ferramentas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que 'O uso de ferramentas certamente não requer linguagem' e cita os chimpanzés como exemplo. Para a banca, o item está errado, provavelmente porque o exemplo não apenas 'enfraquece' um argumento: serve de prova para uma afirmação categórica do autor, e o texto não registra, como tal, um argumento de que 'se requer linguagem para usar ferramentas', pois os linguistas citam ferramentas padronizadas do Homo erectus.",
+   "conteudo_anterior": "Argumento é a razão que sustenta uma tese, e um contraexemplo é o fato que mostra que uma afirmação geral não vale. Na interpretação de um texto, verifique o papel do exemplo citado (como o do uso de ferramentas por outros animais) e qual relação entre ele e a afirmação que o autor defende o texto estabelece.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-23",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "A correção gramatical do texto seria mantida caso o adjetivo “primitivas”, no trecho “ferramentas de pedra primitivas”, fosse flexionado no singular, embora o sentido original do trecho e as relações sintáticas nele estabelecidas fossem alterados: no original, o adjetivo qualifica o termo “ferramentas”; com o emprego do singular, o adjetivo qualificaria o termo “pedra”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'ferramentas de pedra primitivas', o plural mostra que o adjetivo qualifica 'ferramentas'. Em 'ferramentas de pedra primitiva', o adjetivo concordaria com 'pedra' e passaria a qualificá-la, construção também correta. A correção se mantém, mas o sentido e a relação sintática mudam, como afirma o item, que está certo.",
+   "conteudo_anterior": "Concordância nominal: o adjetivo concorda em gênero e número com o substantivo a que se refere. Em 'ferramentas de pedra primitivas', o adjetivo pode concordar com 'ferramentas' (plural) ou com 'pedra' (singular), mudando a que o termo qualifica e, com isso, o sentido. Identifique a qual substantivo cada concordância liga o adjetivo.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-24",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O uso do advérbio “Obviamente” (segundo parágrafo) desempenha importante papel na argumentação apresentada no texto, realçando uma informação que já é tomada como conhecimento geral.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Obviamente' é advérbio modalizador: apresenta como evidente, de conhecimento geral, que as ferramentas do Homo erectus são mais sofisticadas que as dos chimpanzés. O autor concede esse ponto para, em seguida, com 'mas ainda assim', manter sua tese de que isso não prova a existência de linguagem. O advérbio tem, assim, papel relevante na argumentação, e o item está certo.",
+   "conteudo_anterior": "Advérbios modalizadores, como 'obviamente', 'certamente' e 'evidentemente', expressam a atitude do autor diante do que diz e podem apresentar uma informação como evidente ou aceita por todos, às vezes como concessão antes de um contra-argumento. Observe o que vem antes e depois, e o papel do termo na argumentação.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-25",
+   "topico": "Pontuação",
+   "enunciado": "Caso fosse suprimida a vírgula empregada logo antes da preposição “sem” (terceiro parágrafo), haveria prejuízo para a correção gramatical do texto, embora seu sentido original fosse mantido.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'pode ter permanecido latente no cérebro por milhões de anos, sem ter sido de fato colocada em uso', a oração reduzida introduzida por 'sem' vem depois da principal, na ordem direta, e a vírgula antes dela é facultativa. Sua supressão não prejudica a correção gramatical, por isso o item está errado.",
+   "conteudo_anterior": "A vírgula antes de oração reduzida de gerúndio ou infinitivo, em ordem direta (principal + subordinada), geralmente é facultativa e usada para marcar pausa ou ênfase; já a vírgula separa termos deslocados ou intercalados e, em certos casos, a omissão pode alterar o sentido. Verifique a posição da oração e o tipo de relação sintática.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-26",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A expressão “Além disso” (terceiro parágrafo) introduz o argumento mais forte apresentado pelo autor do texto para comprovar sua tese acerca do surgimento da linguagem humana.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Além disso' tem valor aditivo: acrescenta mais uma razão (a capacidade para a linguagem pode ter ficado latente) à crítica do tamanho do cérebro como indicador. O conector não marca esse argumento como o mais forte, e o autor não defende tese sobre o surgimento da linguagem; ele contesta os argumentos de quem atribui linguagem ao Homo erectus. O item está errado.",
+   "conteudo_anterior": "'Além disso' é locução aditiva: soma mais um argumento ou informação ao que já foi dito, sem hierarquizar a força do que é acrescentado. Para marcar argumento decisivo ou conclusão usam-se outros conectivos, como 'portanto', 'por isso' ou 'sobretudo'. Verifique também qual tese o autor realmente defende no texto.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-27",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "O texto é predominantemente informativo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto apresenta fatos sobre a história da escrita: suas invenções na Mesopotâmia e nas Américas, a recusa de sacerdotes indianos e de Sócrates a escrever, o uso seletivo de invenções pelos eruditos árabes e os efeitos colaterais da preservação de textos. O objetivo predominante é informar, não narrar uma história nem defender tese, por isso o item está certo.",
+   "conteudo_anterior": "Texto informativo expõe fatos e dados de forma objetiva, com finalidade de informar, enquanto o argumentativo defende um ponto de vista, o narrativo conta uma sequência de eventos e o descritivo caracteriza seres e lugares. Para classificar, observe a finalidade, o vocabulário e se há tese e argumentos ou apenas exposição de fatos.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-28",
+   "topico": "Colocação pronominal",
+   "enunciado": "Estaria mantida a correção gramatical do trecho “Os sacerdotes indianos se recusavam a escrever as histórias sagradas por medo de perder o controle sobre elas. Professores carismáticos (como Sócrates) se recusaram a escrever”, caso a posição do pronome “se”, em suas duas ocorrências, fosse alterada de proclítica — como está no texto — para enclítica.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Nas duas orações, o pronome vem depois de sujeito substantivo ('Os sacerdotes indianos', 'Professores carismáticos (como Sócrates)'), sem palavra atrativa. Nesses casos, a próclise é aceita e a ênclise é a colocação padrão, de modo que 'recusavam-se' e 'recusaram-se' estariam corretos. O item está certo.",
+   "conteudo_anterior": "Colocação pronominal: a próclise é obrigatória diante de palavras atrativas (negativas, pronomes relativos, advérbios), e a ênclise é a posição padrão quando não há fator de próclise. Quando o sujeito é substantivo expresso, sem pausa, a próclise é facultativa, pois o sujeito não é considerado fator atrativo.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-29",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "O emprego predominante do pretérito perfeito no texto tem o propósito de apresentar fatos já ocorridos em determinado momento no passado e cujos efeitos, além de ainda serem sentidos no momento atual, afetam o tempo presente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O pretérito perfeito simples ('foi inventada', 'se recusaram', 'usaram', 'demonstraram') apresenta fatos concluídos em momento passado, sem indicar que se prolongam até o presente. A ideia de fato passado cujos efeitos se estendem ao momento atual é própria do pretérito perfeito composto ('tem ocorrido'). Além disso, o texto alterna o perfeito com o imperfeito ('se recusavam', 'tinham', 'significava'). O item está errado.",
+   "conteudo_anterior": "O pretérito perfeito simples indica ação concluída em momento passado, enquanto o pretérito perfeito composto (tem + particípio) indica ação iniciada no passado que se prolonga ou se repete até o presente. O pretérito imperfeito expressa ação passada habitual ou em andamento. Avalie o valor aspectual do tempo verbal usado.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_CB1_01-30",
+   "topico": "Crase",
+   "enunciado": "No trecho “As invenções relacionadas à escrita tinham muitas vezes efeitos colaterais inesperados”, o emprego do sinal indicativo de crase justifica-se pela fusão de preposição e artigo feminino em uma locução adverbial de modo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'relacionadas à escrita', o acento grave resulta da fusão da preposição 'a', exigida pelo adjetivo 'relacionadas', com o artigo definido 'a' que acompanha 'escrita'. O termo 'à escrita' é complemento nominal, e não locução adverbial de modo. O item está errado.",
+   "conteudo_anterior": "Crase é a fusão da preposição 'a' com o artigo feminino 'a(s)' ou com pronomes demonstrativos. Ela exige que o termo regente peça preposição e que o termo regido admita artigo feminino. Locuções adverbiais femininas também levam crase, como 'à noite'. É preciso identificar o termo regente, o regido e a função sintática do conjunto.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, a coleta de material genético, quando o indivíduo já foi condenado, consiste em ação que contradiz o propósito constitucional estadunidense de proteger a privacidade e a segurança dos indivíduos contra invasões arbitrárias de autoridades governamentais.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz que o propósito da quarta emenda é proteger a privacidade contra invasões arbitrárias e que a busca exige suspeita individualizada. A coleta de DNA de quem já foi condenado não tem essa suspeita, pois o material serve a crimes futuros; por isso o texto a apresenta como ofensa ao direito constitucional, só admitida pelas exceções de necessidade especial ou interesse predominante do Estado. Daí o item certo.",
+   "conteudo_anterior": "Em interpretação, cada afirmação deve ser conferida com o que o texto diz sobre o objetivo da regra e sobre as condições exigidas. A quarta emenda da Constituição dos EUA protege contra buscas e apreensões arbitrárias e, em regra, exige causa provável ou suspeita individualizada. Avalie como o texto trata a coleta de material genético de condenados.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No último parágrafo do texto, o trecho que segue os dois pontos — “quando houver (...) particular” — apresenta duas das possíveis exceções apontadas no período para a inexigibilidade de mandado de busca e apreensão.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O período diz 'Essas são as exceções reconhecidas pela Corte Suprema estadunidense' e, após os dois-pontos, enumera duas hipóteses. O artigo definido indica que essas são as exceções reconhecidas, não apenas duas entre outras possíveis. O item, ao tratá-las como 'duas das possíveis exceções', distorce o texto e está errado.",
+   "conteudo_anterior": "O uso de artigo definido e demonstrativos ('essas são as exceções') indica que o texto apresenta um conjunto determinado, enquanto 'algumas' ou 'duas das' indicaria parte de um conjunto maior. Em interpretação, convém observar determinantes e enumerações após dois-pontos para saber se a lista é exaustiva.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-3",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A coerência do primeiro parágrafo do texto seria mantida caso o segundo e o terceiro períodos fossem unidos em um só, empregando-se, entre eles, a conjunção portanto, da seguinte forma: A grande abrangência dos crimes que autorizam a extração do DNA assim como a permanência da informação por tempo indeterminado no índice também são questões controversas, portanto o foco é a privacidade e a intimidade do indivíduo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O terceiro período ('O foco é a privacidade e a intimidade do indivíduo') não é conclusão do segundo: indica o ponto central de todas as discussões citadas no parágrafo, tanto as do primeiro quanto as do segundo período. Unir os períodos com 'portanto' faria crer que o foco na privacidade decorre da controvérsia sobre a abrangência dos crimes e a permanência dos dados, o que compromete a coerência. O item está errado.",
+   "conteudo_anterior": "'Portanto' é conjunção coordenativa conclusiva: liga uma oração que é consequência da anterior. Para unir períodos com ela, é preciso que o segundo seja conclusão lógica do primeiro. Se o segundo períodos traz o ponto central ou uma informação que não decorre do anterior, a coerência pode ser comprometida.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-4",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A substituição do trecho “procedida mediante” (primeiro período do terceiro parágrafo) por precedida de manteria a correção e a coerência do texto, embora alterasse seu sentido.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A troca é gramaticalmente correta: 'precedida de mandado' concorda com 'coleta' e respeita a regência de 'preceder'. Como o próprio texto exige que o mandado seja deferido 'antes da execução', dizer que a coleta é feita mediante mandado ou que é precedida de mandado expressa a mesma exigência. Pelo gabarito, o item está errado, provavelmente porque a substituição não alteraria o sentido, ao contrário do que afirma.",
+   "conteudo_anterior": "'Mediante' é preposição que indica meio ou condição (por meio de, com); 'preceder' é verbo transitivo direto ou indireto, no sentido de vir antes (precedida de, por). As duas expressões são gramaticalmente possíveis, mas podem diferir em sentido: uma indica meio ou condição, a outra, anterioridade. Pense na relação com o contexto.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-5",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Um possível sentido para o vocábulo “desarrazoadas” (primeiro período do quarto parágrafo) é injustas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Desarrazoadas' qualifica buscas e apreensões sem razão ou fundamento, feitas de modo arbitrário e sem suspeita individualizada. No contexto, em que se opõem a buscas motivadas e autorizadas por juiz imparcial, 'injustas' é um sentido possível. O item está certo.",
+   "conteudo_anterior": "'Desarrazoado' vem de 'razão' com prefixo de negação: o que não é razoável, é sem fundamento, descabido. Em contexto jurídico, aplica-se a atos desproporcionais ou arbitrários. O sentido de uma palavra se confirma pelo contexto e pelos termos que ela se opõe no texto, e sinônimos nem sempre são perfeitos.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-6",
+   "topico": "Crase",
+   "enunciado": "No primeiro período do primeiro parágrafo, o emprego do sinal indicativo de crase em “à entrega” deve-se à regência do nome “submissão” e à determinação do vocábulo “entrega” por artigo definido.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'a submissão daqueles [...] à entrega de seu material genético', o substantivo 'submissão' rege a preposição 'a' (submissão a algo), e 'entrega' vem determinado pelo artigo definido 'a'. A fusão de preposição e artigo justifica o acento grave, como afirma o item, que está certo.",
+   "conteudo_anterior": "A crase exige preposição 'a' (regida por verbo, nome ou locução) mais artigo definido feminino 'a(s)'. Substantivos como 'submissão', 'obediência' e 'respeito' pedem a preposição 'a', e, se o termo seguinte for feminino e determinado, ocorre crase. Verifique o termo regente, a regência e se há artigo.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-7",
+   "topico": "Pontuação",
+   "enunciado": "A correção gramatical do texto seria mantida caso se empregassem vírgulas para isolar a expressão “a Constituição estadunidense” (primeiro período do segundo parágrafo).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Prevê a Constituição estadunidense direito à inviolabilidade [...]', 'a Constituição estadunidense' é o sujeito posposto de 'Prevê', e 'direito à inviolabilidade' é o objeto direto. Isolar o sujeito com vírgulas o separaria do verbo e do complemento, o que fere a norma de pontuação. O item está errado.",
+   "conteudo_anterior": "A vírgula não separa o sujeito do verbo nem o verbo de seus complementos, salvo se o termo estiver intercalado entre pausas (aposto, vocativo, adjunto deslocado). Na ordem inversa, com sujeito posposto, o sujeito está ligado ao verbo e ao objeto, e vírgulas que os isolam quebram a sintaxe. Identifique primeiro a função do termo.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-8",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No trecho “em que há suspeita individualizada da existência de entorpecentes” (segundo período do terceiro parágrafo), a substituição de “em que” por onde prejudicaria a correção do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'um mandado de busca e apreensão com o fim de apreender drogas, em que há suspeita individualizada', o relativo 'em que' retoma 'mandado' ou a situação descrita, e não um lugar. Pela norma padrão, 'onde' só se emprega com antecedente que indique lugar, de modo que a substituição prejudicaria a correção. O item está certo.",
+   "conteudo_anterior": "O pronome relativo 'onde' tem sentido de lugar e só se emprega, na norma padrão, quando o antecedente indica local físico ou figurado (cidade, casa, situação de lugar). Se o antecedente não denota lugar, usa-se 'em que', 'no qual', 'quando' etc. Verifique qual é o antecedente do relativo no trecho e se ele indica lugar.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-9",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "O primeiro período do último parágrafo poderia ser reescrito, com manutenção das ideias e da correção gramatical do texto, da seguinte forma: Assim, para que a coleta de sangue ou outro material biológico pelo Estado não represente uma ofensa, a esse direito constitucional que proíbe buscas e apreensões desarrazoadas, é necessário a existência de uma necessidade especial ou um interesse do Estado predominante ao interesse do jurisdicionado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A reescrita tem erros: a vírgula após 'ofensa' separa o nome de seu complemento 'a esse direito constitucional'; e 'é necessário a existência' deveria ser 'é necessária', pois o sujeito vem determinado pelo artigo. Além disso, a retirada dos travessões transforma a oração explicativa 'que proíbe buscas e apreensões desarrazoadas' em restritiva, alterando o sentido. O item está errado.",
+   "conteudo_anterior": "Em reescrita de frases, confira a pontuação (não se separa nome do complemento por vírgula), a concordância (o predicativo concorda com o sujeito: 'é necessária a existência') e a manutenção do sentido, como o efeito de travessões, que isolam informações e mudam o grau de ênfase. Qualquer alteração deve manter correção e ideia originais.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-10",
+   "topico": "Colocação pronominal",
+   "enunciado": "Haveria prejuízo da correção gramatical do texto caso o trecho “em que se expede mandado” (segundo período do terceiro parágrafo) fosse reescrito como em que expede-se mandado.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O pronome relativo ('em que') é palavra atrativa e exige próclise: 'em que se expede mandado'. A forma 'em que expede-se mandado' contraria a norma padrão de colocação pronominal, de modo que haveria prejuízo para a correção. O item está certo.",
+   "conteudo_anterior": "O pronome relativo é palavra atrativa e exige próclise ('em que se expede'), assim como palavras negativas, advérbios e conjunções subordinativas. A ênclise é padrão quando não há atração e o verbo não vem no início de oração com futuro ou particípio. Verifique se há palavra atrativa antes do verbo.",
+   "texto": "t10"
+  }
+ ]
+}

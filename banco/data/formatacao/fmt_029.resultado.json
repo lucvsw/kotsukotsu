@@ -1,0 +1,372 @@
+{
+ "lote": "fmt_029",
+ "grupos": [
+  {
+   "grupo": "g417",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-21",
+     "enunciado": "<b>MESORREGIÕES DO ESTADO DE PERNAMBUCO</b>\n\nFigura: mapa do Estado de Pernambuco, alongado no sentido leste-oeste, dividido em cinco regiões numeradas. A região 1 fica no extremo oeste (parte inferior esquerda do mapa). A região 2 fica no noroeste/centro-norte, acima da região 1 (parte superior esquerda). A região 3 fica no centro-leste, a leste das regiões 1 e 2. A região 4 fica a leste da região 3, perto do litoral. A região 5 é uma faixa estreita no extremo leste, junto ao litoral (oceano à direita), ao norte da região 4.\n\n“<i>Mesorregião</i>” é uma área geográfica que apresenta similaridades naturais, econômicas e sociais que contribuíram para criar uma identidade regional ao longo do tempo.\n\nCom base no mapa acima, identifique as cinco mesorregiões do Estado de Pernambuco.\n\n( ) Metropolitana do Recife\n( ) São Francisco\n( ) Sertão\n( ) Zona da Mata\n( ) Agreste\n\nAssinale a opção que indica a sequência correta, de cima para baixo.",
+     "alternativas": {
+      "A": "1 – 2 – 4 – 3 – 5.",
+      "B": "3 – 5 – 1 – 2 – 4.",
+      "C": "5 – 1 – 2 – 4 – 3.",
+      "D": "3 – 1 – 2 – 5 – 4.",
+      "E": "5 – 3 – 4 – 1 – 2."
+     },
+     "precisa_imagem": true,
+     "obs": "Mapa com regiões numeradas; a posição das regiões foi descrita, mas o mapa é necessário para responder."
+    }
+   ]
+  },
+  {
+   "grupo": "g418",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--19",
+     "enunciado": "A base e a altura de um retângulo medem, respectivamente, 13 cm e 10 cm.\n\nDesse retângulo foram retirados dois quadrados de 4 cm de lado ficando formado o polígono P como mostra a figura abaixo.\n\nFigura: retângulo de base 13 cm e altura 10 cm, com dois quadrados brancos (retirados) em cantos opostos: um no canto superior direito e outro no canto inferior esquerdo. O restante, sombreado e rotulado P, é o polígono P.\n\nUm novo retângulo foi formado com 7 cm de altura e com a mesma área de P.\n\nA base desse novo retângulo mede",
+     "alternativas": {
+      "A": "15.",
+      "B": "14.",
+      "C": "13.",
+      "D": "12.",
+      "E": "11."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g419",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--21",
+     "enunciado": "Nos seis quadradinhos da figura abaixo deverão ser colocadas quatro letras A e duas letras B, uma letra em cada quadradinho.\n\nFigura: seis quadradinhos vazios, lado a lado, em uma única fileira horizontal.\n\nSe as duas letras B não ficam juntas, o número de maneiras em que essas seis letras podem ficar dispostas é",
+     "alternativas": {
+      "A": "25.",
+      "B": "20.",
+      "C": "15.",
+      "D": "12.",
+      "E": "10."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g420",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-28",
+     "enunciado": "O quadro abaixo mostra a sequência dos números naturais a partir de \\(n = 1\\) e, em seguida, duas sequências aritméticas: A e B.\n\n| \\(n\\) | 1 | 2 | 3 | 4 | ...etc. |\n|---|---:|---:|---:|---:|---|\n| A | 51 | 54 | 57 | 60 | ...etc. |\n| B | 2 | 7 | 12 | 17 | ...etc. |\n\nO valor de \\(n\\), para o qual, pela primeira vez, um elemento da sequência B é maior que o elemento correspondente da sequência A é:",
+     "alternativas": {
+      "A": "24;",
+      "B": "25;",
+      "C": "26;",
+      "D": "27;",
+      "E": "28."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g421",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-26",
+     "enunciado": "Para monitorar a evolução da taxa de variação interanual do consumo mensal de eletricidade no Brasil, um analista decidiu construir um gráfico digiponto.\n\nNesse caso, é correto afirmar que o gráfico escolhido é formado pela combinação de",
+     "alternativas": {
+      "A": "diagrama de ramos e folhas com o diagrama de caixa.",
+      "B": "gráfico de linhas com o diagrama de caixa.",
+      "C": "diagrama de ramos e folhas com o gráfico de séries temporais.",
+      "D": "gráfico de linhas com o gráfico de séries temporais.",
+      "E": "diagrama de ramos e folhas com o histograma."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g422",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-19",
+     "enunciado": "A figura abaixo mostra um polígono tal que dois lados consecutivos são sempre perpendiculares.\n\nFigura: polígono de lados horizontais e verticais, com formato de \"U\" assimétrico. Percorrendo-o: o lado inferior horizontal mede 12 (rótulo 12 abaixo dele). Do canto inferior esquerdo sobe um lado vertical de medida 4 (rótulo 4 à esquerda); no topo desse lado, o contorno vai um pouco para a direita, desce até o nível de uma base interna, segue horizontalmente para a direita até o ramo direito e sobe um lado vertical de medida 7 (rótulo 7), que é o lado interno do ramo direito; no topo, o contorno vai para a direita e desce pelo lado direito, vertical, até o canto inferior direito. Os rótulos 4, 7 e 12 são as únicas medidas indicadas.\n\nAs medidas de três lados são conhecidas e aparecem na figura acima.\n\nO perímetro desse polígono é",
+     "alternativas": {
+      "A": "44.",
+      "B": "45.",
+      "C": "46.",
+      "D": "47.",
+      "E": "48."
+     },
+     "precisa_imagem": true,
+     "obs": "A descrição do polígono em texto é aproximada; a figura é necessária para ver a forma exata."
+    }
+   ]
+  },
+  {
+   "grupo": "g423",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-14",
+     "enunciado": "A figura a seguir mostra uma rede de canos de água em um plano vertical. Qualquer quantidade de água colocada na abertura X desce e divide-se em partes iguais em cada um dos pontos de divisão. Os pontos brancos no final de cada percurso são saídas.\n\nFigura: rede de canos desenhada de cima para baixo. A abertura X fica no topo e leva a um primeiro ponto de divisão, que se divide em dois canos: o da esquerda e o da direita. O ponto da esquerda divide-se em dois pontos: o primeiro (à esquerda) tem três saídas, a primeira e a terceira são pontos brancos (saídas) e a do meio leva, por um cano vertical, a um ponto preto que desce até o ponto de junção inferior; o segundo (à direita) tem duas saídas, a primeira é um ponto branco e a segunda é um ponto preto que desce até o ponto de junção inferior. O ponto da direita divide-se em três pontos: o primeiro tem duas saídas, ambas pontos brancos; o segundo tem três saídas, todas pontos brancos; o terceiro tem duas saídas, a primeira é um ponto preto que desce até o ponto de junção inferior e a segunda é um ponto branco. O ponto de junção inferior recebe os três canos que descem dos pontos pretos e leva à saída Y, na parte de baixo.\n\nA fração da quantidade de água que, colocada em X, sai por Y é",
+     "alternativas": {
+      "A": "1/3.",
+      "B": "3/8.",
+      "C": "5/12.",
+      "D": "5/24.",
+      "E": "7/24."
+     },
+     "precisa_imagem": true,
+     "obs": "Diagrama de rede de canos; a descrição textual foi reconstruída da imagem e confere com o gabarito (1/12 + 1/8 + 1/12 = 7/24), mas o recorte deve ficar junto."
+    }
+   ]
+  },
+  {
+   "grupo": "g424",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-16",
+     "enunciado": "Observe a tabela a seguir:\n\n| | | | | | S | | | | | |\n|---|---|---|---|---|---|---|---|---|---|---|\n| | | | | U | | U | | | | |\n| | | | D | | D | | D | | | |\n| | | E | | E | | E | | E | | |\n| | N | | N | | N | | N | | N | |\n| E | | E | | E | | E | | E | | E |\n\nComeçando pela letra S na primeira linha e caminhando consecutivamente sempre para a linha de baixo em diagonal para a coluna imediatamente à esquerda ou para a coluna imediatamente à direita até chegar na última linha, forma-se sempre a sigla SUDENE.\n\nA quantidade de caminhos possíveis é",
+     "alternativas": {
+      "A": "20.",
+      "B": "21.",
+      "C": "32.",
+      "D": "64.",
+      "E": "720."
+     },
+     "precisa_imagem": false,
+     "obs": "Tabela de 6 linhas e 11 colunas; a primeira linha da tabela Markdown (com o S) está no lugar do cabeçalho."
+    }
+   ]
+  },
+  {
+   "grupo": "g425",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-27",
+     "enunciado": "Analise a figura a seguir.\n\nFigura: mapa do Ártico visto de cima, com o polo norte no centro (rótulo \"ÁRTICO\"). Rótulos de oceanos: \"Oceano Pacífico\" (parte superior) e \"Oceano Atlântico\" (parte inferior esquerda). Destaque no alto à esquerda: \"O Ártico perdeu 40% de seu gelo permanente desde 1985\". Há duas rotas marítimas desenhadas entre Ulsan (Coreia do Sul, à direita, no alto) e Roterdã (Holanda, embaixo): uma que contorna o norte da Rússia/Sibéria pelo Ártico e outra, mais longa, que segue para o sul. Quadro à esquerda: \"DISTÂNCIA ENTRE ULSAN E ROTERDÃ, Via Passagem Nordeste: 14800 quilômetros; Duração da viagem: 60 dias\". Quadro à direita: \"DISTÂNCIA ENTRE ULSAN E ROTERDÃ, Via Canal de Suez: 20000 quilômetros; Duração da viagem: 70 dias\".\n\nA partir do mapa, assinale a alternativa que apresenta corretamente os interesses geoestratégicos envolvidos na disputa pelo Ártico.",
+     "alternativas": {
+      "A": "Estabelecimento de uma rota mais curta e segura para navegar entre a Europa e a Ásia, trafegando pela costa norte da Sibéria e passando pelo Estreito de Bering rumo ao Pacífico.",
+      "B": "Desenvolvimento de programas de preservação do Ártico, cujo ecossistema é ameaçado pelos efeitos do aquecimento global, da pesca predatória e da exploração petrolífera.",
+      "C": "Consolidação e ampliação das respectivas zonas exclusivas marítimas pela Rússia, Groenlândia, Canadá, Estados Unidos e Noruega.",
+      "D": "Militarização da região com a instalação de sistemas de defesa antimísseis, bases de aviação e de submarinos nucleares lançadores de mísseis balísticos.",
+      "E": "Exploração das reservas de recursos naturais, sobretudo do petróleo e do gás natural, calculando-se que o Ártico possa conter 25% das reservas mundiais de hidrocarbonetos."
+     },
+     "precisa_imagem": true,
+     "obs": "A prova traz \"cuilômetros\" (erro de impressão) em uma das distâncias; transcrito como \"quilômetros\". O recorte é mantido."
+    }
+   ]
+  },
+  {
+   "grupo": "g426",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-32",
+     "enunciado": "Figura: cartaz com a imagem do rosto parcialmente visível de uma mulher coberta por um véu preto, no canto inferior esquerdo, e, à direita, uma grade de várias fileiras de rostos de mulheres de véu preto repetidos. No alto, texto pequeno em francês: «Le voile est un outil d'oppression, d'aliénation, un instrument de pouvoir des hommes sur les femmes, comme par hasard, ce ne sont pas les femmes qui portent le voile.» Na vertical, à esquerda, a assinatura: Fadela Amara, présidente de Ni putes ni soumises.\n\nA imagem acima reproduz um cartaz do movimento feminista francês NPNS, fundado em 2003.\n\nNo texto ao lado da imagem, se lê:\n\n“<i>O véu é um instrumento de opressão, de alienação, um instrumento de poder dos homens sobre as mulheres; não é por acaso que não são os homens que usam o véu</i>”.\n\nCom relação à mensagem veiculada pelo cartaz, analise as afirmativas a seguir.\n\nI. O movimento identifica o uso obrigatório do véu como expressão de valores patriarcais e sexistas.\nII. O movimento considera o uso do véu um símbolo identitário da tradição muçulmana.\nIII. O movimento acredita que o uso do véu exemplifica a liberdade religiosa garantida pelo Estado francês.\n\nAssinale:",
+     "alternativas": {
+      "A": "se somente a afirmativa I estiver correta.",
+      "B": "se somente a afirmativa II estiver correta.",
+      "C": "se somente a afirmativa III estiver correta.",
+      "D": "se somente as afirmativas I e II estiverem corretas.",
+      "E": "se todas as afirmativas estiverem corretas."
+     },
+     "precisa_imagem": false,
+     "obs": "O texto do cartaz em francês é pequeno na imagem; transcrito como lido, sem relevância para a resposta."
+    }
+   ]
+  },
+  {
+   "grupo": "g427",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-16",
+     "enunciado": "A figura a seguir representa uma operação de adição entre dois números naturais: ABA e DCCD.\n\nCada letra representa um algarismo, letras diferentes representam algarismos diferentes, \\(A \\neq 0\\) e \\(D \\neq 0\\).\n\n\\[\\begin{array}{rrrrr} & & A & B & A \\\\ + & D & C & C & D \\\\ \\hline & 2 & 0 & 2 & 6 \\end{array}\\]\n\nO valor de \\(A + B + C\\) é",
+     "alternativas": {
+      "A": "13.",
+      "B": "14.",
+      "C": "15.",
+      "D": "16.",
+      "E": "17."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g428",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-18",
+     "enunciado": "A figura a seguir mostra 5 círculos cuja união é formada por 10 regiões disjuntas.\n\nCada região possui um número e a figura mostra os números de três regiões vizinhas.\n\nFigura: cinco círculos dispostos em anel, cada um cortando os dois círculos vizinhos. O círculo superior contém, em sua região exclusiva, o número 10. A região de interseção entre o círculo superior e o círculo do alto à direita contém o número 2. A região exclusiva do círculo do alto à direita contém o número 13. A região exclusiva do círculo inferior esquerdo contém a letra \\(x\\). As demais regiões estão em branco.\n\nSabe-se que:\n\n- a soma dos três números contidos em cada círculo é 20;\n- os números das outras sete regiões são: 3, 4, 5, 6, 8, 9, 11, sendo um número em cada região.\n\nO número \\(x\\) da figura acima é",
+     "alternativas": {
+      "A": "2.",
+      "B": "3.",
+      "C": "4.",
+      "D": "6.",
+      "E": "11."
+     },
+     "precisa_imagem": true,
+     "obs": "Descrição das interseções feita a partir da imagem; a figura deve ficar junto para conferir a posição das regiões."
+    }
+   ]
+  },
+  {
+   "grupo": "g429",
+   "contexto": "| conta/data | 31/12/2020 em R$ | 31/12/2021 em R$ |\n|---|---:|---:|\n| clientes | 18.000 | 25.000 |\n| seguros antecipados | 14.000 | 7.500 |\n| aluguel antecipado | 7.900 | 15.000 |\n| caixa | 2.900 | 3.500 |\n| capital social | 158.000 | 158.000 |\n| receita antecipada de vendas | 12.000 | 16.000 |\n| despesa com seguros | | 10.500 |\n| aluguel a pagar | 3.500 | 7.500 |\n| despesa com energia | | 2.900 |\n| receita de vendas | | 85.000 |\n| despesa com aluguel | | 4.900 |\n| veículos | 80.000 | 150.000 |\n| dividendos a pagar | 30.000 | 90.000 |\n\nConsiderando que as demonstrações contábeis possuem integração entre as informações apresentadas e que determinada empresa tenha apresentado o conjunto de contas da tabela precedente, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-86",
+     "enunciado": "Em 2021, a empresa em questão firmou contratos de aluguel, na condição de locatária, no valor de R$ 8.000.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-87",
+     "enunciado": "A referida empresa contratou R$ 4.000 de apólices de seguro em 2021.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-88",
+     "enunciado": "O total de recebimentos de clientes da referida empresa no ano de 2021 foi de R$ 78.000.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-89",
+     "enunciado": "O fluxo de caixa de financiamentos dessa empresa em 2021 corresponde a R$ 70.000.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g430",
+   "contexto": "Um investidor tem a função <b>utilidade</b> dada por \\(U(W) = W^{1/2}\\), em que \\(W\\) indica o nível de riqueza. Esse investidor deve escolher a loteria, A ou a B, cujos prêmios e probabilidades de ocorrência são apresentados na tabela abaixo.\n\n| loteria A | | loteria B | |\n|---|---:|---:|---:|\n| <b>prêmio (R$)</b> | <b>probabilidade</b> | <b>prêmio (R$)</b> | <b>probabilidade</b> |\n| 4 | 1/2 | 1 | 2/3 |\n| 9 | 1/2 | 16 | 1/3 |\n\nCom base nessas informações, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-109",
+     "enunciado": "Para o investidor em questão, a loteria B é preferível à loteria A.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-110",
+     "enunciado": "O coeficiente de aversão relativa ao risco do referido investidor é igual a 1/2.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g431",
+   "contexto": "Julgue os próximos itens, relativos a otimização de consultas, ETL, modelo entidade-relacionamento e bancos de dados NoSQL.",
+   "questoes": [
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-83",
+     "enunciado": "Em um diagrama entidade-relacionamento (DER), uma entidade, cuja definição é um conjunto de objetos da realidade modelada, é representada graficamente por meio de um retângulo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-84",
+     "enunciado": "Entre os bancos de dados NoSQL, o banco de dados chave-valor é o mais fácil de se utilizar, a partir da perspectiva de uma API, devido ao fato de ser considerado uma tabela <i>hash</i> simples.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g432",
+   "contexto": "Julgue os itens seguintes, no que diz respeito ao sistema operacional Windows 10, ao Microsoft Excel 2016, a redes de computadores e às noções de vírus, <i>worms</i> e pragas virtuais.",
+   "questoes": [
+    {
+     "id": "CEB-SECONT_ES_22-690_SECONT_ES_CB1_01-19",
+     "enunciado": "Para recuperar uma planilha excluída por engano no Excel 2016, basta clicar no botão exclusão seja desfeita e a planilha, recuperada.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Recorte cortado na margem direita: o trecho entre \"no botão\" e \"exclusão seja desfeita\" (provavelmente um ícone/nome do botão) e parte do contexto não aparecem na imagem; texto copiado do extraído. O contexto também está cortado no recorte (\"sistema operaciona...\"), completado a partir do texto extraído."
+    }
+   ]
+  },
+  {
+   "grupo": "g433",
+   "contexto": "Certo analista fazendário recebeu arquivo em formato pdf e deverá aproveitar parte das informações e dos dados constantes do arquivo para elaborar parecer técnico. Considerando essa situação hipotética, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-32",
+     "enunciado": "Se o arquivo contiver tabelas, estas poderão ser copiadas e editadas no MS Excel, desde que a origem dos dados da tabela tenha sido um arquivo do MS Excel com extensão .xls.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g434",
+   "contexto": "Com base nas disposições do Regime Jurídico dos Servidores Públicos Civis do DF, das Autarquias e das Fundações Públicas Distritais ― Lei Complementar n.º 840/2011 e suas alterações ―, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-42",
+     "enunciado": "Embora a Presidência da República Federativa do Brasil tenha a prerrogativa de requisitar que determinado servidor estável do DF seja colocado à disposição de algum de seus órgãos, o afastamento do servidor do cargo efetivo somente poderá ocorrer se estipulados a finalidade e o prazo para tal.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz também a justificativa do gabarito (em azul, com o art. 157 da LC 840/2011); foi ignorada por não fazer parte da questão."
+    }
+   ]
+  },
+  {
+   "grupo": "g435",
+   "contexto": "Acerca de inteligência artificial (IA), julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-60",
+     "enunciado": "Nos modelos generativos baseados em difusão, como o <i>stable diffusion</i>, o processo de geração de imagens ocorre por meio da aplicação sequencial de ruído gaussiano em uma imagem inicial em branco, consoante o mesmo procedimento do treinamento, mas em escala reduzida, para otimizar o tempo de processamento.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g436",
+   "contexto": "Julgue os próximos itens, relativos à normalização de dados, à modelagem de dados NoSQL e ao DataMesh.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-67",
+     "enunciado": "Na quarta forma normal (4FN), as dependências parciais e transitivas por si só são eliminadas, ainda que a tabela não esteja previamente na FNBC.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

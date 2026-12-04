@@ -1,0 +1,540 @@
+{
+ "lote": "pt_069",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Texto Alternativa Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir. Há dúvidas, claro. Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá. Enquanto isso vamos envelhecendo com a dignidade possível, sem nenhuma vontade de experimentar a alternativa.\n\nMas há casos em que a alternativa para as coisas como estão é conhecida. Já passamos pela alternativa e sabemos muito bem como ela é. Por exemplo: a alternativa de um país sem políticos, ou com políticos cerceados por um poder mais alto e armado. Tivemos vinte anos desta alternativa e quem tem saudade dela precisa ser constantemente lembrado de como foi. Não havia corrupção? Havia, sim, não havia era investigação pra valer. Havia prepotência, havia censura à imprensa, havia a Presidência passando de general para general sem consulta popular, repressão criminosa à divergência, uma política econômica subserviente a um “milagre” econômico enganador. Quem viveu naquele tempo lembra que as ordens do dia nos quartéis eram lidas e divulgadas como éditos papais para orientar os fiéis sobre o “pensamento militar”, que decidia nossas vidas.\n\nAo contrário da morte, de uma ditadura se volta, preferencialmente com uma lição aprendida. E, para garantir‐se que a alternativa não se repita, é preciso cuidar para não desmoralizar demais a política e os políticos, que seja. Melhor uma democracia imperfeita do que uma ordem falsa, mas incontestável. Da próxima vez que desesperar dos nossos políticos, portanto, e que alguma notícia de Brasília lhe enojar, ou você concluir que o país estaria melhor sem esses dirigentes e representantes que só representam seus interesses, e seus bolsos, respire fundo e pense na alternativa.\n\nSequer pensar que a alternativa seria preferível – como tem gente pensando – equivale a um suicídio cívico. Para mudar isso aí, prefira a vida – e o voto.\n\n(Adaptado. <b>Veríssimo</b>, O Globo, 30/6/2013)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-stn-area-economico-financeiracns201-tipo-1-17",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Há um neologismo gramatical – “dequeísmo” – que indica o emprego indevido da preposição de junto à conjunção que em orações substantivas, como ocorre no seguinte caso:",
+   "alternativas": {
+    "A": "informo-os de que tudo isso será refeito.",
+    "B": "reconheço de que trabalhamos pouco nesse projeto.",
+    "C": "tenho receio de que todos os animais fujam.",
+    "D": "a necessidade de que todos economizem é evidente.",
+    "E": "esse tema de que dizemos tudo isso é complicado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeiracns201-tipo-1-18",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O cacófato é uma construção em que a união da sílaba final de um vocábulo com a sílaba inicial do vocábulo seguinte provoca o aparecimento de um som desagradável, ridículo ou grosseiro, como ocorre na seguinte frase:",
+   "alternativas": {
+    "A": "Já que tinha dinheiro, podia comprar o carro.",
+    "B": "Quem tudo quer nada alcança.",
+    "C": "Como falou o chefe, todos devemos trabalhar.",
+    "D": "Nem tudo que reluz é ouro.",
+    "E": "Quero que tudo se exploda."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeiracns201-tipo-1-23",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Joana, usuária diuturna dos serviços públicos de transporte interurbano prestados pelo Estado Alfa, pretende realizar uma crítica construtiva ao poder público dando conta da queda na qualidade do serviço, atrelada ao aumento das tarifas. Ela busca. assim, garantir os seus direitos na posição de usuária. Dessa forma, Joana consultou a legislação de regência, para verificar a forma pela qual poderia apresentar a sua manifestação perante a Administração Pública.\n\nNesse cenário, considerando as disposições da Lei nº 13.460/2017, é <u><b>incorreto</b></u> afirmar que",
+   "alternativas": {
+    "A": "no caso de manifestação por meio eletrônico, respeitada a legislação específica de sigilo e proteção de dados, poderá a Administração Pública ou sua ouvidoria requerer meio de certificação da identidade do usuário.",
+    "B": "caso não haja ouvidoria, o usuário poderá apresentar manifestações diretamente ao órgão ou à entidade responsável pela execução do serviço e ao órgão ou à entidade a que se subordinem ou se vinculem.",
+    "C": "a manifestação poderá ser feita por meio eletrônico, ou correspondência convencional, ou verbalmente, hipótese em que deverá ser reduzida a termo.",
+    "D": "são vedadas quaisquer exigências relativas aos motivos determinantes da apresentação de manifestações perante a ouvidoria.",
+    "E": "a manifestação será dirigida à ouvidoria do órgão ou entidade responsável, vedada a identificação do requerente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeiracns201-tipo-1-26",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, especialista na Lei Geral de Proteção de Dados Pessoais, foi convidado a palestrar, em um grande simpósio, sobre a legislação citada. Os organizadores do evento pediram que João focasse a sua abordagem no tema atinente à Autoridade Nacional de Proteção de Dados, autarquia de natureza especial que ainda não é muito conhecida pela sociedade brasileira.\n\nNesse cenário, considerando as disposições da Lei nº 13.709/2018, é correto afirmar que",
+   "alternativas": {
+    "A": "a Autoridade Nacional de Proteção de Dados (ANPD) manterá fórum permanente de comunicação, inclusive por meio de cooperação técnica, com órgãos e entidades da Administração Pública responsáveis pela regulação de setores específicos da atividade econômica e governamental, a fim de facilitar as competências regulatória, fiscalizatória e punitiva da ANPD.",
+    "B": "os ocupantes dos cargos em comissão e das funções de confiança da Autoridade Nacional de Proteção de Dados (ANPD) serão indicados pelo Conselho Nacional de Proteção de Dados Pessoais e da Privacidade e nomeados ou designados pelo Diretor-Presidente.",
+    "C": "até a data de entrada em vigor de sua estrutura regimental, a Autoridade Nacional de Proteção de Dados (ANPD) receberá o apoio técnico e administrativo do Tribunal de Contas da União para o exercício de suas atividades.",
+    "D": "o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade é o órgão máximo de direção da Autoridade Nacional de Proteção de Dados (ANPD).",
+    "E": "o Conselho Nacional de Proteção de Dados Pessoais disporá sobre o regimento interno da Autoridade Nacional de Proteção de Dados (ANPD)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-1",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior”. Nesse caso, segundo o texto, a alternativa é",
+   "alternativas": {
+    "A": "permanecer sempre jovem.",
+    "B": "perder a vida.",
+    "C": "valorizar a vida.",
+    "D": "acreditar na vida após a morte.",
+    "E": "envelhecer com dignidade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-2",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Há dúvidas, claro.”\n\nA presença da expressão “claro” indica que",
+   "alternativas": {
+    "A": "a ciência não é capaz de estabelecer a verdade.",
+    "B": "a religião perturba a correta visão do mundo.",
+    "C": "as verdades humanas são sempre passíveis de incertezas.",
+    "D": "o conhecimento humano é sempre verdadeiro.",
+    "E": "a opinião do autor do texto contraria a opinião geral."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-3",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\n\nNesse segmento há um reparo quanto à construção do texto, que é",
+   "alternativas": {
+    "A": "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
+    "B": "O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+    "C": "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
+    "D": "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
+    "E": "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-4",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\n\nInfere‐se desse segmento do primeiro parágrafo que",
+   "alternativas": {
+    "A": "a visão religiosa da vida humana inclui valores terrenos na vida após a morte, como o fato de ser “mais barata”.",
+    "B": "o fato de serem “muitos” os que acreditam na vida após a morte valoriza a visão católica do mundo, já que esse credo é o único a defender esse preceito.",
+    "C": "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
+    "D": "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
+    "E": "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-5",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
+   "alternativas": {
+    "A": "possibilitar a comparação com uma realidade política da atualidade.",
+    "B": "valorizar a visão religiosa do mundo.",
+    "C": "referir‐se a um fato recente da vida do autor.",
+    "D": "demonstrar a instabilidade da vida humana.",
+    "E": "indicar a ideia de que a vida humana se realiza entre pontos contrários."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-6",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Só descobriremos quando chegarmos lá”.\n\nA frase nos diz, implicitamente, que o autor do texto",
+   "alternativas": {
+    "A": "não segue a fé católica, pois só acredita no que é de sua experiência direta.",
+    "B": "é partidário do ateísmo, pois não crê em valores espirituais.",
+    "C": "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
+    "D": "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
+    "E": "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-7",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
+   "alternativas": {
+    "A": "a vida após a morte, experiência por que passou em época recente.",
+    "B": "a época da ditadura militar, explicitada a seguir.",
+    "C": "o fato de já ter experimentado a velhice, dada sua idade avançada.",
+    "D": "os problemas de vandalismo, presentes nas recentes passeatas.",
+    "E": "a insegurança da saúde por que passam todas as pessoas idosas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-8",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "No texto, o fato de o vocábulo <u>milagre</u> aparecer entre aspas significa que o termo está empregado em sentido",
+   "alternativas": {
+    "A": "denotativo.",
+    "B": "neologístico.",
+    "C": "regional.",
+    "D": "religioso.",
+    "E": "irônico."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-9",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Assinale a frase do texto que <u><b>não</b></u> apresenta um marcador que denota a participação opinativa do autor.",
+   "alternativas": {
+    "A": "“Há dúvidas, claro”.",
+    "B": "“Sequer pensar que a alternativa seria preferível...”.",
+    "C": "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
+    "D": "“Havia, sim, não havia era investigação pra valer”.",
+    "E": "“Ao contrário da morte, de uma ditadura se volta,...”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-10",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A palavra <u>édito</u> é proparoxítona, como as duas escritas sem qualquer acento gráfico, propositalmente, na seguinte alternativa:",
+   "alternativas": {
+    "A": "Interim – perito",
+    "B": "decano – exegese",
+    "C": "prototipo – democracia",
+    "D": "gratuito – tropico",
+    "E": "antitese – sequito"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-10-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-10-1.png"
+   ]
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-11",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“E, para <u>garantir</u>‐se (1) que a alternativa não se repita, é preciso <u>cuidar</u> (2) para não <u>desmoralizar</u> (3) demais a política e os políticos, que seja. Melhor uma democracia imperfeita do que uma ordem falsa, mas incontestável. Da próxima vez que <u>desesperar</u> (4) dos nossos políticos, portanto, e que alguma notícia de Brasília lhe <u>enojar</u> (5), ou você concluir que o país estaria melhor sem esses dirigentes e representantes que só representam seus interesses, e seus bolsos, respire fundo e pense na alternativa”.\n\nAs formas verbais destacadas correspondem a formas de infinitivo ou de futuro do subjuntivo.\n\nAssinale a alternativa que apresenta apenas as que pertencem a formas de infinitivo.",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "4 – 5.",
+    "C": "1 – 2 – 3 – 4.",
+    "D": "2 – 3 – 4 – 5.",
+    "E": "2 – 3 – 5."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-12",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Assinale a alternativa que indica o segmento que <u><b>não</b></u> mostra nenhuma ideia comparativa.",
+   "alternativas": {
+    "A": "“...existir é muito melhor do que não existir”.",
+    "B": "“...com a morte se vai desta vida para outra melhor”.",
+    "C": "“...e sabemos muito bem como ela é”.",
+    "D": "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
+    "E": "“...o país estaria melhor sem esses dirigentes...”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-13",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Assinale a alternativa que indica a palavra que <u><b>não</b></u> apresenta qualquer prefixo ou sufixo.",
+   "alternativas": {
+    "A": "Ditadura.",
+    "B": "Preferencialmente.",
+    "C": "Preferível.",
+    "D": "Saudade.",
+    "E": "Prepotência."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-14",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Após a leitura do texto devemos classificá‐lo como predominantemente:",
+   "alternativas": {
+    "A": "informativo",
+    "B": "narrativo",
+    "C": "descritivo",
+    "D": "didático",
+    "E": "argumentativo"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-15",
+   "banca": "FGV",
+   "orgao": "Superintendência do Desenvolvimento do Nordeste - SUDENE",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Sobre a charge acima foram feitas várias afirmativas.\n\nI. A charge critica vários setores da sociedade, inclusive o cidadão comum. II. As vestimentas dos personagens da charge colaboram essencialmente para a sua identificação. III. Como a leitura da charge se processa da esquerda para a direita, a última fala ganha mais importância que as demais.\n\nAssinale:",
+   "alternativas": {
+    "A": "se todas as afirmativa forem adequadas.",
+    "B": "se somente as afirmativas I e II forem adequadas.",
+    "C": "se somente as afirmativas I e III forem adequadas.",
+    "D": "se somente as afirmativas II e III forem adequadas.",
+    "E": "se somente a afirmativa II for adequada."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-15-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-15-1.png"
+   ]
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Quatro das frases abaixo mostram um termo anafórico (termo que se refere a um outro termo anterior) sublinhado; a frase em que esse termo tem um antecedente definido SEM ambiguidade, é:",
+   "alternativas": {
+    "A": "O amor é como fogo: para que dure é preciso alimentá-<u>lo</u>;",
+    "B": "Tenha cuidado ao emprestar dinheiro a um amigo. Você pode perdê-<u>lo</u>;",
+    "C": "Uma emoção deixa de ser paixão assim que formamos uma clara e distinta ideia acerca <u>dela</u>;",
+    "D": "A verdadeira amizade é como a saúde, só se percebe seu valor ao perdê-<u>la</u>;",
+    "E": "A infelicidade é não saber o que se quer e fazer um esforço enorme para consegui-<u>lo</u>."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todas as frases abaixo mostram verbos ligados à ação de “ver”. A frase em que o verbo sublinhado NÃO está adequadamente empregado, por não ter seu sentido adequado ao contexto, é:",
+   "alternativas": {
+    "A": "O atirador <u>mirou</u> com cuidado o alvo pretendido;",
+    "B": "O caçador <u>vislumbrou</u> o animal entre a folhagem;",
+    "C": "No museu, pessoas <u>observam</u> desatentas os inúmeros quadros;",
+    "D": "Ao entrarem na Capela Sistina, os turistas <u>contemplam</u> obrigatoriamente as pinturas do teto;",
+    "E": "O daltonismo não permitia que ele <u>distinguisse</u> o verde do vermelho."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um provérbio sueco diz o seguinte: “Se procuras uma mão disposta a te ajudar, tu a encontrarás no final do teu braço”. Sobre esse provérbio, é correto afirmar que:",
+   "alternativas": {
+    "A": "a primeira frase representa uma causa para a realização da ação indicada na segunda frase;",
+    "B": "a mensagem da frase mostra, implicitamente, que as pessoas devem contar com os demais para o cumprimento de tarefas pessoais;",
+    "C": "a frase tem a finalidade de chamar a atenção do leitor para uma reflexão sobre o trabalho;",
+    "D": "as duas frases mostram ações que se realizam simultaneamente;",
+    "E": "o termo “mão” corresponde a “uma pessoa”, exemplificando o emprego de um termo que representa a parte pelo todo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as opções abaixo há uma frase que foi reescrita, com o deslocamento de termos, mantendo-se o sentido original. A frase em que essa reescritura foi feita de forma adequada, é:",
+   "alternativas": {
+    "A": "Se a chama que está dentro de ti se apagar, as almas que estão ao teu lado morrerão de frio / Se se apagar a chama que está dentro de ti, morrerão de frio as almas que estão ao teu lado;",
+    "B": "Como a lâmpada, só podemos ser úteis quando nossa luz vem de dentro / Quando nossa luz vem de dentro, só podemos ser úteis, como a lâmpada;",
+    "C": "É melhor dar do que emprestar, e custa aproximadamente o mesmo / Custa aproximadamente o mesmo dar ou emprestar;",
+    "D": "Se procuras uma mão disposta a te ajudar, tu a encontrarás no final do teu braço / Se procuras no final do teu braço, tu encontrarás uma mão disposta a te ajudar;",
+    "E": "Quem fica na ponta dos dedos não se conserva de pé durante muito tempo / Quem não se conserva de pé durante muito tempo fica na ponta dos dedos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as frases abaixo, aquela que mostra uma estruturação coerente, sem qualquer contradição lógica, é:",
+   "alternativas": {
+    "A": "Serviço de emergência disponível só com 24 horas de antecedência;",
+    "B": "Eu mataria por um prêmio Nobel da paz;",
+    "C": "Eu caminho devagar, mas nunca caminho para trás;",
+    "D": "Pontualidade é a coincidência de duas pessoas chegarem com o mesmo atraso;",
+    "E": "Eu não sei o que quero fazer de minha vida, mas eu o farei."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o início de um conto de autoria desconhecida: “Na esquina da av. Copacabana com a rua República do Peru decidiram parar a motocicleta, pois havia ali vários restaurantes e estavam com fome. Escolheram uma pizzaria, após analisarem o cardápio exposto à entrada. O local era modesto, com mesinhas de madeira espalhadas em torno de uma reprodução menor da Torre de Pisa. Sobre cada mesinha, uma garrafa, coberta de cera das velas que eram inseridas continuamente no gargalo, fazia o papel de abajur. Os jovens, trajando jeans e camisetas coloridas sentaram-se a uma mesa perto do muro e abriram imediatamente o cardápio”. Em relação aos componentes textuais desse fragmento, é correto afirmar que:",
+   "alternativas": {
+    "A": "a despreocupação com a localização dos personagens permite a ancoragem do relato no terreno da ficção;",
+    "B": "a imagem dos personagens é dada aos leitores de forma indireta, sugerindo traços psicológicos por meio de uma série de detalhes;",
+    "C": "alguns detalhes do texto localizam os personagens numa classe de alto poder econômico;",
+    "D": "a descrição de alguns detalhes do local mostra tratar-se de uma pizzaria de tipo popular;",
+    "E": "a ação narrativa transcorre com lentidão exagerada a fim de que os leitores possam ambientar-se com o narrado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

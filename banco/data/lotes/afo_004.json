@@ -1,0 +1,450 @@
+{
+ "lote": "afo_004",
+ "materia_esperada": "AFO e Orçamento Público",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-5",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com base no que dispõe a Constituição Federal de 1988 acerca da competência tributária dos entes federativos, assinale a opção correta.",
+   "alternativas": {
+    "A": "O Distrito Federal exerce competência legislativa própria apenas para impostos federais, delegada pela União.",
+    "B": "Compete à União arrecadar os impostos estaduais em território federal e, se este não for dividido em municípios, também os impostos municipais; ao Distrito Federal cabem os impostos municipais.",
+    "C": "A União detém competência cumulativa para arrecadar exclusivamente tributos federais e municipais nos territórios federais.",
+    "D": "O Distrito Federal pode instituir e arrecadar apenas os impostos estaduais, sendo-lhe vedado arrecadar tributos municipais.",
+    "E": "Em territórios federais, a União arrecadará exclusivamente os tributos federais e estaduais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-6",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Quando incorridos, os custos da mão de obra utilizada na manutenção periódica de um ativo imobilizado no setor público devem ser reconhecidos",
+   "alternativas": {
+    "A": "no resultado do exercício.",
+    "B": "no valor contábil do próprio ativo imobilizado.",
+    "C": "como reserva de reavaliação.",
+    "D": "como uma conta redutora do referido ativo imobilizado.",
+    "E": "como abatimento da receita gerada pelo ativo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-7",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "receita despesa previsão inicial $ 3.000 dotação inicial $ 3.000 previsão atualizada $ 2.800 despesa empenhada $ 2.700 lançada $ 2.600 liquidada $ 2.200 realizada $ 2.300 paga $ 1.800 Com base nos dados apresentados na tabela precedente, relativos ao planejamento e à execução da receita e da despesa orçamentárias no ano 1 em determinada entidade do setor público, é correto afirmar que, no balanço orçamentário da entidade, o resultado orçamentário do exercício foi",
+   "alternativas": {
+    "A": "deficitário em $ 700.",
+    "B": "deficitário em $ 400.",
+    "C": "nulo.",
+    "D": "superavitário em $ 100.",
+    "E": "superavitário em $ 500."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-7-0.png"
+   ]
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-8",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No que se refere à despesa pública, a verificação do direito adquirido pelo credor, considerados os títulos e documentos comprobatórios do respectivo crédito, é feita no estágio",
+   "alternativas": {
+    "A": "da liquidação da despesa.",
+    "B": "do pagamento da despesa.",
+    "C": "da fixação da despesa.",
+    "D": "do processo de licitação e contratação da despesa.",
+    "E": "do empenho da despesa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-9",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A classificação da receita orçamentária é obrigatória para todos os entes da Federação, sendo facultado seu desdobramento para atendimento das respectivas peculiaridades. São critérios de classificação das receitas orçamentárias",
+   "alternativas": {
+    "A": "a natureza, a espécie e o tipo de receita.",
+    "B": "a origem, a espécie e o indicador de resultado primário.",
+    "C": "a natureza, a fonte e a destinação de recursos e o indicador de resultado primário.",
+    "D": "a categoria econômica, a origem e o tipo de receita.",
+    "E": "a procedência, a fonte e a destinação de recursos e a categoria econômica."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-10",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Para o devido relacionamento entre o regime contábil e o regime orçamentário, a receita orçamentária e a variação patrimonial aumentativa devem ser registradas, respectivamente, no momento",
+   "alternativas": {
+    "A": "da competência e do lançamento.",
+    "B": "da previsão e do recolhimento.",
+    "C": "do recolhimento e da arrecadação.",
+    "D": "do lançamento e da previsão.",
+    "E": "da arrecadação e da competência."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-11",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção em que é corretamente descrita a relação entre o PPA, a LDO e a LOA.",
+   "alternativas": {
+    "A": "O PPA tem vigência anual e a LOA, quadrienal, o que garante flexibilidade à gestão fiscal.",
+    "B": "A LDO define os programas e metas de longo prazo da União, sendo complementada anualmente pela LOA e pelo PPA.",
+    "C": "A LOA estabelece os objetivos e diretrizes da ação governamental para o quadriênio seguinte, sendo o principal instrumento do planejamento estratégico federal.",
+    "D": "A LDO é elaborada com base na LOA e define os investimentos prioritários que devem constar no PPA.",
+    "E": "O PPA orienta a LDO, que, por sua vez, estabelece metas e prioridades para a LOA, havendo uma hierarquia de planejamento entre os instrumentos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-12",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sabendo-se que, durante a execução orçamentária e financeira, a administração pública deve observar uma série de procedimentos e controles, entre eles a descentralização de créditos e recursos, o uso de sistemas informatizados e a necessidade de alterações formais no orçamento, assinale a opção correta.",
+   "alternativas": {
+    "A": "A programação e a execução orçamentária e financeira devem ser acompanhadas por sistemas como o SIAFI, e podem ser impactadas por descentralizações de crédito e necessidade de abertura de créditos adicionais.",
+    "B": "A descentralização orçamentária ocorre por meio do repasse financeiro direto de recursos entre órgãos, com base no Decreto de Programação Financeira.",
+    "C": "As alterações orçamentárias podem ocorrer por créditos adicionais, mas não por remanejamento de recursos dentro de um mesmo programa.",
+    "D": "O SIAFI é o sistema utilizado para o acompanhamento das alterações na LOA, enquanto o SIOPE se destina ao registro da execução orçamentária federal.",
+    "E": "A execução orçamentária realiza-se a partir da liberação de recursos financeiros, sendo desnecessária a descentralização formal de créditos orçamentários entre as unidades gestoras envolvidas no processo de execução da despesa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-13",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A execução orçamentária das receitas e despesas públicas segue etapas conceituais e procedimentais distintas, embora interdependentes. Considerando os estágios da receita e da despesa, bem como suas classificações, assinale a opção correta.",
+   "alternativas": {
+    "A": "A receita pública originária compreende tributos arrecadados pelo Estado, ao passo que a derivada advém das atividades exploradas pelo Estado como agente econômico.",
+    "B": "A arrecadação é o primeiro estágio da receita pública, cabendo ao órgão arrecadador verificar a origem e legalidade do crédito tributário.",
+    "C": "Para a efetivação da despesa orçamentária, exige-se a realização prévia de empenho, liquidação e pagamento, nessa ordem, mesmo em casos de restos a pagar processados.",
+    "D": "A dotação autorizada constitui o último estágio da despesa pública, encerrando-se o ciclo orçamentário com a entrega do bem ou serviço ao ente público.",
+    "E": "A previsão da receita, embora não faça parte dos estágios de execução, constitui um estágio obrigatório da receita extraorçamentária."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-14",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Julgue os itens a seguir, com base no disposto na Lei n.º 10.028/2000 (infrações administrativas contra as leis de finanças públicas). I A sanção por infração administrativa pode ser aplicada diretamente pelo Poder Executivo ao agente responsável, independentemente de julgamento pelo tribunal de contas. II Tipifica como infração administrativa a assunção de obrigação de despesa que não possa ser cumprida no mandato, sem que haja previsão de disponibilidade de caixa. III A omissão no dever de ordenar a redução do montante da dívida consolidada que exceder o limite legal configura infração administrativa. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Apenas o item I está certo.",
+    "B": "Apenas o item II está certo.",
+    "C": "Apenas os itens I e III estão certos.",
+    "D": "Apenas os itens II e III estão certos.",
+    "E": "Todos os itens estão certos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-15",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com base nas normas que regem as transferências voluntárias no setor público brasileiro, assinale a opção correta.",
+   "alternativas": {
+    "A": "A realização de transferências voluntárias a entidades privadas sem fins lucrativos prescinde de celebração de parceria, desde que tais transferências sejam de pequeno valor.",
+    "B": "O ente concedente poderá realizar transferência voluntária sem autorização orçamentária específica, desde que haja excesso de arrecadação.",
+    "C": "A vedação à realização de transferências voluntárias não se aplica às situações de emergência ou de calamidade pública formalmente reconhecidas, hipótese em que o repasse pode ocorrer mesmo sem comprovação da adimplência do ente recebedor.",
+    "D": "Em caso de inadimplência previdenciária, os entes federativos estão automaticamente impedidos de celebrar qualquer tipo de convênio, independentemente do objeto do ajuste.",
+    "E": "A existência de pendência na prestação de contas de recursos estaduais não impede a celebração de transferência voluntária com a União."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-54",
+   "banca": "Cebraspe",
+   "orgao": "SEFAZ_RJ_25_ANALISTA",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Acerca das fases de execução da despesa pública, assinale a opção correta.",
+   "alternativas": {
+    "A": "No processo de execução das despesas públicas, a liquidação precede o empenho.",
+    "B": "Apenas despesas discricionárias podem ser canceladas após a fase de liquidação.",
+    "C": "Os empenhos das despesas obrigatórias não podem ser cancelados, pois constituem direitos adquiridos pelo credor.",
+    "D": "O empenho só pode ser alterado ou mesmo anulado se a despesa for discricionária.",
+    "E": "O empenho é o primeiro estágio da execução da despesa pública, podendo ser alterado ou anulado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-41",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O orçamento público é o instrumento de planejamento que detalha a previsão dos recursos a serem arrecadados e a sua destinação a cada ano. Ao englobar receitas e despesas, o orçamento é peça fundamental para o equilíbrio das contas públicas e indica as prioridades do governo para a sociedade. Internet: <gov.br> (com adaptações). No âmbito do orçamento público no Brasil, o plano de trabalho",
+   "alternativas": {
+    "A": "é documento restrito à execução de despesas financeiras e à contabilização de receitas vinculadas, sem relação direta com as metas físicas ou produtos das ações governamentais.",
+    "B": "é, nos estados, um documento interno elaborado pela assembleia legislativa, servindo para definir a distribuição setorial das receitas estaduais e das emendas parlamentares coletivas, desvinculado das ações do plano plurianual (PPA).",
+    "C": "é o documento que define a estrutura e organiza, qualitativa e quantitativamente, a programação orçamentária federal, respondendo às perguntas “o que será feito?”, “por quem será feito?”, “como será feito?”, “para que será feito?” e “quanto custará?”, e integra programas, ações, produtos, metas físicas e financeiras.",
+    "D": "é o documento aprovado, no âmbito estadual, por meio de decreto do governador e serve apenas como instrumento de acompanhamento das metas fiscais da lei de diretrizes orçamentárias (LDO), sem integração com a lei orçamentária anual (LOA).",
+    "E": "é elaborado exclusivamente pelo Congresso Nacional durante a tramitação do projeto de lei orçamentária e tem por objetivo corrigir eventuais inconsistências do plano plurianual (PPA), sendo parte do processo legislativo orçamentário."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-42",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Alterações orçamentárias são modificações na lei orçamentária anual (LOA) com vistas a adaptar o planejamento inicial às necessidades e realidades fiscais e de gestão durante o exercício financeiro. Assinale a opção correta acerca das alterações orçamentárias permitidas ao Congresso Nacional durante a tramitação da LOA.",
+   "alternativas": {
+    "A": "As emendas da LOA podem alterar as metas fiscais da LDO, desde que apresentem impacto financeiro positivo estimado para o exercício seguinte.",
+    "B": "As emendas do relator destinadas a ajustes técnicos são dispensadas das indicações de recursos, mas devem assegurar a transparência e a rastreabilidade da despesa pública, em conformidade com os critérios de acompanhamento e execução do orçamento público.",
+    "C": "A descentralização orçamentária e financeira consiste na transferência definitiva de créditos e recursos financeiros entre órgãos e entidades da administração pública, caracterizando nova dotação orçamentária no órgão recebedor.",
+    "D": "As emendas podem criar novas despesas, ainda que não haja indicação da respectiva fonte de custeio, desde que apresentem relevância social e compatibilidade com o PPA.",
+    "E": "As emendas devem indicar os recursos necessários para sua aprovação, provenientes de anulação de despesa, sendo vedado o cancelamento de dotações relativas a pessoal e encargos sociais, serviço da dívida e transferências constitucionais aos estados, ao Distrito Federal e aos municípios."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-43",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Compreende-se que a Lei de Responsabilidade Fiscal (LRF) ordenou as ações da administração pública brasileira e que, com a aplicação da Lei n.º 10.028/2000, foi incluída uma série de sanções para os gestores das finanças públicas que as conduzirem de maneira fraudulenta e irresponsável. A aplicação da Lei n.º 10.028/2000 deve ser uma ferramenta de ordenação e orientação para os gestores das finanças públicas em vez de se constituir num mandamento meramente punitivo aos administradores públicos. Daniel Gerhard Batista, Márcio Francisco da Silva e Rosangela Gomes da Silva. Leis dos crimes contra finanças públicas — a auditoria como ferramenta de controle e avaliação para aprimorar a gestão pública. In: Revista Mineira de Contabilidade, 2008, p. 6-10 (com adaptações). Com base na Lei n.º 10.028/2000, que dispõe sobre as infrações administrativas contra as leis de finanças públicas, assinale a opção correta.",
+   "alternativas": {
+    "A": "Configura infração administrativa contra as leis de finanças públicas deixar de divulgar o relatório de gestão fiscal nos prazos e nas condições estabelecidos em lei, sujeitando-se o agente a multa de 30% de seus vencimentos anuais.",
+    "B": "Constitui infração administrativa deixar de ordenar, de autorizar ou de efetuar o pagamento integral de restos a pagar processados, ainda que não haja disponibilidade financeira suficiente, sendo aplicável ao agente a sanção de perda do cargo público e inabilitação para exercê-lo por até cinco anos.",
+    "C": "A infração administrativa de deixar de prestar contas da aplicação de recursos transferidos mediante convênio ou instrumento congênere é tipificada como crime de responsabilidade.",
+    "D": "O ato de ordenar, autorizar ou realizar despesa não autorizada em lei constitui infração administrativa contra as leis de finanças públicas, ficando o agente público que lhe der causa sujeito a multa de 30% dos seus vencimentos anuais.",
+    "E": "A infração administrativa de deixar de publicar ou de enviar aos órgãos competentes, no prazo legal, os relatórios exigidos pela LRF é punida com multa de até 50% dos vencimentos anuais do agente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-44",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em nosso dia a dia, categorizar as despesas é uma boa forma de tomar consciência dos gastos da família. Há várias formas de classificar as despesas no âmbito familiar: podemos organizar as despesas em muitas categorias pequenas, visando detalhar e analisar de perto cada gasto; e depois agrupá-las em poucas categorias maiores, para ter uma visão mais geral do orçamento. Do mesmo modo, o governo também faz uso de diversas classificações de despesas para alocar os recursos públicos. O orçamento público é estruturado de modo a agrupar as despesas segundo determinados critérios, definidos com o objetivo de atender às necessidades sociais. Internet: <https://repositorio.enap.gov.br> (com adaptações). Acerca da classificação e dos estágios da despesa pública, bem como de suas formas de registro contábil e de seus regimes, assinale a opção correta.",
+   "alternativas": {
+    "A": "As despesas classificadas na categoria econômica de despesas de capital são aquelas que não contribuem diretamente para a formação ou aquisição de bens de capital, a exemplo das transferências de capital e das inversões financeiras.",
+    "B": "A despesa orçamentária que não tenha sido processada (fase de liquidação) até 31 de dezembro, mas para a qual tenha havido o devido empenho, deve ser inscrita em restos a pagar não processados e, posteriormente, reclassificada como despesas de exercícios anteriores, no exercício seguinte.",
+    "C": "Por ser de natureza permanente, a dívida flutuante compreende os compromissos de longo prazo e as obrigações a pagar do ente público, como precatórios, empenhos não liquidados e operações de crédito de resgate superior a doze meses.",
+    "D": "O estágio do empenho da despesa pública consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito, e corresponde ao momento em que a dívida se torna líquida.",
+    "E": "As despesas de exercícios anteriores (DEA) são as que se referem a compromissos reconhecidos após o encerramento do exercício financeiro correspondente, exigindo-se o cancelamento de restos a pagar com prescrição da dívida ou a reemissão do empenho para seu pagamento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-45",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O rateio da receita proveniente da arrecadação de impostos entre os entes federados representa um mecanismo fundamental para amenizar as desigualdades regionais, na busca incessante de promover o equilíbrio socioeconômico entre estados e municípios. Internet: <tesourotransparente.gov.br> (com adaptações). Assinale a opção correta em relação às transferências voluntárias entre entes da Federação.",
+   "alternativas": {
+    "A": "A comprovação da adimplência do ente federativo para fins de recebimento de transferências voluntárias restringe-se à regularidade na prestação de contas de recursos anteriormente recebidos da União, dispensada a comprovação da instituição e arrecadação dos tributos de sua competência.",
+    "B": "A entrega de recursos correntes por um ente da Federação a outro, a título de assistência financeira, que não decorra de determinação constitucional ou legal é considerada transferência voluntária, nos termos da LRF.",
+    "C": "O instrumento de formalização de uma transferência voluntária deve necessariamente prever contrapartida financeira do ente beneficiário, sendo vedada a previsão de contrapartida exclusivamente em bens ou serviços.",
+    "D": "A LDO federal pode dispensar o ente beneficiário de apresentar o cumprimento das exigências da LRF e o certificado de adimplência, desde que os recursos sejam destinados a ações sociais ou de combate a calamidade pública.",
+    "E": "O ente que exceder os limites da despesa total com pessoal, conforme apurado ao final de cada quadrimestre, estará impedido de receber transferências voluntárias, exceto se a aplicação dos recursos for destinada à realização de obras de infraestrutura social e urbana."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-46",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No ano 2000, foi editada a Lei Complementar n.º 101 (Lei de Responsabilidade Fiscal — LRF), que estabeleceu uma série de regras gerais para controle dos gastos públicos no âmbito dos entes federativos. Desde a edição da LRF até agosto de 2016, tramitaram na Câmara dos Deputados 305 projetos de lei complementar, tanto do Poder Executivo quanto dos parlamentares, que propunham alterações na referida norma. Sócrates Arantes Teixeira Filho. Alterações à Lei de Responsabilidade Fiscal: o comportamento dos agentes políticos na Câmara dos Deputados. In: Revista Estudos Institucionais, v. 4, 1, 2018, p. 417-458 (com adaptações). Tendo por fundamento as disposições da LRF, incluídas suas alterações, assinale a opção correta.",
+   "alternativas": {
+    "A": "A transparência da gestão fiscal foi ampliada, com a obrigação de divulgação em meios eletrônicos de informações sobre execução orçamentária e financeira em formato aberto, o que permite rastreabilidade e interoperabilidade entre diferentes esferas de governo.",
+    "B": "Os relatórios de acompanhamento fiscal foram substituídos por demonstrativos de sustentabilidade com periodicidade reduzida e divulgação facultativa pelos entes federativos.",
+    "C": "O princípio da publicidade foi relativizado, o que tornou o acesso a informações fiscais condicionado à solicitação prévia dos cidadãos mediante regulamentação própria de cada ente.",
+    "D": "A estrutura do planejamento governamental admite que os instrumentos orçamentários sejam elaborados de forma independente, sem necessidade de compatibilização entre planos, diretrizes e orçamentos anuais.",
+    "E": "As recentes alterações relativas à LDO permitem que as diretrizes orçamentárias sejam simplificadas para conter apenas metas de curto prazo, desvinculando-se da programação fiscal de médio e longo prazos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-47",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Receita pública é o dinheiro que o governo dispõe para manter sua estrutura e oferecer bens e serviços à sociedade, como hospitais, escolas, iluminação, saneamento etc. Para poder fazer isso, o governo precisa arrecadar dinheiro, e faz isso de diversas maneiras. Essa arrecadação vem de impostos, de aluguéis e venda de bens, prestação de alguns serviços, venda de títulos do tesouro nacional, recebimento de indenizações. Internet: <portaldatransparencia.gov.br> (com adaptações). Acerca das receitas públicas, assinale a opção correta.",
+   "alternativas": {
+    "A": "A ausência de previsão formal de determinada receita na LOA não afasta seu caráter orçamentário, desde que haja ingresso financeiro que represente disponibilidade de recursos, excetuadas as operações de crédito por antecipação da receita orçamentária (ARO).",
+    "B": "As operações de crédito por antecipação da receita orçamentária (ARO) classificam-se como receitas orçamentárias de capital, pois ingressam no exercício financeiro e ampliam o patrimônio público, ainda que possuam caráter temporário.",
+    "C": "A arrecadação corresponde à etapa em que os valores pagos pelos contribuintes são transferidos à Conta Única do Tesouro, momento em que se tornam disponíveis para a execução da despesa.",
+    "D": "A classificação da receita por esfera orçamentária possui finalidade meramente informativa, não interferindo na alocação, na vinculação nem na execução dos recursos arrecadados.",
+    "E": "A classificação da receita orçamentária por natureza tem aplicação obrigatória apenas no âmbito da União, sendo facultado aos demais entes federativos adotar estrutura classificatória diversa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-48",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O orçamento público é o instrumento de gestão de maior relevância e provavelmente o mais antigo da administração pública. É um instrumento que os governos usam para organizar os seus recursos financeiros. Partindo da intenção inicial de controle, o orçamento público tem evoluído e vem incorporando novas instrumentalidades. Internet: <bibliotecadigital.enap.gov.br> (com adaptações). Com base nos conceitos de orçamento público, nas técnicas orçamentárias contemporâneas e nos princípios orçamentários, assinale a opção correta.",
+   "alternativas": {
+    "A": "A anualidade orçamentária impede juridicamente a execução de quaisquer ações iniciadas em um exercício e concluídas no exercício seguinte, mesmo quando se tratar de investimentos cuja execução se prolongue por mais de um ano.",
+    "B": "O orçamento-programa vincula objetivos, metas e indicadores à alocação dos recursos, expressando simultaneamente a dimensão político-jurídica do orçamento e sua dimensão econômico-administrativa.",
+    "C": "A técnica orçamentária do orçamento de desempenho dispensa a identificação prévia de unidades responsáveis pela execução física das ações, pois a ênfase recai sobre a mensuração de resultados financeiros e não sobre os resultados operacionais.",
+    "D": "O princípio da universalidade admite exceções para as receitas extraorçamentárias, desde que tais ingressos sejam previstos na LOA, ainda que não integrem o ciclo orçamentário formal.",
+    "E": "Por sua centralidade na classificação funcional-programática, o orçamento tradicional continua sendo adotado como técnica dominante no Brasil, estruturado em funções e subfunções."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-49",
+   "banca": "Cebraspe",
+   "orgao": "SEFA PR 25",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As leis orçamentárias favorecem a transparência e o controle dos recursos públicos, não apenas porque veiculam os valores de despesas e receitas públicas, mas também porque nessas leis estarão evidenciadas as prioridades e metas, bem como estarão definidos os objetivos do governo. Internet: <ibefes.org.br> (com adaptações). Considerando as disposições constitucionais e legais referentes à LDO, à LOA, ao orçamento fiscal e ao orçamento da seguridade social, assinale a opção correta.",
+   "alternativas": {
+    "A": "A aprovação da LDO dispensa a inclusão de demonstrativos regionais ou setoriais na LOA, que são inerentes ao PPA, cujo escopo é exclusivamente estratégico e de médio prazo.",
+    "B": "O orçamento fiscal compreende apenas as receitas e despesas dos Poderes da União e das entidades da administração pública direta, não abrangendo as de autarquias e fundações, que devem constar exclusivamente do orçamento da seguridade social.",
+    "C": "O texto constitucional determina que o orçamento da seguridade social integre a LOA e seja elaborado de forma articulada com a LDO, a qual deve estabelecer diretrizes específicas para as prioridades e metas fiscais e sociais, incluindo saúde, previdência e assistência social.",
+    "D": "A LDO tem por função exclusiva orientar a elaboração da LOA, não influenciando diretamente o orçamento fiscal nem o orçamento da seguridade social, que são tratados apenas no PPA.",
+    "E": "A LOA deve conter o orçamento fiscal, o orçamento de investimento das empresas estatais dependentes e o orçamento da seguridade social, sendo facultativa a consolidação das despesas referentes à seguridade, desde que apresentadas em demonstrativo complementar."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

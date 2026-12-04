@@ -1,0 +1,502 @@
+{
+ "lote": "fmt_023",
+ "grupos": [
+  {
+   "grupo": "g314",
+   "caderno": "ati-gestao-economico-financeiracns010-tipo-1.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-67",
+     "numero": 67,
+     "formato": "ME",
+     "enunciado_extraido": "Um carro zero km é vendido pelo valor de R$ 90.000 e será pago pelo Sistema Francês de amortização (Tabela Price) em 18 prestações mensais iguais, sendo a primeira paga 30 dias após a compra, à taxa composta de 2% ao mês.\n\nUtilizando a aproximação 15 para o fator de valor atual de uma série de 18 pagamentos a 2% de juros, o valor amortizado na primeira prestação será",
+     "alternativas_extraidas": {
+      "A": "R$ 1800",
+      "B": "R$ 2200",
+      "C": "R$ 2900",
+      "D": "R$ 3600",
+      "E": "R$ 4200"
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-67-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g315",
+   "caderno": "analista-de-tecnologia-da-informacao-gestao-economico-financeira-cns010-tipo-1.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-66",
+     "numero": 66,
+     "formato": "ME",
+     "enunciado_extraido": "Um financiamento de R$ 136.500,00 será quitado em três prestações mensais, à taxa efetiva de 20% ao mês, pelo Sistema de Amortização Misto (SAM). A primeira prestação venceu um mês após a contratação. No SAM, a prestação de cada período é a média aritmética das prestações do SAC e da Tabela Price, calculadas para o mesmo valor financiado, taxa, prazo e datas de pagamento. A prestação da Tabela Price, previamente calculada para essas condições, é de R$ 64.800,00 em cada período. Desconsidere outros encargos. O valor da <u>terceira</u> prestação no SAM é igual a",
+     "alternativas_extraidas": {
+      "A": "R$ 54.600,00.",
+      "B": "R$ 59.700,00.",
+      "C": "R$ 63.700,00.",
+      "D": "R$ 64.800,00.",
+      "E": "R$ 68.800,00."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-66-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g316",
+   "caderno": "auditor-de-controle-externo-ace-ciencias-economicascienciaseconomicas-tipo-1.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-13",
+     "numero": 13,
+     "formato": "ME",
+     "enunciado_extraido": "Considere um empréstimo de R$ 10.000,00, com taxa de juros de 2% ao mês, a ser pago em 10 parcelas mensais iguais, de acordo com a tabela Price. Sabendo-se que a primeira parcela é de R$ 1.113,27, a parte da amortização nessa parcela é:",
+     "alternativas_extraidas": {
+      "A": "R$ 800,00;",
+      "B": "R$ 815,73;",
+      "C": "R$ 886,73;",
+      "D": "R$ 913,27;",
+      "E": "R$ 1.000,00."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-13-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g317",
+   "caderno": "036_MCTIINSA_011_01.PDF",
+   "materia": "Meio Ambiente e Sustentabilidade",
+   "contexto_extraido": "J.E.R. Vieira Filho. Agricultura e pecuária, energia e o efeito poupa-florestas: um comparativo internacional. Brasília: Ipea, 2022. Com base no gráfico precedente, que compara a produção de alimentos, em kg, por unidade de emissão de gás de efeito estufa, em kg de CO2, em 1990 e 2020 para diferentes países, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-74",
+     "numero": 74,
+     "formato": "CE",
+     "enunciado_extraido": "Para todos os países analisados, 1 kg de alimento produzido em 2020 gerava menos emissão de gás de efeito estufa do que em 1990.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-74-0.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-75",
+     "numero": 75,
+     "formato": "CE",
+     "enunciado_extraido": "Em termos absolutos e relativos, os EUA apresentaram o menor crescimento, enquanto, no mesmo comparativo, o Brasil exibiu o maior.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-75-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-75-1.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-76",
+     "numero": 76,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando-se que os agricultores franceses criticam o Brasil por apresentar uma produção não sustentável, é possível concluir, a partir dos dados do gráfico, que essa crítica seria infundada, já que a produção nacional teve maior crescimento relativo e absoluto do indicador, comparativamente à produção francesa.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-76-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-76-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g318",
+   "caderno": "DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1.pdf",
+   "materia": "Meio Ambiente e Sustentabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-27",
+     "numero": 27,
+     "formato": "ME",
+     "enunciado_extraido": "Analise a imagem a seguir.\n\n(http://planetasustentavel.abril.com.br/imagem/ as-termicas-a-todo-vapor-Meio2.jpg 2013)\n\nCom relação aos impactos socioambientais decorrentes da evolução da matriz energética brasileira desde 2001, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) O uso de usinas termelétricas pertence a um modelo elaborado após a crise energética de 2001, para diversificar as fontes de fornecimento de eletricidade. ( ) As usinas termelétricas são alimentadas pela queima de combustíveis fósseis, o que gera a emissão de gases que contribuem para o aquecimento global. ( ) A geração de energia elétrica brasileira assenta-se majoritariamente em fontes não renováveis, cuja exploração tem forte impacto ambiental.\n\nAs afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "F, V e F.",
+      "B": "F, V e V.",
+      "C": "V, F e F.",
+      "D": "V, V e F.",
+      "E": "F, F e V."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-27-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g319",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Meio Ambiente e Sustentabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-34",
+     "numero": 34,
+     "formato": "ME",
+     "enunciado_extraido": "Um empreendimento possui um modelo de indicadores de sustentabilidade energética quantificado pelo índice E, que apresenta, na sua composição, os índices da tabela a seguir.\n\nDe acordo com esse modelo, o empreendimento é considerado de baixa sustentabilidade energética, tendo em vista que o valor do índice E é igual a",
+     "alternativas_extraidas": {
+      "A": "2,90.",
+      "B": "3,49.",
+      "C": "4,22.",
+      "D": "4,54.",
+      "E": "5,06."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-34-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g320",
+   "caderno": "cns301-auditor-de-controle-externo-planejamento-economiacns301-tipo-1.pdf",
+   "materia": "Meio Ambiente e Sustentabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-29",
+     "numero": 29,
+     "formato": "ME",
+     "enunciado_extraido": "Observe o mapa a seguir das Macrorregiões Hidrográficas (MRHs) do Estado do Pará.\n\nFonte: Pará. Secretaria de Estado de Meio Ambiente e Sustentabilidade Plano Estadual de Recursos Hídricos do Pará – Belém, SEMAS, 2021. Adaptado.\n\nEstabeleça a relação entre as MRHs listadas a seguir e os respectivos números assinalados no mapa.\n\n( ) Tapajós ( ) Portel-Marajó ( ) Calha Norte Assinale a opção que mostra a relação correta, na ordem apresentada.",
+     "alternativas_extraidas": {
+      "A": "2 – 4 – 3.",
+      "B": "5 – 1 – 7.",
+      "C": "6 – 3 – 2.",
+      "D": "4 – 5 – 6.",
+      "E": "7 – 2 – 1."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-29-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g321",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Os representantes de duas carreiras de servidores públicos (carreiras A e B) negociam reajustes salariais com o governo e devem decidir se aceitarão a primeira oferta ou se a rejeitarão e iniciarão um movimento grevista. As negociações ocorrem simultaneamente, de forma que os representantes de cada carreira deverão decidir que ação adotar no mesmo momento do tempo. Os reajustes de cada carreira, consideradas as diferentes decisões, são descritas na tabela a seguir: se os representantes de cada uma das carreiras optarem por aceitar a primeira oferta do governo, o reajuste será de 5% para todos; se os representantes de cada uma das carreiras decidirem rejeitar a oferta do governo, deflagrando uma greve, não haverá qualquer reajuste; por outro lado, se os representantes de uma carreira decidirem aceitar a oferta do governo e os da outra decidirem rejeitá-la, a carreira que rejeitá-la conseguirá o dobro do reajuste oferecido àquela que aceitar.\n\ncarreira B carreira A aceitar rejeitar aceitar 5%; 5% 5%; 10% rejeitar 10%; 5% 0%; 0% Considerando essa situação hipotética, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-63",
+     "numero": 63,
+     "formato": "CE",
+     "enunciado_extraido": "No equilíbrio de Nash em estratégias mistas, há 50% de probabilidade de os representantes da carreira A aceitarem a primeira proposta do governo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-63-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-64",
+     "numero": 64,
+     "formato": "CE",
+     "enunciado_extraido": "A combinação na qual os representantes das duas carreiras aceitam a primeira oferta do governo é um equilíbrio de Nash em estratégias puras.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-64-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-64-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g322",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "A caixa de Edgeworth é um dispositivo útil para representar a forma como dois agentes, munidos de uma dotação inicial de dois bens, podem efetuar trocas de modo a obter uma alocação dos bens que seja melhor para os dois simultaneamente. No exemplo ilustrado na figura a seguir, dois agentes, A e B, vivem em um mercado em que existem apenas os bens X e Y, estando disponíveis 12 unidades do bem X e 11 unidades do bem Y; o ponto marcado representa a dotação inicial dos agentes para cada bem: o agente A dispõe de 7 unidades do bem X e 8 unidades do bem Y, enquanto o agente B dispõe de 5 unidades do bem X e 3 unidades do bem Y. O nível de satisfação de cada agente está representado pelas respectivas curvas de indiferença uA e uB, enquanto a curva que liga as duas origens é a curva de contrato. As preferências de ambos os agentes pelos bens são racionais, monotônicas e contínuas. Em relação ao bem-estar do mercado em questão, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-25",
+     "numero": 25,
+     "formato": "CE",
+     "enunciado_extraido": "De acordo com o segundo teorema do bem-estar social, no equilíbrio final, é possível que os agentes dividam igualitariamente as unidades do bem X, ou seja, cada um poderá ter 6 unidades do bem X.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-25-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-26",
+     "numero": 26,
+     "formato": "CE",
+     "enunciado_extraido": "Mantidos os preços relativos livres, após efetuadas as trocas, o agente A será um ofertante líquido do bem Y, enquanto o agente B será um ofertante líquido do bem X.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-26-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-26-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-27",
+     "numero": 27,
+     "formato": "CE",
+     "enunciado_extraido": "O primeiro teorema do bem-estar social garante que, a partir da dotação inicial dada, é possível chegar a um ótimo de Pareto para quaisquer preços relativos de X e Y.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-27-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-27-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g323",
+   "caderno": "959_BCB_CB1_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são informados na tabela a seguir.\n\npreços ($)\n\nano alimentos bens industriais serviços 2021 1 3 10 2022 2 6 20 2023 3 6 25 Com base nas informações precedentes, julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-44",
+     "numero": 44,
+     "formato": "CE",
+     "enunciado_extraido": "Se alguns preços sobem mais do que outros, a cesta típica de produtos poderá mudar as quantidades consumidas, aumentando a participação daqueles produtos que tiveram menor inflação, já que estes aparentam estar mais baratos relativamente, o que seria o caso dos bens industriais. Portanto, a taxa de inflação, de 2022 para 2023, poderia exagerar as mudanças no custo de vida, já que, na nova cesta de produtos, bens industriais teriam maior peso.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-44-0.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-45",
+     "numero": 45,
+     "formato": "CE",
+     "enunciado_extraido": "No país A, a taxa de inflação entre 2022 e 2023 foi de 25%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-45-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-45-1.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-46",
+     "numero": 46,
+     "formato": "CE",
+     "enunciado_extraido": "O índice percentual de preços de 2021, usando-se 2022 como base, seria igual a 50.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-46-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-46-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g324",
+   "caderno": "959_BCB_CB1_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Durante o período do milagre econômico brasileiro, de 1968 a 1973, teóricos estruturalistas afirmavam que a oferta agrícola, nos países com baixo nível de renda, não respondia aos estímulos de preço e, consequentemente, um aumento da demanda resultava em uma inflação crônica. Nesse período, a economia crescia a taxas muito elevadas, o que puxava o crescimento da demanda por alimentos.\n\nEm obra publicada em 1971, Pastore provou que a oferta agrícola não era inelástica e, em geral, reagia aos preços, assim como o agricultor se comportava de modo racional.\n\nEm 2022, Vieira Filho, em sua proposta de discussão da modernização da agricultura no Brasil, mostrou a importância da construção do sistema nacional de inovação, no contexto da criação, em 1973, da Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA), para aumentar a oferta de alimentos no país. Considerando as informações precedentes e os fundamentos microeconômicos, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-47",
+     "numero": 47,
+     "formato": "CE",
+     "enunciado_extraido": "O gráfico a seguir apresenta a visão estruturalista da oferta e da demanda por alimentos no Brasil, uma vez que um crescimento da demanda (de D1 para D2) resultaria em um aumento dos preços (de p1 para p2).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-47-0.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-48",
+     "numero": 48,
+     "formato": "CE",
+     "enunciado_extraido": "O gráfico que se segue representa a oferta e a demanda de alimentos no Brasil ao longo dos últimos 50 anos, observando-se, de um lado, um aumento da demanda (de D1 para D2), em razão do alto crescimento populacional, de 90 milhões de habitantes para 203 milhões de habitantes, entre 1970 e 2022; de outro lado, o investimento em pesquisa, em decorrência da criação da EMBRAPA e da construção do ambiente institucional inovador, deslocou a curva de oferta para a direita (de S1 para S2) mais do que o crescimento da demanda, o que resultou em uma queda dos preços de alimentos no tempo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-48-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-48-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g325",
+   "caderno": "959_BCB_CB1_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Com base na curva ou fronteira de possibilidades de produção em uma economia de dois produtos (alimento e vestuário), representada no gráfico precedente, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-49",
+     "numero": 49,
+     "formato": "CE",
+     "enunciado_extraido": "O que explica o deslocamento do ponto b para o ponto e é o custo de oportunidade de se produzir mais vestuário em detrimento de alimentos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-49-0.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-50",
+     "numero": 50,
+     "formato": "CE",
+     "enunciado_extraido": "O deslocamento do ponto c para o ponto b é explicado pelo avanço tecnológico.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-50-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-50-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g326",
+   "caderno": "MATRIZ_039_CAESB_016_00_Com Justificativas_OK.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-37",
+     "numero": 37,
+     "formato": "ME",
+     "enunciado_extraido": "A caixa de Edgeworth é um mecanismo que permite analisar, em um mercado simplificado, como trocas envolvendo dois produtos podem ocorrer entre dois agentes, de modo a melhorar o bem-estar de ambos. Na caixa de Edgeworth representada pela figura a seguir, os agentes 1 e 2 detêm suas dotações iniciais dos bens X e Y, como indicado: o agente 1 detém c unidades de X e a unidades de Y, enquanto o agente 2 detém d unidades de X e b unidades de Y. As curvas u1 e u2 são as curvas de indiferença dos agentes 1 e 2 que passam pelo ponto das respectivas dotações iniciais. Ambos os agentes têm preferências racionais, convexas, monotônicas e contínuas pelos dois bens. As linhas ab e cd e as curvas de indiferença dividem a caixa em cinco regiões disjuntas, enumeradas pelos algarismos romanos de I a V. Na situação hipotética precedente, se os agentes 1 e 2 executarem trocas com vistas a atingir o ótimo de Pareto, a nova distribuição dos bens X e Y será um ponto localizado na região",
+     "alternativas_extraidas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "III.",
+      "D": "IV.",
+      "E": "V."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM_JUSTIFICATIVAS_OK-37-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g327",
+   "caderno": "992_CAGEPA_009_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-33",
+     "numero": 33,
+     "formato": "ME",
+     "enunciado_extraido": "O gráfico abaixo descreve diversas possibilidades de escolha do consumidor pelos produtos A e B, bem como suas curvas de indiferença (C1, C2, e C3) e sua restrição orçamentária (linha em negrito). À luz dos dados acima apesentados e considerando a teoria de preferência do consumidor, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "A combinação 2 representa a escolha de menor utilidade para o consumidor, dada sua restrição orçamentária.",
+      "B": "O consumidor é indiferente às combinações 1, 2 e 3.",
+      "C": "Todos os pontos de C1 são passíveis de escolha pelo consumidor, dada sua restrição orçamentária.",
+      "D": "A combinação 1 é preferível em relação às combinações 2 e 3.",
+      "E": "A combinação 3 é preferível em relação às combinações 1 e 2, mas é inacessível ao consumidor, dada sua restrição orçamentária."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAGEPA_24-992_CAGEPA_009_01-33-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g328",
+   "caderno": "992_CAGEPA_009_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-40",
+     "numero": 40,
+     "formato": "ME",
+     "enunciado_extraido": "O gráfico a seguir demonstra o equilíbrio competitivo da firma X no mercado competitivo, no qual se tem o custo marginal (CMg), o custo total médio (CTMe), o custo variável médio (CVMe), a receita marginal (RMg) e a demanda individual (D). Ademais, tem-se p como o preço ou valores monetários ($) dos custos e da receita, assim como q, as quantidades produzidas. Com base nas informações apresentadas, o lucro da firma X é de",
+     "alternativas_extraidas": {
+      "A": "750.",
+      "B": "260.",
+      "C": "300.",
+      "D": "208.",
+      "E": "220."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAGEPA_24-992_CAGEPA_009_01-40-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g329",
+   "caderno": "992_CAGEPA_009_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-43",
+     "numero": 43,
+     "formato": "ME",
+     "enunciado_extraido": "Na economia, os bens possuem ou não características de rivalidade e de exclusividade, conforme ilustrado na tabela a seguir para os bens A, B, C e D. bens exclusivo características sim não rival sim A B não C D De acordo com as informações acima, os bens A, B, C e D são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "artificialmente escassos, públicos, recursos comuns e privados.",
+      "B": "públicos, artificialmente escassos, recursos comuns e privados.",
+      "C": "privados, recursos comuns, artificialmente escassos e públicos.",
+      "D": "privados, artificialmente escassos, recursos comuns e públicos.",
+      "E": "públicos, recursos comuns, artificialmente escassos e privados."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAGEPA_24-992_CAGEPA_009_01-43-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

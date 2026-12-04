@@ -1,0 +1,468 @@
+{
+ "lote": "fmt_031",
+ "grupos": [
+  {
+   "grupo": "g456",
+   "caderno": "cns304-agm-ciencias-economicascns304-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-29",
+     "numero": 29,
+     "formato": "ME",
+     "enunciado_extraido": "Assinale a opção que indica o recurso do Google Sheets que permite a criação de gráficos dinâmicos e interativos diretamente na planilha.",
+     "alternativas_extraidas": {
+      "A": "Add-ons",
+      "B": "Pivot Tables",
+      "C": "Google Charts",
+      "D": "Google Visualization Tools",
+      "E": "Google Analytics Integration"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-29-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g457",
+   "caderno": "cns304-agm-ciencias-economicascns304-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-32",
+     "numero": 32,
+     "formato": "ME",
+     "enunciado_extraido": "No sistema operacional Windows, uma imagem de sistema é definida como",
+     "alternativas_extraidas": {
+      "A": "uma cópia exata de todos os arquivos presentes na área de trabalho.",
+      "B": "um backup que contém apenas os arquivos do sistema operacional.",
+      "C": "um arquivo de backup que inclui o sistema operacional, programas e configurações.",
+      "D": "uma pasta específica que contém arquivos de backup de dados pessoais.",
+      "E": "uma imagem digital do disco rígido sem nenhum arquivo de sistema."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-32-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g458",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Atenção: O texto a seguir refere-se às duas próximas questões.\n\nConsidere uma planilha MS Excel 2010 na qual foi digitada uma lista de cotações diárias do preço de um produto ao longo de meses. Na primeira linha aparecem os títulos “Preço” e “Data”, respectivamente nas células A1 e B1. A lista começa na linha 2 e se estende até a linha 200. Não há preços iguais na lista e os dados estão ordenados em ordem crescente pela data.",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-23",
+     "numero": 23,
+     "formato": "ME",
+     "enunciado_extraido": "Assinale a fórmula que produz a data na qual o preço alcançou o maior valor.",
+     "alternativas_extraidas": {
+      "A": "=PROC(TOP(A2:A200);A2:B200;2)",
+      "B": "=PROCV(MÁXIMO(A2:A200);A2:B200;1)",
+      "C": "=PROCV(MÁXIMO(A2:A201);A1:B200;2)",
+      "D": "=PROCV(TOP(A2:A201);A2:B200;1)",
+      "E": "=PROCV(MÁXIMO(A2:A200);A2:B200;2)"
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-23-0.png"
+     ]
+    },
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-24",
+     "numero": 24,
+     "formato": "ME",
+     "enunciado_extraido": "Com relação à planilha, foi preciso acrescentar um terceiro valor à lista, na coluna C, que exibe a média das cotações desde o primeiro dia até o dia corrente. No primeiro dia, foi exibida uma média contabilizando apenas aquele dia. No segundo dia, foi exibida a média dos primeiros dois dias, no terceiro a média dos primeiros três dias, e assim por diante.\n\nAssinale a fórmula que, codificada na célula C2, copiada e colada no intervalo C3:C200, com Ctrl-C e Ctrl-V, atenderia os requisitos acima descritos.",
+     "alternativas_extraidas": {
+      "A": "=MÉDIA($A2:$A$200)",
+      "B": "=MÉDIA(A$2:A$2)",
+      "C": "=MÉDIA(A$2:A2)",
+      "D": "=SOMA(A1:A2)/CONT.VALORES($B2:B2)",
+      "E": "=SOMA(A1:A200)/CONT.VALORES(A:A2)"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-24-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-24-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g459",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-25",
+     "numero": 25,
+     "formato": "ME",
+     "enunciado_extraido": "Considere uma planilha MS Excel na qual a célula A4 contém o valor 100 e a célula A6 contém a fórmula =A4/A5*100 e exibe o texto “#VALOR!“.\n\nDado que as células A4, A5 e A6 estão formatadas como “Geral”, é correto concluir que na célula A5",
+     "alternativas_extraidas": {
+      "A": "nada foi digitado.",
+      "B": "foi digitada a string “A”.",
+      "C": "foi digitado o número “0,00001”.",
+      "D": "foi digitado o número “0”.",
+      "E": "foi digitada a string “31/12/2022”."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-25-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g460",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-26",
+     "numero": 26,
+     "formato": "ME",
+     "enunciado_extraido": "Editando um documento no MS Word 2010, Mariana pretende incluir no corpo do texto uma imagem que está armazenada no arquivo foto.jpg, localizado na Área de Trabalho.\n\nPara tanto, considere as eventuais possibilidades a seguir.\n\nI. Abrir o arquivo no Windows com duplo clique, capturar a imagem da tela com o aplicativo Ferramenta de Captura e colar no documento. II. Exibir no Explorador de Arquivos a lista de arquivos da Área de Trabalho, copiar o arquivo com Ctrl-C e colar no documento com Ctrl-V. III. Usar o comando Imagem na guia Inserir.\n\nO objetivo de Mariana pode ser obtido por meio de",
+     "alternativas_extraidas": {
+      "A": "I, somente.",
+      "B": "II, somente.",
+      "C": "III, somente.",
+      "D": "II e III, somente.",
+      "E": "I, II e III."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-26-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g461",
+   "caderno": "assessoramento_em_orcamentos_orcamento_e_analise_economicae4cns02_tipo_1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-71",
+     "numero": 71,
+     "formato": "ME",
+     "enunciado_extraido": "Uma determinada autarquia federal foi condenada, por sentença transitada em julgado em 20/04/2022, ao pagamento de indenização por invalidez a servidor público, de 58 anos, pertencente a seu quadro de funcionários efetivos, no montante de 65 salários mínimos, valor este já incluso com correção monetária e juros.\n\nAcerca do pagamento pela autarquia federal do valor condenatório devido ao servidor, é correto afirmar que",
+     "alternativas_extraidas": {
+      "A": "por se tratar de verba alimentar e sendo prioritário o seu pagamento, o servidor pode solicitar ao juízo o fracionamento da execução para que se execute, separadamente, o montante principal, pela via do precatório, e o valor correspondente à correção monetária e juros, pela via da requisição de pequeno valor.",
+      "B": "a verba devida ao servidor será paga pela via do precatório, não gozando, contudo, de preferência sobre os demais débitos, tendo em vista que a Constituição Federal prevê, como requisito objetivo para o reconhecimento da preferência, a idade mínima de 60 anos.",
+      "C": "é obrigatória a inclusão no orçamento da respectiva autarquia federal de verba necessária ao pagamento de seus débitos oriundos de sentenças transitadas em julgado constantes de precatórios judiciários apresentados até 1º de julho, fazendo-se o pagamento até o final do exercício seguinte.",
+      "D": "a Constituição Federal autoriza que tal servidor, por sua opção, em vez de receber tais valores, utilize seus créditos em precatórios apenas nas seguintes hipóteses: para aquisição de imóvel público posto à venda pelo ente devedor e para aquisição de participação societária do ente devedor.",
+      "E": "o servidor poderá ceder integralmente seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário a preferência prevista para os créditos de natureza alimentícia cujos titulares tenham, ao menos, 60 anos de idade."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-71-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g462",
+   "caderno": "auditor-de-controle-externo-ace-ciencias-economicascienciaseconomicas-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-29",
+     "numero": 29,
+     "formato": "ME",
+     "enunciado_extraido": "Observe a seguinte planilha Excel criada por João, utilizando fórmula e formatação condicional para destacar o vencedor de cada jogo.\n\nA fórmula da célula E3 e o tipo de formatação condicional das células B3 e C3 utilizadas por João são, respectivamente:",
+     "alternativas_extraidas": {
+      "A": "ESQUERDA(D3;1)> DIREITA(D3;1) Conjuntos de ícones",
+      "B": "=SE(ESQUERDA(D3;1)> DIREITA(D3;1);B3;C3) Regras de primeiros/últimos",
+      "C": "=SE(VALOR(ESQUERDA(D3;0))>VALOR(DIREITA(D3;0));B3;C3) Barras de Dados",
+      "D": "=VALOR(ESQUERDA(D3;1))>VALOR(DIREITA(D3;1)) Escalas de Cor",
+      "E": "=SE(VALOR(ESQUERDA(D3;1))>VALOR(DIREITA(D3;1));B3;C3) Realçar regras da célula"
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-29-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g463",
+   "caderno": "cns301-auditor-de-controle-externo-planejamento-economiacns301-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-64",
+     "numero": 64,
+     "formato": "ME",
+     "enunciado_extraido": "Considere o Sistema de Concursos de uma empresa hipotética que adota um Sistema de Gerenciamento de Banco de Dados (SGDB) relacional.\n\nA primeira tabela construída no banco foi Tabela_Candidato, que possui os seguintes campos:\n\ncandidato_ID; candidato_Nome; candidato_CPF.\n\nA segunda tabela construída foi a Tabela_Concurso, que possui os seguintes campos:\n\nconcurso_ID;\n\ncandidato_ID;\n\nconcurso_Nome;\n\nconcurso_Cargo.\n\nNo contexto dos bancos de dados relacionais, é correto afirmar que",
+     "alternativas_extraidas": {
+      "A": "o campo candidato_ID é uma chave estrangeira na Tabela_Candidato.",
+      "B": "o campo candidato_ID é uma chave primária na Tabela_Concurso.",
+      "C": "a Tabela_Candidato está incompleta, haja vista que não possui informação do concurso que o candidato pode fazer.",
+      "D": "da forma como o banco de dados foi concebido, só é possível lançar um concurso por candidato.",
+      "E": "a inserção da chave estrangeira candidato_ID na tabela Tabela_Concurso permite o lançamento de um candidato em vários concursos."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-64-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g464",
+   "caderno": "cns005-auditor-fiscal-de-controle-externo-economia-cns005-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-35",
+     "numero": 35,
+     "formato": "ME",
+     "enunciado_extraido": "O Auditor está operando um banco de dados relacional que contém a tabela CONTRATOS. Ele precisa contar quantos contratos ativos existem para o município de ‘Florianópolis’.\n\nO comando SQL que executa essa tarefa corretamente é",
+     "alternativas_extraidas": {
+      "A": "SELECT SUM(contratos) FROM Contratos WHERE municipio = ‘Florianópolis’;",
+      "B": "SELECT COUNT(*) FROM Contratos WHERE municipio = ‘Florianópolis’;",
+      "C": "SELECT DISTINCT(*) FROM Contratos WHERE municipio = ‘Florianópolis’;",
+      "D": "SELECT ALL FROM Contratos GROUP BY municipio;",
+      "E": "SELECT SEARCH contratos WHERE municipio = ‘Florianópolis’;"
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-35-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g465",
+   "caderno": "TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Economia_(ANJU-ECO)_Tipo_1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-35",
+     "numero": 35,
+     "formato": "ME",
+     "enunciado_extraido": "Considere duas planilhas, <b>LO</b> e <b>EX</b>, criadas respectivamente com o LibreOffice 2-4 Calc e o MS Excel 2010. O conteúdo das duas planilhas é idêntico, como descrito a seguir:\n\n<u>Célula</u> <u>Fórmula</u> <u>Valor</u> A1 2 A2 3 A3 5 A4 3 A5 =SOMA(A1:A4) 13 Considere que tenha sido efetuada uma sequência de comandos que removeu a terceira linha de cada planilha.\n\nApós a execução desses comandos, o conteúdo da célula A4 em cada planilha <b>LO</b> e <b>EX</b>, respectivamente, é:",
+     "alternativas_extraidas": {
+      "A": "=SOMA(A1:A3) e #VALOR!",
+      "B": "=SOMA(A1:A3) e =SOMA(A1:A3)",
+      "C": "=SOMA(A1:A4) e =SOMA(A1:A4)",
+      "D": "=SOMA(A1:A4) e =SOMA(A1:A3)",
+      "E": "#VALOR! e =SOMA(A1:A3)"
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-35-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g466",
+   "caderno": "TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Economia_(ANJU-ECO)_Tipo_1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-37",
+     "numero": 37,
+     "formato": "ME",
+     "enunciado_extraido": "O professor Eduardo pretende aplicar uma prova para seus quase sessenta alunos, mas quer espalhá-los pela sala a fim de evitar grupinhos de cola. Olhando para a planilha MS Excel, onde mantém a lista de alunos e o controle de notas da turma, Eduardo teve a ideia de imprimir cada cópia da prova de modo personalizado, com o nome do aluno estampado no cabeçalho, e distribuí-las em ordem alfabética. A prova está sendo editada por meio do LibreOffice Writer.\n\nPara aproveitar os dados da planilha e assim evitar o trabalho de digitar cada um dos nomes no documento, o professor Eduardo deve utilizar o recurso:",
+     "alternativas_extraidas": {
+      "A": "Galeria;",
+      "B": "Filtros XML;",
+      "C": "Tabela Dinâmica;",
+      "D": "Mala Direta;",
+      "E": "Objeto OLE."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-37-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g467",
+   "caderno": "MS13_CBNS_01.pdf",
+   "materia": "Ética e Legislação",
+   "contexto_extraido": "Janela do Excel 2010 Com base no Código de Ética Profissional do Serviço Público, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-41",
+     "numero": 41,
+     "formato": "CE",
+     "enunciado_extraido": "A incidência das vedações previstas no Código de Ética Profissional do Serviço Público e a sujeição à apuração de comprometimento ético prescindem de o servidor público prestar serviço de natureza permanente a determinado órgão público.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-41-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-42",
+     "numero": 42,
+     "formato": "CE",
+     "enunciado_extraido": "O servidor público que se apresentar embriagado habitualmente fora do ambiente de trabalho sujeita-se à penalidade de censura, cuja aplicação deve ser feita pela comissão de ética do órgão a que o servidor se vincula.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-42-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-42-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g468",
+   "caderno": "SAEBSEI12_CBNS1_01.pdf",
+   "materia": "Ética e Legislação",
+   "contexto_extraido": "Com base no Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-40",
+     "numero": 40,
+     "formato": "CE",
+     "enunciado_extraido": "A comissão de ética, constituída em cada órgão e entidade da administração pública federal direta e indireta, deve fornecer os registros da conduta ética do servidor aos organismos encarregados da execução do quadro de carreira, inclusive para fins de instrução e fundamentação de promoções.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-40-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-40-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g469",
+   "caderno": "grupo-4-economia-e-estatisticae4cnsgp04-tipo-1.pdf",
+   "materia": "Ética e Legislação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-12",
+     "numero": 12,
+     "formato": "ME",
+     "enunciado_extraido": "O Regulamento de Pessoal da Ebserh tem por finalidade disciplinar os direitos, os deveres, as obrigações e as penalidades aplicáveis aos integrantes do quadro de pessoal da empresa, suas filiais e demais unidades descentralizadas.\n\nEm relação ao referido Regulamento, assinale a afirmativa correta.",
+     "alternativas_extraidas": {
+      "A": "O desenvolvimento na carreira do empregado da Ebserh ocorre mediante progressões horizontais e verticais regulamentadas no Plano de Cargos, Carreiras e Salários, com base em critérios específicos, incluída a avaliação de desempenho.",
+      "B": "O salário-base é fixado pelo Plano de Cargos, Carreiras e Salários e consiste no valor total percebido pelo empregado, resultante da soma do piso salarial, das gratificações e de outras vantagens remuneratórias.",
+      "C": "A jornada de trabalho dos empregados com exercício nas filiais e em outras unidades descentralizadas é de quatro, seis ou oito horas diárias, observado o teto de 56 horas semanais, considerando as exceções previstas em lei.",
+      "D": "A progressão funcional possibilita a mudança de cargo quando forem demonstrados a qualificação e o aperfeiçoamento profissional alcançados por meio de programas permanentes de capacitação da própria empresa.",
+      "E": "O adicional de periculosidade é o valor pago na prestação de serviços enquadrados nas atividades e operações insalubres ou perigosas, conforme laudo a ser expedido por autoridade competente."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-12-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g470",
+   "caderno": "auditor_de_controle_externo_-_ciencias_economicasaudcieeco_tipo_1.pdf",
+   "materia": "Ética e Legislação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-19",
+     "numero": 19,
+     "formato": "ME",
+     "enunciado_extraido": "O Tribunal de Contas do Estado Alfa rejeitou as contas apresentadas por João, servidor ocupante de cargo de provimento efetivo, em razão de sua atuação como ordenador de despesas no âmbito da autarquia estadual Beta. Irresignado com a decisão, interpôs recurso hierárquico direcionado à Assembleia Legislativa do Estado Alfa com o requerimento de reforma da decisão. À luz desse quadro, o sindicato dos servidores do Tribunal de Contas do Estado Alfa consultou o seu advogado a respeito da compatibilidade desse recurso com a Constituição da República de 1988, sendo-lhe respondido, corretamente, que o recurso é:",
+     "alternativas_extraidas": {
+      "A": "cabível, em simetria com o modelo federal e independente de previsão em lei estadual específica, pois o Tribunal de Contas é órgão auxiliar do Poder Legislativo;",
+      "B": "cabível, em simetria com o modelo federal, desde que o recurso esteja previsto na Constituição Estadual, pois o Tribunal de Contas é órgão auxiliar do Poder Legislativo;",
+      "C": "cabível, em simetria com o modelo federal, desde que previsto na lei de organização do Tribunal de Contas, pois esta estrutura orgânica é órgão auxiliar do Poder Legislativo;",
+      "D": "incabível, pois as decisões proferidas pelo Tribunal de Contas possuem caráter definitivo, não podendo ser revistas por nenhuma estrutura orgânica, incluindo os Poderes Legislativo e Judiciário;",
+      "E": "incabível, pois a competência para julgar as contas dos ordenadores de despesas foi outorgada, pela ordem constitucional, ao Tribunal de Contas, não havendo previsão de recurso para o Poder Legislativo."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-19-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g471",
+   "caderno": "auditor_de_controle_externo_-_ciencias_economicasaudcieeco_tipo_1.pdf",
+   "materia": "Ética e Legislação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-24",
+     "numero": 24,
+     "formato": "ME",
+     "enunciado_extraido": "A deputada federal Sônia, ao perceber sérios desequilíbrios na concorrência em determinado setor econômico, solicitou que sua assessoria analisasse a compatibilidade, com a ordem constitucional, de uma proposição legislativa que estabelecesse critérios especiais de tributação, aplicáveis em todos os níveis federativos, com o objetivo de contornar esse quadro, prevenindo tais desequilíbrios. A assessoria respondeu, corretamente, que tal proposição é:",
+     "alternativas_extraidas": {
+      "A": "incompatível com a ordem constitucional, pois o mercado deve regular a si próprio, não sendo admitida a intervenção estatal;",
+      "B": "incompatível com a ordem constitucional, pois, apesar de ser possível o uso da tributação para fins extrafiscais, isto não pode afetar a livre iniciativa;",
+      "C": "compatível com a ordem constitucional, desde que resguardada a competência de cada ente federativo para, mediante lei ordinária, buscar igual objetivo;",
+      "D": "compatível com a ordem constitucional, desde que veiculada em lei complementar, o que não afasta a competência da União para, por lei ordinária, buscar igual objetivo;",
+      "E": "incompatível com a ordem constitucional, pois normas editadas pela União, por força do pacto federativo, não podem afetar a competência tributária dos demais entes."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-24-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g472",
+   "caderno": "cns105-analista-judiciario-economia-t01.pdf",
+   "materia": "Ética e Legislação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-11",
+     "numero": 11,
+     "formato": "ME",
+     "enunciado_extraido": "Em um recurso de apelação julgado por Câmara de Direito Privado do Tribunal de Justiça do Estado de Mato Grosso foram prolatados dois votos favoráveis ao apelante e um voto favorável ao apelado. À luz desse quadro, o Presidente da Câmara informou que procederia em harmonia com o disposto no Regimento Interno do Tribunal de Justiça.\n\nNesse caso, é correto afirmar que",
+     "alternativas_extraidas": {
+      "A": "o processo deve ser redistribuído à Seção de Direito Privado para a continuidade do julgamento.",
+      "B": "os julgadores que já votaram não poderão rever seus votos no momento da complementação do julgamento.",
+      "C": "deve ser solicitado ao Presidente do Tribunal de Justiça que designe outros dois Desembargadores para a continuidade do julgamento.",
+      "D": "o próprio Presidente da Câmara deve realizar a convocação de outros julgadores junto à Câmara de Direito Privado previamente indicada.",
+      "E": "o julgamento deve ser suspenso, para que os julgadores que já proferiram seus votos possam avaliar a possibilidade de alterá- los, e, em caso negativo, convocar outros julgadores."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-11-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "lote": "da_019",
+ "materia_esperada": "Direito Administrativo",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-50",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Ministério Público Federal ajuizou ação de improbidade administrativa em face de João, ocupante do cargo efetivo de Consultor Legislativo do Senado Federal, imputando-lhe a prática de conduta ímproba comissiva dolosa que atentou contra os princípios da administração pública, por violação dos deveres de honestidade, de imparcialidade e de legalidade. De acordo com a acusação, o servidor João, de forma livre e consciente, no mês de agosto de 2022, revelou fato de que tinha ciência em razão das atribuições e que devia permanecer em segredo, propiciando beneficiamento por informação privilegiada.\n\nNo caso narrado, de acordo com a Lei de Improbidade Administrativa (com redação dada pela Lei nº 14.230/21),",
+   "alternativas": {
+    "A": "o servidor João praticou ato de improbidade administrativa e ainda teria praticado o ato ímprobo, mesmo que sua conduta tivesse sido omissiva ou culposa, diante da inequívoca violação a princípios da administração pública.",
+    "B": "o juízo competente deve proferir sentença na ação de improbidade administrativa aplicando a João sanções como a perda da função pública e o pagamento de multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente.",
+    "C": "o servidor João não praticou ato de improbidade administrativa, exceto se for comprovada a efetiva ocorrência de dano ao patrimônio público e, na ausência de prejuízo ao erário, deve ser responsabilizado apenas nas esferas criminal e administrativa.",
+    "D": "o juízo competente, ao proferir sentença na ação de improbidade administrativa, não pode condenar João a perda da função pública, por ausência de previsão legal dessa sanção para o tipo de ato ímprobo praticado.",
+    "E": "o juízo competente deve proferir sentença na ação de improbidade administrativa aplicando a João sanções, como a suspensão dos direitos políticos até 14 (catorze) anos e a proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, pelo prazo não superior a 12 (doze) anos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-51",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Município Alfa firmou parceria com a Organização da Sociedade Civil Beta, pessoa jurídica de direito privado sem fins lucrativos, para atuação na oferta de serviços de proteção social especial para população em situação de vulnerabilidades e riscos sociais oriundas de condições de dependência química relacionada ao álcool. Sabe-se que a citada parceria foi estabelecida para a consecução de finalidades de interesse público e recíproco propostas pela administração pública, para consecução de planos de trabalho de sua iniciativa, que envolveram a transferência de recursos financeiros.\n\nConforme dispõe a Lei nº 13.019/14, o instrumento jurídico por meio do qual foi formalizada tal parceria é o(a)",
+   "alternativas": {
+    "A": "termo de fomento.",
+    "B": "contrato de gestão.",
+    "C": "termo de colaboração.",
+    "D": "parceria público-privada.",
+    "E": "acordo de cooperação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-52",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) dispõe sobre o tratamento de dados pessoais, inclusive nos meios digitais, por pessoa natural ou por pessoa jurídica de direito público ou privado, com o objetivo de proteger os direitos fundamentais de liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural.\n\nNesse contexto de tratamento de dados pessoais, de acordo com a citada lei, a empresa pública federal Alfa, quando estiver operacionalizando políticas públicas e no âmbito da execução delas, terá o",
+   "alternativas": {
+    "A": "mesmo tratamento dispensado aos órgãos e às entidades do Poder Público.",
+    "B": "tratamento específico que lhe conferir o Tribunal de Contas da União, na qualidade de órgão gestor de dados.",
+    "C": "tratamento específico que lhe conferir a autoridade nacional de proteção de dados, similar à iniciativa privada.",
+    "D": "mesmo tratamento dispensado às pessoas jurídicas de direito privado particulares.",
+    "E": "tratamento específico que lhe conferir o Conselho Nacional de Proteção de Dados Pessoais e da Privacidade, similar à iniciativa privada."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-83",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Projeto Urbanístico do Entorno é o instrumento, previsto na legislação federal, destinado a propiciar aproveitamento eficiente do solo urbano, no âmbito da",
+   "alternativas": {
+    "A": "criação de zonas de interesse social.",
+    "B": "desapropriação de imóveis subutilizados.",
+    "C": "delimitação de áreas sujeitas à desastres.",
+    "D": "inscrição de bens de interesse paisagístico.",
+    "E": "implantação de infraestruturas ferroviárias."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-100",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Faixa de Fronteira brasileira constitui uma das sub-regiões especiais da Política Nacional de Desenvolvimento Regional. É também considerada área indispensável à Segurança Nacional pela Lei nº 6.634/1979.\n\nSobre a ocupação e a utilização da faixa de fronteira brasileira, analise as afirmativas a seguir.\n\nI. A venda de mercadoria nacional é vedada nas lojas francas instaladas em cidade gêmea de cidade estrangeira na linha de fronteira do Brasil. II. As empresas que se dedicarem à exploração de recursos minerais na faixa de fronteira devem ter, pelo menos, 2/3 (dois terços) de trabalhadores brasileiros. III. A alienação e concessão de terras públicas na faixa de fronteira depende de assentimento prévio da Comissão para o Desenvolvimento e a Integração da Faixa de Fronteira.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_politica_economica_e_financas_pub-93",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Conforme a Emenda Constitucional nº 95, de 2016, no caso de descumprimento do Teto de Gastos Primários, ficam acionados os seguintes gatilhos de vedações, <u><b>à exceção de</b></u>",
+   "alternativas": {
+    "A": "concessão de reajuste de remuneração aos servidores públicos, exceto por determinação legal.",
+    "B": "criação de cargo, emprego ou função que implique aumento de despesa.",
+    "C": "criação de benefícios de qualquer natureza em favor de membros do Ministério Público.",
+    "D": "alteração de estrutura de carreira.",
+    "E": "criação de despesa obrigatória."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

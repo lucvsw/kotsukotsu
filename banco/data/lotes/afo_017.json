@@ -1,0 +1,534 @@
+{
+ "lote": "afo_017",
+ "materia_esperada": "AFO e Orçamento Público",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em determinado período de juros elevados, a equipe econômica do governo considera propor um ambiente para captação de recursos em taxas bem inferiores à média do mercado. O ambiente seria aberto a todos os brasileiros que buscaram crédito recentemente; porém, ao analisar essa proposta, um analista argumenta que seria necessário ampliar a capacidade sob pena de não haver crédito suficiente e, ainda, de estimular o surgimento de um “mercado paralelo” para oferta de crédito com ágio. Entre os fundamentos que estão alinhados com o argumento do analista, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Trata-se de um exemplo clássico de Tragédia dos Comuns, em que o bem público seria o ambiente para captação de recursos com taxas mais atrativas.",
+    "B": "Trata-se de um problema clássico para atuação da mão invisível, com equilíbrio natural do mercado de crédito.",
+    "C": "Trata-se de um caso clássico de externalidade positiva, quando a busca por crédito por parte de um indivíduo estimula outros a buscarem crédito.",
+    "D": "Trata-se de um caso clássico de externalidade negativa, quando a busca por crédito por parte de um indivíduo estimula outros a buscarem crédito.",
+    "E": "É uma falha de mercado que se traduz em um monopólio natural, que impede a ampliação do ambiente de oferta de crédito."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Quando o governo implementa uma reforma tributária que reduz impostos sobre o consumo de bens e serviços e compensa exatamente essa redução com o incremento dos impostos sobre a renda e o patrimônio, verifica-se que está sendo realizada uma política fiscal",
+   "alternativas": {
+    "A": "expansionista, com melhoria alocativa.",
+    "B": "contracionista, com melhoria alocativa.",
+    "C": "que visa à estabilidade do nível de preços.",
+    "D": "redistributiva, que visa a uma maior equidade.",
+    "E": "estabilizadora da tributação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considere um Projeto de Lei em tramitação que propõe a realização de operações de crédito vinculadas a investimentos em infraestrutura e custeio em pesquisa e desenvolvimento visando estimular a retomada econômica.\n\nEntendendo a pesquisa e o desenvolvimento como quaisquer áreas de educação profissional e ensino superior, o projeto prevê:\n\nI. a ampliação da estrutura física de escolas profissionalizantes ou universidades; II. o custeio de professores com notório saber reconhecido conforme banca examinadora definida para este fim. Com base no exposto, é correto afirmar que",
+   "alternativas": {
+    "A": "o projeto toca em um tema de extrema importância para o desenvolvimento econômico do país e deve, sem ressalvas, ser aprovado na Casa do Congresso na qual tramita.",
+    "B": "o previsto no item I não é óbice para aprovação, mas o item II fere o previsto na Regra de Ouro.",
+    "C": "as previsões do projeto ferem a LRF ao utilizar operações de crédito para a contratação de bens de capital.",
+    "D": "o projeto preenche os requisitos de mérito e legalidade e deve, portanto, ser aprovado, mesmo sem a comprovação de estímulo à atividade econômica.",
+    "E": "em se tratando de operações de crédito, tanto I quanto II implicam em violações ao previsto na LRF e nas metas de Riscos Fiscais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei Complementar nº 101/2000 representa um avanço ao outrora proposto nas Leis Camata I e II em termos de controle de gastos com pessoal.\n\nCom base nesse dispositivo mais atual, é <u><b>incorreto</b></u> afirmar que",
+   "alternativas": {
+    "A": "o poder legislativo municipal, incluindo o Tribunal de Contas do Município, quando existir, não pode gastar além de 6,0% da RCL local com pessoal.",
+    "B": "os estados possuem um teto de 49,0% da RCL para gastos com pessoal do poder Executivo.",
+    "C": "a União possui um teto de 40,9% da RCL para gastos com pessoal do poder Executivo.",
+    "D": "os municípios possuem um teto de 60,0% da RCL para gastos com pessoal do poder Executivo.",
+    "E": "0,6% da RCL é, na esfera federal, o limite para gastos com pessoal para o Ministério Público (MPU)."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Além do controle dos gastos com pessoal, a LRF disciplina as operações de crédito pleiteadas pelos entes públicos.\n\nA respeito do tema, é correto afirmar que",
+   "alternativas": {
+    "A": "a observância dos limites e das condições fixados pela Câmara Federal é pré-requisito objetivo legal a ser apresentado quando da formalização do pleito.",
+    "B": "as condições legais impostas na LRF são indiferentes em relação às operações de crédito internas ou externas.",
+    "C": "entre as condições previstas na LRF para a realização de operações de crédito, tem-se o parecer de órgãos técnicos e jurídicos, demonstrando a relação custo-benefício e o interesse econômico e social da operação.",
+    "D": "com vistas a evitar a quebra de legitimidade de operação, não poderá haver alteração da finalidade de operação de crédito dos Estados, do Distrito Federal e dos Municípios.",
+    "E": "no caso das “operações por antecipação de receita”, é suficiente que o ente inclua os recursos provenientes da operação no orçamento ou em créditos adicionais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os Incentivos Fiscais são um instrumento de grande relevância para o estímulo ao crescimento e à redução das desigualdades sociais, mas possuem impactos que podem comprometer o equilíbrio orçamentário do setor público.\n\nNesse contexto, é correto afirmar que",
+   "alternativas": {
+    "A": "a LRF estabelece o regramento para gastos com pessoal e para a realização de operações de crédito, bem como para as renúncias de receita, exceto se envolverem a criação de tributo ou aumento de alíquotas.",
+    "B": "a LRF prevê, como compensação de uma renúncia de receita, duas alternativas: aumento de alíquota ou criação de um novo tributo.",
+    "C": "a LRF prevê uma análise de impacto de curto prazo, por um exercício, desde o início da vigência do Incentivo Fiscal, para eventuais compensações da renúncia de receita verificada.",
+    "D": "o crescimento econômico é um meio para a compensação das renúncias fiscais realizadas pelo setor público, já que pode promover o incremento da arrecadação sem qualquer aumento de alíquota ou criação de imposto.",
+    "E": "para cada Incentivo Fiscal concedido deve haver a medida de arrecadação incremental, aumento de alíquota ou novo imposto correspondente, de forma a compensar eventuais perdas de receita pública."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considere o conceito adotado de Resultado Fiscal do Governo e a tabela a seguir.\n\nValores Correntes Discriminação <u>em R$ bilhões</u> Resultado Primário Governo Central – acima 72,16 <u>da linha</u> Ajustes Metodológicos 0,86 Discrepância Estatística 2,27 Resultado Primário do Governo Central – ?? <u>abaixo da linha</u> Juros Nominais -185,85 Resultado Nominal do Governo Central ??\n\nFonte: STN Com base nas informações acima, analise as afirmativas a seguir.\n\nI. Necessidade de Financiamento do Governo Central foi de R$75,29. II. Necessidade de Financiamento do Governo Central foi de -R$110,55. III. O valor a ser considerado para a avaliação do cumprimento da meta de resultado nominal deve ser o apurado pela metodologia acima da linha.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I e II, apenas."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-8-0.png"
+   ]
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado exerce três funções econômicas essenciais: alocativa, distributiva e estabilizadora.\n\nCom base nessa classificação associe as colunas A e B.\n\n<u>Coluna A</u> <u>Coluna B</u> ( ) O orçamento público é o principal instrumento para a viabilização das políticas públicas que solucionem problemas graves de miséria e de melhoria progressiva da qualidade de vida nas camadas mais pobres da população. 1. Função Alocativa ( ) O Estado utiliza instrumentos 2. Função Distributiva de política econômica, como 3. Função a política fiscal para Estabilizadora estimular o crescimento econômico e promover o pleno emprego.\n\n( ) Justifica-se naqueles casos em que não houver a necessária eficiência por parte do mecanismo de sistema de mercado.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "1 – 3 – 2.",
+    "C": "3 – 2 – 1.",
+    "D": "2 – 1 – 3.",
+    "E": "2 – 3 – 1."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com base na definição e nos fundamentos das finanças públicas, as seguintes definições estão corretas, <u><b>à exceção de uma</b></u>. Assinale-a.",
+   "alternativas": {
+    "A": "As finanças públicas de um país estão orientadas para a gestão das operações relacionadas com a receita, a despesa, o orçamento e o crédito público.",
+    "B": "A tarefa central das finanças públicas é estudar a natureza e os efeitos do uso, pelo Estado, dos instrumentos fiscais: tributação e gasto, obtenção de empréstimo e sua concessão, compra e venda.",
+    "C": "As finanças públicas relacionam-se à atividade financeira do Estado. Essa atividade está orientada para a obtenção e o emprego dos meios materiais e dos serviços para a realização das necessidades da coletividade, de interesse geral, satisfeitas por meio do processo do serviço público.",
+    "D": "Os fundamentos das finanças públicas não estão ligados ao equilíbrio fiscal, buscando assegurar que as receitas sejam compatíveis com as despesas, promovendo a estabilidade financeira do Estado.",
+    "E": "O objeto precípuo das finanças públicas é o estudo da atividade fiscal, ou seja, aquela desempenhada pelos poderes públicos com o propósito de obter e aplicar recursos para o custeio dos serviços públicos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-31",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No processo de planejamento da ação pública, os entes precisam definir seus objetivos e metas para um determinado período. Um servidor recém-empossado, que foi designado para a instância de planejamento de um ente público, estava em dúvida sobre onde os objetivos e metas da administração do ente para as despesas relativas aos programas de duração continuada deveriam constar. Um servidor mais experiente o orientou que deveriam ser inicialmente apresentados no(a):",
+   "alternativas": {
+    "A": "plano plurianual;",
+    "B": "anexo de metas fiscais;",
+    "C": "lei orçamentária anual;",
+    "D": "lei de diretrizes orçamentárias;",
+    "E": "relatório da execução orçamentária."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-32",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No dia 05 de setembro de um dado exercício financeiro, a partir de prévia autorização na LOA, o chefe do Poder Executivo de um ente público solicitou a abertura de créditos adicionais suplementares para cobrir despesas de manutenção urbana classificadas na função 15 - Urbanismo, no montante de R$ 9 milhões. Como fonte de recursos foi indicada a anulação de dotações no mesmo montante, sendo R$ 5 milhões de programações na mesma classificação funcional do crédito pretendido e o restante era destinado a programações na função 16 - Habitação. À luz das disposições legais sobre a abertura de créditos adicionais, deve-se considerar que:",
+   "alternativas": {
+    "A": "este procedimento não pode ser realizado no último quadrimestre do exercício;",
+    "B": "o ato deve ser questionado pelo tribunal de contas pela ausência de audiência pública prévia;",
+    "C": "o crédito adicional aberto deve priorizar como fonte de recursos aqueles alocados na reserva de contingência;",
+    "D": "o crédito adicional aberto não pode ser reaberto no exercício seguinte, caso reste saldo a empenhar;",
+    "E": "o ente não pode promover a anulação de dotação em função de despesa diversa da do crédito adicional pretendido."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-33",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O processo orçamentário brasileiro se configura a partir de disposições constitucionais e legais, aplicáveis a todas as esferas de governo. No âmbito do orçamento federal, uma das funções definidas na Constituição da República de 1988 para a comissão mista permanente é:",
+   "alternativas": {
+    "A": "aprovar regras para apresentação de emendas de natureza impositiva;",
+    "B": "compatibilizar as emendas apresentadas com as disposições do PPA em vigor;",
+    "C": "definir critérios para execução de despesas decorrentes de emendas do relator;",
+    "D": "emitir parecer sobre as emendas apresentadas ao projeto de lei do orçamento;",
+    "E": "indicar as fontes de recursos para cobertura das emendas apresentadas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-34",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O gestor máximo de um ente assumiu o compromisso de ser mais transparente na evidenciação dos gastos públicos. Uma das iniciativas foi instalar outdoors na cidade com gráficos e informações simplificadas sobre a execução do orçamento. Um ponto destacado pelo gestor foi que o cidadão deve ser informado sobre o que se pretende alcançar com a implementação de uma política pública. Nesse contexto, as informações mais apropriadas para que a assessoria de comunicação prepare o material informativo podem ser obtidas a partir da classificação da despesa por:",
+   "alternativas": {
+    "A": "função;",
+    "B": "programas;",
+    "C": "identificador de uso;",
+    "D": "modalidade de aplicação;",
+    "E": "grupo de natureza de despesa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-35",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A classificação da receita orçamentária, a exemplo do que ocorre na despesa, é de utilização obrigatória por todos os entes da Federação. Uma das classificações exigidas é por fonte/destinação de recursos, sobre a qual é correto considerar que:",
+   "alternativas": {
+    "A": "contempla codificação relativa aos desdobramentos para identificação de peculiaridades da receita;",
+    "B": "é obrigatória na apresentação dos programas no plano plurianual;",
+    "C": "identifica a procedência das receitas no momento em que ingressam nos cofres públicos;",
+    "D": "permite identificar destinação vinculada e não vinculada (ou livre);",
+    "E": "segrega o recurso arrecadado em receita principal ou de acréscimos legais."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-36",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Manual de Contabilidade Aplicada ao Setor Público (MCASP) consolida regras relativas ao controle e registro de transações intraorçamentárias e orienta que, para os repasses financeiros em duodécimos aos órgãos dos Poderes Legislativo e Judiciário dos recursos correspondentes às dotações orçamentárias desses órgãos:",
+   "alternativas": {
+    "A": "deve-se adotar os dígitos 7 e 8 para identificar a categoria econômica dos recursos repassados;",
+    "B": "deve-se associar um termo de convênio ou instrumento congênere no respectivo exercício;",
+    "C": "é facultado o detalhamento na programação financeira e cronograma de desembolso;",
+    "D": "é necessário alterar a unidade orçamentária (classificação institucional) detentora do crédito orçamentário;",
+    "E": "não deve ocorrer o registro de receita e despesa intraorçamentárias."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-64",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O orçamento da despesa de um ente público em um dado exercício correspondeu ao montante de R$ 10 milhões. Até o encerramento do exercício financeiro, 80% da despesa autorizada foi devidamente empenhada. A folha de pagamento do ente ao longo do exercício correspondeu a R$ 6,5 milhões e foi integralmente liquidada e paga até 31/12. Sabendo-se que 50% das demais despesas também foram liquidadas e pagas, o valor a ser inscrito em restos a pagar no exercício corresponde a:",
+   "alternativas": {
+    "A": "R$ 500 mil;",
+    "B": "R$ 750 mil;",
+    "C": "R$ 1,5 milhão;",
+    "D": "R$ 2 milhões;",
+    "E": "R$ 3,5 milhões."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-70",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei de Responsabilidade Fiscal (LRF), promulgada em 2000, teve um impacto significativo nas finanças públicas dos governos federais, estaduais e municipais.\n\nSobre o contexto e os impactos da LRF, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) A LRF estabeleceu limites para os gastos com pessoal nos três níveis de governo, promovendo maior controle sobre as despesas correntes. ( ) A LRF impôs a necessidade de apresentação de relatórios periódicos de gestão fiscal, aumentando a transparência e a responsabilidade na administração pública. ( ) A LRF permitiu que os estados e municípios contraíssem novas dívidas sem restrições, desde que destinadas a investimentos em infraestrutura.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – V.",
+    "B": "V – V – F.",
+    "C": "V – F – F.",
+    "D": "F – F – V.",
+    "E": "F – V – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-71",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A partir de 1995, a distribuição de renda e a pobreza no Brasil passaram por diversas mudanças devido a políticas econômicas e sociais implementadas pelos governos.\n\nAvalie se as seguintes afirmativas sobre as causas e consequências da evolução da distribuição de renda e da pobreza no Brasil entre 1995 e 2010 são falsas (F) ou verdadeiras (V).\n\n( ) A estabilização econômica promovida pelo Plano Real contribuiu para a redução da pobreza ao controlar a inflação e melhorar o poder de compra da população. ( ) A implementação de programas de transferência de renda, como o Bolsa Família, teve um impacto significativo na redução da pobreza e da desigualdade de renda durante esse período. ( ) A alta taxa de crescimento econômico ao longo de todo o período foi um fator importante para a melhoria na distribuição de renda e redução da pobreza.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – V.",
+    "B": "V – V – F.",
+    "C": "V – F – V.",
+    "D": "F – V – V.",
+    "E": "F – F – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-72",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à classificação das Receitas e Despesas Públicas, segundo o Manual Técnico do Orçamento, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "As despesas correntes são destinadas ao custeio das atividades administrativas e operacionais do governo.",
+    "B": "As receitas de capital incluem alienação de bens, amortização de empréstimos concedidos e transferências correntes.",
+    "C": "As receitas correntes são provenientes impostos, contribuições, serviços e transferências em geral.",
+    "D": "As despesas de capital englobam investimentos, inversões financeiras, amortização da dívida e encargos sociais.",
+    "E": "O exercício financeiro no Brasil não coincide com o ano civil, tendo início em 1º de julho e término em 30 de junho do ano seguinte."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-73",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à elaboração do orçamento público e à proposta orçamentária, é correto afirmar que",
+   "alternativas": {
+    "A": "a proposta orçamentária deve ser enviada ao Congresso Nacional até 30 de agosto de cada ano.",
+    "B": "a elaboração do orçamento público é de responsabilidade exclusiva dos Poderes Executivo e Legislativo, sem necessidade de participação dos demais poderes.",
+    "C": "o orçamento público é elaborado a partir de um exercício financeiro que se inicia em 1º de julho e termina em 30 de junho do ano seguinte.",
+    "D": "a proposta orçamentária inclui apenas as previsões de receitas e não considera as despesas públicas.",
+    "E": "o Projeto de Lei Orçamentária Anual (PLOA) deve ser submetido ao Poder Legislativo e aprovado por lei específica."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-74",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à execução do orçamento público e às fases da execução orçamentária e financeira, é <u><b>incorreto</b></u> afirmar que",
+   "alternativas": {
+    "A": "o empenho é a fase em que se reserva a dotação orçamentária para um fim específico, garantindo a disponibilidade de recursos para a realização da despesa.",
+    "B": "a liquidação é a fase em que se verifica o direito adquirido pelo credor, com base nos títulos e documentos comprobatórios do respectivo crédito.",
+    "C": "o pagamento é a fase em que o governo realiza o desembolso financeiro para quitar a obrigação contraída e liquidada.",
+    "D": "restos a pagar são despesas empenhadas, mas não pagas até o final do exercício financeiro, a serem pagas no exercício seguinte.",
+    "E": "despesas de exercícios anteriores são aquelas que foram empenhadas em um exercício financeiro, mas que foram reconhecidas e pagas necessariamente no exercício seguinte."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-75",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o fragmento a seguir.\n\nA ______ compreende os recursos centralizados pelo governo federal para a gestão da arrecadação e dos pagamentos públicos, permitindo melhor controle sobre a programação financeira e execução orçamentária, incluindo ______ de créditos e ______ de despesas quando necessário.\n\nAssinale a opção cujos itens completam corretamente as lacunas do fragmento.",
+   "alternativas": {
+    "A": "Conta Única do Tesouro Nacional – descentralização – limites.",
+    "B": "Conta Única do Tesouro Nacional – limites – contingenciamentos.",
+    "C": "Programação financeira – descentralização – contingenciamentos.",
+    "D": "Programação financeira – Conta Única – programação financeira.",
+    "E": "Programação financeira – limites – descentralização."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-76",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o fragmento a seguir.\n\nA ______ é uma forma de concessão de benefícios fiscais, como isenções, reduções de alíquotas ou créditos presumidos, que resultam em uma diminuição da arrecadação prevista, devendo ser acompanhada de uma ______ indicando as medidas de compensação para evitar impactos negativos no equilíbrio orçamentário e financeiro, conforme estabelecido pela ______.\n\nAssinale a opção cujos itens completam corretamente as lacunas do fragmento.",
+   "alternativas": {
+    "A": "renúncia de receitas – justificativa técnica – Constituição Federal.",
+    "B": "renúncia de receitas – estimativa de impacto orçamentário – Lei de Diretrizes Orçamentárias e Lei Orçamentária Anual.",
+    "C": "renúncia de receitas – estimativa de impacto orçamentário – Lei de Responsabilidade Fiscal.",
+    "D": "subvenção econômica – análise de viabilidade – Lei de Responsabilidade Fiscal.",
+    "E": "isenção fiscal – declaração de objetivos – Plano Plurianual."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-77",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O modelo orçamentário brasileiro é definido na Constituição Federal de 1988 do Brasil. Compõe-se de três instrumentos: o Plano Plurianual – PPA, a Lei de Diretrizes Orçamentárias – LDO e a Lei Orçamentária Anual - LOA.\n\nArt. 165. da Lei de iniciativa do Poder Executivo estabelecerão:\n\nI. o plano plurianual; II. as diretrizes orçamentárias; III. os orçamentos anuais.\n\nFonte: Câmara dos Deputados. ORÇAMENTO DA UNIÃO. https://www2.camara.leg.br/orcamento-da- uniao/cidadao/entenda/cursopo/planejamento.\n\nRelacione cada instrumento com sua respectiva característica:\n\n1. PPA. 2. LDO. 3. LOA. ( ) Tem como função estabelecer as diretrizes, objetivos e metas de médio prazo da administração pública. ( ) Seu papel é ajustar as ações de governo às reais possibilidades de caixa do Tesouro Nacional e selecionar dentre os programas previamente definidos aqueles que terão prioridade na execução do orçamento. ( ) Permite avaliar as fontes de recursos públicos no universo dos contribuintes e, também, quem são os beneficiários desses recursos. ( ) É a peça de mais alta hierarquia dentre a tríade orçamentária, embora esta seja somente constituída de leis ordinárias.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 1.",
+    "B": "1 – 2 – 3 – 3.",
+    "C": "1 – 3 – 2 – 2.",
+    "D": "2 – 3 – 1 – 1.",
+    "E": "3 – 2 – 1 – 2."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-32",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Durante a análise do projeto de lei orçamentária anual de determinado Estado, o Tribunal de Contas identificou a inclusão de dispositivo que condiciona a liberação de dotações orçamentárias da área de saúde à prévia aprovação, pelo Poder Executivo, de metas administrativas específicas a serem fixadas posteriormente por decreto.\n\nConstatou-se, ainda, que o mesmo projeto de lei não discrimina adequadamente determinadas despesas, agrupando-as sob rubricas genéricas.\n\nÀ luz dos princípios orçamentários aplicáveis, o Tribunal de Contas deverá considerar que a proposta orçamentária viola predominante o princípio da(o)",
+   "alternativas": {
+    "A": "unidade, pois o orçamento deve ser apresentado em peça única, vedada a fragmentação entre diferentes instrumentos normativos.",
+    "B": "universalidade, pois todas as receitas e despesas devem constar do orçamento, inclusive aquelas de natureza operacional das empresas estatais.",
+    "C": "exclusividade, pois a lei orçamentária não pode conter condicionantes estranhas à previsão da receita e à fixação da despesa.",
+    "D": "anualidade, pois o orçamento deve corresponder ao exercício financeiro e não pode prever metas condicionais futuras.",
+    "E": "equilíbrio, pois a ausência de discriminação detalhada compromete a correspondência entre receitas e despesas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

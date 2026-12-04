@@ -1,0 +1,1553 @@
+{
+ "instrucoes": "Para cada questão, escreva `conteudo`: a matéria que a pessoa precisa saber para responder, mostrada num botão\nANTES da resposta. De 2 a 5 frases, no nível que a questão cobra (nem aula completa, nem só um rótulo): o conceito,\na regra ou o método, com o dispositivo legal quando houver. NÃO revele o gabarito nem julgue o item ou as\nalternativas: quem lê ainda vai responder. Use a `explicacao` (que já confere o gabarito) como base, sem copiá-la.\nSe houver `atualizada`, a questão é desatualizada e a `explicacao` descreve a regra ANTIGA: explique a regra vigente, com base em `observacao` e `atualizada.explicacao`. Fórmulas em LaTeX entre \\( e \\) (em destaque, entre \\[ e \\]); \"$\" não delimita fórmula, porque o app lê R$ como moeda.\nGrave ct_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "questoes": [
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-51",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre os agentes públicos da contratação (designação, agente de contratação, comissão, apoio e assessoramento)",
+   "enunciado": "O Estado Alfa vai iniciar processo licitatório, sob o regime jurídico da Lei nº 14.133/2021, que envolverá determinados serviços especiais. Sabe-se que, em regra, a licitação é conduzida por agente de contratação, pessoa designada pela autoridade competente, entre servidores efetivos da Administração Pública estadual, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação. Nesse contexto, no caso em tela, de acordo com a nova Lei de Licitações, observados os requisitos legais, o agente de contratação:",
+   "alternativas": {
+    "A": "não poderá ser substituído por comissão de licitação, que foi extinta pelo novo diploma normativo, nem poderá ser auxiliado por equipe de apoio, pois responderá individualmente pelos atos que praticar;",
+    "B": "será auxiliado por equipe de apoio composta por cinco membros e responderá individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação da equipe;",
+    "C": "não poderá ser substituído por comissão de licitação ou de contratação, por ausência de previsão legal, mas poderá ser auxiliado por equipe de apoio, se se tratar de contratação de grande complexidade, caso haja autorização da autoridade competente;",
+    "D": "não poderá ser substituído por comissão de contratação, mas será auxiliado por servidor designado pela autoridade competente, e responderá solidariamente com seu auxiliar por todos os atos praticados, salvo se este expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão;",
+    "E": "poderá ser substituído por comissão de contratação formada por, no mínimo, três membros, que responderão solidariamente por todos os atos praticados pela comissão, ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão."
+   },
+   "gabarito": "E",
+   "explicacao": "O art. 8º, § 2º, da Lei 14.133/2021 permite que, em licitação de bens ou serviços especiais, o agente de contratação seja substituído por comissão de contratação formada por, no mínimo, 3 membros, que respondem solidariamente pelos atos da comissão, ressalvado o membro que registrar em ata posição divergente fundamentada, por isso a E está correta. O § 1º prevê que o agente de contratação será auxiliado por equipe de apoio e responderá individualmente, salvo quando induzido a erro pela equipe, sem fixar número de membros (A, B, C e D erram nesses pontos)."
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-52",
+   "materia_topico": "Direito Administrativo > Controle da administração",
+   "molde": "Julgar afirmação sobre espécies, alcance ou limites do controle da administração pública (administrativo, legislativo, judicial)",
+   "enunciado": "De acordo com a doutrina de Direito Administrativo, em tema de controle da Administração Pública, especificamente no que tange aos meios de controle, é correto afirmar que a chamada supervisão ministerial ou tutela administrativa:",
+   "alternativas": {
+    "A": "é também designada como controle finalístico;",
+    "B": "ocorre no âmbito da mesma pessoa jurídica;",
+    "C": "decorre do poder hierárquico, em razão do escalonamento vertical entre supervisor e supervisionado;",
+    "D": "se baseia no poder de polícia, que incide sobre os órgãos da Administração Pública;",
+    "E": "independe de norma legal que a estabeleça e ocorre no âmbito de uma mesma entidade da administração indireta."
+   },
+   "gabarito": "A",
+   "explicacao": "A supervisão ministerial, ou tutela administrativa, é o controle exercido pela administração direta sobre as entidades da administração indireta, também chamado de controle finalístico, porque verifica o cumprimento das finalidades legais da entidade, por isso a A está correta. Ela ocorre entre pessoas jurídicas distintas, não decorre de hierarquia (que só existe dentro da mesma pessoa), não se baseia no poder de polícia e depende de previsão legal, o que torna erradas B, C, D e E."
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-53",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar regra sobre competência, delegação e avocação no processo administrativo (Lei 9.784/1999)",
+   "enunciado": "O Município Ômega editou lei municipal dispondo sobre o processo administrativo em nível municipal. Sabe-se que, em matéria de competência administrativa, o diploma legal municipal repetiu a redação da lei do processo administrativo federal. Dessa forma, ficou estabelecido que um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial. Nesse contexto, é correto afirmar que tal delegação:",
+   "alternativas": {
+    "A": "é irrevogável;",
+    "B": "pode ter por objeto a edição de atos de caráter normativo;",
+    "C": "pode ter por objeto a decisão de recursos administrativos;",
+    "D": "aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes;",
+    "E": "pode ter por objeto as matérias de competência exclusiva do órgão ou autoridade."
+   },
+   "gabarito": "D",
+   "explicacao": "A lei municipal reproduz o art. 12 da Lei 9.784/1999, cujo parágrafo único estende a regra da delegação à delegação de competência dos órgãos colegiados aos respectivos presidentes, por isso a D está correta. O art. 13 proíbe delegar a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva (B, C e E), e o art. 14, § 2º, diz que o ato de delegação é revogável a qualquer tempo (A)."
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-54",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre o controle das contratações (linhas de defesa, gestão de riscos, atuação dos tribunais de contas)",
+   "enunciado": "Em matéria de controle das contratações, consoante dispõe a Lei nº 14.133/2021, as contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estarem subordinadas ao controle social, sujeitar-se-ão à(s) seguinte(s) linha(s) de defesa: I. Primeira linha de defesa: integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade; II. Segunda linha de defesa: integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade; III. Terceira linha de defesa: integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas. A(s) linha(s) de defesa está(ão) corretamente indicada(s) em:",
+   "alternativas": {
+    "A": "somente I;",
+    "B": "somente III;",
+    "C": "somente I e II;",
+    "D": "somente I e III;",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "explicacao": "Os três itens reproduzem o art. 169 da Lei 14.133/2021: a primeira linha é integrada por servidores e empregados públicos, agentes de licitação e autoridades da estrutura de governança; a segunda, pelas unidades de assessoramento jurídico e de controle interno do próprio órgão; e a terceira, pelo órgão central de controle interno e pelo tribunal de contas. Logo, I, II e III, alternativa E."
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-36",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "Ao estudar a classificação dos atos administrativos, à luz da orientação do Supremo Tribunal Federal, Josiane verificou que é correto indicar como um ato administrativo complexo",
+   "alternativas": {
+    "A": "a decisão plenária de certo Tribunal de Contas.",
+    "B": "a determinação de ressarcimento ao erário pelo Tribunal de Contas, após o devido processo administrativo.",
+    "C": "o registro de aposentadoria de servidores públicos ocupantes de cargo efetivo junto ao respectivo Tribunal de Conta.",
+    "D": "a desconsideração da personalidade jurídica em sede administrativa, realizada pelo Tribunal de Contas em determinado processo administrativo.",
+    "E": "o reconhecimento de ilegalidade de determinada verba remuneratória paga a servidor público, por decisão do Tribunal de Contas."
+   },
+   "gabarito": "C",
+   "explicacao": "O STF entende que a concessão de aposentadoria é ato complexo, que só se aperfeiçoa com o registro pelo tribunal de contas, de modo que a manifestação do órgão de origem e a do tribunal se somam para formar um único ato; por isso, no Tema 445 (RE 636.553), fixou o prazo de 5 anos para o tribunal julgar a legalidade, contado da chegada do processo. Logo, a C está correta. As demais são decisões do próprio tribunal de contas, atos simples (inclusive os colegiados, como a decisão plenária), sem conjugação de vontades de órgãos diversos."
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-27",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre a participação de consórcios, cooperativas ou profissionais organizados na licitação",
+   "enunciado": "O Município Alfa, no Estado de Santa Catarina, publicou edital de licitação visando à celebração de vultoso contrato administrativo. As sociedades empresárias Beta, Charlie e Delta, interessadas em participar do certame público em consórcio, buscaram maiores informações sobre a temática.\n\nDe acordo com a narrativa e considerando as disposições da Lei nº 14.133/2021, avalie as afirmativas a seguir.\n\nI. O edital deverá estabelecer para o consórcio acréscimo de dez por cento a trinta por cento sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação. II. O licitante vencedor é obrigado a promover, antes da celebração do contrato, a constituição e o registro do consórcio, nos termos da legislação de regência. III. É vedado a estipulação, no edital de licitação, de limite máximo para o número de empresas consorciadas.\n\nNesse cenário, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "explicacao": "I está certa: o art. 15, § 1º, da Lei 14.133/2021 manda o edital estabelecer para o consórcio acréscimo de 10% a 30% sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação. II está certa: o § 3º obriga o vencedor a promover, antes da celebração do contrato, a constituição e o registro do consórcio. III está errada: o § 4º permite que o edital estabeleça limite máximo de empresas consorciadas, desde que haja justificativa técnica aprovada pela autoridade competente. Logo, I e II, alternativa D."
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-28",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar regra da Lei 13.303/2016 sobre governança das empresas estatais (requisitos e vedações para administradores, conselhos e comitês)",
+   "enunciado": "Durante atividade fiscalizatória exercida regularmente pela autoridade pública competente, descobriu-se que a empresa pública Alfa, integrante da Administração Indireta do Estado Beta, estava em descumprimento a um requisito de transparência previsto na legislação de regência.\n\nNesse cenário, os requisitos de transparência apresentados a seguir estão elencados na Lei nº 13.303/2016, <u><b>à exceção de um</b></u>. Assinale-o.",
+   "alternativas": {
+    "A": "Elaboração de carta anual, subscrita pelos membros do Conselho de Administração, com a explicitação dos compromissos de consecução de objetivos de políticas públicas pela empresa pública, pela sociedade de economia mista e por suas subsidiárias, em atendimento ao interesse coletivo ou ao imperativo de segurança nacional que justificou a autorização para suas respectivas criações, com definição clara dos recursos a serem empregados para esse fim, bem como dos impactos econômico-financeiros da consecução desses objetivos, mensuráveis por meio de indicadores objetivos.",
+    "B": "Divulgação tempestiva e atualizada de informações relevantes, em especial as relativas a atividades desenvolvidas, estrutura de controle, fatores de risco, dados econômico-financeiros, comentários dos administradores sobre o desempenho, políticas e práticas de governança corporativa e descrição da composição e da remuneração da administração.",
+    "C": "Elaboração e divulgação da política de transações com partes relacionadas, em conformidade com os requisitos de competitividade, conformidade, transparência, equidade e comutatividade, que deverá ser revista, no mínimo, semestralmente e aprovada pelo Conselho Fiscal.",
+    "D": "Divulgação, em nota explicativa às demonstrações financeiras, dos dados operacionais e financeiros das atividades relacionadas à consecução dos fins de interesse coletivo ou de segurança nacional.",
+    "E": "Elaboração e divulgação de política de divulgação de informações, em conformidade com a legislação em vigor e com as melhores práticas."
+   },
+   "gabarito": "C",
+   "explicacao": "O art. 8º da Lei 13.303/2016 lista os requisitos de transparência das estatais, entre eles a carta anual subscrita pelo Conselho de Administração (I), a divulgação tempestiva de informações relevantes (III), a política de divulgação de informações (IV) e a nota explicativa sobre as atividades de interesse coletivo ou de segurança nacional (VI). A política de transações com partes relacionadas (VII) deve ser revista, no mínimo, anualmente e aprovada pelo Conselho de Administração, e não semestralmente pelo Conselho Fiscal, por isso a C é a exceção."
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-56",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Classificar conduta descrita entre as espécies de ato de improbidade (enriquecimento ilícito, lesão ao erário, violação de princípios)",
+   "enunciado": "Os atos de improbidade administrativa são ações ou omissões dolosas que violam os deveres de honestidade, probidade e boa- fé.\n\nConsiderando as disposições da Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021, a respeito dos referidos atos, é correto afirmar que",
+   "alternativas": {
+    "A": "constitui ato de improbidade administrativa que causa prejuízo ao erário deixar a Assembleia Legislativa de apreciar o parecer prévio de Contas do Governador emitido pelo Tribunal de Contas Estadual, no prazo de 60 dias a contar do seu recebimento.",
+    "B": "constitui ato de improbidade administrativa que causa prejuízo ao erário deixar a Câmara Municipal de apreciar o parecer prévio de Contas do Prefeito Municipal emitido pelo Tribunal de Contas do Município, no prazo de 30 dias a contar do seu recebimento.",
+    "C": "constitui ato de improbidade administrativa que atenta contra os princípios da administração pública deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades",
+    "D": "constitui ato de improbidade administrativa que importa enriquecimento ilícito deixar o Tribunal de Contas de proferir provimento final em tomada de contas especial no prazo de 5 anos a contar do fato gerador, desde que o valor não supere o limite de alçada.",
+    "E": "constitui ato de improbidade administrativa que causa prejuízo ao erário deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades ou permitir a mudança em situação de fato ou de direito."
+   },
+   "gabarito": "C",
+   "explicacao": "Pelo art. 11, VI, da Lei 8.429/1992, com a redação da Lei 14.230/2021, atenta contra os princípios da administração deixar de prestar contas quando obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades, por isso a C está correta. A E descreve a mesma conduta, mas a enquadra como lesão ao erário. As alternativas A, B e D criam hipóteses inexistentes na lei (omissões do Legislativo ou do tribunal de contas no julgamento de contas)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-45",
+   "materia_topico": "Contabilidade > Princípios e estrutura conceitual",
+   "molde": "Identificar o princípio de contabilidade correspondente à definição dada, inclusive sob a perspectiva do setor público",
+   "enunciado": "Sob a perspectiva do serviço público, o princípio contábil que determina que a autonomia patrimonial tem origem na destinação social do patrimônio e a responsabilização pela obrigatoriedade da prestação de contas pelos agentes públicos é o princípio da:",
+   "alternativas": {
+    "A": "entidade;",
+    "B": "oportunidade;",
+    "C": "compreensibilidade;",
+    "D": "prudência;",
+    "E": "transparência."
+   },
+   "gabarito": "A",
+   "explicacao": "Na interpretação dos princípios de contabilidade sob a perspectiva do setor público (Resolução CFC 1.111/2007, apêndice da Resolução CFC 750/1993), o princípio da entidade é descrito como aquele em que a autonomia patrimonial tem origem na destinação social do patrimônio e a responsabilização pela obrigatoriedade da prestação de contas pelos agentes públicos, por isso a A está correta. Oportunidade trata da tempestividade e integridade do registro, prudência da adoção do menor valor para ativos e do maior para passivos, e compreensibilidade é característica qualitativa da informação, não princípio."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-54",
+   "materia_topico": "Direito Constitucional > Administração pública na Constituição",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre a administração pública e os servidores (art. 37 e seguintes)",
+   "enunciado": "Epaminondas, servidor público estadual, ao refletir sobre a possibilidade de concorrer a um mandato eletivo, procurou um advogado e pediu orientação a respeito da sistemática constitucional de acumulação de cargos públicos. A esse respeito, é correto afirmar que o servidor público:",
+   "alternativas": {
+    "A": "em qualquer caso que exija o afastamento para o exercício de mandato eletivo, terá o tempo de serviço contado para todos os efeitos legais, exceto para promoção por merecimento;",
+    "B": "pode acumular qualquer cargo público, desde que haja compatibilidade de horários e seja observado o teto remuneratório constitucional;",
+    "C": "pode acumular, dentre outros, dois cargos de natureza técnica ou científica, desde que haja compatibilidade de horários e seja observado o teto remuneratório constitucional;",
+    "D": "não pode acumular nenhum cargo público, ainda que haja compatibilidade de horários e seja observado o teto remuneratório constitucional;",
+    "E": "no exercício de mandato eletivo federal, estadual ou municipal, deverá ficar sempre afastado do cargo, emprego ou função junto à administração pública direta ou indireta."
+   },
+   "gabarito": "A",
+   "explicacao": "O art. 38, IV, da CF dispõe que, em qualquer caso que exija o afastamento para o exercício de mandato eletivo, o tempo de serviço do servidor será contado para todos os efeitos legais, exceto para promoção por merecimento, por isso a A está correta. A acumulação só é admitida nas hipóteses do art. 37, XVI (dois de professor, um de professor com outro técnico ou científico, dois de profissionais de saúde), o que afasta B, C e D; e o vereador, havendo compatibilidade de horários, pode acumular o cargo com o mandato (art. 38, III), o que afasta E."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-58",
+   "materia_topico": "Direito Administrativo > Serviços públicos, concessões e PPPs",
+   "molde": "Julgar regra da Lei 11.079/2004 (PPP) ou da Lei 13.334/2016 (PPI) sobre modalidades, garantias, qualificação de projetos ou governança",
+   "enunciado": "A Lei Federal nº 11.079/04 institui normas gerais para licitação e contratação de parceria público-privada no âmbito da Administração Pública. De acordo com tal lei, é <u>vedada</u> a celebração de contrato de parceria público-privada:",
+   "alternativas": {
+    "A": "para a concessão de serviços públicos ou de obras públicas de que trata a Lei nº 8.987/95, quando envolver, adicionalmente à tarifa cobrada dos usuários, contraprestação pecuniária do parceiro público ao parceiro privado;",
+    "B": "que preveja o compartilhamento com a Administração Pública de ganhos econômicos efetivos do parceiro privado decorrentes da redução do risco de crédito dos financiamentos utilizados pelo parceiro privado;",
+    "C": "que contenha cláusula dispondo sobre a repartição de riscos entre as partes, inclusive os referentes a caso fortuito, força maior, fato do príncipe e álea econômica extraordinária;",
+    "D": "para a prestação de serviços de que a Administração Pública seja a usuária direta ou indireta, ainda que envolva execução de obra ou fornecimento e instalação de bens;",
+    "E": "que tenha como objeto único o fornecimento de mão de obra, o fornecimento e instalação de equipamentos ou a execução de obra pública."
+   },
+   "gabarito": "E",
+   "explicacao": "O art. 2º, § 4º, III, da Lei 11.079/2004 veda a PPP que tenha como objeto único o fornecimento de mão de obra, o fornecimento e instalação de equipamentos ou a execução de obra pública, por isso a E está correta. A A descreve a concessão patrocinada e a D a concessão administrativa (art. 2º, §§ 1º e 2º), que são as próprias modalidades de PPP; a repartição de riscos, inclusive caso fortuito, força maior, fato do príncipe e álea econômica extraordinária (C), e o compartilhamento dos ganhos com a redução do risco de crédito (B) são cláusulas obrigatórias do contrato (art. 5º, III e IX)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-59",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Distinguir hipóteses de inexigibilidade e de dispensa de licitação previstas em lei (Lei 14.133/2021, Lei 8.666/1993 ou Lei 13.303/2016)",
+   "enunciado": "Fortes chuvas, imprevisíveis para esta época do ano, assolaram determinado município do interior do Estado, dando causa a estado de emergência e de calamidade pública, com a destruição parcial de alguns bairros. Em razão de alagamentos, enchentes e desmoronamentos, a Defesa Civil interditou diversas pontes e vias públicas. Caracterizada a urgência de atendimento de situação que podia ocasionar prejuízo ou comprometer a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, o Prefeito realizou diversas contratações diretas não precedidas de licitação. Para que tais contratações estejam revestidas de legalidade, devem ter sido efetivadas mediante processo administrativo de:",
+   "alternativas": {
+    "A": "dispensa de licitação e possuir valor global de até 20% (vinte por cento) do limite previsto para obras e serviços de engenharia da modalidade convite, bem como não podem ser referentes a parcelas de uma mesma obra ou serviço ou ainda para obras e serviços da mesma natureza e no mesmo local que possam ser realizadas conjunta e concomitantemente;",
+    "B": "dispensa de licitação e se referir somente aos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 180 (cento e oitenta) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, vedada a prorrogação dos respectivos contratos;",
+    "C": "dispensa de licitação e estar de acordo com o preço de mercado, se referindo somente aos bens necessários ao atendimento da situação de urgência e para obras e serviços que possam ser concluídas no prazo máximo de 90 (noventa) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, vedada a prorrogação dos respectivos contratos;",
+    "D": "inexigibilidade de licitação e o valor de cada contrato deve estar de acordo com o preço de mercado, não podendo ultrapassar 10% (dez por cento) do limite previsto para obras e serviços de engenharia da modalidade convite, sendo o prazo máximo de 90 (noventa) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, permitida uma prorrogação dos respectivos contratos;",
+    "E": "inexigibilidade de licitação e o valor de cada contrato deve estar de acordo com o preço de mercado, se referindo a parcelas de obras e serviços que possam ser concluídas no prazo máximo de 180 (cento e oitenta) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou calamidade, vedada a prorrogação dos respectivos contratos."
+   },
+   "gabarito": "B",
+   "explicacao": "Pela regra aplicada na prova (art. 24, IV, da Lei 8.666/1993), nos casos de emergência ou calamidade pública a licitação era dispensável somente para os bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que pudessem ser concluídas no prazo máximo de 180 dias consecutivos e ininterruptos, contados da ocorrência, vedada a prorrogação dos contratos, por isso a B está correta. A emergência é hipótese de dispensa, não de inexigibilidade (D e E), o prazo não era de 90 dias (C), e a A mistura a dispensa emergencial com a dispensa por valor.",
+   "atualizada": {
+    "enunciado": "Fortes chuvas, imprevisíveis para esta época do ano, assolaram determinado município do interior do Estado, dando causa a estado de emergência e de calamidade pública, com a destruição parcial de alguns bairros. Em razão de alagamentos, enchentes e desmoronamentos, a Defesa Civil interditou diversas pontes e vias públicas. Caracterizada a urgência de atendimento de situação que podia ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, o Prefeito realizou diversas contratações diretas não precedidas de licitação. À luz da Lei nº 14.133/2021, para que tais contratações estejam revestidas de legalidade, devem ter sido efetivadas mediante processo administrativo de:",
+    "gabarito": "B",
+    "explicacao": "O art. 75, VIII, da Lei 14.133/2021 torna dispensável a licitação nos casos de emergência ou calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas e bens, somente para a aquisição dos bens necessários e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 ano, contado da ocorrência, vedadas a prorrogação dos contratos e a recontratação de empresa já contratada com base nesse inciso; por isso a B está correta. O prazo de 180 dias (C) era o da Lei 8.666/1993; a emergência é hipótese de dispensa, não de inexigibilidade (D e E); e a dispensa emergencial não está limitada ao valor da dispensa do art. 75, I (A)."
+   },
+   "observacao": "Desatualizada: hoje vale o art. 75, VIII, da Lei 14.133/2021, que admite a dispensa emergencial somente para os bens necessários e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 ano, contado da ocorrência da emergência ou calamidade, vedadas a prorrogação dos contratos e a recontratação de empresa já contratada com base nesse inciso. A Lei 8.666/1993 foi revogada em 30/12/2023."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-31",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra sobre modalidades de licitação, critérios de julgamento ou procedimentos auxiliares (Lei 14.133/2021 ou legislação anterior)",
+   "enunciado": "O Tribunal de Justiça do Estado Alfa pretende adquirir, mediante licitação, milhares de rolos de papel higiênico, com o objetivo de os distribuir para todos os cartórios e gabinetes dos juízos em âmbito estadual. Em síntese, busca-se a aquisição de bens comuns, sendo certo que será adotado, na licitação, o critério de julgamento do menor preço.\n\nNesse cenário, considerando as disposições da Lei nº 14.133/2021, é correto afirmar que o Tribunal de Justiça do Estado Alfa adotará a seguinte modalidade de licitação:",
+   "alternativas": {
+    "A": "diálogo competitivo.",
+    "B": "credenciamento.",
+    "C": "pré-qualificação.",
+    "D": "pregão.",
+    "E": "leilão."
+   },
+   "gabarito": "D",
+   "explicacao": "O pregão é a modalidade obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento pode ser o menor preço ou o maior desconto (art. 6º, XLI, e art. 29 da Lei 14.133/2021); rolos de papel higiênico são bens comuns, por isso a D está correta. O diálogo competitivo destina-se a contratações inovadoras ou complexas, o leilão à alienação de bens, e credenciamento e pré-qualificação são procedimentos auxiliares, não modalidades."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-34",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Classificar conduta descrita entre as espécies de ato de improbidade (enriquecimento ilícito, lesão ao erário, violação de princípios)",
+   "enunciado": "Em dezembro de 2024, João, estagiário voluntário da 1ª Vara da Comarca Alfa, revelou, a terceira pessoa, circunstância de que tinha ciência em razão das atribuições da função exercida junto ao Poder Judiciário e que deveria permanecer em segredo, propiciando beneficiamento por informação privilegiada. Após um breve período de investigação, apurou-se que João não agiu com dolo. Na verdade, o estagiário, atuando de maneira imprudente, acabou por revelar os fatos sigilosos.\n\nNesse cenário, considerando as disposições da Lei nº 8.429/1992, é correto afirmar que João",
+   "alternativas": {
+    "A": "não praticou ato de improbidade administrativa, já que exerce a função pública na qualidade de estagiário voluntário.",
+    "B": "praticou ato de improbidade administrativa que atenta contra os princípios da Administração Pública.",
+    "C": "praticou ato de improbidade administrativa que importa enriquecimento ilícito.",
+    "D": "praticou ato de improbidade administrativa que causa prejuízo ao erário.",
+    "E": "não praticou ato de improbidade administrativa, por não ter agido com dolo."
+   },
+   "gabarito": "E",
+   "explicacao": "Desde a Lei 14.230/2021, só são atos de improbidade as condutas dolosas tipificadas nos arts. 9º, 10 e 11 da Lei 8.429/1992 (art. 1º, §§ 1º e 2º), de modo que a revelação imprudente de fato sigiloso, embora corresponda ao art. 11, III, não configura improbidade, por isso a E está correta. A A erra o fundamento: o estagiário, mesmo voluntário, é agente público para a lei, pois exerce função pública ainda que transitoriamente e sem remuneração (art. 2º). As demais atribuem improbidade a conduta culposa."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a relação lógica (requisito, causa, consequência, finalidade) entre ideias de um período do texto",
+   "enunciado": "Conforme as ideias expressas no último período do primeiro parágrafo do texto CB1A1-I, o exercício das atribuições dos ouvidores com autonomia e independência é",
+   "alternativas": {
+    "A": "um propósito para que as ouvidorias cumpram seu papel.",
+    "B": "um motivo pelo qual as ouvidorias cumprem seu papel.",
+    "C": "uma consequência de as ouvidorias cumprirem seu papel.",
+    "D": "um requisito para que as ouvidorias cumpram seu papel.",
+    "E": "um entrave para que as ouvidorias cumpram seu papel."
+   },
+   "gabarito": "D",
+   "explicacao": "O período diz que, para que as ouvidorias cumpram seu papel, é fundamental que os ouvidores atuem com autonomia e independência. Ou seja, essa atuação é condição necessária (requisito) para o cumprimento do papel. Não é finalidade (A), causa já verificada (B) nem consequência (C), e o texto a trata como algo positivo, não como entrave (E)."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-2",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "No segundo período do segundo parágrafo do texto CB1A1-I, o vocábulo “os”, em “os expondo”, remete a",
+   "alternativas": {
+    "A": "“controle” e “penalidades”.",
+    "B": "“funcionamento” e “fiscalização”.",
+    "C": "“serviços públicos”.",
+    "D": "“ideais democráticos”.",
+    "E": "“cidadãos”."
+   },
+   "gabarito": "E",
+   "explicacao": "No trecho, a falta de controle limita 'a influência dos cidadãos' no funcionamento das instituições 'e os expondo aos riscos' da burocracia. Quem fica exposto aos riscos são os cidadãos, retomados pelo pronome 'os'. 'Serviços públicos' e 'ideais democráticos', embora masculinos plurais, não fazem sentido como expostos aos riscos da burocracia nesse período."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-3",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de uma palavra no contexto",
+   "enunciado": "No segundo período do primeiro parágrafo do texto CB1A1-I, o substantivo “responsividade”, criado a partir do adjetivo responsivo, veicula a ideia de capacidade de",
+   "alternativas": {
+    "A": "reagir.",
+    "B": "repreender.",
+    "C": "ser competitivo.",
+    "D": "ser competente.",
+    "E": "ser responsável."
+   },
+   "gabarito": "A",
+   "explicacao": "'Responsivo' é o que responde ou reage a algo; 'responsividade' é a capacidade de reagir ou responder às demandas, no caso dos cidadãos. A distratora mais tentadora é 'ser responsável' (E), que se liga a responsabilidade, palavra de outra família de sentido."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-4",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a troca da preposição exigida por um termo preserva a correção e o sentido",
+   "enunciado": "Cada uma das opções a seguir apresenta um trecho do segundo parágrafo do texto CB1A1-I seguido de uma proposta de reescrita. Assinale a opção em que a proposta apresentada preserva a correção gramatical e o sentido do texto original.",
+   "alternativas": {
+    "A": "“aos serviços públicos” (segundo período): para os serviços públicos",
+    "B": "“ao efetivo funcionamento” (último período): junto ao efetivo funcionamento",
+    "C": "“ao provimento” (terceiro período): com o provimento",
+    "D": "“aos riscos” (segundo período): nos riscos",
+    "E": "“no funcionamento” (segundo período): ao funcionamento"
+   },
+   "gabarito": "C",
+   "explicacao": "'Relacionada ao provimento' pode ser reescrito como 'relacionada com o provimento', pois o adjetivo admite as duas preposições sem mudança de sentido. Nas demais, a troca prejudica a regência ou o sentido: 'expondo nos riscos' e 'influência ao funcionamento' ferem a regência, 'aplicáveis para os serviços' altera a relação, e 'junto ao efetivo funcionamento' muda o sentido de 'necessárias ao'."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-5",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a quem o texto atribui determinada ação ou ideia",
+   "enunciado": "De acordo com as ideias expressas no segundo parágrafo do texto CB1A1-I, a atuação “no sentido de recomendar adequações necessárias ao efetivo funcionamento da administração pública” é uma atribuição",
+   "alternativas": {
+    "A": "das agências horizontais.",
+    "B": "do cidadão.",
+    "C": "da cidadania.",
+    "D": "da ouvidoria.",
+    "E": "das garantias constitucionais e legais."
+   },
+   "gabarito": "D",
+   "explicacao": "O último período afirma que 'a ouvidoria tem o papel [...] de garantir que a demanda da cidadania seja considerada [...], atuando no sentido de recomendar adequações'. O sujeito da forma 'atuando' é a ouvidoria. As agências horizontais, o cidadão e a cidadania aparecem no texto, mas não como agentes dessa recomendação."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar um conjunto de afirmações (I, II, III) sobre as ideias do texto",
+   "enunciado": "Em relação às ideias do texto CB1A1-I, julgue os itens a seguir. I As ouvidorias públicas são instâncias de defesa e proteção dos cidadãos. II A necessidade de proteção dos direitos do cidadão contra o poder público motivou o desenvolvimento das estruturas administrativas do Estado. III A autonomia das ouvidorias públicas se vincula à garantia de controle, pela sociedade, dos serviços públicos prestados. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Nenhum item está certo.",
+    "B": "Apenas o item II está certo.",
+    "C": "Apenas o item III está certo.",
+    "D": "Apenas os itens I e II estão certos.",
+    "E": "Apenas os itens I e III estão certos."
+   },
+   "gabarito": "C",
+   "explicacao": "I está errado: o texto diz expressamente que a ouvidoria não tem o papel de se contrapor ao órgão na defesa do cidadão, mas de garantir que a demanda seja tratada. II inverte a causalidade: foi o desenvolvimento das estruturas burocráticas que gerou a necessidade de proteção dos direitos, e não o contrário. III está certo: a autonomia das ouvidorias se liga à prestação de contas e ao controle pela sociedade."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-7",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar conectivo que pode substituir outro mantendo a relação de sentido",
+   "enunciado": "Mantendo-se as relações coesivas estabelecidas no segundo parágrafo do texto CB1A1-I, a expressão “Dessa forma” (último período) poderia ser corretamente substituída por",
+   "alternativas": {
+    "A": "Sobretudo.",
+    "B": "Logo.",
+    "C": "Entretanto.",
+    "D": "Além disso.",
+    "E": "Pois."
+   },
+   "gabarito": "B",
+   "explicacao": "'Dessa forma' introduz uma conclusão do que foi dito antes, valor equivalente ao de 'logo'. 'Sobretudo' é de realce, 'entretanto' é adversativo, 'além disso' é aditivo e 'pois' (anteposto) é explicativo, então todos alteram a relação coesiva."
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-14",
+   "materia_topico": "Ética e Legislação > Ética no serviço público",
+   "molde": "Analisar a conduta de servidor em situação hipotética à luz da distinção entre ética, moral e legalidade",
+   "enunciado": "Durante a primeira metade do século XX, o mundo passou por uma radicalização política que culminou em duas grandes guerras mundiais. Naquela época, o Ministério das Relações Exteriores do Brasil expediu o seguinte ato: “Fica recusado visto no passaporte a toda pessoa (...) de origem étnica semítica”. Aracy Moebius de Carvalho Guimarães Rosa, servidora do consulado brasileiro em Hamburgo, ignorou a ordem e continuou preparando vistos, permitindo que judeus buscassem refúgio no território brasileiro. Internet: <www.gov.br> (com adaptações). Considerando a situação apresentada, assinale a opção correta.",
+   "alternativas": {
+    "A": "Aracy agiu em desacordo com a ética e a moral, pois descumpriu expressa ordem administrativa emanada pela autoridade competente.",
+    "B": "A conduta de Aracy, muito embora justificada em preceitos éticos, caracterizou violação à moral pública, uma vez que foi de encontro à concepção dominante naquele período histórico.",
+    "C": "Para analisar-se se Aracy agiu com base em preceitos éticos, é necessário conhecimento sobre o código de ética vigente no serviço público da época.",
+    "D": "Ética e moral não servem de baliza para a análise da conduta de Aracy, pois suas ações deveriam se pautar estritamente pela legalidade.",
+    "E": "Ao ignorar a ordem, Aracy agiu segundo sua consciência e baseada em valores morais cuja importância superava a proibição administrativa."
+   },
+   "gabarito": "E",
+   "explicacao": "Aracy agiu segundo sua consciência e valores morais universais (proteção da vida e da dignidade humana), que se sobrepunham a uma ordem administrativa discriminatória. As demais alternativas confundem ética com obediência à ordem (A), com moral dominante da época (B), com código formal (C) ou com mera legalidade (D)."
+  },
+  {
+   "id": "CEB-ANATEL_24-961_ANATEL_004_01-93",
+   "materia_topico": "Raciocínio Lógico e Matemática > Equações, funções e problemas aritméticos",
+   "molde": "Analisar crescimento, extremos e concavidade de uma função polinomial usando derivadas",
+   "enunciado": "No instante � 12 h, houve uma mudança na concavidade do gráfico de � .",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Com F(t) = −(1/50)(t³/3 − 12t² + 63t) + 22, tem-se F''(t) = −(1/50)(2t − 24), que se anula em t = 12 e troca de sinal ali. Logo, em t = 12 h há ponto de inflexão, isto é, mudança de concavidade."
+  },
+  {
+   "id": "CEB-ANATEL_24-961_ANATEL_004_01-94",
+   "materia_topico": "Raciocínio Lógico e Matemática > Equações, funções e problemas aritméticos",
+   "molde": "Analisar crescimento, extremos e concavidade de uma função polinomial usando derivadas",
+   "enunciado": "O menor número de usuários conectados ao provedor de Internet, durante o período de 24 horas, ocorreu em algum momento entre 4 h e 5 h.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "F'(t) = −(1/50)(t² − 24t + 63) = −(1/50)(t − 3)(t − 21). F decresce em [0, 3), cresce em (3, 21) e decresce depois. O mínimo ocorre em t = 3 h, com F(3) = 20,2 mil, menor que F(0) = 22 e que os valores perto de 24 h (cerca de 37,8 mil). Portanto, não ocorre entre 4 h e 5 h."
+  },
+  {
+   "id": "CEB-ANATEL_24-961_ANATEL_004_01-95",
+   "materia_topico": "Raciocínio Lógico e Matemática > Equações, funções e problemas aritméticos",
+   "molde": "Calcular o valor de uma função em um ponto dado",
+   "enunciado": "No instante � 6 h, existiam mais de 20 mil usuários conectados ao provedor de Internet.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "F(6) = −(1/50)(216/3 − 12·36 + 63·6) + 22 = −(1/50)(72 − 432 + 378) + 22 = −18/50 + 22 = 21,64. Como F está em milhares, havia cerca de 21.640 usuários, mais de 20 mil."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_002_01-100",
+   "materia_topico": "Administração Pública e Gestão > Gestão de recursos materiais e patrimoniais",
+   "molde": "Julgar conceitos de vida útil, vida econômica e depreciação de bens patrimoniais",
+   "enunciado": "A vida econômica de um bem patrimonial dura pelo período de tempo em que ele opera, encerrando-se quando o bem atinge seu menor custo de operação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na administração patrimonial, a vida econômica corresponde ao período em que é vantajoso manter o bem em operação; a partir daí, os custos de mantê-lo superam os de substituí-lo. O gabarito oficial considera correta a formulação de que ela se encerra quando o bem atinge seu menor custo de operação, ponto a partir do qual os custos passam a crescer."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_002_01-102",
+   "materia_topico": "Administração Pública e Gestão > Gestão de recursos materiais e patrimoniais",
+   "molde": "Julgar a classificação de bens patrimoniais (tangíveis, intangíveis, móveis, imóveis)",
+   "enunciado": "Projetos e direitos autorais podem ser classificados como bens patrimoniais intangíveis de uma entidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Bens intangíveis são ativos sem existência física que geram benefícios à entidade, como marcas, patentes, softwares, projetos e direitos autorais. Por isso, projetos e direitos autorais podem ser classificados como bens patrimoniais intangíveis."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_016_01-52",
+   "materia_topico": "Economia Internacional > Balanço de pagamentos",
+   "molde": "Calcular a variação das reservas internacionais a partir de uma lista de transações do balanço de pagamentos",
+   "enunciado": "As reservas internacionais do referido país decresceram US$ 30 bilhões no período.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Afetam as reservas apenas as operações liquidadas em divisas: exportação à vista (+50), juros (−15), fretes (−5), empréstimo recebido (+20) e remessa de lucros (−20), com saldo de +30. Importação financiada, doações em mercadorias e investimento direto sem cobertura cambial têm contrapartidas que se anulam e não mexem nas reservas. As reservas aumentaram US$ 30 bilhões, em vez de diminuir."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "O texto contrapõe duas dimensões distintas: a subterrânea, caracterizada pelo trabalho árduo dos mineiros em meio à completa escuridão, e a da superfície, exposta à luz do dia.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto contrapõe o mundo subterrâneo e o da superfície, mas não afirma que o trabalho ocorre em completa escuridão; ao contrário, diz que o mundo de baixo é 'iluminado por suas lâmpadas'. A absolutização ('completa') torna o item errado."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que, em geral, as pessoas que não trabalham nas minas estão alienadas, de modo presumivelmente deliberado, do trabalho dos mineiros.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O autor diz que é fácil viver sem ouvir falar do mundo das minas e que 'a maioria das pessoas até prefira não ouvir falar dele', além de raramente nos lembrarmos do processo de obtenção do carvão. Daí se infere uma alienação em geral, presumivelmente deliberada (preferência por não saber)."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "De acordo com o texto, o carvão é imprescindível porque as atividades humanas, em sua quase totalidade, dependem do uso desse material, sejam elas banais ou importantes, pacíficas ou perigosas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que praticamente tudo que fazemos, de tomar um sorvete a atravessar o Atlântico, envolve carvão, e que ele é necessário na paz e ainda mais na guerra. A paráfrase ('quase totalidade', 'banais ou importantes, pacíficas ou perigosas') é fiel."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-4",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No último período do texto, o termo “como” exprime noção de causa, ao introduzir uma oração que indica a razão pela qual o mundo subterrâneo é tão necessário ao mundo da superfície.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'é tão necessário para o mundo da superfície [...] como a raiz é necessária para a flor', o 'como' se correlaciona com 'tão' e estabelece comparação, não causa. O item troca o valor comparativo pelo causal."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-5",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o mesmo sentido de outra indicada",
+   "enunciado": "No texto, o vocábulo “irrompe” (sexto período do primeiro parágrafo) está empregado com o mesmo sentido de desponta.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'se a guerra irrompe', 'irromper' significa surgir subitamente, começar de forma repentina, sentido compatível com 'desponta' (surge, começa a aparecer)."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-6",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar a justificativa apresentada para o emprego de um tempo ou modo verbal",
+   "enunciado": "No oitavo período do primeiro parágrafo, o emprego do subjuntivo em “aconteça”, que expressa uma hipótese, decorre do uso de “for”, também flexionado no subjuntivo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Seja lá o que for que aconteça', o subjuntivo de 'aconteça' decorre do caráter indefinido e concessivo da construção (qualquer coisa que aconteça), não de uma exigência gerada pelo uso de 'for'. A justificativa causal do item é falsa."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-7",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar caso de concordância verbal (inclusive silepse) em trecho do texto",
+   "enunciado": "No último período do primeiro parágrafo, a flexão da forma verbal “sabemos” na primeira pessoa do plural expressa um tipo de concordância ideológica, em que essa forma verbal concorda com um elemento implícito, no qual se inclui o próprio autor do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'todos sabemos', o verbo vai à primeira pessoa do plural, concordando com a ideia de 'nós' (todos nós), que inclui o autor, e não com a forma gramatical 'todos' (terceira pessoa). É a silepse de pessoa, um tipo de concordância ideológica."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-8",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se o emprego do acento grave é obrigatório, facultativo ou proibido em trecho do texto",
+   "enunciado": "No segmento “cheirando a piche” (segundo período do segundo parágrafo), o emprego do sinal indicativo de crase no vocábulo “a” é opcional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'cheirando a piche', 'a' é só preposição, pois 'piche' é substantivo masculino e não admite artigo feminino. A crase é proibida, não opcional."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-9",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar a justificativa apresentada para o emprego de vírgulas em trecho do texto",
+   "enunciado": "No trecho “É apenas ‘carvão’, algo que eu preciso ter, uma coisa escura que chega misteriosamente, vinda de nenhum lugar em especial” (último período do segundo parágrafo), as vírgulas empregadas separam elementos que exercem a mesma função sintática.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Algo que eu preciso ter' e 'uma coisa escura que chega misteriosamente' são apostos de 'carvão', mas 'vinda de nenhum lugar em especial' é oração reduzida de particípio com valor adjetivo, que caracteriza 'coisa escura'. Como as vírgulas não separam apenas termos de mesma função, o item está errado."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-10",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a supressão de termos (como expressão expletiva) preserva a correção e a coerência",
+   "enunciado": "Feitos os devidos ajustes de iniciais maiúsculas e minúsculas, a correção gramatical e a coerência do terceiro período do segundo parágrafo seriam preservadas caso se suprimissem os vocábulos “É” e “que”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'É só muito raramente, quando faço um esforço mental bem definido, que estabeleço a conexão', 'é... que' é expressão de realce (expletiva). Suprimida, resta 'Só muito raramente, quando faço um esforço mental bem definido, estabeleço a conexão', frase correta e coerente."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-42",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar a aplicação da lei de criação do órgão a uma situação hipotética de fiscalização e sanção",
+   "enunciado": "Suponha que, após fiscalização realizada pela ANM e conclusão de processo administrativo sancionatório, tenha sido constatado que determinada empresa de mineração realizava lavra ilegal, tendo sido apreendidos os equipamentos e as substâncias minerais dela provenientes. Nessa situação, é permitido à ANM, amparada em resolução aprovada por sua Diretoria Colegiada, celebrar termo de ajustamento de conduta com vistas a autorizar que a infratora promova a venda dos bens apreendidos e reverta integralmente o valor da venda à ANM.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O gabarito oficial considera a situação permitida: a legislação da ANM prevê a possibilidade de a agência, nos termos de regulamentação da Diretoria Colegiada, celebrar termo de ajustamento de conduta que autorize o infrator a alienar os bens apreendidos, com o valor revertido à agência."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "Nas equipes de trabalho, a diversidade pode ser considerada um fator de alavancagem do desempenho operacional, segundo a pesquisa citada no texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto atribui à pesquisa da McKinsey a afirmação de que a diversidade 'melhora o desempenho operacional', e cita dados de equipes diversas (mais produtivas, mais seguras, mais criativas). Dizer que a diversidade é um fator de alavancagem desse desempenho é paráfrase fiel."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Depreende-se do texto que o Brasil é o país onde a representação feminina na mineração é a maior entre os países que realizam essa atividade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que, globalmente, as mulheres são de 8% a 17% da força de trabalho na mineração e que o Brasil, com 17%, está 'na ponta positiva do espectro'. Isso o situa no extremo superior da faixa, mas não autoriza concluir que seja o país com a maior representação, pois outros países podem ter índice igual. O item absolutiza a informação."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o texto, apenas 10% das mulheres brasileiras estão matriculadas em cursos de graduação nas áreas de STEM.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que 10% das universitárias estão matriculadas em graduações de STEM. O item amplia o universo para 'as mulheres brasileiras' em geral, o que distorce o dado, já que o percentual se refere apenas às mulheres que cursam universidade."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-4",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "No último parágrafo, a substituição da expressão “A fim de” por Com vistas a manteria a correção gramatical e os sentidos do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'A fim de' e 'com vistas a' são locuções prepositivas de finalidade e ambas regem infinitivo sem outra preposição: 'Com vistas a vencer esse obstáculo, mineradoras...'. A troca mantém a correção e o sentido de finalidade."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-5",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a inserção de um conectivo preserva a correção e o sentido do texto",
+   "enunciado": "A correção e os sentidos originais do texto seriam mantidos caso o segundo período do primeiro parágrafo fosse iniciado da seguinte forma: Portanto, o Brasil (...).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O segundo período apenas acrescenta a posição do Brasil dentro da faixa global de 8% a 17%; não é conclusão lógica do período anterior. Iniciá-lo com 'Portanto' criaria uma relação conclusiva que não existe no texto, alterando seus sentidos."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-6",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva a correção e a coerência, mesmo com sentidos distintos",
+   "enunciado": "A substituição de “ainda” (primeiro período do quarto parágrafo) por porém preservaria a correção gramatical do texto sem prejudicar a coerência de suas ideias, apesar de os referidos termos terem sentidos distintos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Há, ainda, um obstáculo anterior', 'ainda' acrescenta mais um elemento ao quadro. Com 'Há, porém, um obstáculo anterior', o obstáculo passa a ser contraposto ao avanço relatado no parágrafo anterior (a participação feminina que subiu de 13% para 22%), leitura também coerente. A frase segue correta, e o item reconhece que os sentidos dos conectivos diferem."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-7",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar se a substituição de uma forma verbal por outra mantém a correção e a coerência do texto",
+   "enunciado": "A coerência do texto e a correção gramatical seriam mantidas caso a locução verbal “tem impulsionado” (segundo período do terceiro parágrafo) fosse substituída por impulsionou.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Tem impulsionado' (pretérito perfeito composto) indica ação que se repete ou se prolonga até o presente; 'impulsionou' apresenta o fato como concluído. Como o próprio período delimita o efeito ('passou de 13% para 22% entre 2019 e 2022'), a forma simples é coerente e gramaticalmente correta, embora mude a nuance aspectual."
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-8",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o sentido indicado no item",
+   "enunciado": "Pelo emprego da palavra “resilientes” (final do segundo parágrafo), entende-se que equipes diversas têm a capacidade de se recuperar facilmente ou de se adaptar às mudanças.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Resiliente' designa quem tem capacidade de se recuperar de adversidades ou de se adaptar a mudanças. Aplicado às equipes diversas, o termo indica exatamente essa capacidade, como afirma o item."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_003_01-56",
+   "materia_topico": "Economia Brasileira > Industrialização e substituição de importações",
+   "molde": "Julgar afirmação sobre dados e relações comerciais externas do Brasil na Era Vargas",
+   "enunciado": "De 1928 a 1938, a análise das estatísticas brasileiras de comércio exterior demonstrou um aumento progressivo da participação norte-americana de 12% para 25%, enquanto o comércio teuto-brasileiro diminuía de 27% para 23%, fato que sinalizava a aproximação do Brasil aos Estados Unidos da América em face do iminente conflito mundial.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Nos anos 1930, o comércio de compensação com a Alemanha (marcos compensados) fez crescer a participação alemã no comércio exterior brasileiro, que chegou a rivalizar com a dos EUA no fim da década. O item inverte os papéis: atribui aos EUA o aumento progressivo de participação e à Alemanha a queda, e conclui por uma aproximação comercial Brasil-EUA que os dados do período não mostram."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-1",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Julgar a classificação das orações de um período e as relações de sentido que estabelecem",
+   "enunciado": "No segundo período do segundo parágrafo, identificam-se três orações; a segunda delas exprime ideia de acréscimo, e a terceira, circunstância de tempo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O período tem três orações: 'auxiliaram no processo de colonização'; 'mas também ajudaram em situações de guerra', em que 'mas também' tem valor aditivo (acréscimo, não oposição); e 'quando estavam carregadas de materiais bélicos', adverbial temporal. A descrição do item está correta."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "De acordo com o texto, uma multiplicidade de funções estava associada às primeiras carretas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que 'as primeiras carretas foram utilizadas para várias finalidades' e enumera colonização, guerra e comércio. Falar em multiplicidade de funções associadas às primeiras carretas é paráfrase fiel."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que a palavra “carroça” caiu em desuso após a criação da palavra “carreta”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz apenas que 'carreta' começou a ser empregada para definir o que até então se chamava 'carroça'. Não afirma nem permite inferir que 'carroça' tenha caído em desuso; o item extrapola o que foi dito."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar a descrição da organização das ideias em um parágrafo do texto",
+   "enunciado": "O primeiro parágrafo constitui-se da apresentação inicial de um fato seguido de uma hipótese.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O primeiro parágrafo afirma um fato (a palavra 'carreta' passou a designar o que se chamava 'carroça') e, depois do ponto e vírgula, levanta uma hipótese, marcada por 'é possível pensar que', sobre a origem do termo 'carreteiro'. A descrição do item corresponde a essa organização."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-5",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Conforme exposto no texto, a identidade dos carreteiros é construída a partir de representações plurais que têm relação direta com as várias atividades deles e com os diversos tipos de carretas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz apenas que, com o carreteiro, surgiram 'as representações que iriam compor a identidade desses profissionais'. Não relaciona essas representações aos diversos tipos de carretas nem as detalha; o item acrescenta informações que o texto não traz."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-6",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "No último período do texto, a expressão “determinadas espécies animais” e os pronomes possessivos “sua” e “seus” fazem parte da mesma cadeia referencial.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'utilizar sua força para transportar seus pertences', 'sua força' é a força das 'determinadas espécies animais', mas 'seus pertences' são os pertences do 'homem'. Como 'seus' retoma outro referente, os três termos não formam uma mesma cadeia referencial."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-7",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o texto, na Pré-História, os deslocamentos dos seres humanos eram mais eficientes quando efetuados com os próprios pés do que quando realizados por intermédio de animais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que os pés foram os primeiros responsáveis pelos deslocamentos, mas que 'a melhor solução para o transporte a partir dessa época surgiu com a domesticação de animais'. O item inverte a comparação ao dizer que os deslocamentos a pé eram mais eficientes."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-8",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma relação de causa e consequência atribuída ao texto é fiel a ele",
+   "enunciado": "Entende-se do texto que as poucas hipóteses referentes aos fatos ocorridos desde o início da evolução humana são consequência da profusão de especulações sobre esse período.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, o fato de 'muito pouco pode[r] ser comprovado' é o que 'nos deixa com algumas hipóteses e poucas certezas'. A causa é a falta de comprovação, não a profusão de especulações; além disso, o texto fala em poucas certezas, não em poucas hipóteses."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-9",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "No texto, o autor considera a possibilidade de os seres humanos terem se preocupado com questões de transporte de caça ou de transposição de obstáculos, mas demonstra dificuldades em afirmar categoricamente que algum meio de transporte tenha se originado dessa preocupação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O autor diz ser provável que o ser humano tenha pensado em formas de transportar a caça ou transpor obstáculos, mas que afirmar com exatidão que isso se transformou em meio de transporte 'é bem mais complicado'. O item reproduz fielmente essa ressalva."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-10",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a substituição do verbo haver impessoal por verbo pessoal mantém a concordância e a correção",
+   "enunciado": "No início do texto, a substituição da forma verbal “Há” por Existe manteria os sentidos do texto, seu grau de formalidade e sua correção gramatical.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Haver' no sentido de existir é impessoal e fica no singular: 'Há muitas especulações'. 'Existir' é pessoal e concorda com o sujeito 'muitas especulações', exigindo 'Existem'. Com 'Existe', a frase fica incorreta."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-11",
+   "materia_topico": "Língua Portuguesa > Colocação pronominal",
+   "molde": "Julgar a justificativa apresentada para a colocação pronominal em trecho do texto",
+   "enunciado": "No primeiro período do terceiro parágrafo, a próclise pronominal em “se deslocava” justifica-se pelo caráter desenvolvido da oração subordinada em que tal trecho se insere.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Sabemos que o homem pré-histórico se deslocava', o pronome está numa oração subordinada substantiva desenvolvida, introduzida pela conjunção integrante 'que'. Nas orações subordinadas desenvolvidas, a próclise é a colocação exigida pela norma, o que justifica o emprego."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-12",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar se dois termos do texto exercem a mesma função sintática",
+   "enunciado": "Os termos preposicionados “a esse período” (segundo período do primeiro parágrafo) e “de alimentos” (primeiro período do terceiro parágrafo) desempenham a mesma função sintática nas orações em que ocorrem.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'A esse período' completa o sentido do advérbio 'referentemente' (refere-se a algo), e 'de alimentos' completa o substantivo abstrato 'oferta', com valor de paciente (ofertam-se alimentos). Ambos são complementos nominais."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-13",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se a inserção do acento grave em reescrita de trecho mantém a correção gramatical",
+   "enunciado": "Estaria mantida a correção gramatical do segundo período do primeiro parágrafo caso o segmento “para mães servidoras” fosse reescrito como à mães servidoras, visto que o termo “mães” está especificado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'à mães servidoras', o 'a' no singular diante de substantivo no plural mostra que não há artigo, só preposição; logo, não pode haver crase. As formas corretas seriam 'a mães servidoras' ou, com artigo, 'às mães servidoras'. A justificativa de que 'mães' está especificado não sustenta o acento."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-14",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Identificar a tipologia textual predominante em trecho ou parágrafo do texto",
+   "enunciado": "O último parágrafo do texto caracteriza-se como injuntivo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo ('Em caso de dúvidas, fale com a Coordenação...') usa o imperativo para orientar a conduta do leitor, traço do tipo textual injuntivo."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-15",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a retirada ou inserção de vírgulas mantém a correção e o sentido",
+   "enunciado": "Não haveria prejuízo da correção gramatical do texto caso se suprimissem as vírgulas que delimitam o trecho “inserida no contexto do programa Pró-Equidade de Gênero” (primeiro período do primeiro parágrafo), embora tal supressão alterasse as relações sintáticas no período.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Entre vírgulas, 'inserida no contexto do programa Pró-Equidade de Gênero' é termo explicativo que acrescenta informação sobre 'A iniciativa Mãe Servidora'. Sem as vírgulas, a frase continua correta, mas o termo passa a se ligar diretamente ao núcleo como adjunto restritivo, o que altera as relações sintáticas, como afirma o item."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Conclui-se da leitura do último parágrafo que, segundo as leis trabalhistas, empregado e contratado são categorias distintas de trabalhadores.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo afirma que as leis trabalhistas se baseiam num sistema 'binário', em que quem é empregado recebe direitos e, para quem é contratado, o acesso a esses direitos tende a ser restringido. Conclui-se, portanto, que essas leis tratam empregado e contratado como categorias distintas."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Conclui-se da leitura do texto que o modelo de plataformas digitais de trabalho, por sua variada flexibilidade, oferece aos trabalhadores mais vantagens que desvantagens.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto reconhece vantagens do modelo de plataformas quanto à flexibilidade, mas destaca a vulnerabilidade da força de trabalho, a distribuição desigual de oportunidades e riscos e os possíveis custos sociais da precarização. Em nenhum momento conclui que as vantagens superam as desvantagens para os trabalhadores; o item extrapola o texto."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-3",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar a relação de sentido (causa, finalidade, consequência etc.) expressa por um trecho do texto",
+   "enunciado": "No quarto período do primeiro parágrafo, o trecho isolado entre travessões expressa a causa da desregulamentação das relações de trabalho.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O trecho entre travessões, 'em função do impacto disruptivo de tecnologias digitais na intermediação dessas relações', usa a locução 'em função de' com valor causal: explica por que houve desregulamentação das relações de trabalho. O item está correto."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre o propósito ou a postura do autor em trecho do texto",
+   "enunciado": "No segundo parágrafo, incentiva-se o uso das plataformas digitais na articulação entre ofertantes e demandantes de trabalho, a partir da valorização de sua eficácia e das facilidades dele decorrentes.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O segundo parágrafo descreve como as plataformas facilitam a articulação entre ofertantes e demandantes e tornam as transações mais eficientes, mas não incentiva seu uso. O texto é analítico e, logo em seguida, aponta a vulnerabilidade dos trabalhadores e os custos sociais do modelo, o que desmente a ideia de defesa ou estímulo."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-5",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No terceiro período do primeiro parágrafo, o emprego do vocábulo “ou” entre os vocábulos “suplementado” e “substituído” indica que são sinônimos no texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'suplementado ou substituído', o 'ou' apresenta duas possibilidades diferentes: o emprego padrão é complementado (suplementado) ou trocado (substituído) por trabalho temporário. Suplementar e substituir não são sinônimos, e o 'ou' marca alternância entre eles."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-6",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No primeiro período do terceiro parágrafo, a oração introduzida pelo vocábulo “pois” consiste em uma explicação para o que se afirma na oração imediatamente antecedente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'a força de trabalho torna-se mais vulnerável, pois as leis trabalhistas ainda se baseiam em um antigo sistema binário', a oração com 'pois' justifica a afirmação anterior, explicando por que os trabalhadores ficam mais vulneráveis. O item está correto."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-7",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a retirada ou inserção de vírgulas mantém a correção e o sentido",
+   "enunciado": "A correção gramatical do quarto período do primeiro parágrafo seria preservada caso se suprimisse a vírgula empregada logo após o travessão que segue o vocábulo “relações”, pois o emprego dos travessões no período dispensa a necessidade da vírgula.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A vírgula depois do segundo travessão fecha o longo adjunto adverbial anteposto 'Em um contexto de crescente instabilidade [...] de desregulamentação das relações de trabalho', separando-o de 'verifica-se'. Os travessões isolam apenas o trecho intercalado e não cumprem essa função, por isso a vírgula não pode ser suprimida pelo motivo alegado."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-8",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar se dois termos do texto exercem a mesma função sintática",
+   "enunciado": "O termo “drasticamente” (terceiro período do primeiro parágrafo) exerce, na oração em que se insere, a mesma função sintática que o termo “mais” (primeiro período do segundo parágrafo).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Drasticamente', em 'estão se transformando drasticamente', é adjunto adverbial de modo do verbo. 'Mais', em 'tornando a realização de transações mais eficiente', intensifica o adjetivo 'eficiente' e é adjunto adverbial de intensidade. Ambos são adjuntos adverbiais."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-9",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Julgar se uma oração adjetiva do texto é restritiva ou explicativa",
+   "enunciado": "No último período do primeiro parágrafo, a oração “que conectam ofertantes e demandantes de trabalho” restringe o sentido do segmento “plataformas digitais”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'vinculada à mediação de plataformas digitais, que conectam ofertantes e demandantes de trabalho', a oração adjetiva vem isolada por vírgula e atribui uma característica às plataformas digitais em geral, sem delimitar um subconjunto delas. É explicativa, não restritiva."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-10",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se o emprego do acento grave é obrigatório, facultativo ou proibido em trecho do texto",
+   "enunciado": "Estaria mantida a correção gramatical do texto caso fosse empregado o acento indicativo de crase no vocábulo “a” em “a distribuição desigual de oportunidades” (último período do texto), visto que seu emprego é facultativo nesse caso.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'suscita questões relevantes como a distribuição desigual de oportunidades', 'como' tem valor de exemplificação e nada exige preposição 'a'; o 'a' é apenas artigo. Sem preposição não há crase, então o acento grave é proibido, não facultativo."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-11",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar caso de concordância verbal (inclusive silepse) em trecho do texto",
+   "enunciado": "No primeiro período do segundo parágrafo, a forma verbal “poderiam” está flexionada na terceira pessoa do plural porque concorda com os termos “ofertantes” e “demandantes”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'ofertantes e demandantes de trabalho que, de outra forma, poderiam ter dificuldades para interagir entre si', o sujeito de 'poderiam' é o relativo 'que', cujo antecedente é 'ofertantes e demandantes'. Por isso o verbo vai à terceira pessoa do plural, como afirma o item."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-12",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "No primeiro período do terceiro parágrafo, o segmento “o qual” retoma, por coesão, “um antigo sistema ‘binário’”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'um antigo sistema binário, segundo o qual quem é empregado recebe direitos', o relativo 'o qual' retoma 'um antigo sistema binário': é segundo esse sistema que empregados têm direitos e contratados têm acesso restrito. O item está correto."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-13",
+   "materia_topico": "Língua Portuguesa > Colocação pronominal",
+   "molde": "Julgar se o deslocamento de pronome átono (próclise, ênclise) mantém a correção gramatical",
+   "enunciado": "Estaria mantida a correção gramatical do quarto período do primeiro parágrafo caso a partícula “se”, em “verifica-se”, fosse deslocada para a posição proclítica — se verifica.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A forma 'verifica-se' vem logo depois da vírgula que encerra o adjunto adverbial anteposto. Pela norma-padrão adotada pela banca, não se inicia oração com pronome átono após pausa, sem palavra atrativa; por isso a próclise 'se verifica' prejudicaria a correção."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-14",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Conclui-se da leitura do texto que a Conferência Geral da UNESCO mostra-se favorável à defesa da justiça, da confiança e da equidade como forma de evitar o aprofundamento das divisões e das desigualdades existentes no mundo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Conferência reconhece que a IA pode aprofundar as divisões e desigualdades existentes e, no mesmo período, que a justiça, a confiança e a equidade devem ser defendidas para que nenhum país ou indivíduo seja deixado para trás. Daí se conclui que ela defende esses valores como forma de evitar esse aprofundamento."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-15",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que a Conferência Geral da UNESCO considera inevitáveis os impactos profundos, dinâmicos, positivos e negativos das tecnologias de IA.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que a Conferência reconhece os impactos profundos e dinâmicos, positivos e negativos, da IA, mas não afirma que sejam inevitáveis. Ao contrário, defende medidas de proteção contra as implicações negativas, o que pressupõe que podem ser evitadas ou mitigadas."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-16",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Depreende-se da leitura do segundo período do segundo parágrafo que, entre os aspectos impactados pelas tecnologias de IA, destacam-se como principais “a dignidade humana; os direitos humanos e as liberdades fundamentais (...) e os ecossistemas”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A lista é introduzida por 'entre outros aspectos', o que indica enumeração exemplificativa, sem hierarquia entre os itens. O texto não destaca a dignidade humana, os direitos humanos ou os ecossistemas como os principais aspectos impactados."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-17",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar a descrição da organização das ideias em um parágrafo do texto",
+   "enunciado": "Cada parágrafo do texto é estruturado com base na ideia de que o uso das tecnologias de IA tem consequências contraditórias.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A ideia de efeitos positivos e negativos aparece no início do texto, mas não estrutura todos os parágrafos: o terceiro trata da defesa da justiça e da equidade e do respeito a diferentes circunstâncias, e o último apenas anuncia a aprovação da Recomendação. O 'cada parágrafo' torna o item errado."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-18",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "A correção gramatical do texto e a coerência de suas ideias seriam mantidas caso o segundo período do terceiro parágrafo fosse reescrito da seguinte forma: A Conferência reconhece as variadas circunstâncias de diferentes países; ademais, respeita o desejo que algumas pessoas têm de não participar de todos os desenvolvimentos tecnológicos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O original usa a passiva sintética ('Reconhecem-se as diferentes circunstâncias [...] e respeita-se o desejo'), cujo agente implícito é a própria Conferência. A reescrita explicita esse agente na voz ativa, troca 'e' por '; ademais,' (mesma relação aditiva) e desdobra 'o desejo de algumas pessoas' em 'o desejo que algumas pessoas têm'. A frase fica correta e coerente."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-19",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "A substituição da expressão “deixados para trás” (primeiro período do terceiro parágrafo) pelo vocábulo negligenciados não prejudicaria a correção gramatical nem a coerência das ideias do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'para que nenhum país e nenhum indivíduo sejam deixados para trás', a expressão significa ser preterido ou desconsiderado no acesso aos benefícios da IA. 'Para que nenhum país e nenhum indivíduo sejam negligenciados' mantém a estrutura passiva, a concordância e um sentido compatível."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-20",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a substituição de um sinal de pontuação por outro mantém a correção do texto",
+   "enunciado": "A correção do texto seria mantida caso, no segundo período do segundo parágrafo, o sinal de ponto e vírgula, em todas as suas ocorrências, fosse substituído por vírgula.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No período, o ponto e vírgula separa os elementos de uma enumeração ('a dignidade humana; os direitos humanos e as liberdades fundamentais; a igualdade de gênero; [...]'). Trocá-lo por vírgula mantém a correção gramatical, ainda que possa reduzir a clareza, já que alguns itens contêm vírgulas internas."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-21",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No primeiro período do segundo parágrafo, a expressão “mas também” caracteriza-se como elemento de conexão entre orações no qual a conjunção “mas” expressa sentido aditivo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'podem ser de grande utilidade [...] e podem beneficiar todos os países, mas também suscitam questões éticas fundamentais', não há 'não só' para formar a correlação aditiva. O 'mas' opõe os benefícios aos problemas éticos e tem valor adversativo; o acréscimo fica por conta de 'também'."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-22",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar caso de concordância verbal (inclusive silepse) em trecho do texto",
+   "enunciado": "No trecho “em relação às distorções que podem incorporar e exacerbar” (primeiro período do segundo parágrafo), a forma verbal “podem” está flexionada na terceira pessoa do plural porque concorda com o termo “distorções”, que é o referente do sujeito das orações presentes no segmento “que podem incorporar e exacerbar”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'distorções que podem incorporar e exacerbar', o relativo 'que' (= distorções) é o objeto direto de 'incorporar' e 'exacerbar'. O sujeito de 'podem' é elíptico e retoma 'as tecnologias de IA', que é com quem o verbo concorda. O item atribui a concordância ao termo errado."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-23",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a substituição de um verbo por outro mantém a regência e a correção",
+   "enunciado": "A correção gramatical e o sentido do texto seriam mantidos caso a forma verbal “resultaria”, no trecho “o que resultaria potencialmente em discriminação” (primeiro período do segundo parágrafo), fosse substituída por acarretaria.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Resultar' rege a preposição 'em' ('resultaria em discriminação'), mas 'acarretar' é transitivo direto: 'acarretaria discriminação'. Fazer só a troca do verbo produziria 'acarretaria potencialmente em discriminação', regência condenada pela norma-padrão."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-24",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se o deslocamento de um termo no período preserva a correção e o sentido original",
+   "enunciado": "Estariam preservados o sentido original e a correção gramatical do primeiro período do terceiro parágrafo caso se deslocasse o termo “ainda”, com as vírgulas que o isolam, para imediatamente depois da forma verbal “podem”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'A Conferência reconhece, ainda, que...', 'ainda' indica que esse é mais um reconhecimento da Conferência. Deslocado para 'as tecnologias de IA podem, ainda, aprofundar as divisões', passaria a incidir sobre o que a IA pode fazer (além de outros efeitos), o que altera o sentido original."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-25",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre a finalidade ou a estrutura argumentativa do texto",
+   "enunciado": "No texto, são apresentados argumentos que justificam a aprovação da Recomendação sobre a Ética da Inteligência Artificial na 41.ª sessão da Conferência Geral da UNESCO.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto enumera as considerações da Conferência sobre impactos, riscos e valores ligados à IA e conclui: 'Com base nas considerações acima, entre outras, a UNESCO aprova a presente Recomendação'. Os parágrafos anteriores funcionam, portanto, como argumentos que justificam a aprovação."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a inferência autorizada pelo texto entre as alternativas",
+   "enunciado": "É correto inferir das ideias do texto CG1A7-I que",
+   "alternativas": {
+    "A": "os rios brasileiros são os maiores responsáveis pelo desenvolvimento urbano e agrícola do país.",
+    "B": "a importância da água para uma população depende do volume de água disponível na região onde essa população habita.",
+    "C": "a relação ambígua da população brasileira com seus rios decorre do notório volume de água disponível no país.",
+    "D": "a contaminação dos rios brasileiros é inevitável, dada a necessidade de escoamento de esgoto nos cursos d’água.",
+    "E": "os rios brasileiros merecem melhor tratamento, dada a importância da rede hidrográfica para a vida das pessoas."
+   },
+   "gabarito": "E",
+   "explicacao": "O texto destaca o papel de grande importância da água na vida das pessoas e critica a destruição dos rios (esgoto, poluição, assoreamento), o que permite inferir que eles merecem melhor tratamento (E). A alternativa A exagera ('os maiores responsáveis'), C cria uma relação causal que o texto não estabelece, D afirma uma inevitabilidade que não está no texto e B não tem apoio nele."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a ideia atribuída a um autor ou personagem citado no texto",
+   "enunciado": "Entende-se do texto CG1A7-I que, de acordo com a estudiosa Gercinair Silvério Gandara,",
+   "alternativas": {
+    "A": "a alteração das características físicas de um rio não interfere em seu potencial de gerar renda.",
+    "B": "a relação das cidades com os rios próximos a elas se transfigura com o tempo.",
+    "C": "as cidades brasileiras se desenvolvem graças a rios e estradas.",
+    "D": "o desenvolvimento urbano das capitais brasileiras só foi possível por sua proximidade de rios.",
+    "E": "as capitais dos estados brasileiros foram escolhidas em função de sua proximidade de rios ou mares."
+   },
+   "gabarito": "B",
+   "explicacao": "Gercinair considera os rios 'um espaço social em constante transformação' e observa que muitas cidades que nascem voltadas para os rios 'acabam virando-lhes as costas'; logo, a relação das cidades com seus rios se transfigura com o tempo (B). As alternativas C, D e E generalizam ou criam relações de causa que o texto não estabelece (D, com 'só foi possível', é a mais tentadora), e A contradiz a ideia de degradação dos rios."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-3",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Identificar forma verbal que pode substituir outra mantendo a correção e a coerência",
+   "enunciado": "Sem prejuízo da correção gramatical e da coerência do texto CG1A7-I, a forma verbal “levarmos” (segundo período do primeiro parágrafo) poderia ser substituída por",
+   "alternativas": {
+    "A": "levado.",
+    "B": "levar.",
+    "C": "levássemos.",
+    "D": "levamos.",
+    "E": "levassem."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'Se levarmos em conta [...], a vazão média [...] é', o futuro do subjuntivo pode ser trocado pelo presente do indicativo ('Se levamos em conta'), que mantém a correlação com o presente 'é' e o sujeito 'nós'. 'Levássemos' exigiria o futuro do pretérito na oração principal ('seria'); 'levassem' muda a pessoa e o tempo; 'levado' e 'levar' não se encaixam na construção."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-4",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de uma palavra no contexto",
+   "enunciado": "No primeiro período do segundo parágrafo do texto CG1A7-I, a palavra “ambígua” foi empregada como sinônimo de",
+   "alternativas": {
+    "A": "equivocada.",
+    "B": "enganosa.",
+    "C": "dúbia.",
+    "D": "desleal.",
+    "E": "instável."
+   },
+   "gabarito": "C",
+   "explicacao": "A relação é 'ambígua' porque tem duas faces opostas: as cidades abraçam os rios para crescer, mas também os destroem com o esgoto. 'Dúbia' expressa essa duplicidade. 'Equivocada', 'enganosa' e 'desleal' trazem juízos que o texto não faz, e 'instável' indica oscilação, não duplicidade."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-5",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar o valor semântico de um conectivo no texto",
+   "enunciado": "No início do segundo parágrafo do texto CG1A7-I, a expressão “No entanto” introduz uma ideia de",
+   "alternativas": {
+    "A": "adição.",
+    "B": "concessão.",
+    "C": "oposição.",
+    "D": "conclusão.",
+    "E": "explicação."
+   },
+   "gabarito": "C",
+   "explicacao": "'No entanto' é locução conjuntiva adversativa: opõe a ideia anterior (o grande volume de água, importante para a vida das pessoas) à relação ambígua que o país mantém com seus rios. A distratora mais tentadora é 'concessão' (B), mas concessão é expressa por conectivos subordinativos como 'embora' e 'ainda que'."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-6",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar conectivo que pode ser inserido em trecho do texto mantendo a coerência",
+   "enunciado": "Seria mantida a coerência do texto CG1A7-I caso se empregasse, logo após o ponto e vírgula no segundo período do segundo parágrafo, a expressão",
+   "alternativas": {
+    "A": "com isso, seguida de vírgula.",
+    "B": "a despeito disso, seguida de vírgula.",
+    "C": "por outro lado, seguida de vírgula.",
+    "D": "entretanto.",
+    "E": "mas também."
+   },
+   "gabarito": "A",
+   "explicacao": "A segunda parte do período (a beleza da paisagem fica obstruída por mau cheiro e mudança de coloração da água) é consequência da primeira (poluição, assoreamento, destruição das matas ciliares). 'Com isso' explicita essa relação. 'A despeito disso' é concessivo, e 'por outro lado', 'entretanto' e 'mas também' indicam contraste ou adição, o que não combina com o trecho."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-7",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Identificar a função de um sinal de pontuação em trecho do texto",
+   "enunciado": "No primeiro período do terceiro parágrafo do texto CG1A7-I, os dois-pontos foram empregados para introduzir",
+   "alternativas": {
+    "A": "as maneiras como as populações ribeirinhas utilizam os cursos d’água.",
+    "B": "a listagem de todos os possíveis usos dos cursos d’água.",
+    "C": "uma gradação dos usos dos cursos d’água conforme a sua frequência.",
+    "D": "exemplos dos múltiplos usos dos cursos d’água.",
+    "E": "a explicação do vocábulo “usos”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'Os cursos d'água possuem múltiplos usos: consumo humano, aproveitamento industrial, irrigação...', os dois-pontos introduzem exemplos desses múltiplos usos (D). A alternativa B absolutiza ('todos os possíveis usos'), C supõe uma gradação que não existe, e A restringe os usos às populações ribeirinhas, assunto de outro trecho."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-8",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar um conjunto de propostas (I, II, III) de alteração da pontuação quanto à correção gramatical",
+   "enunciado": "A correção gramatical do segundo período do terceiro parágrafo do texto CG1A7-I seria mantida caso I os travessões fossem substituídos por parênteses. II fosse empregada uma vírgula logo após “engenhocas”. III fosse eliminada a vírgula após “Gorski”. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Apenas o item II está certo.",
+    "B": "Apenas o item III está certo.",
+    "C": "Apenas os itens I e II estão certos.",
+    "D": "Apenas os itens I e III estão certos.",
+    "E": "Todos os itens estão certos."
+   },
+   "gabarito": "C",
+   "explicacao": "I está certo: o trecho intercalado 'e ainda estão' pode vir entre parênteses em vez de travessões. II está certo: 'engenhocas, como monjolo e roda d'água' é construção correta, com a exemplificação passando a explicativa. III está errado: a vírgula depois de 'Gorski' abre o aposto 'autora do livro [...]'; sem ela, a vírgula que fecha o aposto ficaria separando o sujeito do verbo 'afirma'."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-9",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar expressão que pode substituir outra do texto mantendo a correção e a coerência",
+   "enunciado": "Mantendo-se a coerência e a correção gramatical do texto CG1A7-I, a expressão “à custa de” (segundo período do quarto parágrafo) poderia ser substituída por",
+   "alternativas": {
+    "A": "em torno de.",
+    "B": "por intermédio de.",
+    "C": "em prol de.",
+    "D": "devido os.",
+    "E": "por consequência de."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'várias cresceram à custa de seus rios', a locução indica o meio ou recurso de que as cidades se valeram para crescer (servindo-se dos rios, às expensas deles); 'por intermédio de' preserva essa ideia de meio. 'Em prol de' indica benefício, 'em torno de' indica localização, 'por consequência de' indica causa, e 'devido os' é incorreto (o certo seria 'devido aos')."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-10",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Identificar a proposta de reescrita que preserva a correção gramatical e o sentido do texto",
+   "enunciado": "Cada uma das próximas opções apresenta uma proposta de reescrita para o seguinte trecho do último parágrafo do texto CG1A7-I: “acabam virando-lhes as costas”. Assinale a opção em que a proposta de reescrita apresentada mantém a correção gramatical e o sentido do texto.",
+   "alternativas": {
+    "A": "acabam inviabilizando seu uso",
+    "B": "acabam sem eles",
+    "C": "acabam ignorando-lhes",
+    "D": "acabam dando as costas à eles",
+    "E": "acabam descuidando deles"
+   },
+   "gabarito": "E",
+   "explicacao": "'Virar-lhes as costas' significa, em sentido figurado, abandonar ou desprezar os rios; 'acabam descuidando deles' mantém esse sentido e a regência correta ('descuidar de'). C erra a regência ('ignorar' é transitivo direto: 'ignorando-os'), D usa crase antes de pronome pessoal masculino ('à eles'), e A e B alteram o sentido."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-120",
+   "materia_topico": "AFO e Orçamento Público > Execução orçamentária e financeira",
+   "molde": "Julgar exigência documental para celebração de convênios e transferências voluntárias",
+   "enunciado": "O proponente deverá apresentar o termo de referência previamente à celebração de convênio cujo objeto seja a execução de obras e serviço de engenharia, independentemente do regime de contratação.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na regulamentação de convênios, o termo de referência é o documento próprio para objetos de aquisição de bens ou prestação de serviços. Para obras e serviços de engenharia exige-se projeto básico (ou, conforme o regime de contratação, outro instrumento técnico, como anteprojeto). Por isso o item erra ao exigir termo de referência para obras 'independentemente do regime de contratação'."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Conforme as ideias expostas no texto, o racismo institucional difere das outras formas de racismo por ter impacto duradouro e contribuir significativamente para a manutenção de desigualdades com base na raça.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que o racismo institucional é menos reconhecido que as formas mais óbvias de preconceito, 'mas seu impacto é duradouro'. Não afirma que o impacto duradouro e a contribuição para as desigualdades o diferenciem das demais formas de racismo; o que o distingue, segundo o texto, é estar enraizado em políticas, procedimentos e práticas das organizações."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Conclui-se do texto que o conhecimento sobre o racismo institucional é relevante para a promoção da igualdade racial no ambiente laboral.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último período afirma que 'reconhecer e abordar as maneiras como se manifesta o racismo institucional é fundamental para promover a igualdade racial nos espaços de trabalho'. Conclui-se, portanto, que conhecer esse tipo de racismo é relevante para a promoção da igualdade racial no ambiente laboral."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "O texto trata o racismo institucional como um tipo de cultura existente dentro de instituições públicas e privadas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que o racismo institucional acontece dentro de organizações públicas e privadas, vai além de atitudes individuais e 'está enraizado nas políticas, nos procedimentos e nas práticas das organizações'. Tratá-lo como um tipo de cultura existente nessas instituições é leitura compatível com essa descrição, como entendeu a banca."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Depreende-se da leitura do texto que a distribuição desigual de recursos dentro de uma instituição consiste em um tipo de racismo institucional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que as manifestações de racismo institucional 'podem ser observadas em várias áreas, desde a maneira como o pessoal é selecionado [...] até a distribuição de recursos'. A distribuição de recursos é um campo em que o racismo pode se manifestar, e não um tipo de racismo em si; nem toda distribuição desigual de recursos é racismo institucional."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-5",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que o racismo institucional se manifesta de forma velada dentro das organizações.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que o racismo institucional é menos conhecido, é 'frequentemente menos reconhecido do que as formas mais óbvias de preconceito racial' e pode perpetuar a discriminação 'mesmo que não haja intenções individuais de discriminar'. Daí se infere que ele se manifesta de forma velada nas organizações."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o primeiro parágrafo do texto, a população brasileira ainda não é capaz de reconhecer o racismo institucional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O primeiro parágrafo diz que o racismo institucional 'ainda é um conceito pouco familiar para muitas pessoas' e é 'menos conhecido'. O item generaliza essa informação para toda a população brasileira e a transforma em incapacidade de reconhecer o fenômeno, o que o texto não afirma."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-7",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No último período do texto, a preposição “para” introduz uma oração que expressa finalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'é fundamental para promover a igualdade racial nos espaços de trabalho', a preposição 'para' introduz oração reduzida de infinitivo que indica o objetivo do reconhecimento e da abordagem do racismo institucional. É, portanto, oração de finalidade."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-8",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Identificar o sujeito de uma oração do texto, inclusive elíptico",
+   "enunciado": "No quarto parágrafo, o sujeito da oração “É um problema complexo” (terceiro período) corresponde a “a discriminação racial” (segundo período).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'É um problema complexo que requer atenção', o sujeito é elíptico e retoma 'O racismo institucional', núcleo do sujeito do período anterior e tema de todo o texto. 'A discriminação racial' aparece no período anterior apenas como complemento de 'perpetuar', e não é o que se qualifica como problema complexo."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-9",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar se a substituição de uma forma verbal por outra mantém a correção e a coerência do texto",
+   "enunciado": "Estariam mantidos os sentidos e a correção gramatical do texto caso se substituísse o segmento “estão se tornando” (primeiro período do primeiro parágrafo) por vêm se tornando.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Estão se tornando' e 'vêm se tornando' expressam processo em curso; 'vir' + gerúndio acrescenta a nuance de progressão desde o passado até o presente, compatível com a ideia de denúncias cada vez mais visíveis. A concordância com 'as denúncias' se mantém, e os sentidos são preservados."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-10",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a substituição de um sinal de pontuação por outro mantém a correção do texto",
+   "enunciado": "Estariam mantidas a correção gramatical e a coerência das ideias do texto caso os dois primeiros períodos do segundo parágrafo fossem unidos por meio da substituição do ponto empregado após “isoladas” pelo sinal de dois-pontos, feitos os devidos ajustes de letra inicial maiúscula e minúscula no período.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo período ('Ele está enraizado nas políticas, nos procedimentos e nas práticas das organizações') explica em que sentido o racismo institucional vai além de atitudes individuais e ações isoladas. Os dois-pontos introduzem justamente esclarecimento ou explicação, de modo que a união dos períodos mantém a correção e a coerência."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-11",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Mantendo-se as ideias e a correção gramatical do texto, o terceiro período do segundo parágrafo poderia ser reescrito da seguinte forma: Isso significa que o racismo institucional não se trata apenas de como as pessoas se comportam, mas, também, de como as estruturas e as normas podem proteger ou prejudicar grupos raciais específicos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'não se trata apenas de...', o verbo 'tratar' com 'se' (índice de indeterminação do sujeito) e preposição 'de' é impessoal e não aceita sujeito; inserir 'o racismo institucional' como sujeito torna a frase incorreta pela norma-padrão. Além disso, trocar 'favorecer' por 'proteger' altera o sentido original."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-12",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se o emprego do acento grave é obrigatório, facultativo ou proibido em trecho do texto",
+   "enunciado": "Em “a minorias raciais” (segundo período do terceiro parágrafo), é facultativo o emprego do sinal indicativo de crase no vocábulo “a”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'pertencentes a minorias raciais', o 'a' no singular diante do plural 'minorias' indica que não há artigo, só preposição; logo, o acento grave é proibido nesse vocábulo. A crase só ocorreria com o artigo plural ('às minorias raciais'), o que já seria outra construção, e não acento facultativo no 'a'."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-13",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a substituição de oração reduzida por desenvolvida preserva a correção e a coerência",
+   "enunciado": "A substituição do termo “limitando” (segundo período do terceiro parágrafo) pela expressão porque limita manteria a correção gramatical e a coerência das ideias do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Isso pode resultar em desigualdades sistêmicas que afetam grupos [...], limitando suas oportunidades', a oração reduzida de gerúndio pode ser desenvolvida como 'porque limita suas oportunidades', com o verbo no singular concordando com 'Isso'. A banca entendeu que a frase permanece correta e coerente, pois a limitação de oportunidades explica como o fenômeno gera desigualdades."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-14",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o mesmo sentido de outra indicada",
+   "enunciado": "No texto, o sentido do verbo “perpetuar” (segundo período do quarto parágrafo) é o mesmo de potencializar.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Perpetuar' significa tornar perpétuo, fazer durar ou manter ao longo do tempo: as estruturas podem manter a discriminação racial. 'Potencializar' significa intensificar ou ampliar, ideia distinta, então os verbos não têm o mesmo sentido."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-104",
+   "materia_topico": "Contabilidade > Contabilidade de custos",
+   "molde": "Calcular o ponto de equilíbrio contábil em unidades e em receita a partir de custos fixos e margem de contribuição",
+   "enunciado": "O ponto de equilíbrio contábil do produto, calculado em termos de quantidades vendidas, é 10.000 unidades, o que equivale a uma receita de vendas no valor de R$ 300.000,00.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Supondo vendidas as 20.000 unidades fabricadas, o preço unitário é 600.000/20.000 = R$ 30 e os custos e despesas variáveis unitários são (220.000 + 80.000)/20.000 = R$ 15, o que dá margem de contribuição unitária de R$ 15. Os custos e despesas fixos somam 130.000 + 20.000 = R$ 150.000, e o PEC é 150.000/15 = 10.000 unidades, equivalentes a 10.000 × 30 = R$ 300.000 de receita."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-105",
+   "materia_topico": "Contabilidade > Contabilidade de custos",
+   "molde": "Calcular a margem de contribuição unitária a partir de receitas, custos e despesas variáveis",
+   "enunciado": "O valor da margem de contribuição unitária do produto é R$ 19,00.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Supondo vendidas as 20.000 unidades fabricadas, o preço unitário é 600.000/20.000 = R$ 30, e os custos e despesas variáveis unitários somam (220.000 + 80.000)/20.000 = R$ 15. A margem de contribuição unitária é, portanto, R$ 15, e não R$ 19. O valor do item (380.000/20.000 = R$ 19) resulta de deduzir só os custos variáveis, esquecendo as despesas variáveis."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "De acordo com o texto, a intensa migração de dados para ambientes em nuvem e a interconexão de dispositivos na Internet ofereceram destaque ao tema relativo à cibersegurança.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que a cibersegurança 'tem ganhado destaque por conta da intensa migração de dados para ambientes em nuvem e da interconexão praticamente global de dispositivos na Internet'. Dizer que esses dois fatores deram destaque ao tema é paráfrase fiel da relação de causa expressa por 'por conta de'."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Entende-se do texto que a observância das medidas recomendadas de cibersegurança é suficiente para eliminar as possibilidades de ataques de agentes maliciosos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que não existe solução única para todas as falhas e compara o investimento em cibersegurança a um seguro de carro, feito 'para minimizar os danos de um eventual incidente'. Ou seja, admite que incidentes podem ocorrer mesmo com prevenção. Afirmar que as medidas são suficientes para eliminar as possibilidades de ataque absolutiza o que o texto diz."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Segundo as informações contidas no texto, a LGPD apresenta diretrizes para a prevenção de vazamentos e a proteção de dados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo afirma que a LGPD desempenhou papel significativo 'ao estabelecer diretrizes para a prevenção de vazamentos e a proteção de dados'. O item reproduz fielmente essa informação."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar a identificação de recurso argumentativo (comparação, exemplificação, analogia) empregado em trecho do texto",
+   "enunciado": "No último período do texto, estabelece-se uma comparação entre o investimento em cibersegurança e o seguro de um carro.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No último período, 'O investimento em cibersegurança deve ser entendido como um seguro de carro', o autor aproxima os dois elementos por meio de 'como' e explica o ponto comum: investir na prevenção para minimizar danos. Trata-se de uma comparação, como afirma o item."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-5",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o mesmo sentido de outra indicada",
+   "enunciado": "O termo “proliferação” (terceiro período do primeiro parágrafo) é sinônimo da expressão grande quantidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Proliferação' designa o processo de multiplicar-se, de aumentar rapidamente em número; no texto, refere-se ao crescimento do número de dispositivos conectados, que 'aumentou consideravelmente a superfície de ataque'. 'Grande quantidade' indica um estado (muitos), e não o processo de multiplicação, por isso as expressões não são sinônimas."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-6",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar a relação de sentido (causa, finalidade, consequência etc.) expressa por um trecho do texto",
+   "enunciado": "No trecho “desde eletrodomésticos até equipamentos industriais” (terceiro período do primeiro parágrafo), a expressão “desde... até...” exprime um tipo de gradação da complexidade dos dispositivos mencionados, em que os eletrodomésticos seriam os mais simples, e os equipamentos industriais, os mais complexos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A correlação 'desde... até' delimita os extremos de uma série e, no trecho, abrange dos eletrodomésticos, dispositivos domésticos e mais simples, aos equipamentos industriais, mais complexos. A banca entendeu que a expressão sugere essa gradação de complexidade entre os dispositivos conectados, como diz o item."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-7",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se o emprego do acento grave é obrigatório, facultativo ou proibido em trecho do texto",
+   "enunciado": "É facultativo o emprego do sinal indicativo de crase no vocábulo “a” presente no trecho “pode expor empresas a riscos substanciais” (segundo período do segundo parágrafo).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'expor empresas a riscos substanciais', o 'a' é apenas a preposição exigida por 'expor'. 'Riscos' é substantivo masculino plural, que não admite o artigo feminino 'a'; por isso, o acento grave é proibido, e não facultativo."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-8",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "No segundo período do segundo parágrafo, a conjunção “pois” poderia ser substituída por então, sem prejuízo do sentido e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho, 'pois' introduz a explicação de por que a falta de consideração com a cibersegurança expõe as empresas a riscos (a falta de preparação pode permitir que brechas sejam exploradas). 'Então' tem valor conclusivo e inverteria a relação, apresentando como conclusão o que no texto é justificativa."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-9",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar a função atribuída ao emprego de um sinal de pontuação (aspas, travessão, parênteses, dois-pontos) em trecho do texto",
+   "enunciado": "O emprego das aspas na expressão ‘bala de prata’ (primeiro período do terceiro parágrafo) indica que essa expressão consiste em um termo técnico.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Bala de prata' é expressão metafórica, de uso corrente, para uma solução mágica e única; o próprio texto a explica em seguida ('ou seja, uma solução única para todas as falhas'). As aspas destacam esse sentido figurado, e não um termo técnico da área de cibersegurança."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-10",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se o deslocamento de um termo no período preserva a correção e o sentido original",
+   "enunciado": "O deslocamento da palavra “agora” (segundo período do último parágrafo) para o início do período, com o devido ajuste das letras iniciais maiúsculas e minúsculas, manteria o sentido e a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo período do último parágrafo é 'Empresas são agora obrigadas a adotar medidas proativas...'. O advérbio de tempo 'agora' pode ser deslocado para o início ('Agora empresas são obrigadas...'), sem alteração de sentido nem prejuízo à correção, já que continua modificando a mesma oração."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-11",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Depreende-se do texto que a expectativa de vida do brasileiro vem subindo a cada ano.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa apenas que a expectativa de vida subiu de 76,8 para 77 anos na comparação entre 2020 e 2021. Não traz série histórica que permita concluir que ela vem subindo a cada ano; o item generaliza um único dado."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-12",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "De acordo com o texto, a informação a respeito da expectativa de vida no país é relevante, entre outros fatores, para o cálculo das aposentadorias.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo parágrafo diz que a informação é usada em várias políticas públicas e, 'por exemplo, para determinar o fator previdenciário no cálculo das aposentadorias'. O item, com 'entre outros fatores', reproduz fielmente essa ideia."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-13",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Segundo as informações do texto acerca da mencionada pesquisa do IBGE, a pandemia de covid-19 não impactou negativamente a expectativa de vida do brasileiro em 2020.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que as mortes decorrentes da pandemia não foram incluídas no levantamento e que a divulgação seguiu a metodologia anterior, 'sem o impacto da pandemia'. Isso significa que os números não medem esse impacto, e não que a pandemia deixou de afetar negativamente a expectativa de vida. O item tira uma conclusão que o texto não autoriza."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-14",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com as informações do texto, a Tábua Completa de Mortalidade referente ao ano de 2020 foi publicada com atraso em decorrência da pandemia de covid-19, deflagrada naquele ano.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto relata que, na divulgação dos números de 2020, as mortes por covid-19 não foram incluídas e só devem ser incorporadas em 2023. Em nenhum momento afirma que a Tábua de 2020 foi publicada com atraso; o item acrescenta uma informação ausente do texto."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-15",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a retirada ou inserção de vírgulas mantém a correção e o sentido",
+   "enunciado": "A supressão das vírgulas que isolam a expressão “publicados no Diário Oficial da União” (segundo período do primeiro parágrafo) manteria a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Os dados, publicados no Diário Oficial da União, mostram que...', a oração reduzida de particípio entre vírgulas é explicativa. Sem as vírgulas ('Os dados publicados no Diário Oficial da União mostram que...'), ela passa a restringir 'Os dados', o que altera a nuance de sentido, mas a frase continua gramaticalmente correta, que é o que o item afirma."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-16",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "A substituição da palavra “sobre” (primeiro período do segundo parágrafo) por sob não prejudicaria a correção gramatical nem a coerência do texto, mas alteraria o seu sentido original.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'As informações sobre a expectativa de vida', 'sobre' significa 'a respeito de'. 'Sob' indica posição inferior ou subordinação ('debaixo de'), e 'as informações sob a expectativa de vida' não faz sentido. A troca prejudicaria a coerência do texto, e não apenas alteraria o sentido."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-17",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Julgar a classificação das orações de um período e as relações de sentido que estabelecem",
+   "enunciado": "No terceiro período do segundo parágrafo, ambas as orações iniciadas pelo vocábulo “que” expressam circunstância de causa em relação à primeira oração do período — “Na divulgação (...) informou”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'o IBGE informou que as mortes [...] não foram incluídas no levantamento e que essas informações só devem ser incorporadas na divulgação de 2023', as duas orações introduzidas por 'que' são complementos do verbo 'informou' (informou o quê?). São subordinadas substantivas objetivas diretas, coordenadas entre si, e não adverbiais causais."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-18",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Julgar a classificação morfológica ou o valor de uma palavra em trecho do texto",
+   "enunciado": "No primeiro período do último parágrafo, o vocábulo ‘bem’ intensifica o sentido do termo ‘provável’.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'É bem provável que...', 'bem' modifica o adjetivo 'provável' e equivale a 'muito'. É advérbio de intensidade, que reforça o grau de probabilidade, como afirma o item."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-19",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho altera o nível de formalidade da linguagem",
+   "enunciado": "A substituição de ‘a gente vai ter’ (último período do texto) por será divulgada conferiria mais formalidade ao trecho do texto em questão.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'A gente vai ter' é construção típica da oralidade, com 'a gente' no lugar de 'nós' e o futuro perifrástico com 'ir'. 'Será divulgada' usa a voz passiva e o futuro do presente simples, próprios do registro formal. A substituição tornaria o trecho mais formal."
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-20",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "Mantendo-se as ideias do texto, o trecho ‘para as unidades da Federação, são necessários os dados do Ministério da Saúde, que demoram um pouco mais’ (último parágrafo) poderia ser reescrito, de maneira gramaticalmente correta, da seguinte forma: É necessário, para as unidades da Federação, dados do Ministério da Saúde, que demoram um pouco mais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito de 'ser necessário' é 'dados do Ministério da Saúde', plural e especificado pelo adjunto, de modo que o verbo e o predicativo devem ir ao plural: 'são necessários [...] dados do Ministério da Saúde'. A forma invariável 'é necessário' só se admite quando o sujeito tem sentido genérico e indeterminado (como em 'é necessário paciência'). Além disso, a supressão do artigo 'os' altera a referência aos dados específicos do Ministério."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o texto, as pessoas costumam responsabilizar o destino, com mais frequência que a Deus ou a natureza, pelas consequências desastrosas de certos fenômenos naturais para a humanidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto apenas enumera os culpados buscados ('Deus, a cruel natureza ou o enigmático ente a que se denomina destino') e, depois, diz que 'destino' frequentemente encobre o que é obra humana. Não compara com que frequência as pessoas culpam cada um; o item cria uma hierarquia que o texto não estabelece."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "No texto, atribui-se ao próprio ser humano as consequências de desastres decorrentes das forças da natureza.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que as forças da natureza são indiferentes, mas que 'são as estruturas sociais que determinam as consequências, o grau de sofrimento e quem morre mais', e que o 'destino' muitas vezes encobre 'o que é apenas obra humana'. Atribuir ao próprio ser humano as consequências dos desastres naturais é, portanto, fiel ao texto."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "O terceiro parágrafo do texto trata do momento inicial da pandemia do novo coronavírus no planeta, quando a população mundial estava mais imbuída da ideia de que o isolamento era necessário para conter o avanço da covid-19.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O terceiro parágrafo usa a pandemia para mostrar a desigualdade entre os que vivem no planeta: os que podem se isolar e os que não podem, os que já passavam fome antes. Não situa a discussão no momento inicial da pandemia nem afirma que a população estivesse mais convencida da necessidade do isolamento; o item acrescenta informações ausentes do texto."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre a finalidade ou a estrutura argumentativa do texto",
+   "enunciado": "O terceiro parágrafo do texto apresenta exemplos que confirmam a tese defendida no texto: com a pandemia de covid-19, os contrastes sociais eclodiram em todas as regiões do planeta.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A tese do texto é que as estruturas sociais, e não as forças da natureza, determinam as consequências dos desastres. Os exemplos do terceiro parágrafo mostram contrastes que já existiam ('os que já não comiam antes da pandemia') e que definem quem sofre mais com o vírus. O item inverte a relação ao dizer que a pandemia fez eclodir os contrastes sociais."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-5",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "O sentido original do texto e sua correção gramatical seriam mantidos caso seus dois primeiros períodos passassem a compor um único período, da seguinte maneira: As forças da natureza são obviamente indiferentes a modos de produção, tempo e espaço, mas, são as estruturas sociais que determinam as consequências, o grau de sofrimento e quem morre mais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Unir os dois períodos com 'mas' é possível e manteria a relação de oposição, mas a proposta coloca vírgula depois da conjunção ('mas, são as estruturas sociais'). Não havendo termo intercalado, essa vírgula separa indevidamente o conectivo da oração que ele introduz, o que torna a reescrita incorreta."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-6",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se a supressão do acento grave mantém a correção gramatical e o sentido do texto",
+   "enunciado": "A supressão do sinal indicativo de crase na expressão “à mão” (primeiro período do segundo parágrafo) alteraria o sentido do texto e prejudicaria sua coerência.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'buscar o culpado mais à mão no imaginário', 'à mão' é locução adverbial que significa 'ao alcance', 'mais acessível'. Sem o acento, 'a mão' passaria a ser lido como artigo e substantivo, e 'buscar o culpado mais a mão' perderia o sentido, prejudicando a coerência do texto."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-7",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Sem prejuízo do sentido original e da correção gramatical do texto, o segundo período do terceiro parágrafo (“Planeta... Unidas (2017)).” poderia ser reescrito da seguinte forma: Os habitantes de Manhattan, os da Avenue Foch, em Paris, os do Leblon, no Rio de Janeiro, ou os dos Jardins, em São Paulo, tanto quanto os 800 milhões de pessoas que, segundo dados da Organização das Nações Unidas (2017), passam fome no mundo, enquadram-se na designação dos termos planeta e humanidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O original diz que 'planeta' e 'humanidade' designam tanto os habitantes dos bairros ricos quanto os 800 milhões que passam fome. A reescrita transforma esses grupos em sujeito composto de 'enquadram-se na designação dos termos planeta e humanidade', com verbo corretamente no plural e a fonte dos dados deslocada para dentro da oração adjetiva. A ideia de que os dois termos abrangem ambos os grupos é mantida, e a frase está correta."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-8",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "No trecho “Vivem 42 pessoas cuja riqueza é igual à de 3,7 bilhões dos mais pobres que lutam para sobreviver, para suprir necessidades básicas” (terceiro parágrafo), as orações introduzidas por “para” indicam as causas por que os 3,7 bilhões de pessoas que fazem parte do grupo dos mais pobres do mundo lutam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'lutam para sobreviver, para suprir necessidades básicas', as orações introduzidas por 'para' indicam o objetivo da luta dos mais pobres (lutam a fim de sobreviver). São orações reduzidas de infinitivo com valor de finalidade, e não de causa."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-9",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "No período “Vivem os que podem se isolar e os que moram em aglomerados miseráveis, em um cômodo apenas, para os quais as palavras ‘confinamento’, ‘isolamento’ ou ‘quarentena’ são piadas de mau gosto” (último parágrafo), “os quais” tem como referente “os que moram em aglomerados miseráveis, em um cômodo apenas”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'os que moram em aglomerados miseráveis, em um cômodo apenas, para os quais as palavras confinamento, isolamento ou quarentena são piadas de mau gosto', o relativo 'os quais' retoma quem mora nessas condições. Para essas pessoas, que não têm como se isolar, tais palavras soam como piada, o que confirma o referente indicado."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-10",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "No último período do texto, caso a palavra “desprovidas” fosse empregada no masculino — desprovidos —, em concordância com o termo “4,5 bilhões”, a correção gramatical e o sentido do texto seriam mantidos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em '4,5 bilhões de pessoas [...], desprovidas das condições mínimas de higiene', o adjetivo concorda com 'pessoas', mas a norma também admite a concordância com o núcleo numérico 'bilhões', substantivo masculino. Com 'desprovidos', a frase continua correta e o sentido não muda, pois o termo se refere ao mesmo grupo."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-11",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Identificar a tipologia textual predominante em trecho ou parágrafo do texto",
+   "enunciado": "O texto poderia ser classificado corretamente como descritivo ou narrativo, não sendo possível afirmar qual desses tipos textuais nele predomina.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Embora o texto tenha passagens descritivas (o sol, o banco, a praça), predomina a narração: há personagem (Espinosa), sequência de ações no pretérito perfeito ('atravessou', 'procurou', 'deixou') e progressão no tempo, inclusive de seus pensamentos. É possível, portanto, afirmar que o tipo predominante é o narrativo."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-12",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o segundo parágrafo do texto, a praça Mauá era vista com desconfiança.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'No começo era visto com desconfiança, mas aos poucos eles foram se acostumando a sua presença', quem era visto com desconfiança era Espinosa, sujeito elíptico, pelos mendigos ('eles'). O texto não diz que a praça Mauá era vista com desconfiança; diz apenas que poucos a considerariam adequada à reflexão."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-13",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar se a substituição de uma forma verbal por outra mantém a correção e a coerência do texto",
+   "enunciado": "No período “Formara, havia tempos, a ideia de que momentos de solidão eram propícios à reflexão” (terceiro parágrafo), o trecho “Formara, havia tempos” poderia ser substituído por Formou, há tempos, sem prejuízo dos sentidos originais e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na narrativa no pretérito, 'Formara, havia tempos' situa a formação da ideia antes do momento narrado (a tarde na praça), e 'havia' acompanha esse passado de referência. 'Formou, há tempos' toma o presente como referência e apaga a anterioridade em relação aos fatos narrados, alterando a relação temporal do texto."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-14",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o mesmo sentido de outra indicada",
+   "enunciado": "No segundo período do terceiro parágrafo, o termo “propícios” é sinônimo de favoráveis.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'momentos de solidão eram propícios à reflexão', 'propícios' significa favoráveis, adequados, oportunos. A substituição por 'favoráveis' mantém o sentido."
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-15",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "Seria mantida a correção gramatical e os sentidos originais do texto caso, no trecho ‘Aqui ninguém mais podia ser admitido, pois esta entrada estava destinada só a você’, a conjunção 'pois' fosse substituída por posto que.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho, 'pois' introduz a explicação de por que ninguém mais podia ser admitido. Na norma-padrão, 'posto que' é locução concessiva, equivalente a 'embora', e pede subjuntivo; a troca alteraria a relação de sentido e exigiria outra forma verbal."
+  }
+ ]
+}

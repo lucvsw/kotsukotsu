@@ -1,0 +1,543 @@
+{
+ "lote": "fmt_030",
+ "grupos": [
+  {
+   "grupo": "g437",
+   "caderno": "065_SUSEP_004_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Certa empresa especializada em seguros de vida privados decidiu modernizar seu sistema de informações com a utilização de um SGBD relacional, padrão SQL. Durante a reestruturação do banco de dados, a equipe de TI definiu um modelo com tabelas tais como CLIENTE, APOLICE, BENEFICIARIO e SINISTRO, com relacionamentos entre si. Um analista da equipe foi designado para realizar operações utilizando linguagens de definição (DDL), manipulação (DML) e consulta (DQL) de dados, com o objetivo de garantir a integridade e a eficiência na gestão de informações da seguradora. A respeito da situação hipotética apresentada e da linguagem SQL a ela relacionada, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-70",
+     "numero": 70,
+     "formato": "CE",
+     "enunciado_extraido": "O comando UPDATE pode ser utilizado para alterar a definição de colunas em uma tabela, como o tipo de dado de uma coluna data_nascimento, por exemplo, substituindo VARCHAR por DATE.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-70-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-73",
+     "numero": 73,
+     "formato": "CE",
+     "enunciado_extraido": "A DDL permite a criação de restrições de integridade referencial entre as tabelas, como, por exemplo, a definição de uma chave estrangeira (foreign key) na tabela SINISTRO referenciando o código da APOLICE.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-73-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-73-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g438",
+   "caderno": "9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Em relação a Docker e ElasticSearch, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-131",
+     "numero": 131,
+     "formato": "CE",
+     "enunciado_extraido": "Na instalação via Docker, o modelo NER (Named Entity Recognition) pode ser carregado no ElasticSearch por meio da execução do comando eland_import_hub_model dentro da imagem docker do Eland, conforme parâmetros definidos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-131-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-131-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g439",
+   "caderno": "803_TJ_ES_CG1_01.PDF",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Em relação a edição de textos e de planilhas no Microsoft Office 365, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-26",
+     "numero": 26,
+     "formato": "CE",
+     "enunciado_extraido": "Se, na planilha a seguir, desenvolvida no Excel, for digitada a fórmula =CONT.VALORES(B3:E6) na célula B8, o resultado apresentado nessa célula será 12.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-26-0.png"
+     ]
+    },
+    {
+     "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-27",
+     "numero": 27,
+     "formato": "CE",
+     "enunciado_extraido": "Considere-se que certo usuário do Microsoft Office 365 queira configurar, em um documento de texto desenvolvido no Word, duas colunas no topo e uma coluna na parte inferior da mesma página do documento, como apresentado na figura a seguir. Nesse caso, será necessário separar a página por meio do comando Quebra de Seção (Página Ímpar) ou Quebra de Seção (Página Par) e, logo após, inserir o número de colunas que se deseja em cada parte da página.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-27-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-27-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g440",
+   "caderno": "803_TJ_ES_CG1_01.PDF",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Acerca de redes de computadores e pesquisa na Internet, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-28",
+     "numero": 28,
+     "formato": "CE",
+     "enunciado_extraido": "Com base nas propriedades de rede exibidas na imagem a seguir, extraídas de um computador com Windows 10 conectado à rede por meio de apenas um adaptador de rede, é correto afirmar que esse computador poderá conectar-se a uma rede com velocidade de até 1.000 Mbps.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-28-0.png"
+     ]
+    },
+    {
+     "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-30",
+     "numero": 30,
+     "formato": "CE",
+     "enunciado_extraido": "Suponha-se que um usuário tenha acessado o sítio https://images.google.com.br e digitado no campo de pesquisa os termos brasao, governo. espitiro; santo, para obter a imagem do brasão do governo do estado do Espírito Santo. Nesse caso, a pesquisa retornará um erro, pois, para a busca de imagens, é necessário digitar as palavras na forma ortográfica correta, considerando-se os devidos sinais de pontuação e acentuação.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-30-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-30-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g441",
+   "caderno": "7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Julgue os próximos itens, relativos a conceitos de informática.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-43",
+     "numero": 43,
+     "formato": "CE",
+     "enunciado_extraido": "No LibreOffice Calc, ao ser aplicada a formatação condicional a uma célula, a regra de formatação será automaticamente replicada para todas as outras células da mesma coluna, mesmo que nenhuma seleção múltipla tenha sido feita na planilha.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-43-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-43-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g442",
+   "caderno": "DPUADM10_006_10.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-12",
+     "numero": 12,
+     "formato": "ME",
+     "enunciado_extraido": "Assinale a opção correta a respeito da edição de textos, planilhas e apresentações em ambiente Linux.",
+     "alternativas_extraidas": {
+      "A": "Um arquivo editado pelo BROffice em formato nativo pode ser aberto por qualquer outro aplicativo do mercado, pois ele foi feito para ser aberto e compatível com todos os ambientes, no entanto o contrário não é verdadeiro.",
+      "B": "O Calc é uma ferramenta útil na construção de fórmulas matemáticas para cálculo, possui as mesmas funcionalidades do Excel da Microsoft, mas possui sintaxe de fórmulas diferente das utilizadas por este.",
+      "C": "O BROffice é uma suíte de aplicativos que possui versões específicas para Linux e para Windows; no entanto, para executá-lo no Windows, é necessário fazer logoff e acessar o Linux para utilizá-lo.",
+      "D": "No Impress, é possível criar uma nova apresentação de slides e salvá-la no formato padrão nativo de arquivos para esse aplicativo.",
+      "E": "Atualmente, o formato padrão dos arquivos do Writer é o SXW, em substituição ao ODT, que apresentava diversas limitações de compatibilidade."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-12-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g443",
+   "caderno": "DPUADM10_006_10.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-13",
+     "numero": 13,
+     "formato": "ME",
+     "enunciado_extraido": "Com relação ao uso e às opções do Mozilla Firefox, tendo como base a figura acima que mostra uma página acessada com esse navegador, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Caso um cadeado fechado tivesse sido apresentado no rodapé dessa página, ele indicaria que o Firefox está conectado a um servidor web que provê suporte ao HTTP seguro.",
+      "B": "Usando o botão , é possível ter acesso imediato aos dez sítios mais acessados em toda a Internet e ficar por dentro dos principais acontecimentos. Também é possível configurar essa opção por assunto ou área temática, para se listar os principais sítios correlatos.",
+      "C": "Na opção Código-Fonte, do menu , é possível ter acesso ao código html do documento e fazer alterações necessárias, caso haja algum erro de carregamento na página.",
+      "D": "Por padrão, ao se clicar o botão , será aberta uma nova tela, com o mesmo conteúdo da tela mostrada na figura.",
+      "E": "A opção da barra de menus exibe as versões anteriores das páginas do sítio da DPU, já publicadas."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-13-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g444",
+   "caderno": "MPU10_011_30.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Com base na figura ao lado, que apresenta um texto em edição no Microsoft Word 2007 (MSWord 2007), julgue os próximos itens, relativos à edição de textos e planilhas.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-57",
+     "numero": 57,
+     "formato": "CE",
+     "enunciado_extraido": "O texto em edição pode ser afastado para a direita usando-se a régua ou a ferramenta .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-57-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-58",
+     "numero": 58,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando-se que os itens dos parágrafos foram autoformatados pelo MSWord 2007, é possível substituir as letras correspondentes à ordenação por numerais romanos com a utilização da ferramenta .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-58-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-58-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-59",
+     "numero": 59,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que o último parágrafo do texto mostrado na figura seja copiado do MSWord 2007 para uma célula de uma planilha do Microsoft Excel 2007. Nesse caso, é possível tornar todo o conteúdo visível nessa célula, com exibição em várias linhas, formatando-a com a opção Quebrar Texto Automaticamente.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-59-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-59-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-60",
+     "numero": 60,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se clicar o botão , são apresentadas opções que permitem alterar o design geral do documento, incluindo-se cores, fontes, efeitos e o plano de fundo da página.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-60-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-60-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g445",
+   "caderno": "TCEES13_CB1_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-11",
+     "numero": 11,
+     "formato": "ME",
+     "enunciado_extraido": "Na situação da figura acima, que mostra uma planilha em edição no Microsoft Excel, ao se inserir a fórmula",
+     "alternativas_extraidas": {
+      "A": "=COUNT(A2:C2) na célula D2, o resultado será igual a 3.",
+      "B": "=MAX(A1+A3;B2;C3) na célula D2, o resultado será igual a 7.",
+      "C": "=MAX(A2;B2;B3) na célula D3, o resultado será igual a x.",
+      "D": "=COUNTIF(A1:C3;C1) na célula D3, o resultado será igual a 1.",
+      "E": "=AVERAGE(A1:C1) na célula D1, o resultado será igual a 2."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-11-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g446",
+   "caderno": "analista-legislativo-economista-cns309-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-26",
+     "numero": 26,
+     "formato": "ME",
+     "enunciado_extraido": "Um técnico precisa classificar e organizar uma grande coleção de mídias em um computador que utiliza o Sistema Operacional Windows 10. Para garantir a correta identificação dos arquivos de áudio, vídeo, imagem e planilhas, ele deve conhecer os principais padrões e suas extensões.\n\nConsiderando os padrões de arquivos digitais, assinale a extensão que é universalmente reconhecida como um formato de arquivo de vídeo, que combina áudio e vídeo e é amplamente utilizado em streaming e dispositivos móveis.",
+     "alternativas_extraidas": {
+      "A": ".ZIP",
+      "B": ".MP4",
+      "C": ".DOCX",
+      "D": ".PDF",
+      "E": ".PNG"
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-26-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g447",
+   "caderno": "cns114-tecnico-de-gestao-administrativa-contador-financas-publicascns114-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-23",
+     "numero": 23,
+     "formato": "ME",
+     "enunciado_extraido": "Considere o seguinte trecho de uma planilha MS Excel exibida no modo Mostrar Fórmulas (guia Fórmulas):\n\nA B C D 1 3 3 11 0 2 2 2 13 5 3 5 <u>=MÉDIA(D1:D4)</u> 15 <u>=SOMA(A1:B2)</u> 4 1 0 10 1 Dado que a coluna “C” foi selecionada e excluída completamente, assinale os valores exibidos nas células B3 e C3, respectivamente, depois dessa operação.",
+     "alternativas_extraidas": {
+      "A": "10 e 4.",
+      "B": "4 e 10.",
+      "C": "4 e 15.",
+      "D": "4 e 5.",
+      "E": "5 e 4."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-23-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g448",
+   "caderno": "analista-legislativo-iii-economistacns108-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-33",
+     "numero": 33,
+     "formato": "ME",
+     "enunciado_extraido": "Em uma planilha do Microsoft Excel, um gestor de RH deseja utilizar a função PROCV para localizar rapidamente o salário de um empregado específico a partir do seu número de identificação único (ID).\n\nA planilha contém os seguintes dados em colunas sequenciais: ID do Empregado, Nome do Empregado, Cargo, Departamento e Salário. O gestor deseja inserir o ID do empregado em uma célula específica e obter automaticamente o salário correspondente desse empregado em outra célula.\n\nAssumindo que o ID do empregado esteja na célula G2, a tabela de dados esteja no intervalo A1:E100, e o salário na quinta coluna do intervalo de dados, assinale a fórmula que está corretamente configurada para realizar essa tarefa.",
+     "alternativas_extraidas": {
+      "A": "=PROCV(PROCV(G2, A1:B100, 2, FALSO), C1:E100, 5, FALSO)",
+      "B": "=PROCV(PROCV(G2, A1:B100, 2, VERDADEIRO), C1:E100, 5, VERDADEIRO)",
+      "C": "=PROCV(G2, A1:E100, 5, FALSO)",
+      "D": "=PROCV(G2, B1:E100, 4, VERDADEIRO)",
+      "E": "=PROCV(A1:E100, G2, 5, 1)"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-33-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g449",
+   "caderno": "nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-13",
+     "numero": 13,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir mostra um dispositivo de armazenamento de dados.\n\nNa comparação com os discos rígidos, é um dispositivo fabricado com uma memória de armazenamento do tipo Flash RAM, não possui partes mecânicas, apresenta maior resistência a impactos e menor consumo de energia na comparação com aos atuais discos rígidos. Por outro lado, é mais caro e não possui grande capacidade de armazenamento.\n\nEsse dispositivo é conhecido pela seguinte sigla:",
+     "alternativas_extraidas": {
+      "A": "SCSI",
+      "B": "AGP",
+      "C": "SSD",
+      "D": "PCI",
+      "E": "HDMI"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-13-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g450",
+   "caderno": "nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-16",
+     "numero": 16,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir mostra diversos arquivos gravados na pasta COMPESA‐PE no disco C:, na janela do Explorer, no Windows XP.\n\nNela, todos os arquivos armazenados na pasta estão selecionados.\n\nPara selecionar todos os arquivos gravados nessa pasta, foi executado o seguinte atalho de teclado:",
+     "alternativas_extraidas": {
+      "A": "Ctrl + T",
+      "B": "Ctrl + S",
+      "C": "Ctrl + A",
+      "D": "Alt + S",
+      "E": "Alt + T"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-16-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g451",
+   "caderno": "nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-17",
+     "numero": 17,
+     "formato": "ME",
+     "enunciado_extraido": "A planilha a seguir foi criada no Excel 2010 BR.\n\nNa planilha foram realizados os procedimentos listados a seguir:\n\n• foi inserida uma expressão em E11, que multiplica o valor exibido em C11 pelo valor base em E7, utilizando o conceito de referência absoluta. • Em seguida, a célula E11 foi selecionada, e seu conteúdo foi copiado para as células E12, E13 e E14.\n\n• Para finalizar, foi acionado o botão em E15, o que resultou na inserção, nessa célula, de uma expressão que somou os valores exibidos em E11, E12, E13 e E14.\n\nAs expressões inseridas nas células E13 e E15 foram, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "=E11*&E&7 e =SOMA(E11;E14)",
+      "B": "=E11*$E$7 e =SOMA(E11;E14)",
+      "C": "=E11*%E%7 e =SOMA(E11:E14)",
+      "D": "=E11*$E$7 e =SOMA(E11:E14)",
+      "E": "=E11*&E&7 e =SOMA(E11:E14)"
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-17-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g452",
+   "caderno": "nivel_superior_-_analista_de_gestao_-_economia_-_tipo01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-18",
+     "numero": 18,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir ilustra uma janela que é exibida na tela, quando se aciona uma da guias da barra de menus, na Faixa de Opções do Powerpoint 2010 BR.\n\nA janela mostra tipos de um recurso disponível no software conhecido como",
+     "alternativas_extraidas": {
+      "A": "animações.",
+      "B": "transições.",
+      "C": "design.",
+      "D": "ClipArt.",
+      "E": "SmartArt."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-18-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g453",
+   "caderno": "analista-em-gestao-municipal-ciencias-economicascns102-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--27",
+     "numero": 27,
+     "formato": "ME",
+     "enunciado_extraido": "Com relação ao Google Sheets, avalie as afirmativas a seguir.\n\nI. A função `=PROCV()` busca valores verticalmente. II. O recurso \"Explore\" gera gráficos automáticos com IA. III. Formatar como tabela aplica estilos predefinidos.\n\nEstá correto o que se afirma em",
+     "alternativas_extraidas": {
+      "A": "I, apenas.",
+      "B": "III, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--27-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g454",
+   "caderno": "ati-gestao-economico-financeiracns010-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-39",
+     "numero": 39,
+     "formato": "ME",
+     "enunciado_extraido": "As sanções administrativas estão positivadas na Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD), em capítulo intitulado de fiscalização.\n\nCom relação ao quadro legal sancionatório mencionado, é correto afirmar que",
+     "alternativas_extraidas": {
+      "A": "é possível a aplicação de sanções sem a formalização de processo administrativo correspondente, em caso no qual se constate que o agente de tratamento de dados é violador contumaz da citada lei.",
+      "B": "a lei contempla expressamente diversos parâmetros e critérios a serem considerados na aplicação da sanção, como, por exemplo, a gravidade da infração, a boa fé e o fato de o infrator ter nacionalidade estrangeira.",
+      "C": "eventual aplicação da sanção de multa simples a órgão público deverá considerar a arrecadação tributária do ente federativo a que pertença e o orçamento afetado para o desenvolvimento de suas atividades.",
+      "D": "o produto da arrecadação das multas aplicadas pela Autoridade Nacional de Proteção de Dados, inscritas ou não em dívida ativa, será destinado diretamente às pessoas naturais cujo direito à proteção de dados foi violado.",
+      "E": "em caso de vazamento individual, a lei contempla a possibilidade de conciliação direta entre controlador e titular, estando aquele, na hipótese de inexistência de acordo, sujeito à aplicação das penalidades previstas no capítulo mencionado."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-39-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g455",
+   "caderno": "analista-de-tecnologia-da-informacao-gestao-economico-financeira-cns010-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-39",
+     "numero": 39,
+     "formato": "ME",
+     "enunciado_extraido": "Um órgão federal está organizando um concurso público para provimento de cargos de nível superior e precisa publicar o resultado preliminar das provas objetivas e a lista de candidatos que concorrem às vagas reservadas para Pessoas com Deficiência (PcD), bem como daqueles que solicitaram atendimento especial por razões de saúde. De forma a garantir a transparência do certame, a Comissão do Concurso planejou publicar na internet uma planilha contendo o nome completo, o número completo do CPF, o relatório médico detalhado e o diagnóstico CID (Classificação Internacional de Doenças) de cada candidato aprovado nessa cota. O Encarregado pelo Tratamento de Dados Pessoais (DPO) do órgão interveio, ressaltando que o diagnóstico de saúde constitui dado pessoal sensível e que a exposição integral de dados de identificação extrapola o limite necessário para a finalidade de controle social do concurso. Considerando os preceitos da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 – LGPD), assinale a opção que apresenta a solução correta que o órgão deve adotar para conciliar a transparência do concurso com a proteção de dados dos candidatos:",
+     "alternativas_extraidas": {
+      "A": "A Comissão do Concurso pode manter a publicação integral com laudos e CPFs completos sem qualquer alteração, tendo em vista que a LGPD não se aplica às autarquias federais quando agem no exercício do poder de império e na realização de concursos públicos.",
+      "B": "O órgão deve decretar o sigilo absoluto de todo o resultado da cota de Pessoas com Deficiência, divulgando apenas o resultado geral da ampla concorrência no Portal da Transparência, encaminhando o resultado da cota de forma individual e privada ao e-mail de cada candidato.",
+      "C": "O órgão deve aplicar os princípios da necessidade e da minimização de dados, publicando a lista oficial apenas com informações indispensáveis (como nome/inscrição, CPF parcialmente mascarado e a condição de 'deferido/aprovado' na cota), franqueando o acesso ao laudo médico detalhado estritamente ao próprio candidato e à banca examinadora.",
+      "D": "O órgão deve exigir o consentimento prévio, escrito e inequívoco de todos os candidatos participantes da cota para publicar seus laudos e diagnósticos médicos completos, sob pena de eliminação sumária do concurso caso o candidato se recuse a assinar o termo de autorização.",
+      "E": "O órgão deve promover a anonimização irreversível e definitiva de todos os dados dos candidatos na lista pública e no sistema interno do concurso, de modo que nem mesmo a comissão examinadora consiga vincular a nota do exame ao indivíduo titular."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-39-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "Texto 4 – “O caminho para baixo era estreito e íngreme, e tanto os homens quanto os animais não sabiam onde estavam pisando, por causa da neve; todos os que saíam da trilha ou tropeçavam em algo perdiam o equilíbrio e despencavam no precipício. A esses perigos eles resistiam, pois àquela altura já se haviam acostumado a tais infortúnios, mas, por fim, chegaram a um lugar onde o caminho era estreito demais para os elefantes e até para os animais de carga. Uma avalanche anterior já havia arrastado cerca de trezentos metros da encosta, ao passo que outra, mais recente, agravara ainda mais a situação. A essa altura, os soldados mais uma vez perderam a calma e quase caíram em desespero.” (Políbio, Histórias).",
+  "t1": "Texto 1 – Facebook Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta, em que são feitos altos investimentos. Mas, às vezes, uma simples ideia pode valer mais do que muita tecnologia. É o caso da maior rede social do mundo, o Facebook.\n\nSegundo o seu criador Mark Zuckerberg, em seu segundo ano da Universidade de Harvard (2004), ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem. Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria essa famosa rede social.\n\nMas há quem diga que a história inicial não foi tão sublime, mas que tudo começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita. Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou com a colaboração de mais colegas, entre eles o brasileiro Eduardo Saverin, reconhecido como o co-fundador do site.\n\nDe qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto/brincadeira em uma empresa extremamente lucrativa, com mais de 500 milhões de usuários, faturamento bilionário e um valor de 50 bilhões de dólares, estimado pelo Banco Sachs em janeiro de 2011, maior do que o da Time Warner. (Paulo Roberto Moraes, Urbanização e Metropolização, São Paulo, 2011)",
+  "t2": "Texto 1 – Facebook\n\nVimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta, em que são feitos altos investimentos. Mas, às vezes, uma simples ideia pode valer mais do que muita tecnologia. É o caso da maior rede social do mundo, o <i>Facebook</i>.\n\nSegundo o seu criador Mark Zuckerberg, em seu segundo ano da Universidade de Harvard (2004), ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem. Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria essa famosa rede social.\n\nMas há quem diga que a história inicial não foi tão sublime, mas que tudo começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita. Outro detalhe não menos importante seria que o desenvolvimento do <i>Facebook</i> contou com a colaboração de mais colegas, entre eles o brasileiro Eduardo Saverin, reconhecido como o co-fundador do site.\n\nDe qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto/brincadeira em uma empresa extremamente lucrativa, com mais de 500 milhões de usuários, faturamento bilionário e um valor de 50 bilhões de dólares, estimado pelo Banco Sachs em janeiro de 2011, maior do que o da Time Warner. (Paulo Roberto Moraes, <i>Urbanização e Metropolização,</i> São Paulo, 2011)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-14",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Esse texto 4 fala de um outro erro histórico, cometido por Aníbal, general de Cartago, que pretendeu chegar a Roma atravessando os Alpes durante o inverno.\n\nEntre as razões abaixo, aquela que NÃO deve ser vista como causa dos problemas enfrentados pelo exército de Aníbal é:",
+   "alternativas": {
+    "A": "a estreiteza do caminho nas montanhas;",
+    "B": "a não identificação do traçado dos caminhos;",
+    "C": "a grande altura por que passavam as tropas;",
+    "D": "a existência comum de avalanches;",
+    "E": "o nervosismo e o desespero dos soldados."
+   },
+   "gabarito": "E",
+   "explicacao": "O nervosismo e o desespero dos soldados ('perderam a calma e quase caíram em desespero') são consequência das dificuldades da travessia, e não sua causa. O caminho estreito, a neve que escondia a trilha, o precipício e as avalanches é que causaram os problemas.",
+   "conteudo_anterior": "Em questões que diferenciam causa e consequência, é preciso identificar a ordem lógica dos fatos no texto. Causa é aquilo que produz o fenômeno; consequência é o que dele resulta. Condições naturais do ambiente, como o terreno, a altitude e o clima, e obstáculos físicos costumam aparecer como causas das dificuldades, e o estado emocional dos envolvidos costuma surgir como efeito. Releia o texto e verifique o que ocorre primeiro e o que decorre do quê.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-15",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“pois àquela altura já se haviam acostumado a tais infortúnios”; O termo “àquela altura” se refere:",
+   "alternativas": {
+    "A": "ao momento por que passavam;",
+    "B": "à altitude das montanhas;",
+    "C": "à dimensão dos caminhos;",
+    "D": "ao modo por que atravessavam os caminhos;",
+    "E": "à consequência dos fatos anteriores."
+   },
+   "gabarito": "A",
+   "explicacao": "'Àquela altura' é locução adverbial de tempo: naquele momento da travessia, os soldados já estavam acostumados aos infortúnios. A armadilha é ler 'altura' como altitude das montanhas (B), sentido que não cabe na frase.",
+   "conteudo_anterior": "A expressão \"àquela altura\" (assim como \"a essa altura\") é locução adverbial de tempo, com sentido de \"naquele momento\", \"nessa ocasião\" ou \"nesse ponto dos acontecimentos\". O substantivo \"altura\" tem vários sentidos: dimensão vertical, altitude, momento, ponto de um processo. O sentido adequado é determinado pelo contexto e pela construção em que a palavra aparece.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-16",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "“<u>tanto</u> os homens <u>quanto</u> os animais”; “todos os que saíam da trilha <u>ou</u> tropeçavam em algo”. Nesses dois segmentos do texto 4, os conectores tanto/quanto e ou indicam, respectivamente:",
+   "alternativas": {
+    "A": "comparação e alternância;",
+    "B": "semelhança e alternância;",
+    "C": "adição e adição;",
+    "D": "comparação e adição;",
+    "E": "adição e alternância."
+   },
+   "gabarito": "C",
+   "explicacao": "'Tanto os homens quanto os animais' é correlação aditiva (os homens e também os animais). Para a banca, o 'ou' de 'todos os que saíam da trilha ou tropeçavam em algo' também soma: não exclui uma das possibilidades, abrange os dois grupos (os que saíam e os que tropeçavam), ou seja, é um 'ou' inclusivo com valor de adição.",
+   "conteudo_anterior": "Conjunções e locuções correlativas como \"tanto... quanto\", \"não só... mas também\" e \"nem... nem\" exprimem adição. Já a conjunção \"ou\" pode ter valor de alternância ou exclusão (um ou outro, não ambos), mas também pode ter valor aditivo, quando as possibilidades não se excluem e ambas podem ocorrer. Para classificar, avalie se, no contexto, os termos ligados se somam ou se excluem mutuamente.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-17",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "“A(1) esses perigos eles resistiam, pois àquela(2) altura já se haviam acostumado a(3) tais infortúnios, mas, por fim, chegaram a(4) um lugar onde o caminho era estreito demais para os elefantes e até para os animais de carga.”\n\nNesse segmento do texto 4 há quatro ocorrências numeradas da preposição A; dessas quatro ocorrências, as exigidas pela regência verbal são:",
+   "alternativas": {
+    "A": "1-2-3;",
+    "B": "2-3-4;",
+    "C": "1-2-4;",
+    "D": "1-3-4;",
+    "E": "1-2-3-4."
+   },
+   "gabarito": "D",
+   "explicacao": "São exigidas pela regência verbal: (1) 'resistir a' esses perigos, (3) 'acostumar-se a' tais infortúnios e (4) 'chegar a' um lugar. Em (2), 'àquela altura' é locução adverbial de tempo; a preposição não é pedida por nenhum verbo.",
+   "conteudo_anterior": "Regência verbal é a relação de dependência entre o verbo e seu complemento, indicando se a preposição é exigida. \"Resistir\" pede \"a\" (resistir a algo), \"acostumar-se\" pede \"a\" (acostumar-se a algo), e \"chegar\" pede \"a\" para indicar destino (chegar a um lugar). Já o \"a\" que se une ao artigo ou pronome (\"àquela\") em expressões adverbiais de tempo (\"àquela altura\") não é exigido pelo verbo, pois integra a locução. Para checar, identifique o verbo e seu complemento e veja se a preposição faz parte da regência.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-18",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“Uma avalanche anterior já havia arrastado cerca de trezentos metros da encosta, ao passo que outra, mais recente, agravara ainda mais a situação. A essa altura, os soldados mais uma vez perderam a calma e quase caíram em desespero.”\n\nA troca de posição de termos desse segmento que <u>altera</u> o sentido original é:",
+   "alternativas": {
+    "A": "uma avalanche anterior / uma anterior avalanche;",
+    "B": "já havia arrastado cerca de trezentos metros da encosta / havia arrastado da encosta cerca de trezentos metros;",
+    "C": "agravara ainda mais a situação / agravara mais ainda a situação;",
+    "D": "os soldados mais uma vez / os soldados uma vez mais;",
+    "E": "quase caíram em desespero / caíram quase em desespero."
+   },
+   "gabarito": "E",
+   "explicacao": "'Quase caíram em desespero' significa que os soldados não chegaram a se desesperar; 'caíram quase em desespero' afirma que caíram num estado próximo do desespero. O deslocamento de 'quase' muda o termo que ele modifica e, com isso, o sentido. Nas demais trocas o sentido se mantém.",
+   "conteudo_anterior": "A posição de certas palavras na frase pode alterar o que elas modificam. Adjuntos e advérbios movidos de lugar podem mudar o sentido se passarem a se referir a outro termo, enquanto a inversão de termos de mesma função ou de elementos adverbiais móveis em geral mantém o sentido. Advérbios como \"quase\", \"só\" e \"apenas\" são especialmente sensíveis, pois modificam o termo imediatamente seguinte.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-19",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Duas formas verbais sucessivas do texto 4 que mostram sucessão cronológica de ações são:",
+   "alternativas": {
+    "A": "sabiam / estavam pisando;",
+    "B": "saíam / tropeçavam;",
+    "C": "perdiam / despencavam;",
+    "D": "resistiam / haviam acostumado;",
+    "E": "chegaram / era."
+   },
+   "gabarito": "C",
+   "explicacao": "Em 'perdiam o equilíbrio e despencavam no precipício', primeiro se perde o equilíbrio e depois se cai: há sucessão cronológica. 'Saíam'/'tropeçavam' são alternativas, 'sabiam'/'estavam pisando' são simultâneas, 'resistiam'/'haviam acostumado' marca anterioridade da segunda ação, e 'era' descreve um estado, não uma ação.",
+   "conteudo_anterior": "Os tempos verbais indicam a relação cronológica entre as ações. Em sequências no pretérito imperfeito, ações podem ser simultâneas ou habituais, repetidas em alternância, ou sucessivas, quando uma decorre da outra. Para reconhecer sucessão cronológica, pergunte se a segunda ação só pode ocorrer depois de a primeira ter acontecido. Verbos de percepção, estado e habitualidade em geral descrevem situações concomitantes.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-20",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“chegaram a um lugar <u>onde</u> o caminho era estreito”; nesse segmento do texto 4 ocorre o emprego correto do vocábulo sublinhado. A frase abaixo em que o emprego do mesmo vocábulo também mostra correção é:",
+   "alternativas": {
+    "A": "Os soldados sentiram desespero pelo momento <u>onde</u> todos estavam.",
+    "B": "Em função do mau tempo por <u>onde</u> passavam, decidiram mudar o caminho.",
+    "C": "No final da tarde, <u>onde</u> as nuvens se escondiam, tudo era mais perigoso.",
+    "D": "Na viagem, <u>onde</u> tudo era desconhecido, as surpresas preocupavam.",
+    "E": "No meio da noite, <u>onde</u> o medo aumenta, o comandante tranquilizava a todos."
+   },
+   "gabarito": "B",
+   "explicacao": "'Onde' deve retomar termo com sentido de lugar. Em B, 'o mau tempo por onde passavam' indica a região de mau tempo atravessada pelos soldados, leitura espacial aceita pela banca. Em A, C e E o antecedente é temporal ('momento', 'final da tarde', 'meio da noite') e o correto seria 'em que'; em D, 'viagem' é um evento, e não um lugar.",
+   "conteudo_anterior": "\"Onde\" é pronome relativo (ou advérbio) que indica lugar e, na norma culta, deve retomar um antecedente com ideia de espaço físico, equivalendo a \"em que\" ou \"no qual\" (com a preposição \"a\", \"aonde\"; com \"de\", \"donde\"; com \"por\", \"por onde\"). Quando o antecedente é um tempo (momento, dia, época) ou uma situação não espacial, a norma recomenda \"em que\", \"quando\" ou \"na qual\". Para avaliar o emprego, identifique o antecedente e verifique se tem sentido de lugar.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O objetivo mais importante do texto 1, segundo o que se pode depreender de sua estrutura, é:",
+   "alternativas": {
+    "A": "demonstrar a capacidade tecnológica da juventude moderna;",
+    "B": "mostrar o valor da criatividade num mundo tecnológico;",
+    "C": "indicar um novo caminho para o desenvolvimento da Informática;",
+    "D": "criticar o aprisionamento intelectual causado pela tecnologia;",
+    "E": "comprovar que a sociedade americana se fundamenta na meritocracia."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto abre com a tese de que 'às vezes, uma simples ideia pode valer mais do que muita tecnologia', usa o Facebook como exemplo ('É o caso da maior rede social do mundo') e fecha dizendo que 'inovação e agilidade' transformaram um pequeno projeto em empresa bilionária. O objetivo é, portanto, mostrar o valor da criatividade num mundo tecnológico (B). A idade do criador é detalhe (A), e o texto não critica a tecnologia (D), não propõe rumos para a Informática (C) nem trata de meritocracia (E).",
+   "conteudo_anterior": "Em textos expositivo-argumentativos, o objetivo principal é identificado pela tese apresentada na abertura e retomada na conclusão, e pelo papel dos exemplos para sustentá-la. O objetivo é o que o texto como um todo procura demonstrar, e não apenas o assunto do exemplo usado. Para encontrá-lo, observe a estrutura (início, desenvolvimento e fecho) e distinga a ideia central das informações de apoio.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta, em que são feitos altos investimentos”.\n\nO comentário adequado sobre os componentes desse período inicial do texto 1 é:",
+   "alternativas": {
+    "A": "a forma verbal “vimos” mostra que se trata de um texto produzido anteriormente e que está sendo, agora, reproduzido;",
+    "B": "a falta de informações sobre o Vale do Silício, que aparece sem aposto explicativo, mostra que o autor do texto o considera de amplo conhecimento público;",
+    "C": "os elementos identificadores que caracterizam o Vale do Silício se localizam no terreno da paisagem física;",
+    "D": "com exceção de “altos investimentos”, as características do Vale do Silício exemplificam aspectos positivos;",
+    "E": "as marcas econômicas caracterizadoras do Vale do Silício se opõem semanticamente ao termo “tecnopolo”."
+   },
+   "gabarito": "B",
+   "explicacao": "O Vale do Silício aparece sem aposto que diga o que ou onde é; o autor apenas o caracteriza como tecnopolo, o que mostra que o considera conhecido do leitor (B). 'Vimos' remete a algo já tratado na mesma obra, não a um texto reproduzido (A); as características citadas são econômicas, não de paisagem física (C); 'altos investimentos' também é traço positivo (D); e as marcas econômicas confirmam a ideia de tecnopolo, em vez de se oporem a ela (E).",
+   "conteudo_anterior": "Um aposto é um termo que explica ou especifica outro; a ausência de aposto sobre um nome próprio indica, em regra, que o autor o supõe conhecido pelo leitor. A forma verbal \"vimos\", na primeira pessoa do plural, é recurso comum para retomar algo dito antes, seja na própria obra, seja em outro momento. Para analisar o período, separe o que são caracterizações econômicas (indústria, investimentos), tecnológicas e geográficas e observe como cada termo se relaciona com os outros.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Em muitas passagens do texto 1, alguns termos são explicitados na progressão textual. Entre os termos sublinhados abaixo, aquele que NÃO recebe explicitação alguma é:",
+   "alternativas": {
+    "A": "“Vimos que o Vale do Silício é um tecnopolo <u>importante</u>, com indústria avançada, de ponta, em que são feitos altos investimentos”;",
+    "B": "“... ele e seus amigos tinham <u>muito</u> a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem”;",
+    "C": "“... o desenvolvimento do Facebook contou com a <u>colaboração</u> de mais colegas, entre eles o brasileiro Eduardo Saverin”;",
+    "D": "“...uma empresa extremamente <u>lucrativa</u>, com mais de 500 milhões de usuários, faturamento bilionário e um valor de 50 bilhões de dólares”;",
+    "E": "“... mas que <u>tudo</u> começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”."
+   },
+   "gabarito": "C",
+   "explicacao": "'Importante', 'muito', 'lucrativa' e 'tudo' são desenvolvidos pelo que vem depois: as características do tecnopolo ('com indústria avançada, de ponta...'), a enumeração após os dois-pontos, os números da empresa e o relato da brincadeira. Já 'colaboração' não é explicitada: o trecho seguinte apenas identifica quem colaborou ('entre eles o brasileiro Eduardo Saverin'), sem dizer em que consistiu a colaboração (C).",
+   "conteudo_anterior": "Em textos expositivos, certos termos genéricos ou avaliativos (\"importante\", \"muito\", \"tudo\") são explicitados na sequência, por enumeração, exemplos, dados numéricos ou orações explicativas. A progressão textual alterna afirmações gerais e detalhamentos: o termo geral é retomado e especificado por outro trecho. Para identificar se um termo foi explicitado, procure no texto seguinte o segmento que o desenvolve ou concretiza.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-4",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O significado do termo destacado que está corretamente indicado é:",
+   "alternativas": {
+    "A": "<b>“</b>Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, <u>de ponta</u>...” / apontada como a melhor;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, <u>à revelia</u>...” / revelando partes do corpo;",
+    "C": "“a primeira versão do que se tornaria essa famosa <u>rede</u> <u>social</u>”/ empresa de Informática;",
+    "D": "“a <u>primeira versão</u> do que se tornaria essa famosa rede social”. / primeira etapa de uma produção;",
+    "E": "“<u>estimado</u> pelo Banco Sachs em janeiro de 2011” / avaliado."
+   },
+   "gabarito": "E",
+   "explicacao": "Em 'estimado pelo Banco Sachs', estimar significa avaliar, calcular um valor aproximado (E). 'De ponta' quer dizer avançada, de vanguarda, não 'apontada como a melhor' (A); 'à revelia' significa sem o conhecimento ou consentimento das garotas (B); rede social é uma plataforma de relacionamento, não uma empresa de Informática (C); e 'primeira versão' é a primeira forma, já pronta, do produto, não uma etapa da produção (D).",
+   "conteudo_anterior": "O significado de uma palavra ou expressão depende do contexto. \"De ponta\" aplicado a tecnologia indica o que é mais avançado, de vanguarda; \"à revelia\" significa sem o conhecimento ou sem a participação de alguém; \"estimar\" tem o sentido de calcular, avaliar aproximadamente um valor. Evite interpretações literais ou por associação de sons; verifique se a paráfrase proposta pode substituir o termo sem alterar a frase.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-5",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“... ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem”.\n\nDa forma como está redigido, a expressão “de que gostavam” se refere a(ao):",
+   "alternativas": {
+    "A": "tudo o que antes foi referido;",
+    "B": "ato de estudar;",
+    "C": "todas as coisas que apreciavam;",
+    "D": "fotos aludidas anteriormente;",
+    "E": "lazer da época estudantil."
+   },
+   "gabarito": "B",
+   "explicacao": "Para significar 'aquilo de que gostavam', faltou o demonstrativo antes do relativo ('o de que gostavam' ou 'aquilo de que gostavam'). Da forma como está redigido, o relativo 'de que' não tem antecedente próprio e se prende ao termo imediatamente anterior, 'o que estudavam': a frase passa a dizer que eles gostavam do que estudavam, ou seja, a expressão se refere ao estudo (B). A leitura C corresponde à intenção provável do autor, mas não à redação, que é justamente o que a questão explora.",
+   "conteudo_anterior": "O pronome relativo \"que\" retoma um antecedente e, quando precedido de preposição, forma \"de que\", \"em que\" etc. O antecedente do relativo pode ser um substantivo, um pronome demonstrativo (\"aquilo de que gostavam\") ou toda uma oração. Se o demonstrativo antes do relativo está ausente, o relativo pode ficar sem um antecedente claro, e o leitor pode ligá-lo ao termo mais próximo. Para determinar a que o relativo se refere, tente reconstruir a frase completa.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-6",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Na frase “...em que são feitos altos investimentos”, a forma verbal na voz passiva permite a:",
+   "alternativas": {
+    "A": "omissão do agente da ação;",
+    "B": "falta de indicações temporais;",
+    "C": "localização dos fatos no presente;",
+    "D": "indicação clara do término da ação;",
+    "E": "informação sobre o local da ação."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'são feitos altos investimentos', o sujeito paciente ('altos investimentos') fica em destaque e o agente da passiva pode ser omitido, como de fato ocorre: o texto não diz quem investe (A). A indicação de tempo (presente habitual) e a de lugar ('em que', isto é, no Vale do Silício) não decorrem da voz passiva, e o presente não indica término da ação.",
+   "conteudo_anterior": "A voz passiva analítica (verbo auxiliar + particípio) coloca o paciente da ação como sujeito e permite que o agente da passiva seja omitido. Isso desloca o foco para o fato ou para o resultado da ação, e é recurso comum em textos jornalísticos e técnicos. O tempo verbal e a localização espacial dependem de outros elementos da frase, não da voz verbal em si.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-7",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "O par de palavras do texto 1 em que a troca de posição entre substantivo e adjetivo gera possível mudança de sentido é:",
+   "alternativas": {
+    "A": "altos investimentos;",
+    "B": "indústria avançada;",
+    "C": "tecnopolo importante;",
+    "D": "simples ideia;",
+    "E": "famosa rede."
+   },
+   "gabarito": "D",
+   "explicacao": "Alguns adjetivos mudam de sentido conforme venham antes ou depois do substantivo: 'simples ideia' significa mera ideia, apenas uma ideia, enquanto 'ideia simples' é ideia descomplicada, sem sofisticação (D). Nos demais pares, a inversão ('investimentos altos', 'avançada indústria', 'importante tecnopolo', 'rede famosa') altera no máximo a ênfase ou o estilo, sem mudar o significado.",
+   "conteudo_anterior": "Em português, a posição do adjetivo em relação ao substantivo pode alterar o sentido: alguns adjetivos mudam de significado conforme antecedam ou sigam o substantivo (\"um grande homem\" e \"um homem grande\"; \"um simples funcionário\" e \"um funcionário simples\"). Em geral, o adjetivo anteposto tende a ter valor subjetivo ou figurado, e o posposto, valor objetivo ou literal. Os adjetivos de relação e a maioria dos qualificativos concretos mantêm o sentido nas duas posições.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-9",
+   "topico": "Pontuação",
+   "enunciado": "Observe as seguintes frases do texto 1: “ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem” e “tudo começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”.\n\nSobre o emprego dos dois pontos (:) nesses segmentos, é correto afirmar que:",
+   "alternativas": {
+    "A": "nos dois casos há explicitação de termos anteriores;",
+    "B": "nos dois casos, os dois pontos precedem uma enumeração;",
+    "C": "apenas no segundo caso há uma enumeração;",
+    "D": "apenas no primeiro caso há uma explicitação;",
+    "E": "nos dois casos essa pontuação poderia ser substituída por vírgulas."
+   },
+   "gabarito": "A",
+   "explicacao": "Nos dois trechos, os dois-pontos introduzem a explicitação de um termo anterior: no primeiro, a enumeração 'suas fotos, o que estudavam, de que gostavam...' especifica o 'muito' a compartilhar; no segundo, o relato 'Mark teria colocado as fotos...' explica em que consistiu a 'brincadeira' (A). Só o primeiro caso é enumeração, o que elimina B e C, e a troca por vírgulas prejudicaria a estrutura e a clareza nos dois casos (E).",
+   "conteudo_anterior": "Os dois-pontos são usados para introduzir enumeração, explicação, esclarecimento, citação ou consequência. Quando o trecho após os dois-pontos detalha ou explica um termo anterior, há explicitação (que pode ser feita por enumeração ou por oração explicativa). Para comparar os usos, verifique qual termo anterior é desenvolvido e se o segmento seguinte é uma lista de itens ou uma oração. Vírgulas e dois-pontos têm funções diferentes: a vírgula separa termos e orações, e os dois-pontos anunciam o que vem a seguir.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-10",
+   "topico": "Coesão e coerência",
+   "enunciado": "O segmento do terceiro parágrafo do texto 1 que mostra um problema de incoerência é:",
+   "alternativas": {
+    "A": "“Mas há quem diga que a história inicial não foi tão sublime...”;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia...”;",
+    "C": "“Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou com a colaboração de mais colegas”;",
+    "D": "“entre eles o brasileiro Eduardo Saverin, reconhecido como o co-fundador do site”;",
+    "E": "“mas que tudo começou como uma brincadeira”."
+   },
+   "gabarito": "D",
+   "explicacao": "O trecho D é incoerente com o que o antecede: o período apresenta como hipótese ('seria') que o Facebook contou com a mera 'colaboração' de colegas, mas em seguida diz que um desses colegas é 'reconhecido como o co-fundador do site', papel bem maior que o de colaborador e dado como fato reconhecido, não como boato. Os outros segmentos são coerentes: introduzem uma versão alternativa ('há quem diga') em tom hipotético ('teria colocado').",
+   "conteudo_anterior": "Coerência é a relação lógica entre as ideias do texto, de modo que cada segmento seja compatível com o que se disse antes. Uma incoerência ocorre quando uma afirmação contradiz outra, ou quando o segmento retoma de forma incompatível o que foi dito. Em períodos com marcadores de hipótese (\"teria\", \"seria\", \"há quem diga\"), é preciso observar se o que vem depois mantém a mesma perspectiva ou mostra contradição com o que foi dito.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-11",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“Segundo o <u>seu</u> criador Mark Zuckerberg, em seu segundo ano da Universidade de Harvard (2004) <u>ele</u> e seus amigos tinham muito a compartilhar: suas fotos, <u>o que</u> estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem. Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria <u>essa</u> famosa rede social”.\n\nO termo sublinhado que NÃO apresenta antecedente no texto é:",
+   "alternativas": {
+    "A": "seu;",
+    "B": "ele;",
+    "C": "o;",
+    "D": "que;",
+    "E": "essa."
+   },
+   "gabarito": "C",
+   "explicacao": "'Seu' retoma o Facebook, citado no fim do parágrafo anterior; 'ele' retoma Mark Zuckerberg; 'que' é pronome relativo cujo antecedente é 'o'; 'essa' retoma a rede social já mencionada. Já 'o', em 'o que estudavam', é pronome demonstrativo equivalente a 'aquilo': não retoma nada do texto, apenas introduz um referente novo e serve de antecedente ao relativo (C).",
+   "conteudo_anterior": "Pronomes e expressões retomam termos anteriores por mecanismos de coesão. \"Seu/dele\" referem-se ao possuidor; \"ele\" retoma uma pessoa já mencionada; \"que\" é pronome relativo, e \"o que\" pode ter \"o\" como pronome demonstrativo (equivalente a \"aquilo\") antecedendo o relativo. Cada elemento tem sua função: o demonstrativo antes do relativo, por exemplo, pode ser um termo sem antecedente anterior no texto. Para analisar, determine o referente de cada palavra substituindo-a pelo termo que ela retoma.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-12",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "“... a primeira versão do que se tornaria essa famosa rede social”.\n\nA forma verbal “tornaria” foi empregada com o seguinte valor:",
+   "alternativas": {
+    "A": "marcar um fato futuro, mas próximo;",
+    "B": "transportarmo-nos a uma época passada e descrevermos o que seria ação futura;",
+    "C": "designar fatos passados concebidos como contínuos ou permanentes;",
+    "D": "indicar ações posteriores à época em que se fala;",
+    "E": "exprimir a incerteza sobre fatos passados."
+   },
+   "gabarito": "B",
+   "explicacao": "'Tornaria' está no futuro do pretérito, que indica um fato posterior a um momento do passado: o autor se situa em 2004, quando Mark elaborou a primeira versão, e descreve o que, naquela época, ainda era futuro (B). A e D descrevem valores do futuro do presente; C, o pretérito imperfeito; E, o valor de conjectura sobre o passado, que não ocorre aqui.",
+   "conteudo_anterior": "O futuro do pretérito do indicativo (\"faria\", \"seria\") expressa fato posterior a um momento passado (\"disse que viria\"), possibilidade ou hipótese, ou ainda polidez. Quando o autor se coloca em uma época passada e narra algo que, daquele ponto, ainda estava por vir, usa o futuro do pretérito como \"futuro do passado\". É diferente do futuro do presente, que se refere a fatos posteriores ao momento da fala.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-13",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "“De qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto/brincadeira”.\n\nA expressão “De qualquer forma” indica:",
+   "alternativas": {
+    "A": "resumo de elementos anteriores;",
+    "B": "retificação de erros cometidos;",
+    "C": "modificação de informações prestadas;",
+    "D": "tentativa de simplificação;",
+    "E": "desprezo de argumentos contrários."
+   },
+   "gabarito": "D",
+   "explicacao": "Depois de apresentar duas versões sobre a origem do Facebook, o autor usa 'De qualquer forma' para indicar que, seja qual for a versão verdadeira, o resultado é o mesmo, e passa ao essencial sem decidir a questão: é uma tentativa de simplificação (D). Não há resumo do que veio antes (A) nem correção ou alteração de informações (B, C). As versões anteriores não são argumentos contrários a uma tese, e quem marca o descarte das intrigas é 'intrigas à parte', não 'De qualquer forma' (E).",
+   "conteudo_anterior": "As expressões \"de qualquer forma\", \"de todo modo\", \"seja como for\" e \"de qualquer maneira\" são locuções de valor concessivo ou de retomada: indicam que o que se diz a seguir vale independentemente do que foi exposto. Elas costumam marcar a passagem de um ponto secundário ao ponto central do argumento. Diferem de conectivos que resumem, corrigem ou retificam o que foi dito anteriormente.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-14",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Observe o seguinte segmento do texto 1: “Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria essa famosa rede social”. Sobre as duas formas do demonstrativo esse/essa/esses/ essas/isso empregadas, é correto afirmar que:",
+   "alternativas": {
+    "A": "referem-se a termos anteriores, com certo distanciamento de tempo;",
+    "B": "prendem-se a elementos mais próximos dentro do contexto;",
+    "C": "ligam-se a fatos que ainda vão ser esclarecidos na progressão textual;",
+    "D": "substituem termos anteriores, construindo coesão entre segmentos;",
+    "E": "indicam proximidade dos elementos referidos em relação ao leitor."
+   },
+   "gabarito": "D",
+   "explicacao": "'Isso' (em 'nisso') retoma o que foi dito antes, o fato de os amigos terem muito a compartilhar, e 'essa famosa rede social' retoma o Facebook, citado no primeiro parágrafo. Os dois demonstrativos são anafóricos: substituem termos anteriores e criam coesão entre os segmentos (D). Não indicam distância no tempo (A), nem algo que ainda será dito (C, catáfora), nem proximidade em relação ao leitor (E); e 'essa' retoma um termo distante, o que elimina B.",
+   "conteudo_anterior": "Os demonstrativos \"este\", \"esse\", \"aquele\" e suas variações têm usos dêiticos (referência a espaço, tempo ou discurso) e anafóricos ou catafóricos (retomada ou antecipação de elementos do texto). \"Isso\" e \"esse/essa\" costumam retomar algo já dito; \"isto\" e \"este/esta\" tendem a anunciar algo a ser dito ou a apontar para o que está próximo do falante. O valor coesivo é a capacidade de ligar segmentos do texto, retomando ideias ou termos anteriores.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-15",
+   "topico": "Pontuação",
+   "enunciado": "“Mas, às vezes, uma simples ideia pode valer mais do que muita tecnologia”.\n\nO emprego das vírgulas, nesse caso, se repete, pela mesma razão, em:",
+   "alternativas": {
+    "A": "<b>“</b>Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta,...”;",
+    "B": "“Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade...”;",
+    "C": "“... ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas...”;",
+    "D": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”;",
+    "E": "“faturamento bilionário e um valor de 50 bilhões de dólares, estimado pelo Banco Sachs em janeiro de 2011, maior do que o da Time Warner”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'Mas, às vezes, uma simples ideia...', as vírgulas isolam um adjunto adverbial ('às vezes') intercalado na oração. O mesmo ocorre em D, em que 'à revelia' é adjunto adverbial de modo intercalado entre 'na internet' e a oração final. Em A, as vírgulas separam termos que caracterizam 'indústria'; em B, isolam uma oração reduzida de gerúndio anteposta; em C, separam itens de uma enumeração; e em E, isolam uma oração reduzida de particípio de valor explicativo.",
+   "conteudo_anterior": "As vírgulas isolam termos intercalados, como adjuntos adverbiais, apostos, vocativos e orações adjetivas explicativas, e também separam elementos de uma enumeração. Duas vírgulas podem ter a mesma função em frases diferentes (por exemplo, isolar um adjunto adverbial deslocado) ou funções diferentes (isolar um aposto, separar itens de uma enumeração, marcar uma conjunção). Para comparar, identifique a função sintática do segmento que fica entre vírgulas.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-16",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "O segmento do texto 1 que NÃO expressa qualquer variação de grau de um adjetivo é:",
+   "alternativas": {
+    "A": "<b>“</b>transformaram esse pequeno projeto/brincadeira em uma empresa extremamente lucrativa”;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”;",
+    "C": "“Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou...”;",
+    "D": "“a história inicial não foi tão sublime, mas que tudo começou como uma brincadeira”;",
+    "E": "“uma simples ideia pode valer mais do que muita tecnologia”."
+   },
+   "gabarito": "E",
+   "explicacao": "Em E, 'simples' não está flexionado em grau, e 'mais', em 'valer mais do que muita tecnologia', modifica o verbo 'valer', não um adjetivo. Nas demais há grau do adjetivo: 'extremamente lucrativa' (superlativo absoluto analítico), 'a mais bonita' (superlativo relativo de superioridade), 'não menos importante' (comparativo de inferioridade negado) e 'tão sublime' (intensificação, em estrutura de comparativo de igualdade).",
+   "conteudo_anterior": "O grau do adjetivo pode ser comparativo (de superioridade, igualdade ou inferioridade: \"mais...do que\", \"tão...quanto\", \"menos...que\") ou superlativo (absoluto, \"extremamente lucrativo\", \"sublime\"; ou relativo). A expressão \"não menos importante\" é comparativa de superioridade ou igualdade expressa por litotes. Advérbios de grau podem modificar adjetivos, verbos ou outros advérbios: só há grau do adjetivo quando o intensificador ou comparativo está ligado a um adjetivo.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-17",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A frase abaixo que apresenta uma relação de sentido com o termo “tecnopolo”:",
+   "alternativas": {
+    "A": "A revolução tecnocientífica que marcou o século XX, em especial a segunda metade, trouxe consequências também na organização espacial das cidades.",
+    "B": "A concentração da produção bélica em locais afastados obedeceria a preocupações com a segurança.",
+    "C": "Nas últimas décadas tem ocorrido um fenômeno importante: algumas universidades investiram tempo e dinheiro no aprimoramento técnico de seus alunos.",
+    "D": "A pesquisa e os institutos de tecnologia passaram a ser centros de interesse para a dinâmica capitalista em busca de produção mais barata.",
+    "E": "Algumas novas cidades se desenvolvem com base numa solidariedade social até então desconhecida."
+   },
+   "gabarito": "A",
+   "explicacao": "'Tecnopolo' designa um polo, isto é, uma concentração espacial de atividades de alta tecnologia, como o Vale do Silício; o termo une tecnologia e organização do espaço. A frase A relaciona a revolução tecnocientífica à organização espacial das cidades, exatamente o campo de sentido do termo. As demais tratam de produção bélica, investimento de universidades em alunos, interesse capitalista por institutos de pesquisa ou solidariedade social, sem a ideia de polo tecnológico no espaço.",
+   "conteudo_anterior": "Tecnopolo é palavra formada por \"tecno-\" (tecnologia) e \"polo\" (centro de atração e concentração), e designa uma região onde se concentram empresas, universidades e centros de pesquisa de alta tecnologia. Para encontrar relação de sentido entre uma palavra e uma frase, atente para os elementos que compõem o termo: no caso, a tecnologia e a concentração espacial ou organização do território. Frases sobre outros aspectos da sociedade só se relacionam com o termo se envolverem esses elementos.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-18",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A expressão “intrigas à parte”, presente no último parágrafo do texto 1, informa que:",
+   "alternativas": {
+    "A": "o Facebook despertou inveja nos concorrentes;",
+    "B": "alguns fatos não foram citados no texto;",
+    "C": "o autor do texto demonstra desconhecimento do tema;",
+    "D": "o texto despreza temas pouco elegantes;",
+    "E": "alguns técnicos não apóiam o Facebook."
+   },
+   "gabarito": "D",
+   "explicacao": "'Intrigas à parte' significa 'deixando de lado as intrigas': o autor põe de lado os temas pouco nobres que acabou de relatar (a suposta brincadeira com fotos das garotas e a disputa sobre quem fundou o site) para tratar do sucesso da empresa (D). Esses fatos foram citados, o que elimina B, e o texto nada diz sobre concorrentes (A), técnicos (E) ou desconhecimento do autor (C).",
+   "conteudo_anterior": "A expressão \"à parte\" posposta a um substantivo significa \"deixando de lado\", \"excetuando\", \"sem considerar\", como em \"brincadeiras à parte\". Seu efeito é afastar da análise o elemento mencionado e passar ao que o autor considera essencial. Compreender esse tipo de expressão exige observar a que elemento ela se refere e o que o autor faz depois dela no texto.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-19",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "A estruturação do texto 1 pode ser definida como:",
+   "alternativas": {
+    "A": "didática, pois se dedica à organização de conhecimentos;",
+    "B": "informativa, pois reúne fatos atuais;",
+    "C": "publicitária, pois faz propaganda clara de um produto;",
+    "D": "argumentativa, pois apresenta uma tese e argumentos;",
+    "E": "narrativa, pois mostra uma sequência cronológica de ações."
+   },
+   "gabarito": "D",
+   "explicacao": "O texto apresenta uma tese no primeiro parágrafo ('às vezes, uma simples ideia pode valer mais do que muita tecnologia') e a sustenta com o exemplo do Facebook, concluindo que 'inovação e agilidade' transformaram um pequeno projeto em empresa bilionária. Por isso sua estrutura é argumentativa (D). Há trechos narrativos e informativos, mas eles funcionam como argumento por exemplificação, e não há propaganda de produto.",
+   "conteudo_anterior": "A tipologia textual classifica a estrutura do texto: narrativa (sequência de ações no tempo), descritiva (caracterização), expositiva (explicação de conhecimentos), argumentativa (tese defendida com argumentos), injuntiva (instruções) e publicitária (que visa persuadir ao consumo). Um texto argumentativo apresenta uma tese, em geral logo no início, e a sustenta com argumentos, exemplos e dados, concluindo com uma retomada. O fato de haver exemplos ou informações factuais não torna o texto informativo, se o conjunto serve para defender uma ideia.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-20",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "As vozes presentes no texto 1 só NÃO incluem a voz:",
+   "alternativas": {
+    "A": "do autor do texto;",
+    "B": "do criador do Facebook;",
+    "C": "de pessoas não nominalizadas;",
+    "D": "do brasileiro Eduardo Savarin;",
+    "E": "do Banco Goldman Sachs."
+   },
+   "gabarito": "D",
+   "explicacao": "O texto traz a voz do autor (A), a do criador do Facebook ('Segundo o seu criador Mark Zuckerberg') (B), a de pessoas não nomeadas ('há quem diga') (C) e a do banco que estimou o valor da empresa ('estimado pelo Banco Sachs') (E). Eduardo Saverin é apenas mencionado como colaborador e co-fundador; nenhuma informação ou opinião é atribuída a ele, então sua voz não aparece (D).",
+   "conteudo_anterior": "Polifonia é a presença de várias vozes em um texto: a do autor, a de outras pessoas citadas nominalmente (discurso direto ou indireto, \"segundo X\"), a de fontes indeterminadas (\"há quem diga\", \"dizem que\") e a de instituições. Para identificar as vozes, observe marcas como \"segundo\", \"para\", \"estimado por\", citações e atribuições. Uma pessoa mencionada no texto não é necessariamente uma voz: é preciso que sua fala ou opinião seja trazida ao texto.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-8",
+   "topico": "Pontuação",
+   "enunciado": "O texto 1 se utiliza de uma série de recursos gráficos na produção de seu sentido. A explicação <u>inadequada</u> para o recurso gráfico empregado é:",
+   "alternativas": {
+    "A": "Facebook em itálico / indicar um estrangeirismo;",
+    "B": "os parênteses em (2004) / acrescentar uma informação;",
+    "C": "os travessões no 2º parágrafo / destacar dado de impacto;",
+    "D": "barra inclinada em projeto/brincadeira / mostrar mudança de estado;",
+    "E": "emprego de iniciais maiúsculas em Facebook / marcar um nome próprio."
+   },
+   "gabarito": "D",
+   "explicacao": "A barra em 'projeto/brincadeira' marca a dupla designação possível do empreendimento, conforme as duas versões da história contadas antes (projeto sério ou simples brincadeira); não indica mudança de estado, por isso D é a explicação inadequada. As demais estão corretas: o itálico marca a palavra estrangeira, os parênteses acrescentam a data, os travessões destacam o dado surpreendente ('em duas semanas e com apenas 19 anos de idade') e a maiúscula marca o nome próprio.",
+   "conteudo_anterior": "Recursos gráficos como itálico, parênteses, travessões, aspas, barras e maiúsculas orientam a leitura. O itálico destaca estrangeirismos e títulos; os parênteses inserem informação acessória; os travessões isolam trechos intercalados; a letra maiúscula inicial marca nomes próprios; a barra oblíqua pode expressar alternativa, equivalência ou duas designações para a mesma coisa. Para avaliar cada recurso, considere a função que ele cumpre no contexto específico.",
+   "texto": "t2"
+  }
+ ]
+}

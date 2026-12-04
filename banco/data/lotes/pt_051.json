@@ -1,0 +1,496 @@
+{
+ "lote": "pt_051",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "“De origem ainda incerta, o pão, base da alimentação da quase totalidade dos seres humanos, é conhecido desde o período Neolítico. Inicialmente, era feito de grãos de cereais triturados com pedras, amassado com água e colocado sobre pedras quentes ou debaixo de cinzas para assar, o que resultava em um <u>pão achatado, duro e seco”.</u>",
+  "T2": "Atenção: o texto a seguir refere-se às duas próximas questões Um site da Internet fala o seguinte sobre a carreira de auditor:\n\n“Quando <u>a gente</u> fala em auditoria, muita gente fica <u>de orelha</u> <u>em pé</u>.\n\nA profissão é bastante <u>badalada</u> no mercado de trabalho e geralmente associada a <u>altos salários</u>.\n\nNo serviço público, <u>então</u>, é um dos cargos mais desejados!\n\nMas você sabe qual são as atribuições desses profissionais? Quanto eles ganham? Onde trabalham?\n\nDescubra o que faz um auditor e o que estudar para se tornar um!”",
+  "T3": "Atenção: o texto a seguir refere-se às duas próximas questões.\n\nNo mercado encontramos vários tipos de auditor. Entre as empresas, o interno e o externo são os mais comuns.\n\n<b>Auditor interno</b>? É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos. Eles devem identificar falhas ou atestar se os procedimentos internos são cumpridos à risca, buscando sempre um altíssimo padrão de qualidade.\n\n<b>Auditor externo</b>? Trabalha em um escritório especializado em auditoria e é chamado para atestar os dados patrimoniais e financeiros da empresa contratante.\n\nPor lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.\n\nBancos, seguradoras, fundos de investimento e demais instituições financeiras devem obrigatoriamente passar por uma auditoria a cada seis meses.",
+  "T4": "Atenção: o texto a seguir refere-se às três próximas questões.\n\n“Quando deve ocorrer uma auditoria empresarial?\n\nÉ preciso se livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem – porque ela deve ser feita quando está tudo bem, quando tudo está em perfeitas condições, pois isso pode garantir a ordem nos negócios a longo prazo Quanto maior a empresa, mais provável é que os pontos-chave exijam auditorias completas e frequentes – isso pode ser feito por especialistas internos qualificados ou consultores externos.\n\nPara determinar se sua empresa precisa de uma auditoria, considere se as informações em uma área específica são suficientemente transparentes, claras e seguras. Se não, definitivamente indica a necessidade de uma análise aprofundada.\n\nOutra orientação muito importante é conversar com os funcionários. Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos burocráticos e legais são cumpridos. Portanto, comece uma conversa.”\n\n(Redator Ponto Tel / 20/10/2021)",
+  "T5": "Atenção: o texto a seguir refere-se às seis próximas questões.\n\n“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--3",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma das tarefas mais complicadas na escritura é a seleção adequada de palavras utilizadas nos textos. A opção abaixo em que a crítica indicada sobre o uso de palavras no texto dado NÃO é pertinente, é:",
+   "alternativas": {
+    "A": "“Um tema pelo qual estou interessado é o relacionado com os efeitos que provoca a droga a nível desportivo.” / utilização de termos desnecessários;",
+    "B": "“Em muitas partes do corpo como são as mãos, as orelhas e os pés, estão representados todos os órgãos e partes do corpo, como mostra a reflexologia.” / repetição de palavras idênticas;",
+    "C": "“O projeto governamental não foi aprovado no Senado, a despeito dos esforços dos partidos governistas, em função da grande pressão popular.” / utilização de conectores inadequados;",
+    "D": "“As coisas apresentadas na exposição tinham aspecto interessante, mas a ausência de público prejudicou o bom evento.” / emprego de palavras demasiadamente gerais ou de significado impreciso;",
+    "E": "“O aprofundamento dos debates paralelamente às novas contribuições trazidas pelos parlamentares pode dar solução ao problema das moradias.” / utilização de palavras abstratas em lugar das concretas e de vocábulos mais longos em lugar dos mais curtos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--4",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Eis um famoso segmento do Sermão da Sexagésima, do Padre Antônio Vieira (texto 2): “’Eis que o que semeia saiu a semear’. Diz Cristo, que saiu o pregador evangélico a semear a palavra divina. Bem parece este texto dos livros de Deus. Não só faz menção do semear, mas também faz caso do sair: Exiit (saiu), porque no dia da messe hão-nos de medir a semeadura e hão-nos de contar os passos. O mundo, aos que lavrais com ele, nem vos satisfaz o que dispendeis, nem vos paga o que andais. Deus não é assim. Para quem lavra com Deus até o sair é semear, porque também das passadas colhe fruto. Entre os semeadores do Evangelho há uns que saem a semear, há outros que semeiam sem sair. Os que saem a semear são os que vão pregar à Índia, à China, ao Japão; os que semeiam sem sair, são os que se contentam com pregar na pátria. Todos terão sua razão, mas tudo tem sua conta. Aos que têm a seara em casa, pagar-lhes-ão a semeadura; aos que vão buscar a seara tão longe, hão-lhes de medir a semeadura e hão-lhes de contar os passos”. A afirmação que está em acordo com o que é lido no fragmento acima, é:",
+   "alternativas": {
+    "A": "o pregador diz que “Deus não é assim” porque Deus consegue ver o que os homens não veem;",
+    "B": "todos os que semeiam a palavra divina receberão sua paga, pelo que fizeram e também pelo esforço empregado;",
+    "C": "ao designar o semeador como “o que semeia”, no texto evangélico, o autor prioriza o que é a pessoa, acima do que ela faz;",
+    "D": "o sermão faz uma comparação entre os pregadores que saem e os que ficam na pátria, mostrando a justiça de Deus ao julgá-los de forma idêntica;",
+    "E": "nas cinco primeiras linhas do texto, o orador faz uma interpretação do texto citado ao início, mostrando o valor lógico das palavras empregadas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--5",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A função de linguagem predominante no texto 3 é:",
+   "alternativas": {
+    "A": "metalinguística, pois explica a origem do vocábulo “pão”;",
+    "B": "emotiva, pois mostra opiniões pessoais de quem escreve;",
+    "C": "poética, pois constrói o texto com preocupações estéticas;",
+    "D": "referencial, pois fornece dados reais sobre a história do pão;",
+    "E": "conativa, pois tenta convencer o leitor das informações dadas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--6",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Inicialmente, era feito de grãos de cereais triturados com pedras, amassado com água e colocado sobre pedras quentes ou debaixo de cinzas para assar, o que resultava em um pão achatado, duro e seco.” O problema de escritura que ocorre nesse segmento do texto 3, é:",
+   "alternativas": {
+    "A": "uma possível ambiguidade;",
+    "B": "a ocorrência de um erro de ortografia;",
+    "C": "a presença de oralidade na língua escrita;",
+    "D": "o excesso de adjetivos, alguns dispensáveis;",
+    "E": "a existência de redundâncias desnecessárias."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--7",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe a seguinte frase: “Se as crianças se entretessem, a babá não teria intervindo para lhes auxiliar na brincadeira”. Nessa frase, o(s) erro(s) existente(s) é(são):",
+   "alternativas": {
+    "A": "apenas na conjugação do verbo “intervir”;",
+    "B": "apenas na conjugação do verbo “entreter”;",
+    "C": "na conjugação do verbo “entreter” e na regência de “auxiliar”;",
+    "D": "na conjugação do verbo “entreter” e na colocação do pronome “lhes”;",
+    "E": "na conjugação dos verbos “entreter” e “intervir” e na regência do verbo “auxiliar”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--8",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe o texto a seguir (texto 4). “Os visitantes falam alto e esquecem que eles estão num hospital apesar dos avisos em cartazes que lhes pedem respeito pelos pacientes. Além disso levam seus filhos para esse meio cheio de micróbios, ignorando que essas pobres crianças correm risco de graves contaminações. Às vezes eles trazem comida, acreditando estar fazendo um bem, e a dão aos doentes com risco de agravamento de seus casos.” A respeito do texto, é correto afirmar que:",
+   "alternativas": {
+    "A": "trata-se de um texto publicitário, com a intenção de serem corrigidos alguns problemas nos hospitais;",
+    "B": "o autor do texto denuncia alguns comportamentos negativos, mas não especifica os males causados;",
+    "C": "o texto procura informar visitantes dos hospitais sobre os problemas causados por eles, apoiando-se em argumentos de opiniões;",
+    "D": "a escritura do texto não mostra qualquer intromissão do enunciador nos fatos indicados;",
+    "E": "no fundo, o texto critica fundamentalmente a má administração dos hospitais, pela falta de fiscalização e pela falta de informações nos cartazes espalhados pelos corredores."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--9",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Nas opções abaixo há a indicação de um tipo de texto, suas marcas essenciais e exemplos desses textos; a opção em que os exemplos de textos citados correspondem ao tipo inicialmente apontado, é:",
+   "alternativas": {
+    "A": "injuntivo – indicação de ordens ou conselhos / receitas;",
+    "B": "explicativo – fazer compreender algo / romance policial;",
+    "C": "argumentativo – defesa ou ataque a uma ideia / texto de horóscopo;",
+    "D": "descritivo – descrição de objetos distintos / publicidade de um produto;",
+    "E": "narrativo – relato de fatos em ordem cronológica / comentário jornalístico."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--10",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe o seguinte capítulo do romance Dom Casmurro, de Machado de Assis: “Pádua era empregado em repartição dependente do ministério da guerra. Não ganhava muito, mas a mulher gastava pouco, e a vida era barata. Demais, a casa em que morava, assobradada como a nossa, posto que menor, era propriedade dele. Comprou-a com a sorte grande que lhe saiu num meio bilhete de loteria, dez contos de réis. A primeira ideia do Pádua, quando lhe saiu o prêmio, foi comprar um cavalo do Cabo, um adereço de brilhantes para a mulher, uma sepultura perpétua de família, mandar vir da Europa alguns pássaros, etc.; mas a mulher, esta D. Fortunata que ali está à porta dos fundos da casa, em pé, falando à filha, alta, forte, cheia, como a filha, a mesma cabeça, os mesmos olhos claros, a mulher é que lhe disse que o melhor era comprar a casa, e guardar o que sobrasse para acudir às moléstias grandes. Pádua hesitou muito; afinal, teve de ceder aos conselhos de minha mãe, a quem D. Fortunata pediu auxílio. Nem foi só nessa ocasião que minha mãe lhes valeu; um dia chegou a salvar a vida do Pádua. Escutai; a anedota é curta. O administrador da repartição em que Pádua trabalhava teve de ir ao Norte, em comissão. Pádua, ou por ordem regulamentar, ou por especial designação, ficou substituindo o administrador com os respectivos honorários. Esta mudança de fortuna trouxe-lhe certa vertigem; era antes dos dez contos. Não se contentou de reformar a roupa e a copa, atirou-se às despesas supérfluas, deu joias à mulher, nos dias de festa matava um leitão, era visto em teatros, chegou aos sapatos de verniz. Viveu assim vinte e dois meses na suposição de uma eterna interinidade”. Sobre a esquematização do tempo nesse fragmento narrativo, é correto afirmar que:",
+   "alternativas": {
+    "A": "o texto mostra uma evolução cronológica contínua dos fatos narrados;",
+    "B": "ocorre no texto acima uma prolepse, ou seja, uma antecipação das ações futuras;",
+    "C": "parte do fragmento textual mostra uma pausa, ou seja, um momento em que a ação narrativa para;",
+    "D": "entre os fatos narrados no texto há uma elipse de tempo, quando se salta de um momento a outro na sequência;",
+    "E": "o fragmento mostra a esquematização básica dos textos narrativos: uma situação inicial, um elemento perturbador, os fatos ou acontecimentos e uma resolução final."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--11",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Todas as frases abaixo mostram um termo sublinhado, que é retomado no decorrer do texto; a opção em que essa retomada é identificada corretamente, é:",
+   "alternativas": {
+    "A": "Toninho vem de contar-nos <u>uma história estranha</u>. Essa história se passa no início do século passado. / retomada por meio de um mesmo nome com um determinante demonstrativo;",
+    "B": "Bruna mostra neste momento <u>um grande entusiasmo</u> por seu novo trabalho. Seu engajamento favorece, sem dúvida, seu progresso profissional na empresa. / retomada por meio de um termo genérico, acompanhado de um pronome possessivo;",
+    "C": "<u>A neve</u> começou a cair e algumas horas mais tarde tudo estava coberto. Um imenso tapete branco se estendia a perder de vista. / retomada por meio de um termo sintético, precedido de um indefinido;",
+    "D": "João acabou de comprar <u>duas canetas, três lápis e um</u> <u>caderno pautado</u>. Ele necessita desses artigos para o trabalho que está fazendo. / retomada por meio de um sinônimo, precedido de um demonstrativo;",
+    "E": "<u>A escrita</u> data de muitos séculos. Sabem vocês a que data se localiza o primeiro alfabeto? / retomada por meio de termo relacionado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--12",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe o texto a seguir (texto 5). “<u>O poder da música</u>. <u>A música</u> tem um poder tal, que, após muitas lendas, <u>ela</u> certamente foi criada pelos próprios deuses. Os gregos da Antiguidade contavam que Orfeu tinha recebido o dom da <u>música</u> da mão dos deuses. Ele tocava tão bem <u>a lira</u>, que sua <u>música</u> podia encantar as árvores, as montanhas e as próprias feras. Enquanto tais <u>mitos</u> celebram as origens divinas do <u>som</u>, outros celebram <u>seu</u> poder criador. Assim, um <u>canto</u> polinésio conta que o mundo foi criado pelas <u>canções do deus Taaroa</u>. Outrora, associava-se à <u>música</u> os poderes mágicos que influenciavam a vida cotidiana. Existem ainda, para todas as épocas do calendário rural, <u>cantos</u> que homenageavam os pastores. Há também <u>cantos</u> mais utilitários como as <u>canções</u> de navegação que serviam para ritmar esforços dos marinheiros.” (Nathan, A música) A opção abaixo em que um dos termos indicados – na ordem em que aparecem no texto – NÃO se refere ao tema da música, é:",
+   "alternativas": {
+    "A": "som / seu;",
+    "B": "A música / ela;",
+    "C": "música / a lira;",
+    "D": "música / mitos;",
+    "E": "canto / canções do deus Taaroa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--13",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Na língua portuguesa há um grande número de locuções ou frases feitas amplamente usadas; entre as opções abaixo, aquela que NÃO tem o seu sentido indicado de forma correta, mas o oposto, é:",
+   "alternativas": {
+    "A": "arrepiar caminho / afastar-se;",
+    "B": "ter as costas quentes / sentir-se protegido;",
+    "C": "ser fogo de palha / entusiasmo passageiro;",
+    "D": "andar num cortado / estar em dificuldades;",
+    "E": "pôr alguém nas nuvens / exaltar uma pessoa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--14",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe o período abaixo, em discurso direto: “Eu perguntei ao ministro: – V. Exa trouxe consigo o dinheiro que lhe emprestei ontem?” Se passarmos esse mesmo período para o discurso indireto, a única modificação NÃO cabível é:",
+   "alternativas": {
+    "A": "“S. Exa” em lugar de “V. Exa”;",
+    "B": "“com ele” em lugar de “consigo”;",
+    "C": "“trouxera” em lugar de “trouxe”;",
+    "D": "“na véspera” em lugar de “ontem”;",
+    "E": "a conjunção “se” em lugar dos dois pontos e do travessão."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--15",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A frase abaixo em que a concordância verbal está <u>inadequada</u>, é:",
+   "alternativas": {
+    "A": "Quantos anos haverá que ela nos visitou?;",
+    "B": "Deve ir em cinco anos que viajei para a Europa;",
+    "C": "Cinco anos está fazendo que nos encontramos;",
+    "D": "Deve estar passando dois minutos das seis horas;",
+    "E": "Há de fazer duas semanas que comprei o carro novo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-1",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Assinale a expressão que caracteriza mais a oralidade que a linguagem informal.",
+   "alternativas": {
+    "A": "a gente.",
+    "B": "de orelha em pé.",
+    "C": "badalada.",
+    "D": "altos salários.",
+    "E": "então."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-2",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Assinale a frase mais proximamente ligada ao texto injuntivo.",
+   "alternativas": {
+    "A": "Quando a gente fala em auditoria, muita gente fica de orelha em pé.",
+    "B": "A profissão é bastante badalada no mercado de trabalho e geralmente associada a altos salários.",
+    "C": "No serviço público, então, é um dos cargos mais desejados!",
+    "D": "Mas você sabe qual são as atribuições desses profissionais? Quanto eles ganham? Onde trabalham?",
+    "E": "Descubra o que faz um auditor e o que estudar para se tornar um!"
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-3",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "O fragmento textual, retirado de um site sobre carreiras, mostra distintas marcas em sua estruturação.\n\nAssinale a marca acompanhada de um exemplo do texto, corretamente identificada.",
+   "alternativas": {
+    "A": "Paralelismo sintático: É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos.",
+    "B": "Enumeração de termos: Bancos, seguradoras, fundos de investimento e demais instituições financeiras devem obrigatoriamente passar por uma auditoria a cada seis meses.",
+    "C": "Construção pleonástica: Por lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.",
+    "D": "Apelo a uma citação: Por lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.",
+    "E": "Introdução por referência histórica: No mercado encontramos vários tipos de auditor. Entre as empresas, o interno e o externo são os mais comuns."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-4",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Na frase “É o profissional contratado pela própria empresa para <u>analisar</u> e <u>garantir</u> o cumprimento dos regulamentos internos”, há dois infinitivos sublinhados.\n\nSe essa frase for reescrita, substituindo esses infinitivos por formas nominais, a forma adequada será:",
+   "alternativas": {
+    "A": "É o profissional contratado pela própria empresa para a análise e garantia do cumprimento dos regulamentos internos",
+    "B": "É o profissional contratado pela própria empresa para que analise e garanta o cumprimento dos regulamentos internos",
+    "C": "É o profissional contratado pela própria empresa para a análise e para garantir o cumprimento dos regulamentos internos",
+    "D": "É o profissional contratado pela própria empresa para analisar e para a garantia do cumprimento dos regulamentos internos",
+    "E": "É o profissional contratado pela própria empresa para que se analise e se garanta o cumprimento dos regulamentos internos"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-5",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Observe o seguinte texto:\n\n“A <b>auditoria ambiental</b> é uma ferramenta de gestão ambiental definida pela norma NBR ISO 14.010 como um “processo sistemático e documentado de verificação, executado para obter e avaliar, de forma objetiva, evidências de auditoria para determinar se as atividades, eventos, sistemas de gestão e condições ambientais específicos ou as informações relacionadas a estes estão em conformidade com os critérios de auditoria e para comunicar os resultados deste processo ao cliente”. Assim, é considerado um procedimento realizado por profissionais técnicos ou empresas terceirizadas, gerido por um auditor líder e executado por uma equipe preparada, visando avaliar o desempenho e o comprometimento ambiental de empresas e indústrias.” (Auditoria ambiental – M.C.R.Manzano)\n\nO texto começa por uma definição do que é “auditoria ambiental”.\n\nAssinale a afirmação <u><b>incorreta</b></u> sobre a forma dessa definição.",
+   "alternativas": {
+    "A": "Uma definição se inicia sempre por um vocábulo de conteúdo geral que, nesse caso, é “ferramenta”.",
+    "B": "Após o termo geral, há uma especificação de seu significado que, nesse caso, é “de gestão ambiental”.",
+    "C": "Dentro da definição inicial ocorre a presença de uma segunda definição mais específica do termo inicial.",
+    "D": "A indicação da norma legal tem a função de garantir a existência desse tipo de auditoria.",
+    "E": "Após o texto da segunda definição, há uma maior explicitação dos termos da definição legal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-6",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "Sobre a pergunta que dá título ao texto, é correto afirmar que a resposta a ela dada",
+   "alternativas": {
+    "A": "afirma a necessidade de solicitar aos funcionários a permissão de realizar-se uma auditoria válida.",
+    "B": "contraria uma ideia amplamente aceita.",
+    "C": "aconselha a realização de auditorias quando as informações de uma área específica são transparentes, claras e precisas.",
+    "D": "mostra a geral desinformação sobre o tema.",
+    "E": "indica que há necessidade de auditoria mesmo que as coisas não vão bem na empresa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-7",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "Em todos os segmentos abaixo há a presença de dois termos sublinhados.\n\nAssinale a opção em que a presença do segundo termo é dispensável, por ser sinônimo perfeito do primeiro.",
+   "alternativas": {
+    "A": "porque ela deve ser feita <u>quando está tudo bem</u>, <u>quando</u> <u>tudo está em perfeitas condições</u>.",
+    "B": "mais provável é que os pontos-chave exijam auditorias <u>completas</u> e <u>frequentes</u>.",
+    "C": "isso pode ser feito <u>por especialistas internos qualificados</u> ou <u>consultores externos</u>.",
+    "D": "as informações em uma área específica são suficientemente <u>transparentes</u>, <u>claras e seguras</u>.",
+    "E": "Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos <u>burocráticos</u> e <u>legais</u> são cumpridos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-8",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T4",
+   "comando": null,
+   "enunciado": "Em todas as frases abaixo há a presença do vocábulo SE, sublinhado.\n\nAssinale a frase em que a função desse vocábulo é diferente da função presente nas demais frases.",
+   "alternativas": {
+    "A": "... considere <u>se</u> as informações em uma área específica são suficientemente transparentes, claras e seguras.",
+    "B": "Para determinar <u>se</u> sua empresa precisa de uma auditoria.",
+    "C": "É preciso <u>se</u> livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem",
+    "D": "Eles sabem melhor do que ninguém <u>se</u> os processos são seguidos.",
+    "E": "...e <u>se</u> os requisitos burocráticos e legais são cumpridos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-9",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T5",
+   "comando": null,
+   "enunciado": "Observe o primeiro parágrafo desse texto:\n\n“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.”\n\nSua função textual é a de",
+   "alternativas": {
+    "A": "informar aos leitores menos avisados sobre as diversas modalidades de operações financeiras.",
+    "B": "destacar a importância do Pix como operação financeira, no momento em que vivemos.",
+    "C": "mostrar o descrédito de algumas modalidades de operações financeiras diante do sucesso do Pix.",
+    "D": "antecipar alguns perigos advindos da grande movimentação financeira por meio do Pix.",
+    "E": "localizar uma discussão no momento presente, a fim de mostrar a atualização das instituições no processo de fiscalização."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-10",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T5",
+   "comando": null,
+   "enunciado": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.”\n\nSobre a estruturação sintática e semântica desse primeiro parágrafo do texto, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "A forma verbal “estamos” se refere apenas ao conjunto de leitores do texto.",
+    "B": "No termo “neste”, a forma do demonstrativo utilizada se prende ao fato de o momento estar anunciado antes.",
+    "C": "A expressão “a maioria das transações bancárias” pode levar o verbo da frase também para o plural.",
+    "D": "O termo “segundo o Banco Central” indica a falta de credibilidade dos autores do texto.",
+    "E": "No termo “a TED e o DOC” há um erro gramatical no emprego do primeiro artigo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

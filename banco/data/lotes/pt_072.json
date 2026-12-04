@@ -1,0 +1,536 @@
+{
+ "lote": "pt_072",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Texto 1 – Alterar o ECA independe da situação carcerária (O Globo, Opinião, 23/06/2015)\n\nNas unidades de internação de menores infratores reproduzem- se as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação, leniência com iniciativas que visem à correição, falhas graves nos procedimentos de reinclusão social etc. Um levantamento do Conselho Nacional do Ministério Público mostra que, em 17 estados, o número de internos nos centros para jovens delinquentes supera o total de vagas disponíveis; conservação e higiene são peças de ficção em 39% das unidades e, em 70% delas, não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual.\n\nAssim como os presídios, os centros não regeneram. Muitos são, de fato, e também a exemplo das carceragens para adultos, locais que pavimentam a entrada de réus primários no mundo da criminalidade. Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária, aí incluída a melhoria das condições das unidades socioeducativas para os menores de idade. Nunca, no entanto, como argumento para combater a adequação da legislação penal a uma realidade em que a violência juvenil se impõe cada vez mais como ameaça à segurança da sociedade.\n\nO raciocínio segundo o qual as más condições dos presídios desaconselham a redução da maioridade penal consagra, mais do que uma impropriedade, uma hipocrisia. Parte de um princípio correto – a necessidade de melhorar o sistema penitenciário do país, uma unanimidade – para uma conclusão que dele se dissocia: seria contraproducente enviar jovens delinquentes, supostamente ainda sem formação criminal consolidada, a presídios onde, ali sim, estariam expostos ao assédio das facções.\n\nFalso. A realidade mostra que ações para melhorar as condições de detentos e internos são indistintamente inexistentes. A hipocrisia está em obscurecer que, se o sistema penitenciário tem problemas, a rede de “proteção” ao menor consagrada no Estatuto da Criança e do Adolescente também os tem. E numa dimensão que implica dar anteparo a jovens envolvidos em atos violentos, não raro crimes hediondos, cientes do que estão fazendo e de que, graças a uma legislação paternalista, estão a salvo de serem punidos pelas ações que praticam.\n\nPreservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse. As condições dos presídios (bem como dos centros de internação) e a violência de jovens delinquentes são questões distintas, e pedem, cada uma em seu âmbito específico, soluções apropriadas. No caso da criminalidade juvenil, o correto é assegurar a redução do limite da inimputabilidade, sem prejuízo de melhorar o sistema penitenciário e a rede de instituições do ECA. Uma ação não invalida a outra. Na verdade, as duas são necessárias e imprescindíveis.",
+  "T2": "Texto 1 – “A história está repleta de erros memoráveis. Muitos foram cometidos por pessoas bem-intencionadas que simplesmente tomaram decisões equivocadas e acabaram sendo responsáveis por grandes tragédias. Outros, gerados por indivíduos motivados por ganância e poder, resultaram de escolhas egoístas e provocaram catástrofes igualmente terríveis.” (As piores decisões da história, Stephen Weir)",
+  "T3": "Texto 2 - “A saga do rapto de Helena e a subsequente Guerra de Troia continuam sendo um dos melhores exemplos dos perigos da luxúria. No todo, a história sugere quão imprudente é para um hóspede na casa de um homem levar <u>consigo</u>, ao partir, a esposa do anfitrião. Acrescentamos a <u>esse erro</u> crasso a dupla idiotice da raiva e da inveja, agravadas quando o marido abandonado, Menelau, insistiu nos direitos de um velho tratado e arrastou todo o <u>seu</u> reino e <u>os</u> dos vizinhos em missão de vingança. Muitos deles demoraram quase vinte anos na guerra e no retorno, para não falar na maioria <u>que</u> morreu, deixando os lares e as famílias no desamparo e na ruína – mal sobrevivendo, sugerem os registros, a assédios diversos e a desastres naturais.” (Menelau e a esposa perdida, Stephen Weir)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A substituição do termo destacado por um adjetivo é INADEQUADA em:",
+   "alternativas": {
+    "A": "“internação <u>de menores</u>” / internação juvenil;",
+    "B": "“peças <u>de ficção</u>” / peças fictícias;",
+    "C": "“mundo <u>da criminalidade</u>” / mundo criminal;",
+    "D": "“adequação <u>da legislação</u>” / adequação legislativa;",
+    "E": "“condições <u>dos presídios</u>” / condições presidiárias."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-9",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Nas unidades de internação de menores infratores reproduzem- se as <u>mesmas</u> mazelas dos presídios para adultos”; a frase abaixo em que se repete o mesmo sentido do vocábulo sublinhado é:",
+   "alternativas": {
+    "A": "Os menores têm mesmo que pagar por seus crimes.",
+    "B": "Os crimes são punidos pela mesma lei de antigamente.",
+    "C": "É mesmo verdade que as leis irão mudar?",
+    "D": "Os dois presídios têm as mesmas condições.",
+    "E": "As celas são abertas pela mesma chave."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-10",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O texto entre aspas que exemplifica adequadamente o problema dos presídios destacados no primeiro parágrafo do texto 1 é:",
+   "alternativas": {
+    "A": "Superpopulação – “Os presos são divididos em vários grupos e cada grupo só tem direito a banho de sol de quinze minutos”.",
+    "B": "Maus-tratos - “Os presos são obrigados a permanecer em fila durante a revista diária e, só após o toque da sirene, podem ir para as celas”.",
+    "C": "Desprezo por ações de educação – “Os prisioneiros fazem as refeições em conjunto e nem sempre as normas de polidez à mesa são seguidas\".",
+    "D": "Conservação e higiene são peças de ficção – “Ao serem libertados, os prisioneiros sofrem preconceitos quando se apresentam para empregos”.",
+    "E": "Leniência com iniciativas que visem à correição – “Os presos que se rebelam por algum motivo são levados para as solitárias, onde ficam às vezes por vários dias”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-11",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Ao citar o levantamento feito pelo Conselho Nacional do Ministério Público, o autor do texto 1 tem a finalidade argumentativa de:",
+   "alternativas": {
+    "A": "demonstrar a atualidade das informações prestadas;",
+    "B": "indicar a seriedade do tema tratado;",
+    "C": "valorizar a precisão da informação dada;",
+    "D": "mostrar a polêmica motivada pelo tema;",
+    "E": "criticar a incúria das autoridades."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-12",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O segmento do texto 1 em que está <u>ausente</u> uma estrutura de base comparativa é:",
+   "alternativas": {
+    "A": "“Assim como os presídios, os centros não regeneram”;",
+    "B": "“As condições dos presídios (bem como dos centros de internação) e a violência de jovens delinquentes...”;",
+    "C": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios para adultos”;",
+    "D": "“...legislação penal a uma realidade em que a violência juvenil se impõe cada vez mais como ameaça à segurança da sociedade”;",
+    "E": "“...se o sistema penitenciário tem problemas, a rede de proteção ao menos consagrada no ECA também os tem”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-13",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Assim como os presídios, os centros não regeneram”; a forma de reescrever-se esse período do texto 1 que mostra uma possibilidade de mudança de sentido é:",
+   "alternativas": {
+    "A": "os centros não regeneram, assim como os presídios;",
+    "B": "os centros, assim como os presídios, não regeneram;",
+    "C": "os presídios, tais quais os centros, não regeneram;",
+    "D": "os centros não regeneram tanto quanto os presídios;",
+    "E": "tanto os presídios quanto os centros não regeneram."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-14",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A seção de jornal de onde foi retirado o texto denomina-se Opinião; no caso do texto 1, a opinião que é estruturalmente a mais importante é a de que:",
+   "alternativas": {
+    "A": "não se pode aceitar o argumento, contrário à redução da maioridade penal, de que a situação carcerária impede essa redução;",
+    "B": "é urgente em todo o país a melhora do sistema penitenciário e a rede de instituições do ECA;",
+    "C": "nas unidades de internação ocorre um aprendizado do crime pelos que são réus primários;",
+    "D": "o ECA é um estatuto superado, pois desconhece os próprios problemas, protegendo os menores de forma paternalista e esquizofrênica;",
+    "E": "é inadiável a obtenção de soluções apropriadas para a violência de jovens delinquentes, que só pode ser obtida pela redução da maioridade penal."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-15",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Em algumas passagens do texto 1 o autor emprega construções com voz passiva, o que traz a vantagem de omitir-se o agente da ação; a frase abaixo que NÃO exemplifica essa estratégia, por não estar na voz passiva, é:",
+   "alternativas": {
+    "A": "“...graças a uma legislação paternalista, estão a salvo de serem punidos pelas ações que praticam”;",
+    "B": "“...em 70% delas, não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual”;",
+    "C": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios...”;",
+    "D": "“A realidade mostra que as ações para melhorar as condições de detentos e internos são indistintamente inexistentes”;",
+    "E": "“Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária...”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-16",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“...que seria contraproducente enviar jovens delinquentes, supostamente ainda sem formação criminal consolidada, a presídios onde, <u>ali sim</u>, estariam expostos ao assédio das facções”.\n\nNesse segmento do texto 1, a forma sublinhada indica:",
+   "alternativas": {
+    "A": "uma reafirmação de algo dito anteriormente;",
+    "B": "uma retificação de erro cometido pelo autor;",
+    "C": "uma observação enfática sobre um ponto argumentativo;",
+    "D": "uma oposição a outra opinião contrária;",
+    "E": "uma ironia sobre declarações do ECA."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-17",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária, <u>aí</u> incluída a melhoria das condições socioeducativas para os menores de idade”.\n\nA afirmação correta sobre o termo “aí” é:",
+   "alternativas": {
+    "A": "indica o local da reforma geral onde deve ser incluída a melhoria pretendida;",
+    "B": "refere-se ao termo “reforma geral da política penitenciária”, de forma a retomá-lo na frase seguinte;",
+    "C": "é um termo anafórico, substituindo o termo “questão”, citado anteriormente no mesmo segmento;",
+    "D": "funciona como um conectivo de forma coloquial, correspondendo à conjunção aditiva E;",
+    "E": "mostra uma indicação de tempo, referindo-se ao momento da produção da reforma geral."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-18",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A passagem do texto 1 em que o termo sublinhado tem uma forma equivalente corretamente indicada é:",
+   "alternativas": {
+    "A": "“Nunca, <u>no entanto</u>, como argumento para combater a adequação da legislação...” / no entretanto;",
+    "B": "“<u>Assim como</u> os presídios, os centros não regeneram”. / Desse modo;",
+    "C": "“...reproduzem-se as mesmas mazelas dos presídios <u>para</u> adultos:...” / em relação a;",
+    "D": "“...superpopulação, maus-tratos, desprezo <u>por</u> ações de educação, ...” / em função de;",
+    "E": "“Muitos são, <u>de fato</u>, e também a exemplo das carceragens para adultos...” / na verdade."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-19",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Diante do leitor, a voz do autor do texto 1 é:",
+   "alternativas": {
+    "A": "autoritária, pois mostra suas opiniões como certezas;",
+    "B": "politicamente aliciadora, pois tenta convencer por meio de falácias argumentativas;",
+    "C": "intimidadora, pois desconsidera intelectualmente os que participam de sua opinião;",
+    "D": "sedutora, pois tenta manipular argumentos para que os leitores possam ficar convencidos;",
+    "E": "pouco efetiva, pois o texto carece de conclusão que indique solução para o problema levantado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-20",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O autor do texto fala do paternalismo e da <u>esquizofrenia</u> do ECA; no texto 1, o termo sublinhado se refere a(à):",
+   "alternativas": {
+    "A": "distúrbios mentais graves;",
+    "B": "dissociação das funções psíquicas;",
+    "C": "perda de contato com a realidade;",
+    "D": "problemas de afetividade;",
+    "E": "hipocondria e regressão."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-21",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“...seria contraproducente enviar jovens delinquentes a presídios”; se desenvolvermos a oração reduzida desse segmento do texto 1, a forma adequada seria:",
+   "alternativas": {
+    "A": "que se enviasse jovens delinquentes a presídios;",
+    "B": "que se enviem jovens delinquentes a presídios;",
+    "C": "que se enviassem jovens delinquentes a presídios;",
+    "D": "que enviemos jovens delinquentes a presídios;",
+    "E": "que se envie jovens delinquentes a presídios."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-22",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Preservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse”.\n\nA afirmativa correta sobre um dos componentes desse segmento do texto 1 é:",
+   "alternativas": {
+    "A": "o adjetivo “falso” indica uma opinião do autor;",
+    "B": "a conjunção E está unindo dois termos sinônimos;",
+    "C": "a forma verbal “equivale” deveria ser substituída por “equivalem”;",
+    "D": "o adjetivo “paralisado” está no masculino porque concorda com “autor”;",
+    "E": "a forma “do”, antes de ECA, deveria perder o artigo, já que uma sigla não tem gênero."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-23",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Nos pares abaixo, o adjetivo que NÃO pode ser classificado entre os adjetivos de relação é:",
+   "alternativas": {
+    "A": "maioridade penal;",
+    "B": "violência sexual;",
+    "C": "reforma geral;",
+    "D": "más condições;",
+    "E": "sistema penitenciário."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-24",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O segmento do texto 1 em que a conjunção E une termos que, no contexto, podem ser vistos como redundantes é:",
+   "alternativas": {
+    "A": "“conservação e higiene são peças de ficção”;",
+    "B": "“melhorar as condições de detentos e internos”;",
+    "C": "“o sistema penitenciário e a rede de instituições do ECA”;",
+    "D": "“Preservar o paternalismo e a esquizofrenia”;",
+    "E": "“Estatuto da Criança e do Adolescente”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-27",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Na análise de custo-efetividade de um projeto é necessário levar em consideração aspectos econômicos e financeiros, principalmente para a construção de indicadores de desempenho que podem ser de insumo, de processo, de produto e de impacto.\n\nNesse sentido, pode ser considerado um indicador de impacto aquele no qual, em um projeto de:",
+   "alternativas": {
+    "A": "formação profissional, avalia a variação na renda dos participantes após o curso em relação ao custo da capacitação;",
+    "B": "arte-educação, indica a relação entre o número de oficinas realizadas pelo número de inscritos;",
+    "C": "saúde materna, mede a relação entre o número de gestantes atendidas e o número de gestantes da região;",
+    "D": "nutrição, aponta a disponibilidade de alimentos por pessoa atendida;",
+    "E": "segurança, considera a quantidade de projetos de unidades prisionais aprovados."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-63",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Gabriel, funcionário público que atua junto à Receita Federal instalada no aeroporto internacional de São Paulo, com função de controle dos produtos que ingressam no país, possui um acordo com a sociedade empresária em que trabalha seu filho no sentido de que não obstará a entrada de mercadorias estrangeiras proibidas em território nacional. No dia 02 de junho de 2015, colocou o acordo em prática, permitindo a entrada de animais silvestres comprados pela sociedade sem a devida autorização. Nesse caso, é correto afirmar que Gabriel praticou o crime de:",
+   "alternativas": {
+    "A": "contrabando, em concurso de agentes;",
+    "B": "facilitação de contrabando ou descaminho;",
+    "C": "descaminho, em concurso de agentes;",
+    "D": "descaminho, em tese, mas deve ser reconhecido o princípio da insignificância;",
+    "E": "prevaricação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "A primeira frase do texto 1, no desenvolvimento desse texto, desempenha o seguinte papel:",
+   "alternativas": {
+    "A": "aborda o tema de “erros memoráveis”, que são enumerados nos períodos seguintes;",
+    "B": "introduz um assunto, que é subdividido no restante do texto;",
+    "C": "mostra a causa de algo cujas consequências são indicadas a seguir;",
+    "D": "denuncia a história como uma sequência de erros cometidos por razões explicitadas a seguir;",
+    "E": "faz uma afirmação que é comprovada pelas exemplificações seguintes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "As palavras “tragédias” e “catástrofes” foram empregadas no texto 1 para:",
+   "alternativas": {
+    "A": "repetir a mesma ideia contida em “erros memoráveis”;",
+    "B": "construir a coesão textual entre os períodos;",
+    "C": "dimensionar a gravidade dos erros cometidos;",
+    "D": "intensificar a razão humana que conduz a erros;",
+    "E": "mostrar a visão parcial de um dos lados dos fatos históricos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Os dois últimos períodos do texto 1 mostram um paralelismo semântico ou sintático, que só NÃO se realiza no seguinte par de termos:",
+   "alternativas": {
+    "A": "muitos / outros;",
+    "B": "foram cometidos / gerados;",
+    "C": "pessoas bem-intencionadas / indivíduos motivados por ganância e poder;",
+    "D": "tomaram decisões equivocadas / provocaram catástrofes;",
+    "E": "grandes tragédias / catástrofes igualmente terríveis."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "O texto 1 mostra seguidamente a participação do enunciador no assunto veiculado; o segmento em que essa participação está exemplificada de forma <u>inadequada</u> é:",
+   "alternativas": {
+    "A": "seleção de adjetivos subjetivos: “grandes tragédias”;",
+    "B": "dúvida tendenciosa: “motivados por ganância e poder”;",
+    "C": "opinião particular: “pessoas bem-intencionadas”;",
+    "D": "parcialidade no julgamento: “catástrofes terríveis”;",
+    "E": "análise pessoal: “escolhas egoístas”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "No texto 1, a palavra “bem-intencionada” aparece grafada com hífen; o Novo Acordo Ortográfico diz que “Nas palavras em que o primeiro elemento é bem-, a regra geral é o emprego do hífen, não importando se o segundo elemento começa por vogal ou consoante”. Sobre esse caso, a afirmação correta é:",
+   "alternativas": {
+    "A": "a palavra foi mal grafada, pois deve ser escrita sem hífen;",
+    "B": "a palavra foi bem grafada já que se trata da junção de um advérbio de modo + adjetivo;",
+    "C": "a palavra foi bem grafada, pois se trata de um adjetivo composto com um elemento de valor prefixal;",
+    "D": "a palavra foi mal grafada, visto que não se trata de um vocábulo, mas de dois;",
+    "E": "a palavra foi bem grafada, pois houve mudanças nesse emprego, com as novas regras."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "O erro histórico aludido nesse texto 2 inclui um conjunto de defeitos humanos; aquele que está caracterizado de forma imperfeita, por NÃO fazer parte do texto, é:",
+   "alternativas": {
+    "A": "a imprudência do hóspede, que sequestrou a mulher de Menelau;",
+    "B": "o espírito de vingança de Menelau, que arrastou os reinos gregos para a Guerra de Troia;",
+    "C": "a irresponsabilidade de alguns heróis, que deixaram suas famílias ao desamparo;",
+    "D": "a raiva e a inveja do marido traído, que provocou o conflito entre gregos e troianos;",
+    "E": "a beleza de Helena, que seduziu o hóspede do marido."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

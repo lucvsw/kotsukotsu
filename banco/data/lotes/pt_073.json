@@ -1,0 +1,536 @@
+{
+ "lote": "pt_073",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Texto 2 - “A saga do rapto de Helena e a subsequente Guerra de Troia continuam sendo um dos melhores exemplos dos perigos da luxúria. No todo, a história sugere quão imprudente é para um hóspede na casa de um homem levar <u>consigo</u>, ao partir, a esposa do anfitrião. Acrescentamos a <u>esse erro</u> crasso a dupla idiotice da raiva e da inveja, agravadas quando o marido abandonado, Menelau, insistiu nos direitos de um velho tratado e arrastou todo o <u>seu</u> reino e <u>os</u> dos vizinhos em missão de vingança. Muitos deles demoraram quase vinte anos na guerra e no retorno, para não falar na maioria <u>que</u> morreu, deixando os lares e as famílias no desamparo e na ruína – mal sobrevivendo, sugerem os registros, a assédios diversos e a desastres naturais.” (Menelau e a esposa perdida, Stephen Weir)",
+  "T2": "Texto 3 - Sobre esse acontecimento referido no texto 2, o historiador grego Heródoto disse o seguinte: “Até então, não houvera de uma parte e de outra mais do que raptos; depois do acontecido, porém, os Gregos, julgando-se ofendidos em sua honra, fizeram guerra à Ásia, antes que os asiáticos a declarassem à Europa. Ora, conquanto lícito não seja raptar mulheres, dizem os Persas, é loucura vingar-se de um rapto. Manda o bom senso não fazer caso disso, pois sem o próprio consentimento delas decerto não teriam as mulheres sido raptadas.” (Heródoto, História).",
+  "T3": "Texto 4 – “O caminho para baixo era estreito e íngreme, e tanto os homens quanto os animais não sabiam onde estavam pisando, por causa da neve; todos os que saíam da trilha ou tropeçavam em algo perdiam o equilíbrio e despencavam no precipício. A esses perigos eles resistiam, pois àquela altura já se haviam acostumado a tais infortúnios, mas, por fim, chegaram a um lugar onde o caminho era estreito demais para os elefantes e até para os animais de carga. Uma avalanche anterior já havia arrastado cerca de trezentos metros da encosta, ao passo que outra, mais recente, agravara ainda mais a situação. A essa altura, os soldados mais uma vez perderam a calma e quase caíram em desespero.” (Políbio, Histórias)."
+ },
+ "questoes": [
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“A saga do rapto de Helena e a subsequente Guerra de Troia continuam sendo um dos melhores exemplos dos perigos da luxúria.”\n\nSobre os componentes desse segmento do texto 2, a afirmação correta é:",
+   "alternativas": {
+    "A": "os termos “de Helena” e “de Troia” desempenham a mesma função sintática;",
+    "B": "a saga do rapto de Helena e a Guerra de Troia são acontecimentos sucessivos, sendo o segundo causa do primeiro;",
+    "C": "o verbo “continuar” é um verbo de ligação, expressando mudança de estado;",
+    "D": "a Guerra de Troia, segundo o texto, é o exemplo mais importante dos problemas trazidos pela luxúria;",
+    "E": "na expressão “perigos da luxúria”, o termo “da luxúria” representa a causa dos “perigos” aludidos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "No texto 2, os elementos sublinhados se referem a termos anteriores; a correspondência identificada corretamente é:",
+   "alternativas": {
+    "A": "consigo / um hóspede;",
+    "B": "esse erro / a imprudência de Helena;",
+    "C": "seu / do hóspede;",
+    "D": "os / os erros;",
+    "E": "que / muitos deles."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-9",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "No texto 3, Heródoto relativizou o ocorrido, por meio da seguinte estratégia:",
+   "alternativas": {
+    "A": "retirando importância de uma declaração de guerra;",
+    "B": "mostrando os raptos como acontecimentos aceitáveis;",
+    "C": "indicando a colaboração de Helena no próprio rapto;",
+    "D": "revelando a licitude do ato de raptar mulheres;",
+    "E": "demonstrando que a vingança não é fruto do bom-senso."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-10",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "No texto 3 há uma série de marcas que indicam antiguidade; entre elas, a que formalmente mostra uma variação antiga é:",
+   "alternativas": {
+    "A": "a referência a fatos antigos da história grega;",
+    "B": "a utilização constante da forma simples do mais-que-perfeito;",
+    "C": "uso de termos raros como “conquanto”;",
+    "D": "a repetida inversão de ordem sintática;",
+    "E": "o emprego da voz passiva."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-11",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "A forma verbal “houvera”, no texto 3, corresponde à forma simples do mais-que-perfeito do indicativo do verbo haver;\n\nas formas compostas equivalentes a essa forma simples são:",
+   "alternativas": {
+    "A": "era havido / tinha havido;",
+    "B": "tinha havido / havia havido;",
+    "C": "havia havido / seja havido;",
+    "D": "seja havido / tinha sido havido;",
+    "E": "tinha sido havido / era havido."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-12",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "“conquanto lícito não seja raptar mulheres”; a forma dessa frase que modifica o seu sentido original é:",
+   "alternativas": {
+    "A": "ainda que lícito não seja raptar mulheres;",
+    "B": "apesar de lícito não ser raptar mulheres;",
+    "C": "mesmo que lícito não seja raptar mulheres;",
+    "D": "malgrado lícito não seja raptar mulheres;",
+    "E": "se lícito não é raptar mulheres."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-13",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "“julgando-se ofendidos em sua honra”; essa frase do texto 3 poderia estar corretamente expressa numa oração desenvolvida por:",
+   "alternativas": {
+    "A": "após se julgarem ofendidos em sua honra;",
+    "B": "quando se julgaram ofendidos em sua honra;",
+    "C": "caso se tenham julgado ofendidos em sua honra;",
+    "D": "dado que se julgaram ofendidos em sua honra;",
+    "E": "por se julgarem ofendidos em sua honra."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-14",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Esse texto 4 fala de um outro erro histórico, cometido por Aníbal, general de Cartago, que pretendeu chegar a Roma atravessando os Alpes durante o inverno.\n\nEntre as razões abaixo, aquela que NÃO deve ser vista como causa dos problemas enfrentados pelo exército de Aníbal é:",
+   "alternativas": {
+    "A": "a estreiteza do caminho nas montanhas;",
+    "B": "a não identificação do traçado dos caminhos;",
+    "C": "a grande altura por que passavam as tropas;",
+    "D": "a existência comum de avalanches;",
+    "E": "o nervosismo e o desespero dos soldados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-15",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "“pois àquela altura já se haviam acostumado a tais infortúnios”; O termo “àquela altura” se refere:",
+   "alternativas": {
+    "A": "ao momento por que passavam;",
+    "B": "à altitude das montanhas;",
+    "C": "à dimensão dos caminhos;",
+    "D": "ao modo por que atravessavam os caminhos;",
+    "E": "à consequência dos fatos anteriores."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-16",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "“<u>tanto</u> os homens <u>quanto</u> os animais”; “todos os que saíam da trilha <u>ou</u> tropeçavam em algo”. Nesses dois segmentos do texto 4, os conectores tanto/quanto e ou indicam, respectivamente:",
+   "alternativas": {
+    "A": "comparação e alternância;",
+    "B": "semelhança e alternância;",
+    "C": "adição e adição;",
+    "D": "comparação e adição;",
+    "E": "adição e alternância."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-17",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "“A(1) esses perigos eles resistiam, pois àquela(2) altura já se haviam acostumado a(3) tais infortúnios, mas, por fim, chegaram a(4) um lugar onde o caminho era estreito demais para os elefantes e até para os animais de carga.”\n\nNesse segmento do texto 4 há quatro ocorrências numeradas da preposição A; dessas quatro ocorrências, as exigidas pela regência verbal são:",
+   "alternativas": {
+    "A": "1-2-3;",
+    "B": "2-3-4;",
+    "C": "1-2-4;",
+    "D": "1-3-4;",
+    "E": "1-2-3-4."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-18",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "“Uma avalanche anterior já havia arrastado cerca de trezentos metros da encosta, ao passo que outra, mais recente, agravara ainda mais a situação. A essa altura, os soldados mais uma vez perderam a calma e quase caíram em desespero.”\n\nA troca de posição de termos desse segmento que <u>altera</u> o sentido original é:",
+   "alternativas": {
+    "A": "uma avalanche anterior / uma anterior avalanche;",
+    "B": "já havia arrastado cerca de trezentos metros da encosta / havia arrastado da encosta cerca de trezentos metros;",
+    "C": "agravara ainda mais a situação / agravara mais ainda a situação;",
+    "D": "os soldados mais uma vez / os soldados uma vez mais;",
+    "E": "quase caíram em desespero / caíram quase em desespero."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-19",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "Duas formas verbais sucessivas do texto 4 que mostram sucessão cronológica de ações são:",
+   "alternativas": {
+    "A": "sabiam / estavam pisando;",
+    "B": "saíam / tropeçavam;",
+    "C": "perdiam / despencavam;",
+    "D": "resistiam / haviam acostumado;",
+    "E": "chegaram / era."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-20",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T3",
+   "comando": null,
+   "enunciado": "“chegaram a um lugar <u>onde</u> o caminho era estreito”; nesse segmento do texto 4 ocorre o emprego correto do vocábulo sublinhado. A frase abaixo em que o emprego do mesmo vocábulo também mostra correção é:",
+   "alternativas": {
+    "A": "Os soldados sentiram desespero pelo momento <u>onde</u> todos estavam.",
+    "B": "Em função do mau tempo por <u>onde</u> passavam, decidiram mudar o caminho.",
+    "C": "No final da tarde, <u>onde</u> as nuvens se escondiam, tudo era mais perigoso.",
+    "D": "Na viagem, <u>onde</u> tudo era desconhecido, as surpresas preocupavam.",
+    "E": "No meio da noite, <u>onde</u> o medo aumenta, o comandante tranquilizava a todos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-67",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com o Manual de Demonstrativos Fiscais (MDF), o Relatório de Gestão Fiscal (RGF) tem o objetivo de dar transparência à gestão fiscal do titular do Poder/órgão realizada no período, principalmente por meio da verificação do cumprimento de limites. O MDF orienta que o RGF:",
+   "alternativas": {
+    "A": "deve ser elaborado e divulgado até 30 dias do encerramento de cada bimestre;",
+    "B": "abrangerá, em cada período, todos os poderes, de forma consolidada;",
+    "C": "contemplará as empresas estatais independentes;",
+    "D": "será apresentado em audiência pública ao final do exercício financeiro;",
+    "E": "tem preenchimento facultativo pela Defensoria Pública Estadual."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o seguinte fragmento textual:\n\n<u>Tomás</u> chega de madrugada ao pé da rocha. Ele respira profundamente e prepara meticulosamente seu material. O alpinista inveterado não gosta de companhia, e seus parentes constantemente o reprovam por partir sozinho. Mas o jovem esportista ignora esses temores. Ele quer exercer a sua paixão o mais perto possível da natureza, sem testemunhas. Uma vez equipado e seguro, o alpinista começa a subida em paz. A rocha parece receber o corajoso intruso de bom grado. Não se escuta nenhum ruído exceto a respiração regular do jovem.\n\nO nome sublinhado é retomado várias vezes no texto. Assinale a retomada que mostra um significado mais geral.",
+   "alternativas": {
+    "A": "o alpinista inveterado.",
+    "B": "o jovem esportista.",
+    "C": "o alpinista.",
+    "D": "jovem.",
+    "E": "corajoso intruso."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Nas frases abaixo há termos repetidos, que estão sublinhados e esses termos foram substituídos por sinônimos.\n\nAssinale a frase em que a substituição ocorreu por um sinônimo de significado adequado.",
+   "alternativas": {
+    "A": "A <u>tranquilidade</u> da tarde convida ao passeio; essa <u>tranquilidade</u> permite a cada um colocar-se em marcha / quietude.",
+    "B": "É sempre uma <u>alegria</u> revê-lo; todos os membros de nossa família sentem essa <u>alegria</u> / convivência.",
+    "C": "A ausência de teu irmão me <u>preocupa</u>; mas o que me <u>preocupa</u> sobretudo é que ele tem as chaves do carro / perturba.",
+    "D": "Ficamos todos impressionados pela <u>rapidez</u> de sua corrida; sua <u>rapidez</u> humilhou os adversários / eficiência.",
+    "E": "O novo maestro dirigiu esta música com <u>energia</u>; todos os espectadores saudaram a <u>energia</u> dessa interpretação / gestualidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todas as frases abaixo mostram ações futuras.\n\nAssinale a frase em que os termos sublinhados indicam, respectivamente, tempo anterior e tempo posterior.",
+   "alternativas": {
+    "A": "A partir do momento em que você <u>tiver compreendido</u> o exercício, tudo <u>irá</u> melhor.",
+    "B": "O regato certamente <u>transbordará</u> após <u>cair</u> a chuva desta noite.",
+    "C": "Nós <u>discutiremos</u> todos esses resultados eleitorais quando a situação <u>estiver</u> mais tranquila.",
+    "D": "Quando <u>passearmos</u> hoje à noite, <u>deveremos ter vestido</u> roupas mais quentes.",
+    "E": "José <u>poderá contar</u> esta semana o que ele <u>tiver conhecido</u> durante a viagem."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o narrador do seguinte texto narrativo:\n\nEu saí bruscamente, sem avisar a ninguém. Eu não levava nada. Estava vestido com um terno escuro e um sobretudo azul. Eu andava pela rua: as árvores, a calçada, alguns transeuntes. Ao desembocar na praça, percebi o ônibus. Acelerei o passo, atravessei correndo a rua e subi após alguns outros passageiros. O ônibus partiu. Eu me sentei ao fundo. Os vidros estavam cobertos de chuva. Duas pessoas estavam diante de mim, uma senhora, um homem que lia o jornal.\n\nSobre o narrador desse segmento, é correto afirmar que",
+   "alternativas": {
+    "A": "o texto mostra claramente a diferença entre o autor e o narrador do texto.",
+    "B": "o narrador é de ponto de vista interno, ou seja, os fatos e os personagens são vistos pelo olhar de um personagem.",
+    "C": "o ponto de vista interno está ligado ao fato de o narrador ser identificado como o autor do texto.",
+    "D": "o texto mostra um ponto de vista externo, ou seja, os fatos são narrados por um personagem que não participa da história.",
+    "E": "o texto exemplifica um narrador onisciente, ou seja, o narrador tem todas as informações sobre os fatos e os personagens."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as frases abaixo, assinale aquela que pertence ao modo descritivo de organização discursiva.",
+   "alternativas": {
+    "A": "As maritacas do ninho do telhado despertaram cedo e começaram a fazer barulho de imediato.",
+    "B": "Seus cantos incomodam por sua estridência e altura, mas fazem parte do cenário da casa.",
+    "C": "Após partirem, deixam um pouco de saudade, mas voltam religiosamente ao final do dia e voltam a repousar no ninho.",
+    "D": "Há anos que essas maritacas fazem seu ninho no meu telhado e, depois de algum tempo, abandonam tudo, mas deixam a certeza de que voltam.",
+    "E": "Daqui a algum tempo voltarei a ouvir os seus cantos, o bater de suas asas e os guinchos dos filhotes até que tudo recomece."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto:\n\nOs tornados são de longe as tempestades mais violentas. São turbilhões de ar de uma tal força, que, em sua passagem, casas podem desmoronar como palitos de fósforo, e trens podem sair dos trilhos. Felizmente, os tornados (denominados ciclones por muitos) possuem um pequeno diâmetro.\n\nAssinale a afirmação <u><b>errada</b></u> sobre esse fragmento textual.",
+   "alternativas": {
+    "A": "Trata-se de um texto formulado por alguém que é possuidor de uma informação.",
+    "B": "A explicação entre parênteses mostra a preocupação com a clareza da instrução.",
+    "C": "Os exemplos citados sobre a violência dos tornados demonstram preocupação explicativa.",
+    "D": "A estrutura narrativa é mostrada pela sucessão cronológica das ações citadas como exemplos.",
+    "E": "Após o primeiro período, há justificativas para a afirmação inicial contida nesse período."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases abaixo mostram elementos sublinhados. Assinale a frase que mostra um elemento que indica a participação do autor do texto na mensagem veiculada.",
+   "alternativas": {
+    "A": "A lei estabelece um prazo para o pagamento, de forma que ele seja <u>possível</u>.",
+    "B": "As coisas já estiveram melhores, mas creio que há uma <u>tendência</u> de mudança.",
+    "C": "Os <u>novos</u> veículos trazem controle automático de estabilidade nas curvas.",
+    "D": "Os juízes <u>garantiram</u> que as eleições transcorreram numa normalidade absoluta.",
+    "E": "A moto derrapou na calçada e chocou-se contra a vitrine da loja, mas <u>felizmente</u> ninguém ficou ferido."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a modificação sugerida provoca mudança de sentido na frase original.",
+   "alternativas": {
+    "A": "Houve uma tremenda festa na chegada dos jogadores / Na chegada dos jogadores houve uma tremenda festa.",
+    "B": "Eles esperam chegar na hora certa / Eles esperam que cheguem a uma certa hora.",
+    "C": "Eles pensam que têm razão / Eles pensam ter razão.",
+    "D": "O diretor tomou a decisão de uma hora para outra / Repentinamente, o diretor tomou a decisão.",
+    "E": "Delicadamente, o veterinário deslocou o filhote para a gaiola / O veterinário deslocou o filhote para a gaiola, com delicadeza."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-9",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em cada opção a seguir há um conjunto de quatro palavras.\n\nAssinale a opção em que há uma palavra que <u><b>não</b></u> pertence à mesma família das demais.",
+   "alternativas": {
+    "A": "pão / padaria / panificador / padeiro.",
+    "B": "manual / manipulação / manter / mão.",
+    "C": "barbeiro / barba / barbicha / barbado.",
+    "D": "narigudo / nasal / narina / nariz.",
+    "E": "linha / linear / desalinhado / linho."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-10",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia a frase abaixo:\n\nO pior que uma pessoa pode fazer em relação à verdade é conhecê- la e virar-lhe as costas.\n\nAssinale a afirmativa adequada em relação à sua estruturação ou significado.",
+   "alternativas": {
+    "A": "Os pronomes “la” e “lhe” se referem ao mesmo antecedente.",
+    "B": "O termo “uma pessoa” tem significado específico.",
+    "C": "Há um erro no emprego da crase em “à verdade”.",
+    "D": "Na frase deveria estar escrito “conhecer-lhe” e não “conhecê- la”.",
+    "E": "Em lugar de “virar-lhe” deveria estar escrito “virá-la”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

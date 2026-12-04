@@ -1,0 +1,580 @@
+{
+ "lote": "fmt_020",
+ "grupos": [
+  {
+   "grupo": "g259",
+   "caderno": "BACEN13_CB2_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Texto para os itens de 10 a 17 [ℓ1] Ele é agora gerente de uma loja de sapatos. Não porque escolheu, mas foi o que lhe restou. Perguntava-se sempre: onde está o meu erro? O erro em relação a seu destino, [ℓ4] queria ele dizer. Não há grandes motivos a procurar no fato de alguém ser gerente numa loja de sapatos. Mas uma vez que ele mesmo se pergunta e estende sapatos como se não pertencesse [ℓ7] a esse mundo — o motivo da indagação aparece. Por que realmente? Fora, por exemplo, o melhor aluno de história e até por arqueologia se interessava. Mas o que parecia lhe faltar era [ℓ10] cultura histórica ou arqueológica, ele tinha apenas a erudição, faltava-lhe a compreensão íntima de que fora neste mundo e com esses mesmos homens que haviam sucedido os fatos, que [ℓ13] fora na terra em que ele pisava que houvera um dia habitantes e que os peixes que se haviam transformado em anfíbios eram aqueles mesmos que ele comia. E até hoje é como um erudito [ℓ16] que ele estende sapatos — como se não fosse em contato com esta áspera terra que as solas se gastam.\n\nClarice Lispector. O escrito. In: A descoberta do mundo. Rio de Janeiro: Rocco, 2008. Considerando as ideias e os aspectos linguísticos do texto acima, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-11",
+     "numero": 11,
+     "formato": "CE",
+     "enunciado_extraido": "O emprego do acento gráfico na palavra “arqueológica” e na palavra “áspera” justifica-se com base na mesma regra de acentuação.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-11-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-11-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g260",
+   "caderno": "SEFAZ13_001_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "[ℓ1] O Plano de Desenvolvimento da Educação (PDE) condicionou o apoio técnico e financeiro do Ministério da Educação (MEC) à assinatura, pelos estados, pelo Distrito [ℓ4] Federal e pelos municípios, do plano de metas Compromisso Todos pela Educação. Depois da adesão ao Compromisso, os entes federativos devem elaborar o plano de ações articuladas [ℓ7] (PAR). Todos os 5.563 municípios, os 26 estados e o Distrito Federal aderiram ao Compromisso.\n\nO PAR, planejamento multidimensional da política de [ℓ10] educação que os municípios, os estados e o DF devem fazer para um período de quatro anos, coordenado pela secretaria municipal/estadual de educação, deve ser elaborado com a [ℓ13] participação de gestores, de professores e da comunidade local.\n\nPara ajudar os municípios e os estados na elaboração dos planos, o MEC oferece um roteiro de ações com pontuação [ℓ16] de um a quatro, treze tipos de tabelas com dados demográficos e do censo escolar de cada ente federativo e informações sobre o preenchimento dos dados. Os itens pontuados pelo [ℓ19] município/estado com os números um e dois representam suas maiores prioridades. A formação de professores, por exemplo, aparece na maioria dos planos apresentados ao MEC com os [ℓ22] números um e dois. A maior parte dos municípios com PAR pronto tem interesse na construção de creches e na melhoria da infraestrutura das escolas urbanas e rurais, ações que dependem [ℓ25] de assistência técnica e, principalmente, da transferência de recursos federais aos municípios.\n\nCom o objetivo de implantar o PAR, o MEC tomou [ℓ28] duas providências: fez parceria com dezessete universidades públicas e com o Centro de Estudos e Pesquisas em Educação e Cultura e Ação Comunitária para que essas instituições [ℓ31] auxiliem as prefeituras nas tarefas de diagnóstico e elaboração dos planos e contratou uma equipe de consultores, que foi aos municípios prioritários — aqueles com os mais baixos índices [ℓ34] de desenvolvimento da educação básica (IDEB) — para dar assistência técnica local. Além disso, alguns estados assumiram o compromisso de ajudar seus municípios no diagnóstico e na [ℓ37] elaboração dos planos.\n\nA dinâmica do PAR tem três etapas. O diagnóstico da realidade da educação e a elaboração do plano são as primeiras [ℓ40] etapas e estão na esfera do município/estado. A terceira etapa é a análise técnica, feita pela Secretaria de Educação Básica do Ministério da Educação e pelo FNDE. Depois da análise [ℓ43] técnica, o município assina um termo de cooperação com o MEC, do qual constam os programas aprovados e classificados segundo a prioridade municipal. O termo de cooperação [ℓ46] detalha a participação do MEC ― que pode ser com assistência técnica por um período ou pelos quatro anos do PAR e assistência financeira. Para a transferência de recursos, o [ℓ49] município deve assinar um convênio, que é analisado, antes da aprovação, a cada ano.\n\nInternet: <www.fnde.gov.br> (com adaptações).",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-3",
+     "numero": 3,
+     "formato": "ME",
+     "enunciado_extraido": "De acordo com o texto, é correto afirmar que",
+     "alternativas_extraidas": {
+      "A": "é obrigação dos estados ajudar os municípios na elaboração do PAR.",
+      "B": "a elaboração do PAR não deve prescindir da participação de gestores, de professores e da comunidade local.",
+      "C": "os municípios brasileiros cujo IDEB é alto não são considerados prioritários, portanto não participam do PDE.",
+      "D": "o plano de metas Compromisso Todos pela Educação foi criado com o objetivo de aumentar a participação do Distrito Federal, dos estados e dos municípios no PDE.",
+      "E": "o MEC considera a formação de professores uma de suas maiores prioridades."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-3-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-3-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-4",
+     "numero": 4,
+     "formato": "ME",
+     "enunciado_extraido": "Em relação aos aspectos linguísticos do texto, assinale a opção certa.",
+     "alternativas_extraidas": {
+      "A": "Mantendo-se a correção e o sentido original do texto, o período “O termo (...) financeira.” (R.45-48) poderia ser reescrito da seguinte maneira: O termo de cooperação detalha a participação do MEC: que pode ser com assistência técnica, por um período ou pelos quatro anos, do PAR e assistência financeira.",
+      "B": "A supressão do artigo “a” em “da comunidade local” (R.13) não prejudicaria a correção gramatical do texto e garantiria o paralelismo na enumeração, tomada em sentido genérico: de gestores, de professores e de comunidade local.",
+      "C": "O emprego da vírgula logo após a sigla “PAR” (R.27) é facultativo, razão por que poderia essa vírgula ser suprimida, sem prejuízo da correção do texto.",
+      "D": "Na linha 31, dada a regência da forma verbal “auxiliem”, poderia ser corretamente empregado o acento indicativo de crase no trecho “as prefeituras”.",
+      "E": "A substituição da expressão “do qual” (R.44) por no qual manteria a correção gramatical e a coerência do texto."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-4-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-4-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-5",
+     "numero": 5,
+     "formato": "ME",
+     "enunciado_extraido": "As ideias originais e a correção gramatical do texto seriam mantidas caso se substituísse",
+     "alternativas_extraidas": {
+      "A": "“Para” (R.14) por Afim de.",
+      "B": "“tem” (R.23) por têm.",
+      "C": "“que” (R.24) por onde.",
+      "D": "“condicionou” (R.2) por sujeitou.",
+      "E": "“devem elaborar” (R.6) por elaborarão."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-5-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-5-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g261",
+   "caderno": "TCEES13_CB1_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-3",
+     "numero": 3,
+     "formato": "ME",
+     "enunciado_extraido": "1 O crescente quadro da violência em São Paulo, fator que gera medo na sociedade e insegurança para empresas e investidores, tem desafiado o antigo axioma sociológico de que 4 a exclusão é a grande causadora da criminalidade. O Brasil é, hoje, um dos países com a menor taxa de desemprego e promoveu, nos últimos dez anos, um significativo processo de 7 ascensão socioeconômica da população, sem precedentes em nossa história recente. Antoninho Marmo Trevisan. O paradoxo entre o crime e o emprego. In: Visão Jurídica, n.º 88, 2013, p. 16. Estariam garantidas a correção gramatical e a coerência textual se, no trecho acima,",
+     "alternativas_extraidas": {
+      "A": "o ponto empregado ao final do primeiro período fosse substituído por vírgula e, imediatamente após esta, feitos os devidos ajustes de maiúsculas e minúsculas, fosse introduzida a conjunção pois.",
+      "B": "a forma verbal “é” (R.4) fosse substituída por sendo e a conjunção “e” (R.5) fosse suprimida do trecho.",
+      "C": "o ponto empregado ao final do primeiro período fosse substituído por ponto e vírgula e, imediatamente após este, feitos os devidos ajustes de maiúsculas e minúsculas, fosse introduzida a expressão visando que.",
+      "D": "o segundo período, feitos os devidos ajustes de maiúsculas e minúsculas, fosse introduzido pela conjunção Portanto.",
+      "E": "a vírgula logo após “São Paulo” (R.1) fosse substituída pela forma verbal é e a que sucede “investidores” (R.3) fosse substituída pela conjunção porque."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-3-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g262",
+   "caderno": "tecnico_de_nivel_superior_-_economia_-_tipo01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "A tira a seguir se refere às questões 18, 19 e 20.",
+   "questoes": [
+    {
+     "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-18",
+     "numero": 18,
+     "formato": "ME",
+     "enunciado_extraido": "Nessa tira, a primeira informação sobre o vocábulo “democracia” – do grego, demos, povo, e kratos, autoridade – “governo em que o povo exerce a soberania” – tem caráter",
+     "alternativas_extraidas": {
+      "A": "histórico.",
+      "B": "sintático.",
+      "C": "etimológico.",
+      "D": "morfológico.",
+      "E": "fonético."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-18-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-18-1.png"
+     ]
+    },
+    {
+     "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-19",
+     "numero": 19,
+     "formato": "ME",
+     "enunciado_extraido": "A contínua risada da personagem Mafalda indica",
+     "alternativas_extraidas": {
+      "A": "uma aprovação do regime democrático.",
+      "B": "uma crítica à elaboração dos dicionários.",
+      "C": "uma ironia diante da realidade democrática.",
+      "D": "uma visão humorística diante dos valores das gerações mais velhas.",
+      "E": "uma demonstração de desconhecimento do regime democrático."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-19-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-19-1.png"
+     ]
+    },
+    {
+     "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-20",
+     "numero": 20,
+     "formato": "ME",
+     "enunciado_extraido": "Os quadrinhos da tira têm a finalidade de mostrar",
+     "alternativas_extraidas": {
+      "A": "uma sequência cronológica.",
+      "B": "uma variedade de situações familiares.",
+      "C": "uma modificação de atitude dos pais.",
+      "D": "um acréscimo contínuo de argumentos.",
+      "E": "uma mudança contínua na atitude de Mafalda."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-20-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-20-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g263",
+   "caderno": "analista-legislativo-economista-cns309-tipo-1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-2",
+     "numero": 2,
+     "formato": "ME",
+     "enunciado_extraido": "Um tipo de figura de retórica muito conhecido é a prosopopeia, na qual se atribuem qualidades e características humanas a seres irracionais ou inanimados.\n\nDas seguintes frases retiradas de obras de Machado de Assis, identifique a que exemplifica uma prosopopeia.",
+     "alternativas_extraidas": {
+      "A": "“Tudo neve; chegava a gelar-nos um sol de neve.” (Memórias Póstumas de Brás Cubas)",
+      "B": "“Foi uma cena de delírio; o cachorro pagava as carícias de Rubião, latindo, pulando, beijando-lhe as mãos”. (Quincas Borba)",
+      "C": "“Ninguém o viu em todo esse tempo nos lugares onde ele era mais assíduo. Foram seis dias, não digo de reclusão, mas de completa solidão.” (A Mão e a Luva)",
+      "D": "“Não estava magra; estava transparente.” (Memórias Póstumas de Brás Cubas)",
+      "E": "“Eu não sou propriamente um autor defunto, mas um defunto autor.” (Memórias Póstumas de Brás Cubas)"
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-2-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g264",
+   "caderno": "analista-legislativo-economista-cns309-tipo-1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-10",
+     "numero": 10,
+     "formato": "ME",
+     "enunciado_extraido": "Tendo em vista que as palavras a seguir aparecem, propositalmente, sem acento gráfico, assinale o conjunto desses vocábulos que apresenta a mesma classificação quanto à sílaba tônica.",
+     "alternativas_extraidas": {
+      "A": "interim / decada / rubrica / alcoolatra",
+      "B": "gratuito / decano / prototipo / crisantemo",
+      "C": "exodo / alcool / epiteto / maquinaria",
+      "D": "novel / sutil / ruim / refem",
+      "E": "alibi / aziago / avaro / climax."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-10-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g265",
+   "caderno": "analista-legislativo-ciencias-economicascns108-tipo-1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-1",
+     "numero": 1,
+     "formato": "ME",
+     "enunciado_extraido": "Observe o seguinte texto:\n\nQuando entrei no terrível vagão, ele estava ocupado por duas pessoas. Uma, dobrada, coberta, dormia profundamente. A coberta superior estava manchada, de fundo amarelado, como pele de leopardo. Vendem-se muitas mantas assim nas lojas de artigos de viagens, mas pude notar logo depois que se tratava realmente da pele de um animal selvagem; do mesmo modo, o boné da pessoa adormecida me pareceu ser de feltro branco bastante delicado. O outro viajante, uma aparência simpática, parecia ter passado dos trinta anos e mostrava-se como figura insignificante que passa confortavelmente as noites em estradas de ferro.\n\nNesse fragmento textual, para criar sinais de história realista e verdadeira, o narrador apela para a seguinte estratégia:",
+     "alternativas_extraidas": {
+      "A": "seleciona uma situação banal da qual não precisa fornecer muitos detalhes, exatamente por sua banalidade.",
+      "B": "fornece algumas marcas caracterizadoras dos dois personagens presentes no texto, destacando sua banalidade.",
+      "C": "indica traços descritivos do ambiente, mostrando-o como se nada houvesse nele de excepcional.",
+      "D": "mostra detalhes variados e bastante pitorescos dos objetos descritos.",
+      "E": "dá ao leitor informações sobre personagens e ambiente, mostrando-os como bastante conhecidos do narrador."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-1-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g266",
+   "caderno": "consultor-legislativo-orcamento-e-financas-publicascns010-tipo-1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-1",
+     "numero": 1,
+     "formato": "ME",
+     "enunciado_extraido": "Uma carta (traduzida) de Van Gogh a seu irmão Théo, diz o seguinte:\n\nA respeito do Meerestille de Heine, que eu tinha copiado no teu caderno, não é? Há algum tempo atrás eu vi um quadro de Thijs Maris que me fez pensar nele.\n\nUma velha cidade da Holanda, com fileiras de casas num castanho avermelhado com oitões em escadinha e patamares nas portas, telhados cinzas, e portas brancas ou amarelas, vãos e cornijas, canais com barcos e uma grande ponte levadiça branca sob a qual se encontra uma chata com um homem ao leme, a casinha do guarda da ponte que se vê pela janela sentado em sua pequena escrivaninha.\n\nUm pouco mais longe no canal, uma ponte de pedra sobre a qual passam pessoas e uma charrete com cavalos brancos.\n\nÉ movimento por toda parte; um homem com um carrinho de mão, um outro apoiado no parapeito, olhando para a água, mulheres de preto com toucas brancas.\n\nNo primeiro plano, um cais com lajotas e um parapeito preto.\n\nAssinale a afirmação correta sobre esse fragmento textual.",
+     "alternativas_extraidas": {
+      "A": "Trata-se de texto basicamente descritivo, com exceção do penúltimo parágrafo, de tipo narrativo.",
+      "B": "Há possíveis problemas na tradução do texto, como a ambiguidade no emprego de “nele”, no primeiro parágrafo.",
+      "C": "Ocorre nítida incoerência no segmento “portas brancas ou amarelas”, no segundo parágrafo.",
+      "D": "Há emprego indevido da preposição “sob” em lugar de “sobre” no segundo parágrafo.",
+      "E": "A expressão “Um pouco mais longe no canal”, no terceiro parágrafo, mostra ilogicidade, pois um quadro, sendo um plano, não tem profundidade."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-1-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g267",
+   "caderno": "consultor-legislativo-orcamento-e-financas-publicascns010-tipo-1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-2",
+     "numero": 2,
+     "formato": "ME",
+     "enunciado_extraido": "Observe a seguinte reflexão:\n\nA abelha vive fazendo cera. Sempre. E com tudo isto acontecendo, como é que a abelha consegue ser a imagem do labor incessante?\n\nSobre a estrutura e a composição desse pensamento, assinale a afirmativa <u><b>inadequada</b></u>.",
+     "alternativas_extraidas": {
+      "A": "O advérbio “Sempre” é redundante, pois o verbo “viver” já indica uma ação interminável.",
+      "B": "A expressão “fazendo cera” aparece nesse pensamento com duplo sentido.",
+      "C": "O segmento “tudo isto” traz a ideia de uma grande quantidade de ações, sentido adequado ao contexto.",
+      "D": "A forma do pronome demonstrativo “isto” deveria ser substituída por “isso”, por referir-se a um termo anterior.",
+      "E": "A expressão “é que” é empregada enfaticamente, sem ligações sintáticas com os outros termos."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-2-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g268",
+   "caderno": "conder_2013_ns_economista_tipo_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Tecnologia Para começar, ele nos olha na cara. Não é como a máquina de escrever, que a gente olha de cima, com superioridade. Com ele é olho no olho ou tela no olho. Ele nos desafia. Parece estar dizendo: vamos lá, seu desprezível pré‐eletrônico, mostre o que você sabe fazer. A máquina de escrever faz tudo que você manda, mesmo que seja a tapa. Com o computador é diferente. Você faz tudo que ele manda. Ou precisa fazer tudo ao modo dele, senão ele não aceita. Simplesmente ignora você. Mas se apenas ignorasse ainda seria suportável. Ele responde. Repreende. Corrige. Uma tela vazia, muda, nenhuma reação aos nossos comandos digitais, tudo bem. Quer dizer, você se sente como aquele cara que cantou a secretária eletrônica. É um vexame privado. Mas quando você o manda fazer alguma coisa, mas manda errado, ele diz “Errado”. Não diz “Burro”, mas está implícito. É pior, muito pior. Às vezes, quando a gente erra, ele faz “bip”. Assim, para todo mundo ouvir. Comecei a usar o computador na redação do jornal e volta e meia errava. E lá vinha ele: “Bip!” “Olha aqui, pessoal: ele errou.” “O burro errou!”\n\nOutra coisa: ele é mais inteligente que você. Sabe muito mais coisa e não tem nenhum pudor em dizer que sabe. Esse negócio de que qualquer máquina só é tão inteligente quanto quem a usa não vale com ele. Está subentendido, nas suas relações com o computador, que você jamais aproveitará metade das coisas que ele tem para oferecer. Que ele só desenvolverá todo o seu potencial quando outro igual a ele o estiver programando. A máquina de escrever podia ter recursos que você nunca usaria, mas não tinha a mesma empáfia, o mesmo ar de quem só aguentava os humanos por falta de coisa melhor, no momento. E a máquina, mesmo nos seus instantes de maior impaciência conosco, jamais faria “bip” em público.\n\nDito isto, é preciso dizer também que quem provou pela primeira vez suas letrinhas dificilmente voltará à máquina de escrever sem a sensação de que está desembarcando de uma Mercedes e voltando à carroça. Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina. É outro tipo de relacionamento, mais formal e exigente. Mas é fascinante. Agora compreendo o entusiasmo de gente como Millôr Fernandes e Fernando Sabino, que dividem a sua vida profissional em antes dele e depois dele. Sinto falta do papel e da fiel Bic, sempre pronta a inserir entre uma linha e outra a palavra que faltou na hora, e que nele foi substituída por um botão, que, além de mais rápido, jamais nos sujará os dedos, mas acho que estou sucumbindo. Sei que nunca seremos íntimos, mesmo porque ele não ia querer se rebaixar a ser meu amigo, mas retiro tudo o que pensei sobre ele. Claro que você pode concluir que eu só estou querendo agradá‐lo, precavidamente, mas juro que é sincero.\n\nQuando saí da redação do jornal depois de usar o computador pela primeira vez, cheguei em casa e bati na minha máquina. Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha.\n\n(<b>VERÍSSIMO</b>, <b>Luis Fernando</b>. O Globo)",
+   "questoes": [
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-12",
+     "numero": 12,
+     "formato": "ME",
+     "enunciado_extraido": "“Sinto falta do papel e da fiel Bic”\n\nNesse segmento, o cronista emprega o nome de uma marca em lugar de “caneta esferográfica”, caracterizando uma figura de linguagem denominada",
+     "alternativas_extraidas": {
+      "A": "metáfora.",
+      "B": "hipérbole.",
+      "C": "eufemismo.",
+      "D": "metonímia.",
+      "E": "antítese."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-12-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-12-1.png"
+     ]
+    },
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-20",
+     "numero": 20,
+     "formato": "ME",
+     "enunciado_extraido": "Ob serve a charge a seguir.\n\nA c harge, em seus s elementos vis uais, mostra",
+     "alternativas_extraidas": {
+      "A": "o fim da impre ensa escrita.",
+      "B": "uma homenag gem à máquina a de escrever.",
+      "C": "uma condenaç ção dos velhos pelo mercado de trabalho.",
+      "D": "o monopólio d da informação p pelos jornais.",
+      "E": "a condenação da palavra com mo veículo de c conhecimento."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-20-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-20-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g269",
+   "caderno": "DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Analista_em_Economia_(Analista_em_Economia)_Tipo_1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "TEXTO 1 – O mito da maioridade penal Marcelo Freixo, O Globo, 02/04/2015 “Quando falo sobre redução da maioridade penal, costumo dizer que a sociedade precisa decidir em que banco quer ver a juventude. Se no banco da escola ou no banco dos réus. Anteontem, o Congresso Nacional sinalizou que prefere a segunda opção. A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou a constitucionalidade da PEC que reduz a maioridade penal de 18 para 16 anos”.",
+   "questoes": [
+    {
+     "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4",
+     "numero": 4,
+     "formato": "ME",
+     "enunciado_extraido": "A charge abaixo, publicada no jornal O Dia (PI) em 1 de abril de 2015, produz humor apoiada numa figura de linguagem expressa graficamente, figura essa denominada:",
+     "alternativas_extraidas": {
+      "A": "metáfora;",
+      "B": "metonímia;",
+      "C": "hipérbole;",
+      "D": "pleonasmo;",
+      "E": "catacrese."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4-1.png"
+     ]
+    },
+    {
+     "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5",
+     "numero": 5,
+     "formato": "ME",
+     "enunciado_extraido": "A charge acima, do caricaturista Samuca, publicada no Diário de Pernambuco em 1 de abril de 2015, expõe um dos pontos de vista sobre a redução da maioridade penal, que pode ser expresso na seguinte frase:",
+     "alternativas_extraidas": {
+      "A": "A infância abandonada pelos pais, que passam todo o dia fora de casa, acaba por cometer delitos que a levam para a cadeia;",
+      "B": "O fato de muitas crianças trocarem a sala de aula pelo campo de futebol pode ser o início de uma vida na ilegalidade;",
+      "C": "Crianças devem ser tratadas como tais e não serem passíveis de penas que atingem os adultos;",
+      "D": "O futebol, como outros esportes, pode servir de caminho para que as crianças não ingressem no mundo do crime;",
+      "E": "A redução da maioridade penal não deve atingir as crianças muito pequenas, que devem ocupar seu tempo em estudo e divertimento."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g270",
+   "caderno": "DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Analista_em_Economia_(Analista_em_Economia)_Tipo_1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "TEXTO 2 - O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção. Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica. Os poderes públicos, inclusive o Judiciário, estão em dívida com a sociedade por conta da inobservância do estatuto em sua integralidade.\n\nReconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente. (Aloysio Nunes Ferreira, Época).",
+   "questoes": [
+    {
+     "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17",
+     "numero": 17,
+     "formato": "ME",
+     "enunciado_extraido": "Observe o gráfico a seguir e destaque a afirmação que se coaduna com os dados apresentados.",
+     "alternativas_extraidas": {
+      "A": "Países desenvolvidos apoiam a redução da maioridade penal;",
+      "B": "A segurança se consegue com a retirada de elementos perigosos das ruas;",
+      "C": "A lei brasileira é mais rígida que a de muitos outros países desenvolvidos;",
+      "D": "As dúvidas sobre a idade ideal de responsabilidade penal é visível;",
+      "E": "Países subdesenvolvidos pretendem ressocializar os delinquentes."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g271",
+   "caderno": "DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "A charge a seguir refere-se às questões 01 e 02.",
+   "questoes": [
+    {
+     "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-1",
+     "numero": 1,
+     "formato": "ME",
+     "enunciado_extraido": "A charge é produzida com alusão",
+     "alternativas_extraidas": {
+      "A": "à crise de energia no país.",
+      "B": "à perda de controle da inflação.",
+      "C": "ao aumento geral de preços.",
+      "D": "à falta grave de água.",
+      "E": "ao consumo exagerado de álcool."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-1-0.png"
+     ]
+    },
+    {
+     "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-2",
+     "numero": 2,
+     "formato": "ME",
+     "enunciado_extraido": "A fala do primeiro personagem mostra o emprego de uma variação popular da língua portuguesa falada, o que é demonstrado",
+     "alternativas_extraidas": {
+      "A": "pela utilização de vocábulos raros como “baita”.",
+      "B": "pelo emprego do vocativo “cara”.",
+      "C": "pela falta de pontuação.",
+      "D": "pela omissão de palavras como em “das duas uma”.",
+      "E": "pela referência a realidades populares como “mega-sena”."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-2-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-2-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g272",
+   "caderno": "DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-20",
+     "numero": 20,
+     "formato": "ME",
+     "enunciado_extraido": "Observe a charge a seguir.\n\nSobre a charge, assinale a opção que indica a leitura <u><b>inadequada</b></u>.",
+     "alternativas_extraidas": {
+      "A": "A imagem do chão seco intensifica a seca.",
+      "B": "O único pingo d’água indica falta de água.",
+      "C": "A gota de água também pode indicar uma lágrima.",
+      "D": "A ausência de água na torneira é uma crítica às autoridades.",
+      "E": "A cor clara do céu mostra a presença do sol intenso."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-20-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g273",
+   "caderno": "ape-economia-de-energiacns001-tipo-1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-1",
+     "numero": 1,
+     "formato": "ME",
+     "enunciado_extraido": "Observe a charge a seguir.\n\nSobre a charge, assinale a afirmativa correta.",
+     "alternativas_extraidas": {
+      "A": "O personagem da esquerda está numa consulta médica.",
+      "B": "O personagem da esquerda está confirmando as palavras do outro, em função de seu procedimento.",
+      "C": "O diálogo mostra que o motivo da consulta médica é a surdez do personagem no sofá.",
+      "D": "Os livros na estante servem para identificar como um escritório o ambiente focalizado.",
+      "E": "O personagem da direita está lendo um livro para o outro, que não está escutando o que o outro lê."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe24-ape-economia-de-energiacns001-tipo-1-1-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g274",
+   "caderno": "cns304-agm-ciencias-economicascns304-tipo-1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-13",
+     "numero": 13,
+     "formato": "ME",
+     "enunciado_extraido": "Observe a frase a seguir: “Você pronuncia essas palavras de forma tão diferente por quê?”\n\nNessa frase, o vocábulo “que” recebe acento gráfico porque",
+     "alternativas_extraidas": {
+      "A": "estabelece diferença entre o interrogativo e a conjunção.",
+      "B": "está em posição final de uma frase interrogativa, que, por ter entonação ascendente, o torna tônico.",
+      "C": "dá ênfase ao espanto do enunciador.",
+      "D": "é um monossílabo tônico terminado em “e”; sua posição na frase não interfere na regra ortográfica.",
+      "E": "leva acento gráfico para indicar que a vogal U não deve ser pronunciada."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-13-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g275",
+   "caderno": "assessoramento_em_orcamentos_orcamento_e_analise_economicae4cns02_tipo_1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-5",
+     "numero": 5,
+     "formato": "ME",
+     "enunciado_extraido": "O texto descritivo a seguir tem por objeto o famoso quadro de Leonardo Da Vinci, a Monalisa.\n\nA mulher pintada é representada no modelo de uma pirâmide, numa geometrização triangular, em que as mãos cruzadas formam a base da pirâmide. O centro do quadro é o peito da mulher e está alinhado com o olho esquerdo e os dedos da mão direita. Seu braço esquerdo está confortavelmente apoiado no braço da cadeira e é cruzado pelo braço direito. A posição dos braços, junto com a da cadeira, transmite uma distância entre ela e o observador. A cabeça é coberta por um véu que simboliza a castidade, frequente nos retratos de uma esposa. Não apresenta joias ou sinais particulares de ostentação ou poder econômico.\n\nA postura da Monalisa indica serenidade e, junto com o olhar de soslaio, mas direto para o espectador, mostra o domínio dos sentimentos, algo que normalmente não era atribuído a uma mulher naquela época. O rosto não tem sobrancelhas.\n\nA expressão da mulher na pintura é enigmática ou ambígua. Isso porque o olhar, o corpo e as mãos são direcionados em ângulos sutilmente diferentes. Na borda esquerda da pintura você pode ver a base de uma coluna, sugerindo que a mulher está sentada em uma galeria. A paisagem ao fundo é pintada com uma perspectiva aérea. O azul esfumaçado e a perspectiva difusa e pouco nítida dão à composição maior profundidade. A paisagem de fundo apresenta um certo desequilíbrio, pois cria a ilusão de uma paisagem que se divide em duas. No entanto, não há continuidade entre os dois. Parece que não há correspondência em termos de alturas e linhas.\n\nSobre essa descrição, assinale a afirmativa correta.",
+     "alternativas_extraidas": {
+      "A": "A finalidade da descrição pode ser caracterizada como sentimental, já que o observador mostra sua profunda admiração pela obra.",
+      "B": "O observador, focalizando o quadro como real conhecedor de pintura, destaca técnicas geométricas que construíram a beleza do quadro e, como admirador, indica a composição progressiva da imagem da mulher.",
+      "C": "A descrição tem finalidade estética, ou seja, procura mostrar ao leitor os caminhos de uma real observação estética da pintura, com total conhecimento das estratégias e técnicas do pintor e dos efeitos produzidos.",
+      "D": "O texto mostra nítido valor simbólico, em que abundam os exemplos de linguagem figurada a fim de retratar de forma fiel uma obra tão importante.",
+      "E": "Os detalhes destacados na pintura e no modelo são bastante objetivos, com informações sobre as técnicas pictóricas utilizadas e sobre detalhes intrigantes do quadro, com os esclarecimentos necessários ao seu entendimento."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-5-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

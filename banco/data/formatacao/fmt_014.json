@@ -1,0 +1,503 @@
+{
+ "lote": "fmt_014",
+ "grupos": [
+  {
+   "grupo": "g176",
+   "caderno": "ati-gestao-economico-financeiracns010-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-45",
+     "numero": 45,
+     "formato": "ME",
+     "enunciado_extraido": "No mundo real, não é razoável esperar que o ativo circulante atinja zero, pois o crescimento contínuo das vendas gera a necessidade de um investimento permanente em ativos circulantes. Uma empresa em expansão provavelmente terá uma demanda constante tanto por ativos circulantes quanto por ativos não circulantes. Essa necessidade total de ativos tende a apresentar variações ao longo do tempo, refletindo três principais fatores: (1) uma tendência geral de crescimento, (2) variações sazonais em torno dessa tendência e (3) flutuações imprevisíveis no curto prazo, tanto diárias quanto mensais.\n\nA figura a seguir ilustra as necessidades totais de ativos da empresa X ao longo do tempo.\n\nFigura: Necessidades de ativos totais ao longo do tempo – Ross et al. (2022)\n\nCom base na figura e no texto, assinale a opção que apresenta a estratégia de investimento mais eficiente para a empresa X.",
+     "alternativas_extraidas": {
+      "A": "Manter um grande estoque durante todo o ano para evitar flutuações, reduzindo a necessidade de capital de giro e aplicações financeiras.",
+      "B": "Realizar um financiamento de longo prazo constante para cobrir todas as necessidades sazonais, independentemente dos picos e vales de demanda ao longo do tempo.",
+      "C": "Aumentar o investimento em ativos imobilizados durante os picos sazonais e reduzir esses ativos durante os períodos de baixa demanda.",
+      "D": "Utilizar capital de giro de forma estratégica, mantendo aplicações financeiras durante os períodos de baixa demanda e resgatando-as durante os picos sazonais para financiar o aumento das necessidades de estoque.",
+      "E": "Manter o caixa em níveis constantes, sem realizar aplicações financeiras ou ajustes de estoque, de modo a evitar variações nos investimentos sazonais."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-45-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g177",
+   "caderno": "TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-ECO)_Tipo_1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-41",
+     "numero": 41,
+     "formato": "ME",
+     "enunciado_extraido": "Quadro I Os dados a seguir foram obtidos junto ao Sistema de Contabilidade em um município do Estado de São Paulo, relativo a um determinado exercício e estão expressos em mil<u>hares de reais.</u> <u>Descrição</u> <u>Valor</u> <u>Superávit financeiro do exercício anterior</u> <u>16.300,00</u> <u>Excesso de arrecadação</u> <u>28.500,00</u> <u>Créditos adicionais especiais reabertos no exercício</u> <u>5.400,00</u> <u>Créditos adicionais extraordinários abertos no exercício</u> <u>11.200,00</u> <u>Créditos adicionais suplementares abertos no exercício</u> <u>9.100,00</u> <u>Operações de crédito por antecipação da receita</u> <u>7.800,00</u> <u>Recursos de dotações para anulação</u> <u>9.500,00</u> <u>Recursos de convênios não vinculados não previstos na LOA 7.000,00</u> <u>Recursos de reserva de contingência</u> <u>12.000,00</u> <u>Recursos decorrentes de vetos na LOA</u> <u>4.900,00</u> O objetivo da solicitação das informações do Quadro I foi verificar recursos disponíveis para a abertura de créditos adicionais. Considerando as disposições legais e os dados apresentados, o montante disponível é:",
+     "alternativas_extraidas": {
+      "A": "86.000,00;",
+      "B": "78.500,00;",
+      "C": "78.200,00;",
+      "D": "69.400,00;",
+      "E": "61.600,00."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia__NS-41-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g178",
+   "caderno": "81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B.pdf",
+   "materia": "Desenvolvimento e Crescimento",
+   "contexto_extraido": "O Ministério do Desenvolvimento Agrário e Agricultura Familiar implementou dois programas de difusão tecnológica voltados para grupos específicos da agricultura familiar no Brasil. O programa A foi adotado no Nordeste; o programa B, no Sul. O objetivo de ambos os programas era aumentar a produção agrícola dos produtores beneficiados após 4 anos de programa. Os resultados foram os apresentados na tabela a seguir.\n\nindicador programa A programa B custo total (R$ milhões) 200 100 produtores atendidos (mil) 125 62,5 meta de aumento da 10 10 produção (%) aumento médio observado da 8 12 produção (%) aumento médio da renda (%) 12 8 Com base nas informações fornecidas na situação hipotética precedente, julgue os itens a seguir, quanto à avaliação econômica e à análise de custo-benefício.",
+   "questoes": [
+    {
+     "id": "CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-59",
+     "numero": 59,
+     "formato": "CE",
+     "enunciado_extraido": "Os dois programas, A e B, tiveram a mesma eficiência.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-59-0.png"
+     ]
+    },
+    {
+     "id": "CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-60",
+     "numero": 60,
+     "formato": "CE",
+     "enunciado_extraido": "O programa B apresentou maior eficácia e efetividade, o que não corresponde necessariamente a maior impacto causal, pois os programas foram executados em contextos regionais distintos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-60-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-60-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g179",
+   "caderno": "MPU10_011_30.pdf",
+   "materia": "Desenvolvimento e Crescimento",
+   "contexto_extraido": "Acerca do desenvolvimento econômico e social brasileiro, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-124",
+     "numero": 124,
+     "formato": "CE",
+     "enunciado_extraido": "A falta de organização social e política do povo brasileiro impedem um quadro distributivo de melhor qualidade.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-124-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MPU2010-MPU10_011_30-124-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g180",
+   "caderno": "TCEES13_001_01.pdf",
+   "materia": "Desenvolvimento e Crescimento",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-32",
+     "numero": 32,
+     "formato": "ME",
+     "enunciado_extraido": "Na elaboração de um mapa estratégico em que seja utilizado o modelo clássico proposto pelos criadores do balanced scorecard, deve-se encontrar, na base do mapa, quando do estabelecimento da relação de causa e efeito, a perspectiva",
+     "alternativas_extraidas": {
+      "A": "processos internos.",
+      "B": "sociedade.",
+      "C": "cidadão.",
+      "D": "inovação e aprendizado.",
+      "E": "financeira."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-32-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g181",
+   "caderno": "assessoramento_legislativo_economia_regional_e_politicas_de_desenvolvimento_urbanoe4cns15_tipo_1.pdf",
+   "materia": "Desenvolvimento e Crescimento",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-90",
+     "numero": 90,
+     "formato": "ME",
+     "enunciado_extraido": "Em um período de vinte anos, entre 1996 e 2016, observou-se um quadro de estagnação e baixo crescimento da Produtividade Média do Trabalho (PMeT) da indústria brasileira. O indicador corresponde à divisão do valor da transformação industrial (VTI) pela população ocupada (PO).\n\nConsiderando a variação da PMeT da atividade industrial, segundo as grandes regiões brasileiras entre 1996 e 2016, e o agrupamento das indústrias segundo o fator competitivo predominante, a saber, indústrias a) baseadas em recursos naturais, b) intensivas em trabalho, c) intensivas em escala, d) baseadas em produtos diferenciados e, e) baseadas em ciência, analise as afirmativas a seguir.\n\nI. Na região Sudeste houve uma queda da produtividade no grupo de indústrias intensivas em trabalho. II. Na região Norte, houve uma expansão da produtividade no grupo de indústrias baseadas em recursos naturais. III. Na região Centro-Oeste, houve um aumento da produtividade no grupo de indústria baseadas em produtos diferenciados.\n\nEstá correto o que se afirma em",
+     "alternativas_extraidas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-90-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g182",
+   "caderno": "assessoramento_legislativo_politicas_microeconomicase4cns21_tipo_1.pdf",
+   "materia": "Desenvolvimento e Crescimento",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_politicas_microeconomicase4cns21_-88",
+     "numero": 88,
+     "formato": "ME",
+     "enunciado_extraido": "A Pesquisa Nacional de Inovação Tecnológica (PINTEC) 2015- 2017, publicada pelo IBGE, aponta um decréscimo na taxa total de empresas inovadoras no total da amostra considerada. De uma taxa de inovação de 35,7%, no triênio 2009-2011, chegamos a 36% no triênio 2012-2014 e, recuamos para 33,6%, no triênio 2015-2017. Em todos estes períodos mencionados, predomina no Brasil a inovação de processo. As inovações, tanto em frequência como no tipo que se apresentam, são fruto da combinação de determinadas atividades inovativas.\n\nConsiderando a indústria de transformação, observe na tabela a frequência de empresas inovadoras que reportaram as atividades inovativas listadas como de alta relevância segundo os dados da Pintec.\n\nConsiderando a evolução da frequência de empresas inovadoras da indústria de transformação que utilizaram as atividades inovativas listadas e as consideraram de alta relevância, nos períodos considerados, é correto afirmar que, em 2017, há redução do número de empresas inovadoras na indústria de transformação que",
+     "alternativas_extraidas": {
+      "A": "apontaram a aquisição de máquinas e equipamentos como uma atividade inovativa de alta relevância por elas realizada, o que aponta coerência com a queda da taxa de inovação de processo e, por conseguinte, da taxa de inovação geral.",
+      "B": "apontaram a aquisição de máquinas e equipamentos como uma atividade inovativa de alta relevância por elas realizada, impactando, assim, prioritariamente, a taxa de inovação de produto.",
+      "C": "reportaram o treinamento como uma atividade inovadora de alta relevância, indicando, em contraponto, a ampliação das inovações de mercado.",
+      "D": "reportaram alta relevância para atividades internas de Pesquisa e Desenvolvimento que realizaram indicando a necessidade de inovações organizacionais.",
+      "E": "reportaram alta relevância nas atividades de aquisição de software e de introdução de inovações tecnológicas no mercado que, combinadas, permitem indicar o aumento relativo das taxas de inovação de produto na indústria de transformação, em que pese a queda da taxa geral de inovação no período."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_legislativo_politicas_microeconomicase4cns21_-88-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g183",
+   "caderno": "MS13_006_13.pdf",
+   "materia": "Direito Administrativo",
+   "contexto_extraido": "No que tange a agentes públicos, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-103",
+     "numero": 103,
+     "formato": "CE",
+     "enunciado_extraido": "O agente público, pessoa física, distingue-se da figura do órgão administrativo, centro de competência despersonalizado; nesse sentido, pode o Estado suprimir cargo, função ou órgão sem ofender direitos de seus agentes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-103-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g184",
+   "caderno": "a17-analista-do-mpu-perito-em-economiaa17-tipo-1.pdf",
+   "materia": "Direito Administrativo",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-36",
+     "numero": 36,
+     "formato": "ME",
+     "enunciado_extraido": "O Poder Executivo Federal promoveu, de ofício, o deslocamento de cargo de provimento efetivo ocupado, no âmbito do quadro geral de pessoal, para outro órgão do mesmo Poder, com prévia apreciação do órgão central do Sistema de Pessoal Civil da Administração Federal (SIPEC). A medida foi adotada para ajustamento de lotação e da força de trabalho às necessidades dos serviços. Nessa situação, é correto afirmar que ocorreu uma:",
+     "alternativas_extraidas": {
+      "A": "redistribuição;",
+      "B": "remoção;",
+      "C": "readaptação;",
+      "D": "reversão;",
+      "E": "substituição."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-36-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g185",
+   "caderno": "813_AGER_MT_CB1_01.PDF",
+   "materia": "Direito Civil e Empresarial",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-12",
+     "numero": 12,
+     "formato": "ME",
+     "enunciado_extraido": "A figura precedente representa tabela editada no MS Excel, referente a contratos de rodovias com pedágio no estado de Mato Grosso. Considerando a figura apresentada, é correto afirmar que, para que a quantidade de contratos que foram assinados no dia 15/12/2010 seja exibida na célula C9, o usuário deverá inserir, na célula, a fórmula",
+     "alternativas_extraidas": {
+      "A": "=SOMA(E3:E7;\"15/12/2010\").",
+      "B": "=CONT.SE(E3:E7;\"15/12/2010\").",
+      "C": "=CONT(E3:E7=\"15/12/2010\").",
+      "D": "=CONT.VALORES(E3:E7; =\"*2010\").",
+      "E": "=TOTAL(E3:E7; =\"*2010\")."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-AGER_MT_23-813_AGER_MT_CB1_01-12-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g186",
+   "caderno": "106ANATEL14_CBNS01_01.pdf",
+   "materia": "Direito Civil e Empresarial",
+   "contexto_extraido": "Em 2013, a ANATEL divulgou resultados comparativos de pesquisas de satisfação realizadas em 2002 e em 2012 e cujo objetivo era avaliar o índice de satisfação do consumidor brasileiro em relação aos serviços de telefonia, de Internet e de TV por assinatura. No gráfico acima, são apresentados os índices de satisfação do consumidor brasileiro em relação à TV por assinatura. Esses índices, em porcentagem, variam de 0 (consumidor insatisfeito com o serviço) a 100 (consumidor muito satisfeito com o serviço). Com base nas informações do texto e do gráfico acima, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-18",
+     "numero": 18,
+     "formato": "CE",
+     "enunciado_extraido": "A maior queda observada no que se refere ao índice de satisfação comparativo nos anos de 2002 e 2012 diz respeito à satisfação do consumidor brasileiro com o serviço de TV a cabo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-18-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-19",
+     "numero": 19,
+     "formato": "CE",
+     "enunciado_extraido": "Os resultados comparativos entre os anos de 2002 e 2012 demonstram que o índice de satisfação do consumidor brasileiro em relação à TV por assinatura via satélite (DTH) registrou aumento.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-19-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-19-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-20",
+     "numero": 20,
+     "formato": "CE",
+     "enunciado_extraido": "Em 2012, o consumidor brasileiro mostrou-se menos satisfeito com os serviços de TV a cabo e com a TV por assinatura via micro-ondas (MMDS).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-20-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-20-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g187",
+   "caderno": "SAEBSEI12_001_01.pdf",
+   "materia": "Direito Civil e Empresarial",
+   "contexto_extraido": "indicador exportações importações safra agrícola (toneladas)\n\nprodução física industrial (estimativa)\n\nnível de emprego industrial (estimativa)\n\níndice de preços ao consumidor (IPC) acumulado nos últimos 12 meses na região metropolitana de Salvador taxa de desemprego em Salvador A tabela acima mostra dados do Boletim de Conjuntura Econômica do Estado da Bahia de setembro de 2012. Com base nessa tabela, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-87",
+     "numero": 87,
+     "formato": "CE",
+     "enunciado_extraido": "O IPC apontado na tabela indica aumento de 5,68% nos preços da cesta de consumo das populações assalariadas e com baixo rendimento.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-87-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-88",
+     "numero": 88,
+     "formato": "CE",
+     "enunciado_extraido": "De acordo com o indicador de desemprego, aproximadamente 18% da população de Salvador está desempregada.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-88-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-88-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-89",
+     "numero": 89,
+     "formato": "CE",
+     "enunciado_extraido": "Infere-se da tabela que o estado da Bahia apresenta um superávit comercial, o que significa que o saldo do seu balanço de pagamentos é positivo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-89-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-89-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-90",
+     "numero": 90,
+     "formato": "CE",
+     "enunciado_extraido": "O setor industrial apresentou aumento de produtividade da mão de obra no período apontado na tabela.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-90-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-90-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g188",
+   "caderno": "SAEBSEI12_001_01.pdf",
+   "materia": "Direito Civil e Empresarial",
+   "contexto_extraido": "Determinado órgão precisa conceder licenças ambientais para a construção de edifícios residenciais. No entanto, o local possui diversos aspectos ambientais a serem solucionados. A tabela abaixo apresenta a frequência de empresas que precisam satisfazer certa quantidade de obrigações antes da liberação da licença ambiental. quantidade de obrigações 1 2 3 4 5 frequência 10 6 8 4 1 Com base nessas informações, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-107",
+     "numero": 107,
+     "formato": "CE",
+     "enunciado_extraido": "Se o desvio padrão amostral dos dados é 1,19, então o coeficiente de variação é menor que 50%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-107-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-108",
+     "numero": 108,
+     "formato": "CE",
+     "enunciado_extraido": "No total, mais de 15 empresas esperam licenças ambientais.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-108-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-108-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-109",
+     "numero": 109,
+     "formato": "CE",
+     "enunciado_extraido": "A mediana dos dados é maior ou igual a 3.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-109-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-109-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-110",
+     "numero": 110,
+     "formato": "CE",
+     "enunciado_extraido": "Em média, menos de 3 obrigações são devidas pelas empresas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-110-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-110-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g189",
+   "caderno": "agente-tecnico-economista-cns111-tipo-1.pdf",
+   "materia": "Direito Civil e Empresarial",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-50",
+     "numero": 50,
+     "formato": "ME",
+     "enunciado_extraido": "As práticas ESG (Environmental, Social and Governance) e o fenômeno do greenwashing ganharam relevância no mercado financeiro, influenciando a alocação de recursos em finanças sustentáveis. Sobre o tema, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) O termo greenwashing refere-se à prática de criar uma imagem falsa, exagerada ou enganosa de responsabilidade ambiental por parte de uma organização, com o objetivo de atrair consumidores, investidores ou melhorar sua reputação. ( ) A adoção de critérios ESG está associada à filantropia corporativa, sem relação com a gestão de riscos, com a resiliência empresarial ou com a criação de valor no longo prazo. ( ) Títulos Verdes (Green Bonds) são instrumentos de dívida cujos recursos devem ser destinados a projetos verdes elegíveis, com benefícios ambientais claros, os quais devem ser avaliados e, quando viável, quantificados. As afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "V – V – V.",
+      "B": "V – V – F.",
+      "C": "V – F – V.",
+      "D": "F – V – F.",
+      "E": "F – F – V."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-50-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g190",
+   "caderno": "analista-legislativo-economistae2cns04-tipo-1.pdf",
+   "materia": "Direito Constitucional",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-23",
+     "numero": 23,
+     "formato": "ME",
+     "enunciado_extraido": "O Tribunal de Contas, integrado por sete conselheiros, tem sede na Capital do Estado, quadro próprio de pessoal e jurisdição em todo o território estadual, exercendo, no que couber, as atribuições previstas na Constituição do Estado do Paraná.\n\nDiante do exposto, de acordo com a Constituição do Estado do Paraná e da República e a jurisprudência do Supremo Tribunal Federal, é correto afirmar que",
+     "alternativas_extraidas": {
+      "A": "qualquer cidadão, partido político, associação ou entidade sindical é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado e as decisões fazendárias de última instância, contrárias ao erário, serão apreciadas pelo Tribunal de Contas em grau de recurso.",
+      "B": "os conselheiros do Tribunal de Contas do Estado serão nomeados dentre brasileiros que tenham mais de vinte e cinco e menos de cinquenta e cinco anos de idade, idoneidade moral e reputação ilibada, notórios conhecimentos jurídicos, econômicos, financeiros, contábeis ou de administração pública e mais de cinco anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados.",
+      "C": "os conselheiros do Tribunal de Contas do Estado serão escolhidos dois pelo Governador do Estado, com a aprovação da Assembleia Legislativa, alternadamente, entre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo mesmo Tribunal, segundo os critérios de antiguidade e merecimento.",
+      "D": "os conselheiros do Tribunal de Contas do Estado serão escolhidos dois pelo Governador do Estado, alternadamente, entre auditores, membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo mesmo Tribunal, segundo os critérios de antiguidade e merecimento e livre escolha e cinco pela Assembleia Legislativa.",
+      "E": "os conselheiros do Tribunal de Contas do Estado serão escolhidos quatro pela Assembleia Legislativa e três pelo chefe do Poder Executivo estadual, com a aprovação da Assembleia Legislativa, cabendo ao Governador indicar um dentre auditores e outro dentre membros do Ministério Público, e um terceiro a sua livre escolha."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-23-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g191",
+   "caderno": "area-economico-financeira-contratacoescns202-tipo-1.pdf",
+   "materia": "Direito Constitucional",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-33",
+     "numero": 33,
+     "formato": "ME",
+     "enunciado_extraido": "No âmbito do Estado Alfa, foi editada a Lei nº X, que dispôs sobre o exercício do poder de polícia por esse ente federativo e que cominou a sanção de multa àqueles que incorressem nas infrações ali previstas. Apesar desse diploma normativo estadual ter sido muito elogiado na perspectiva administrativa, era grande a resistência dos seus destinatários em observá-lo, tendo sido proferidos diversos provimentos judiciais, em sede de tutela individual e coletiva, reconhecendo a sua incompatibilidade com a Constituição da República.\n\nÀ luz desse quadro, a Mesa da Assembleia Legislativa do Estado Alfa solicitou que sua procuradoria se manifestasse sobre a possibilidade de a questão ser levada à apreciação do Supremo Tribunal Federal, em sede de controle concentrado de constitucionalidade, de modo que seja requerido o reconhecimento da conformidade constitucional da Lei nº X.\n\nFoi corretamente informado à Mesa que",
+     "alternativas_extraidas": {
+      "A": "deve ser interposto recurso extraordinário.",
+      "B": "deve ser ajuizada reclamação constitucional.",
+      "C": "deve ser ajuizada ação declaratória de constitucionalidade.",
+      "D": "deve ser ajuizada arguição de descumprimento de preceito fundamental.",
+      "E": "a Mesa de Assembleia Legislativa não tem legitimidade para deflagrar o controle alvitrado."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-33-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

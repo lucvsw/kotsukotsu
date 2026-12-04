@@ -1,0 +1,17 @@
+discursiva-ignorada raw/pdf/cebraspe/IRBR_17_DIPLOMACIA/327_IRBR_002_01.PDF
+discursiva-ignorada raw/pdf/cebraspe/IRBR_17_DIPLOMACIA/327_IRBR_001_01.PDF
+discursiva-ignorada raw/pdf/cebraspe/IRBR_18_DIPLOMACIA/409_IRBR002__PAG_14.PDF
+discursiva-ignorada raw/pdf/cebraspe/IRBR_18_DIPLOMACIA/409_IRBR001__PAG_15.PDF
+discursiva-ignorada raw/pdf/cebraspe/IRBR_24_DIPLOMACIA/001_IRBRCACD_001_01.PDF
+discursiva-ignorada raw/pdf/cebraspe/IRBR_24_DIPLOMACIA/001_IRBRCACD_002_01.PDF
+sem-gabarito raw/pdf/cebraspe/SEEC_AUDITOR_19/MATRIZ_504_SEECDF001_JUSTIFICATIVA.PDF
+sem-gabarito raw/pdf/cebraspe/TCE_RO_19/487_TCERO_005_01_MATRIZ.PDF
+discursiva-ignorada raw/pdf/cespe_antigo/IRBR_16_DIPLOMACIA/263_IRBR_DIPL_1F_002_01.PDF
+discursiva-ignorada raw/pdf/cespe_antigo/IRBR_17_DIPLOMACIA/327_IRBR_002_01.PDF
+sem-gabarito raw/pdf/fgv/cmsp23/cns207-consultor-tecnico-legislativo-economiacns207-tipo-1.pdf
+sem-gabarito raw/pdf/fgv/mps12/mpms2012_analista_economia_tipo_01_0.pdf
+sem-gabarito raw/pdf/fgv/pbhadministrativo23/cns104-apg-ciencias-economicascns104-tipo-1.pdf
+sem-gabarito raw/pdf/fgv/pcpi25/perito-criminal-contabilidade-e-economia-cns209-tipo-1.pdf
+poucas-questoes raw/pdf/fgv/sesmt23/cns310-economista-cns310-tipo-1.pdf 7
+discursiva-ignorada raw/pdf/fgv/tcesc26/cns205-auditor-fiscal-de-controle-externo-economia-cns205-tipo-1.pdf
+discursiva-ignorada raw/pdf/fgv/tcm-sp/TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(DR-ECO)_Tipo_1.pdf

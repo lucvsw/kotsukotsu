@@ -1,0 +1,888 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "[ℓ1] A ideia de democracia tem seu nascedouro nas cidades-Estados gregas e consubstancia-se na tomada de decisões mediante a participação direta dos cidadãos. Como se [ℓ4] pode depreender, o conceito era restrito, pois excluía, por exemplo, as mulheres e os escravos. Na trajetória da Grécia, com sua experiência de democracia primária ou de assembleia, [ℓ7] ao mundo moderno, alguns fatores se apresentaram como inviabilizadores da participação política direta: número de cidadãos, extensão territorial e tempo (noção cada vez mais [ℓ10] modificada diante dos avanços tecnológicos).\n\nDiante da impossibilidade de reunião de todos os envolvidos — aqueles que, de alguma forma, sentem os [ℓ13] reflexos das decisões tomadas — e sendo cada vez mais urgente a tomada de decisões em tempo recorde, identificou-se a necessidade de eleger representantes. Assim nasceu a [ℓ16] democracia representativa, com seus prós e contras.\n\nA rigor, em uma sociedade composta de milhares de pessoas, apenas mediante a representação por um grupo [ℓ19] escolhido é possível que os diferentes interesses se façam presentes no momento de decidir; porém, é certo que nem sempre esse grupo representa os interesses do todo e nem [ℓ22] sempre todos os interesses de uma sociedade plural chegam a ter representantes, ficando alguns alijados do processo decisório. Um governo que se propõe como democrático busca [ℓ25] estabelecer mecanismos para que sejam garantidas ao máximo as possibilidades de os cidadãos participarem das decisões políticas, mas há um “lado sombrio”, identificado por Robert [ℓ28] Dahl nos seguintes termos: “sob um governo representativo, muitas vezes os cidadãos delegam imensa autoridade arbitrária para decisões de importância extraordinária.”. Segundo o autor, [ℓ31] as eleições periódicas garantem certo compromisso dos representantes com os representados, obrigam as elites a “manter um olho na opinião do povo”. Apesar do “lado [ℓ34] sombrio”, a democracia alicerçada sobre o pilar da eleição periódica de representantes é a única viável nos Estados contemporâneos.\n\nTatiana de Carvalho Camilher. O papel da defensoria pública para a inclusão social rumo à concretização do estado democrático de direito. Internet: <www.conpedi.org> (com adaptações).",
+  "t1": "[ℓ1] Nenhuma ação educativa pode prescindir de uma reflexão sobre o homem e de uma análise sobre suas condições culturais. Não há educação fora das sociedades humanas e não [ℓ4] há homens isolados. O homem é um ser de raízes espaçotemporais. De forma que ele é, na expressão feliz de Marcel, um ser “situado e temporalizado”. A instrumentação da [ℓ7] educação — algo mais que a simples preparação de quadros técnicos para responder às necessidades de desenvolvimento de uma área — depende da harmonia que se consiga entre a [ℓ10] vocação ontológica desse “ser situado e temporalizado” e as condições especiais dessa temporalidade e dessa situacionalidade.\n\n[ℓ13] Se a vocação ontológica do homem é a de ser sujeito e não objeto, ele só poderá desenvolvê-la se, refletindo sobre suas condições espaçotemporais, introduzir-se nelas de maneira [ℓ16] crítica. Quanto mais for levado a refletir sobre sua situacionalidade, sobre seu enraizamento espaçotemporal, mais “emergirá” dela conscientemente “carregado” de compromisso [ℓ19] com sua realidade, da qual, porque é sujeito, não deve ser simples espectador, mas na qual deve intervir cada vez mais.\n\nPaulo Freire. Educação e mudança. 2.ª ed. Rio de Janeiro: Paz e Terra, 1979, p. 61 (com adaptações). Julgue os itens seguintes, referentes às ideias e a aspectos linguísticos do texto acima.",
+  "t2": "[ℓ1] O Censo Escolar da Educação Básica de 2013 revela que, desde 2010, o número de matrículas em educação integral no ensino fundamental cresceu 139%, chegando a 3,1 milhões [ℓ4] o número de estudantes matriculados na educação básica. Só no último ano, o crescimento foi de 45,2%.\n\nO aumento do número de alunos no ensino integral é [ℓ7] atribuído ao Programa Mais Educação, criado pelo Ministério da Educação para incentivar as secretarias estaduais e municipais de educação, com a transferência de recursos [ℓ10] federais, a oferecer a educação integral. É considerada educação integral a jornada escolar com sete ou mais horas de duração.\n\n[ℓ13] “Esses números demonstram o esforço que está sendo feito e mostram que já temos resultados”, disse o ministro da Educação, para quem a expansão do ensino integral é um dos [ℓ16] grandes destaques do censo. “A meta de ensino integral do Plano Nacional de Educação, de 25% dos alunos estarem no ensino integral, é factível se continuarmos com esse esforço”, [ℓ19] complementou.\n\nDe acordo com o ministro, os dados do censo evidenciam o resultado das políticas públicas e dos programas [ℓ22] governamentais dedicados à ampliação da oferta educacional. “Em médio e longo prazo, as políticas públicas voltadas para o processo educacional começam a surtir efeito no censo”, [ℓ25] afirmou.\n\nCenso revela crescimento no ensino integral. fev./2014.\n\nInternet: <www.portal.inep.gov.br> (com adaptações). No que se refere aos aspectos sintáticos e semânticos do texto acima, julgue os itens que se seguem.",
+  "t3": "[ℓ1] Nós, seres humanos, somos seres sociais: vivemos nosso cotidiano em contínua imbricação com o ser de outros. Isso, em geral, admitimos sem reservas. Ao mesmo tempo, [ℓ4] seres humanos, somos indivíduos: vivemos nosso ser cotidiano como um contínuo devir de experiências individuais intransferíveis. Isso admitimos como algo indubitável. Ser [ℓ7] social e ser individual parecem condições contraditórias da existência. De fato, boa parte da história política, econômica e cultural da humanidade, particularmente durante os últimos [ℓ10] duzentos anos no ocidente, tem a ver com esse dilema. Assim, distintas teorias políticas e econômicas, fundadas em diferentes ideologias do humano, enfatizam um aspecto ou outro dessa [ℓ13] dualidade, seja reclamando uma subordinação dos interesses individuais aos interesses sociais, ou, ao contrário, afastando o ser humano da unidade de sua experiência cotidiana. Além [ℓ16] disso, cada uma das ideologias em que se fundamentam essas teorias políticas e econômicas constitui uma visão dos fenômenos sociais e individuais que pretende firmar-se em uma [ℓ19] descrição verdadeira da natureza biológica, psicológica ou espiritual do humano.\n\nHumberto Maturana. Biologia do fenômeno social: a ontologia da realidade. Miriam Graciano (Trad.). Belo Horizonte: UFMG, 2002, p. 195 (com adaptações). A respeito da organização das estruturas linguísticas e das ideias do texto, julgue os itens a seguir.",
+  "t4": "[ℓ1] As diferenças de classes vão ser estabelecidas em dois níveis polares: classe privilegiada e classe não privilegiada. Nessa dicotomia, um leitor crítico vai perceber que se trata de [ℓ4] um corte epistemológico, na medida em que fica óbvio que classificar por extremos não reflete a complexidade de classes da sociedade brasileira, apesar de indicar os picos. Em cada um [ℓ7] dos polos, outras diferenças se fazem presentes, mas preferimos alçar a dicotomia maior que tanto habita o mundo das estatísticas quanto, e principalmente, o mundo do [ℓ10] imaginário social. Estudos a respeito de riqueza e pobreza ora dão quitação a classes pela forma quantitativa da ordem do ganho econômico, ora pelo grau de consumo na sociedade [ℓ13] capitalista, ora pela forma de apresentação em vestuário, ora pela violência de quem não tem mais nada a perder e assim por diante. O imaginário, em sua organização dinâmica e com sua [ℓ16] capacidade de produzir imagens simbólicas e estereótipos, maneja representações que possibilitam pôr ordem no caos. O imaginário, acionado pela imaginação individual, é [ℓ19] pluriespacial e, na interação social, constrói a memória, a história museológica. Mesmo que possamos pensar que estereótipos são resultado de matrizes, a cultura é dinâmica, [ℓ22] porquanto símbolos e estereótipos são olhados e ressignificados em determinado instante social.\n\nDina Maria Martins Ferreira. Não pense, veja. São Paulo: Fapesp&Annablume, p. 62 (com adaptações). Com base na organização das ideias e nos aspectos gramaticais do texto acima, julgue os itens que se seguem.",
+  "t5": "[ℓ1] A característica central da modernidade, não seria demais repetir, é a institucionalização do universalismo — e seu duplo, a igualdade — como princípio organizador da esfera [ℓ4] pública. Com base nesse pressuposto, argumento que, em nossa sociedade, na esfera pública, duas formas de particularismo — o das diferenças e o das relações pessoais — se reforçam e se [ℓ7] articulam em diversas arenas e situações, na produção e reprodução de desigualdades sociais e simbólicas. O particularismo das diferenças produz exclusão social e [ℓ10] simbólica, dificultando os sentimentos de pertencimento e interdependência social, necessários para a efetiva institucionalização do universalismo na esfera pública. [ℓ13] O particularismo das relações pessoais atravessa os novos arranjos institucionais que vêm sendo propostos como mecanismos de construção de novas formas de sociabilidade e [ℓ16] ação coletiva na esfera pública. Finalmente, considero que, embora a formação de novos sujeitos sociais e políticos e de arenas de participação da sociedade na formulação e gestão das [ℓ19] políticas públicas traga as marcas de nossa trajetória histórica, constitui, ao mesmo tempo, possibilidade aberta para outra equação entre universalismo e particularismo na sociedade [ℓ22] brasileira.\n\nJeni Vaitsman. Desigualdades sociais e particularismos na sociedade brasileira. In: Cadernos de Saúde Pública, Rio de Janeiro, n.º 18 (Suplemento), p. 38 (com adaptações). Julgue os seguintes itens, a respeito dos sentidos e da organização do texto acima.",
+  "t6": "[ℓ1] Hipermodernidade é o termo usado para denominar a realidade contemporânea, caracterizada pela cultura do excesso, do acréscimo sempre quantitativo de bens materiais, [ℓ4] de coisas consumíveis e descartáveis. Dentro desse contexto, todas as interações humanas, marcadas pela doença crônica da falta de tempo disponível e da ausência de autêntica integração [ℓ7] existencial, se tornam intensas e urgentes. O movimento da vida passa a ser uma efervescência constante e as mudanças a ocorrer em ritmo quase esquizofrênico, determinando os [ℓ10] valores fugidios de uma ordem temporal marcada pela efemeridade. Como tentativas de acompanhar essa velocidade vertiginosa que marca o processo de constituição da sociedade [ℓ13] hipermoderna, surge a flexibilidade do mundo do trabalho e a fluidez das relações interpessoais. O indivíduo da “cultura” tecnicista vivencia uma situação paradoxal: ao mesmo tempo [ℓ16] em que lhe são ofertados continuamente os recursos para que possa gozar efetivamente as dádivas materiais da vida, ocorre, no entanto, a impossibilidade de se desfrutar [ℓ19] plenamente desses recursos.\n\nRenato Nunes Bittencourt. Consumo para o vazio existencial.\n\nIn: Filosofia, ano V, n. 48, p. 46-8 (com adaptações). Julgue os itens a seguir, com relação às ideias e aspectos linguísticos do texto.",
+  "t7": "Texto para os itens de 1 a 15 Trecho de entrevista concedida por Lígia Giovanella (LG) à revista Veja (VJ).\n\n[ℓ1] VJ – Por que o Brasil investe pouco?\n\nLG – Temos limites nas nossas políticas econômicas, além de disputas sociais e políticas que atrapalham a discussão [ℓ4] sobre a quantidade de recursos. Sabemos que um Sistema Único de Saúde (SUS) de qualidade e com oferta universal de serviços aumentaria a disposição da classe média em contribuir com o [ℓ7] pagamento de impostos que financiam o sistema. Atualmente, há baixa disposição porque a classe média não utiliza o serviço e porque os serviços não são completamente universalizados.\n\n[ℓ10] VJ – O SUS corre o risco de se tornar inviável? O que precisa ser feito para que não ocorra um colapso no sistema público?\n\n[ℓ13] LG – Não acredito que haja risco iminente de colapso do SUS, mas as escolhas que fizermos a partir de agora podem levar à construção de diferentes tipos de sistema, a exemplo de uma [ℓ16] política mais direcionada a parcelas mais pobres da população ou um sistema sem acesso universal. O SUS terá de responder às mudanças sociais. Com a melhoria da situação econômica de uma [ℓ19] parcela da sociedade, precisará atender a expectativas da nova classe média baixa.\n\nVJ – Além de aumentar o investimento, o que mais é [ℓ22] importante?\n\nLG – Outro desafio é estabelecer prioridades para o modelo assistencial. Atualmente, a cobertura de atenção básica, [ℓ25] por meio do programa Saúde da Família, alcança apenas 50% da população. É preciso que haja uma ampliação sustentada, de modo a atingir 80% da população. Já estamos em um momento [ℓ28] avançado no SUS, em que é necessário dar à população garantias explícitas de que os serviços irão funcionar. Além disso, o Brasil precisa intensificar a formação de médicos especializados em [ℓ31] medicina de família e comunidade.\n\nNatalia Cuminale. Desafios brasileiros. Brasil precisa dobrar gasto em saúde, diz especialista. Internet: <http://veja.abril.com.br> (com adaptações). No que diz respeito à organização das ideias no texto, julgue os itens que se seguem.",
+  "t8": "Texto para os itens de 1 a 10 [ℓ1] O DataSenado realizou uma pesquisa no mínimo intrigante, mesmo porque chegou à conclusão de que 85% dos brasileiros se interessam por política. Isso não significa [ℓ4] ativismo político. No período de campanha eleitoral, as atenções são maiores, até porque do cidadão exige-se que se manifeste por meio do voto. A influência e o estímulo com [ℓ7] temas políticos acabam atraindo a atenção.\n\nOs dados da pesquisa revelam que os homens são os mais interessados, embora as mulheres os sigam de perto. [ℓ10] Outra constatação é a de que a importância da política também está ligada à idade, à renda e à escolaridade. Foi o que revelou a amostragem. Pessoas mais velhas e com maior nível [ℓ13] educacional demonstraram mais atenção ao assunto.\n\nDenúncias e desvios envolvendo políticos revelam interesse, mas apenas a partir do momento em que decisões são [ℓ16] tomadas e as pessoas começam a perceber que essas decisões influenciam seu cotidiano é que a política passa a ser priorizada. O fato de o acesso à informação ter-se tornado mais [ℓ19] abrangente, permitindo acompanhar discussões inclusive via computador, também desempenha papel relevante para o resultado revelado na pesquisa.\n\n[ℓ22] Tudo isso trouxe a política para mais perto do cidadão, mas, embora haja interesse, como mostrou a pesquisa, a atenção continua limitada a temas polêmicos, sem um [ℓ25] acompanhamento periódico.\n\nA situação começa, pelo visto, a mudar e a política começa a atrair maior atenção, e isso é altamente positivo, [ℓ28] porque muitos atos inescrupulosos estão sendo sustentados por desatenção e desinteresse do cidadão.\n\nInternet: <www.pauloalceu.com.br> (com adaptações). Considerando as ideias do texto acima, julgue os itens a seguir.",
+  "t9": "[ℓ1] Inovar é recriar de modo a agregar valor e incrementar a eficiência, a produtividade e a competitividade nos processos gerenciais e nos produtos e serviços das organizações. Ou seja, [ℓ4] é o fermento do crescimento econômico e social de um país. Para isso, é preciso criatividade, capacidade de inventar e coragem para sair dos esquemas tradicionais. Inovador é o [ℓ7] indivíduo que procura respostas originais e pertinentes em situações com as quais ele se defronta. É preciso uma atitude de abertura para as coisas novas, pois a novidade é catastrófica [ℓ10] para os mais céticos. Pode-se dizer que o caminho da inovação é um percurso de difícil travessia para a maioria das instituições. Inovar significa transformar os pontos frágeis de [ℓ13] um empreendimento em uma realidade duradoura e lucrativa. A inovação estimula a comercialização de produtos ou serviços e também permite avanços importantes para toda a sociedade. [ℓ16] Porém, a inovação é verdadeira somente quando está fundamentada no conhecimento. A capacidade de inovação depende da pesquisa, da geração de conhecimento. [ℓ19] É necessário investir em pesquisa para devolver resultados satisfatórios à sociedade. No entanto, os resultados desse tipo de investimento não são necessariamente recursos financeiros [ℓ22] ou valores econômicos, podem ser também a qualidade de vida com justiça social.\n\nLuís Afonso Bermúdez. O fermento tecnológico. In: Darcy.\n\nRevista de jornalismo científico e cultural da Universidade de Brasília, novembro e dezembro de 2009, p. 37 (com adaptações). Considerando a organização das ideias e estruturas linguísticas do texto, julgue os seguintes itens.",
+  "t10": "Texto para as questões de 3 a 5\n\n[ℓ1] O Plano de Desenvolvimento da Educação (PDE) condicionou o apoio técnico e financeiro do Ministério da Educação (MEC) à assinatura, pelos estados, pelo Distrito [ℓ4] Federal e pelos municípios, do plano de metas Compromisso Todos pela Educação. Depois da adesão ao Compromisso, os entes federativos devem elaborar o plano de ações articuladas [ℓ7] (PAR). Todos os 5.563 municípios, os 26 estados e o Distrito Federal aderiram ao Compromisso.\n\nO PAR, planejamento multidimensional da política de [ℓ10] educação que os municípios, os estados e o DF devem fazer para um período de quatro anos, coordenado pela secretaria municipal/estadual de educação, deve ser elaborado com a [ℓ13] participação de gestores, de professores e da comunidade local.\n\nPara ajudar os municípios e os estados na elaboração dos planos, o MEC oferece um roteiro de ações com pontuação [ℓ16] de um a quatro, treze tipos de tabelas com dados demográficos e do censo escolar de cada ente federativo e informações sobre o preenchimento dos dados. Os itens pontuados pelo [ℓ19] município/estado com os números um e dois representam suas maiores prioridades. A formação de professores, por exemplo, aparece na maioria dos planos apresentados ao MEC com os [ℓ22] números um e dois. A maior parte dos municípios com PAR pronto tem interesse na construção de creches e na melhoria da infraestrutura das escolas urbanas e rurais, ações que dependem [ℓ25] de assistência técnica e, principalmente, da transferência de recursos federais aos municípios.\n\nCom o objetivo de implantar o PAR, o MEC tomou [ℓ28] duas providências: fez parceria com dezessete universidades públicas e com o Centro de Estudos e Pesquisas em Educação e Cultura e Ação Comunitária para que essas instituições [ℓ31] auxiliem as prefeituras nas tarefas de diagnóstico e elaboração dos planos e contratou uma equipe de consultores, que foi aos municípios prioritários — aqueles com os mais baixos índices [ℓ34] de desenvolvimento da educação básica (IDEB) — para dar assistência técnica local. Além disso, alguns estados assumiram o compromisso de ajudar seus municípios no diagnóstico e na [ℓ37] elaboração dos planos.\n\nA dinâmica do PAR tem três etapas. O diagnóstico da realidade da educação e a elaboração do plano são as primeiras [ℓ40] etapas e estão na esfera do município/estado. A terceira etapa é a análise técnica, feita pela Secretaria de Educação Básica do Ministério da Educação e pelo FNDE. Depois da análise [ℓ43] técnica, o município assina um termo de cooperação com o MEC, do qual constam os programas aprovados e classificados segundo a prioridade municipal. O termo de cooperação [ℓ46] detalha a participação do MEC — que pode ser com assistência técnica por um período ou pelos quatro anos do PAR e assistência financeira. Para a transferência de recursos, o [ℓ49] município deve assinar um convênio, que é analisado, antes da aprovação, a cada ano.\n\nInternet: <www.fnde.gov.br> (com adaptações).",
+  "t11": "[ℓ1] A política brasileira de contratações públicas sustentáveis é uma iniciativa para valorizar a compra de produtos que utilizem, em todas as etapas do ciclo de vida, [ℓ4] critérios ambientais, econômicos e sociais. Dessa maneira, o governo federal transforma suas aquisições em instrumentos de proteção à natureza.\n\n[ℓ7] No Brasil, essa política iniciou-se em 2010, ano em que os órgãos públicos federais começaram a utilizar critérios de sustentabilidade em suas licitações. Isso foi motivado pela [ℓ10] entrada em vigor da Instrução Normativa n.º 1, editada pela Secretaria de Logística e Tecnologia da Informação.\n\nNesse mesmo ano, o catálogo de materiais do Portal [ℓ13] de Compras do Governo Federal também passou a realizar o cadastro de produtos considerados sustentáveis. Atualmente, mais de setecentos itens recebem essa classificação.\n\n[ℓ16] Em 2012, a política de contratações sustentáveis ganhou impulso com o Decreto n.º 7.746. Pela regulamentação, os órgãos e entidades da administração pública federal direta, [ℓ19] autárquica e fundacional podem adquirir bens e contratar serviços e obras considerando critérios e práticas de sustentabilidade.\n\n[ℓ22] As compras públicas sustentáveis feitas no primeiro trimestre de 2012 somam R$ 12 milhões, de acordo com o Ministério do Planejamento, Orçamento e Gestão. O valor [ℓ25] negociado nesse período representa 83% do total comprado em 2011 (R$ 14,5 milhões) e 61% a mais do que o total adquirido de 2010 (R$ 7,5 milhões), quando começou a política de [ℓ28] “licitações sustentáveis”. O objetivo da política é usar o poder de compra do governo federal para incentivar a produção de mercadorias que não prejudiquem o meio ambiente.\n\n[ℓ31] Desde a implantação da norma para regulamentar as compras sustentáveis, em janeiro de 2010, até março de 2012, o governo federal realizou 1.490 licitações, pelo sistema [ℓ34] integrado de administração de serviços gerais, utilizando itens com essa classificação. Desde o início dessa política de compras, a administração pública federal já investiu mais de [ℓ37] R$ 34 milhões na aquisição desses produtos.\n\nInternet: <www.brasil.gov.br> (com adaptações).",
+  "t12": "[ℓ1] A necessidade de estabelecimento de mecanismos que permitissem o devido conhecimento e a correta e adequada gestão de recursos de empresas e de organismos públicos [ℓ4] (função muitas vezes centralizada em pessoa de confiança do detentor do poder central) levou, em um processo histórico, ao surgimento do que hoje conhecemos como orçamento.\n\n[ℓ7] Com estudos, observação e acompanhamento do exercício da função administrativa do Estado, diversas foram as propostas de técnicas de manejo do dinheiro arrecadado da [ℓ10] sociedade, seja quanto à forma de classificação dos recursos disponibilizados, seja quanto ao processo decisório de sua realocação, sem que se deixasse de lado a discussão sobre [ℓ13] mecanismos de fiscalização e controle da sociedade para com aqueles que devem gerir seus recursos.\n\nA iniciativa legal do procedimento de elaboração da [ℓ16] peça orçamentária, a partir de propostas, em tese, discutidas e avaliadas com a sociedade, cabe ao chefe do Poder Executivo. Os projetos devem ser submetidos ao Poder Legislativo e [ℓ19] aprovados por ele, além de sancionados pelo chefe do Poder Executivo. Assim, os perímetros do gasto estatal diante das previsões de políticas públicas escolhidas e decididas estarão [ℓ22] traçados.\n\nImporta mencionar que, na prática, há momentos temporais distintos. O primeiro refere-se ao planejamento de [ℓ25] eventos futuros, calcados em previsões de arrecadações (também futuras), já que o orçamento é elaborado, em tese, com lastro em parâmetros previamente discutidos e debatidos. [ℓ28] O segundo refere-se à execução do que foi planejado, o que implica a efetiva arrecadação e o correto manejo dos recursos obtidos.\n\nLuiz Fernando Rodrigues Pinto Junior. Orçamento público e improbidade administrativa. Internet: <www.mp.sp.gov.br> (com adaptações).",
+  "t13": "[ℓ1] Caso você ainda não saiba, os carros representam o grande vilão da poluição mundial, poluindo até mais do que as indústrias. Consciente disso, uma comunidade alemã [ℓ4] decidiu ter uma vida sem automóveis. Nas ruas de Vauban, os carros estão totalmente ausentes, com exceção da rua principal, por onde passa o bonde para o centro de Freiburg.\n\n[ℓ7] O recado é claro. As pessoas querem deixar de usar o carro e levar uma vida mais saudável, mas é preciso que as autoridades se comprometam a estimular a prática do [ℓ10] ciclismo e outros transportes alternativos. Por enquanto, no Brasil, podemos sonhar com um futuro em que automóveis, pedestres e governantes respeitem o ciclista. Que sonho [ℓ13] bonito!\n\nInternet: <www.meioambienteurgente.blogger.com.br> (com adaptações). Com relação às estruturas linguísticas do texto acima, julgue os seguintes itens.",
+  "t14": "[ℓ1] As políticas públicas urbanas, até a década de 70, eram reações, por parte do governo federal, ao êxodo rural que o país vinha sofrendo. Essas políticas eram, em sua [ℓ4] maioria, voltadas para a infraestrutura urbana, a saber: habitação e saneamento. Na década de 70, foram elaboradas políticas de ordenamento urbano, por parte do governo [ℓ7] federal, a fim de se definir e fomentar o ordenamento das regiões metropolitanas.\n\nEm 1988, uma nova Constituição foi elaborada e [ℓ10] definiu o município como um ente federativo, além de promover a descentralização da receita tributária. Assim, o federalismo começava a se delinear no país, à medida que [ℓ13] se descentralizava o poder estatal. Dessa forma, a partir de 1988, começou a ocorrer um repasse de renda; do governo federal para os estaduais, e estes a repassam aos municípios. [ℓ16] Além disso, com a nova Constituição, os municípios ganharam o poder de legislar, de tributar seus próprios impostos e, por fim, de ordenar o solo urbano.\n\nMarcelo Marcondes. Planejamento urbano: existente ou inexistente. In: Geografia: conhecimento prático. São Paulo:\n\nscala ducacional, 2009, n.º 25, p. 58 (com adaptações). Julgue os itens seguintes quanto às estruturas linguísticas e aos sentidos do texto acima."
+ },
+ "questoes": [
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-7",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Assinale a opção correta de acordo com as ideias apresentadas no texto.",
+   "alternativas": {
+    "A": "A escolha de representantes no sistema de governo democrático garante o atendimento às necessidades de toda a população.",
+    "B": "O “lado sombrio” (R.27) do governo democrático é assim denominado porque, nesse regime, os interesses dos cidadãos podem estar sob a responsabilidade de indivíduos detentores de poder excepcional.",
+    "C": "Da argumentação do texto, conclui-se que a realização de eleições periódicas garante que os representantes escolhidos cumpram os compromissos assumidos com os seus representados.",
+    "D": "Nos dias de hoje, fatores como contingente populacional e extensão territorial não obstam a participação direta dos cidadãos nas decisões governamentais.",
+    "E": "A democracia representativa derivou da negligência de certos grupos da sociedade nas decisões do Estado."
+   },
+   "gabarito": "B",
+   "explicacao": "Segundo a citação de Robert Dahl, o 'lado sombrio' está em que os cidadãos muitas vezes 'delegam imensa autoridade arbitrária para decisões de importância extraordinária'. Ou seja, seus interesses ficam nas mãos de representantes com poder excepcional (B). A e C trocam 'nem sempre' e 'certo compromisso' por garantia plena. D contraria o texto, que aponta população e território como fatores que inviabilizam a participação direta. E inventa a origem da representação, que o texto atribui à impossibilidade de reunir todos os envolvidos.",
+   "conteudo_anterior": "Na interpretação de textos argumentativos, as opções devem ser comparadas com a posição do autor, atentando para o grau de certeza das afirmações: enunciados que apresentam como garantia o que o texto trata como possibilidade ou tendência não têm respaldo textual. Citações de autores servem de apoio à tese do texto e devem ser lidas em seu contexto. Deve-se distinguir o que o texto afirma sobre a democracia representativa, a participação popular e os limites desse sistema do que é mera extrapolação.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-8",
+   "topico": "Pontuação",
+   "enunciado": "Com relação à estrutura do texto e ao vocabulário nele empregado, assinale a opção correta.",
+   "alternativas": {
+    "A": "A palavra indivíduos está implícita logo após o vocábulo “alguns” no trecho “ficando alguns alijados do processo decisório” (R.23-24).",
+    "B": "A substituição de “sobre” (R.34) por sob alteraria o sentido original do texto, mas manteria sua coerência e sua correção gramatical.",
+    "C": "O trecho entre travessões nas linhas 12 e 13 explica a expressão “todos os envolvidos” (R.11-12).",
+    "D": "O vocábulo “recorde” (R.14) também poderia ser corretamente grafado com acento — récorde.",
+    "E": "A substituição de “composta de” (R.17) por constituída de acarretaria prejuízo de sentido ao texto."
+   },
+   "gabarito": "C",
+   "explicacao": "Os travessões isolam 'aqueles que, de alguma forma, sentem os reflexos das decisões tomadas', que explica quem são 'todos os envolvidos' (C). Em A, o termo implícito após 'alguns' é 'interesses', não 'indivíduos'. Em B, 'alicerçada sob o pilar' tornaria a frase incoerente. Em D, 'recorde' é paroxítona e não leva acento ('récorde' é forma não abonada). Em E, 'composta de' e 'constituída de' são equivalentes.",
+   "conteudo_anterior": "Esta questão cobra a leitura atenta do vocabulário e da estrutura do texto. Travessões e vírgulas duplas isolam termos intercalados, como apostos e explicações, que esclarecem a expressão anterior. Em ortografia, \"recorde\" é paroxítona terminada em -e e não leva acento, e a troca de preposições como \"sobre\" e \"sob\" altera o sentido. Palavras como \"composta de\" e \"constituída de\" podem ser sinônimas, e termos omitidos (elipse) devem ser recuperados pelo contexto.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-9",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Considerando as estruturas do texto, assinale a opção correta no que diz respeito à concordância.",
+   "alternativas": {
+    "A": "A alteração de “sejam garantidas” (R.25) para seja garantido não interfere na correção gramatical do período.",
+    "B": "As formas verbais “garantem” (R.31) e “obrigam” (R.32) concordam com “eleições periódicas” (R.31).",
+    "C": "A inserção da forma verbal manterem no lugar de “manter”, em “manter um olho na opinião do povo” (R.33), acarretaria prejuízo sintático ao texto.",
+    "D": "A oração existia alguns fatores inviabilizadores parafraseia de modo gramaticalmente correto o trecho “alguns fatores se apresentaram como inviabilizadores” (R.7-8).",
+    "E": "Ainda que o vocábulo “necessidade” (R.15) estivesse flexionado no plural, a forma verbal “identificou” (R.14) deveria permanecer no singular."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'as eleições periódicas garantem certo compromisso [...], obrigam as elites...', os dois verbos têm o mesmo sujeito, 'eleições periódicas' (B). Em A, o sujeito de 'sejam garantidas' é 'as possibilidades', e o singular masculino seria erro. Em C, o infinitivo com sujeito próprio ('as elites') admite a flexão 'manterem'. Em D, 'existir' é pessoal e exigiria 'existiam'. Em E, 'identificou-se' está na voz passiva sintética: com 'necessidades' o verbo iria para o plural ('identificaram-se').",
+   "conteudo_anterior": "Na concordância verbal, o verbo concorda em número e pessoa com o sujeito, que pode ser posposto ou composto. Verbos na voz passiva sintética ou analítica concordam com o sujeito paciente. Verbos como \"existir\" são pessoais e concordam com o sujeito, ao contrário de \"haver\" no sentido de existir, que é impessoal. O infinitivo pode ser flexionado quando tem sujeito próprio, e dois verbos ligados ao mesmo sujeito mantêm a mesma flexão.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-1",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O termo “prescindir”, no primeiro período do texto, tem acepção de abster-se, abdicar.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Nenhuma ação educativa pode prescindir de uma reflexão sobre o homem', 'prescindir de' significa dispensar, passar sem, abster-se de, renunciar a. O sentido de 'abster-se, abdicar' atribuído no item é compatível: nenhuma ação educativa pode abrir mão dessa reflexão.",
+   "conteudo_anterior": "Em questões de semântica, o sentido de uma palavra se define pelo contexto em que aparece. O verbo \"prescindir\" é transitivo indireto, regido da preposição \"de\", e tem o sentido de dispensar, passar sem algo, o que difere de \"precisar\" ou \"depender\". Para avaliar uma substituição, teste se o termo proposto mantém o sentido da frase e a regência exigida.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-2",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No último período do texto, o pronome relativo preposicionado “na qual” completa o sentido de “intervir” e retoma o termo “sua realidade”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em '...compromisso com sua realidade, da qual [...] não deve ser simples espectador, mas na qual deve intervir cada vez mais', o verbo 'intervir' rege a preposição 'em' (intervir em algo). Por isso o relativo vem preposicionado: 'na qual' funciona como complemento de 'intervir' e retoma 'sua realidade'.",
+   "conteudo_anterior": "O pronome relativo (que, o qual, cujo, onde) retoma um antecedente e exerce função sintática na oração que introduz. Quando o verbo ou nome da oração relativa exige preposição, ela vem antes do relativo (\"na qual\", \"da qual\", \"com o qual\"). Assim, o verbo \"intervir\" é regido da preposição \"em\", e essa regência determina a preposição que acompanha o pronome relativo.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-3",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No segundo período do texto, a forma verbal “há”, em suas duas ocorrências (R.3 e 4), tem sentido de existir e poderia ser substituída por existe, sem prejuízo da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Não há educação [...] e não há homens isolados', 'haver' significa existir e é impessoal, ficando no singular. 'Existir' é pessoal e concorda com o sujeito: 'não existe educação', mas 'não existem homens isolados'. Trocar as duas ocorrências por 'existe' geraria erro de concordância na segunda.",
+   "conteudo_anterior": "O verbo \"haver\" no sentido de existir é impessoal: fica sempre na terceira pessoa do singular, pois não tem sujeito. O verbo \"existir\" é pessoal e concorda com o sujeito em número (\"existe um problema\", \"existem problemas\"). Por isso a troca entre \"haver\" e \"existir\" exige adaptar a flexão ao termo que passa a ser sujeito.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-4",
+   "topico": "Pontuação",
+   "enunciado": "No primeiro parágrafo, a substituição dos travessões por parênteses (R.7 e 9) manteria a correção gramatical e o sentido original do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os travessões isolam o comentário intercalado 'algo mais que a simples preparação de quadros técnicos [...]', que explica o que se entende por instrumentação da educação. Parênteses também servem para isolar intercalações explicativas, então a troca mantém a correção e o sentido, mudando apenas o grau de destaque.",
+   "conteudo_anterior": "Travessões duplos e parênteses podem isolar termos intercalados, como explicações, comentários e apostos. Os travessões dão mais destaque ao trecho, e os parênteses, um tom de informação acessória. A substituição de um sinal pelo outro é possível quando o trecho isolado é uma intercalação, desde que a estrutura da frase não mude e as regras de pontuação ao redor continuem respeitadas.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-5",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "O termo “porque” (R.19) poderia, sem prejuízo para a correção gramatical e o sentido do texto, ser substituído por por que.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'da qual, porque é sujeito, não deve ser simples espectador', 'porque' é conjunção causal (= pois, uma vez que) e se escreve junto. 'Por que' separado é preposição + pronome interrogativo ou relativo (= por qual motivo, pelo qual), o que não cabe aqui. A troca seria incorreta.",
+   "conteudo_anterior": "Os quatro \"porquês\" têm usos distintos. \"Porque\" (junto, sem acento) é conjunção causal ou explicativa, equivalente a \"pois\". \"Por que\" (separado) é a preposição \"por\" mais o pronome interrogativo ou relativo (por qual motivo, pelo qual). \"Porquê\" (junto, com acento) é substantivo precedido de artigo, e \"por quê\" (separado, com acento) aparece em fim de frase. Para escolher a grafia, identifique a função da expressão na oração.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o texto, a educação deve considerar não apenas o homem, mas também o contexto em que ele vive, levando-o a refletir sobre sua realidade e atuar sobre ela na condição de sujeito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que a ação educativa exige 'uma reflexão sobre o homem e uma análise sobre suas condições culturais', pois o homem é 'situado e temporalizado'. Afirma também que ele, refletindo sobre suas condições, deve introduzir-se nelas criticamente e nelas 'intervir cada vez mais', porque 'é sujeito' e não 'simples espectador'. O item resume fielmente essas ideias.",
+   "conteudo_anterior": "Em interpretação de texto, a questão pede que se verifique se a ideia apresentada corresponde ao que o autor afirma, ainda que com outras palavras. Um resumo fiel mantém as relações entre as ideias do texto (por exemplo, entre o ser humano, seu contexto e sua atuação sobre a realidade), sem acrescentar nem omitir elementos essenciais. Localize no texto os trechos sobre o assunto e compare o sentido com a afirmação.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-7",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "O termo “para” (R.8) introduz ideia de finalidade e poderia ser substituído, sem prejuízo para a correção gramatical e o sentido original do texto, por afim de.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'criado pelo Ministério da Educação para incentivar as secretarias', 'para' indica finalidade e poderia ser trocado pela locução 'a fim de', escrita separada. 'Afim', junto, é adjetivo que significa semelhante, próximo ou relacionado ('áreas afins'). A forma proposta no item é incorreta.",
+   "conteudo_anterior": "A preposição \"para\" pode introduzir finalidade, e sua substituição por locuções equivalentes exige atenção à grafia. \"A fim de\" (três palavras, com \"a\" preposição) é locução prepositiva de finalidade. \"Afim\" (junto) é adjetivo que significa semelhante, relacionado, como em \"áreas afins\". Ao avaliar uma troca, verifique se a forma proposta existe com aquele valor na língua padrão.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-8",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O termo ‘factível’ (R.18), que equivale, no texto, a algo que pode acontecer ou ser feito, poderia ser substituído por exequível, sem provocar alterações semânticas no texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'A meta [...] é factível se continuarmos com esse esforço', 'factível' significa que pode ser feito ou realizado. 'Exequível' tem o mesmo sentido (que pode ser executado), de modo que a substituição não altera o significado nem a correção.",
+   "conteudo_anterior": "Questões de substituição lexical pedem que se avalie se o novo termo mantém o sentido que a palavra tem no contexto. \"Factível\" é aquilo que se pode fazer ou realizar, e há outros adjetivos de sentido próximo na língua, como \"viável\" e \"exequível\" (que pode ser executado). Compare o significado dicionarizado das duas palavras e verifique se há mudança de sentido na frase.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-9",
+   "topico": "Crase",
+   "enunciado": "Na linha 22, o emprego do acento grave em “à ampliação” justifica-se em razão de o termo “dedicados” exigir complemento regido pela preposição a e o termo “ampliação” estar precedido de artigo definido feminino.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'programas governamentais dedicados à ampliação da oferta educacional', o particípio 'dedicados' rege complemento com a preposição 'a' (dedicar-se a algo). O substantivo feminino 'ampliação', determinado, vem com o artigo 'a'. A fusão da preposição com o artigo justifica o acento grave.",
+   "conteudo_anterior": "A crase é a fusão da preposição \"a\" com o artigo feminino \"a\" (ou com pronomes demonstrativos iniciados em \"a\"). Ocorre quando o termo regente exige a preposição \"a\" e o termo regido é substantivo feminino que aceita o artigo definido. Para conferir, verifique a regência do verbo, nome ou particípio (por exemplo, \"dedicar-se a\") e o gênero e a determinação do substantivo seguinte.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-10",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que a oferta universal da educação integral é um objetivo a ser atingido no sistema público de educação por meio do Programa Mais Educação.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que a meta do Plano Nacional de Educação é ter '25% dos alunos' no ensino integral e que o Programa Mais Educação incentiva estados e municípios a oferecê-lo. Não há menção a oferta universal de educação integral; inferi-la é generalização indevida.",
+   "conteudo_anterior": "Inferir é concluir algo que o texto permite deduzir, mas não é permitido ir além do que está dito. Generalizações, como transformar uma meta parcial em objetivo universal, não têm respaldo textual. Identifique no texto o que é informado sobre metas educacionais e sobre o Programa Mais Educação, e compare com o alcance da afirmação.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-11",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Mantendo-se o sentido original e a correção gramatical do texto, a expressão “é atribuído” (R.6-7) poderia ser substituída por atribuem-se.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'O aumento do número de alunos no ensino integral é atribuído ao Programa', o sujeito paciente é 'O aumento', no singular. Na voz passiva sintética, o verbo concordaria com ele: 'O aumento [...] atribui-se ao Programa'. A forma plural 'atribuem-se' cria erro de concordância.",
+   "conteudo_anterior": "A voz passiva analítica (verbo auxiliar + particípio) e a passiva sintética (verbo transitivo direto + pronome \"se\") têm sujeito paciente, com o qual o verbo concorda em número. Em \"É atribuído o aumento\", o verbo concorda com o núcleo do sujeito. Ao passar para a forma sintética, a flexão acompanha o número do sujeito, que deve ser identificado pela pergunta \"o que é atribuído?\".",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-7",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Na linha 16, na concordância com “cada uma das ideologias”, a flexão de plural em “fundamentam” reforça a ideia de pluralidade de “ideologias”; mas estaria gramaticalmente correto e textualmente coerente enfatizar “cada uma”, empregando-se o referido verbo no singular.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'cada uma das ideologias em que se fundamentam essas teorias políticas e econômicas', o verbo 'fundamentam' está na oração adjetiva e concorda com seu próprio sujeito, 'essas teorias políticas e econômicas' (as teorias se fundamentam nas ideologias). Ele não concorda com 'cada uma das ideologias', que é retomada pelo relativo 'que' como adjunto ('em que'). Logo, o plural não tem relação com 'ideologias', e passar o verbo ao singular quebraria a concordância com 'teorias'.",
+   "conteudo_anterior": "Na concordância verbal, o verbo concorda com o núcleo do sujeito da oração em que se encontra. Em orações adjetivas introduzidas por preposição + relativo (\"em que\", \"nas quais\"), é preciso localizar o sujeito da própria oração, que não é o antecedente do relativo quando este é regido de preposição. Com expressões como \"cada um de\", o verbo concorda com \"cada um\" quando ela é o sujeito, mas aqui cabe verificar qual termo exerce essa função.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-8",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A inserção de termo como antes de “seres humanos” (R.4) preservaria a coerência entre os argumentos bem como a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Ao mesmo tempo, seres humanos, somos indivíduos', o termo 'seres humanos' indica a condição em que nos consideramos indivíduos, em paralelo com 'Nós, seres humanos, somos seres sociais'. Inserir 'como' ('Ao mesmo tempo, como seres humanos, somos indivíduos') apenas explicita esse valor de 'na qualidade de', sem ferir a correção nem a articulação dos argumentos. Por isso o item está certo.",
+   "conteudo_anterior": "O aposto explicativo e termos intercalados podem ganhar valor adverbial (de modo, causa, condição ou qualidade) quando precedidos de palavras como \"como\", que explicita o sentido de \"na qualidade de\". A inserção de um conectivo ou de uma preposição na frase deve preservar a coerência entre as ideias e a correção gramatical. Verifique se a relação lógica entre as partes continua a mesma.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-9",
+   "topico": "Pontuação",
+   "enunciado": "Na linha 4, o sinal de dois-pontos tem a função de introduzir uma explicação para as orações anteriores; por isso, em seu lugar, poderia ser escrito porque, sem prejuízo para a correção gramatical do texto ou para sua coerência.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na linha 4, os dois-pontos em 'somos indivíduos: vivemos nosso ser cotidiano como um contínuo devir de experiências individuais intransferíveis' introduzem a explicação, o fundamento da afirmação anterior. Esse valor explicativo pode ser explicitado pela conjunção 'porque' ('somos indivíduos porque vivemos...'), sem prejuízo da correção ou da coerência. O item está certo.",
+   "conteudo_anterior": "Os dois-pontos podem introduzir enumeração, citação, esclarecimento ou explicação. Quando introduzem uma explicação ou causa da afirmação anterior, podem ser substituídos por conjunções explicativas ou causais, como \"porque\", \"pois\" e \"já que\", desde que a estrutura sintática permaneça correta. Ao trocar o sinal por uma conjunção, avalie se o trecho seguinte é de fato o motivo ou a justificativa da primeira oração.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que as “condições contraditórias” mencionadas na linha 7 decorrem da dificuldade que o ser humano tem em admitir que suas experiências são intransferíveis porque surgem de “um contínuo devir” (R.5).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Para o autor, as “condições contraditórias” são o ser social e o ser individual: vivemos imbricados com os outros e, ao mesmo tempo, temos experiências individuais intransferíveis. O texto diz que ambas as coisas são admitidas sem dificuldade (“admitimos sem reservas”, “admitimos como algo indubitável”), de modo que a contradição não decorre de alguma dificuldade em admitir que as experiências são intransferíveis. O item inventa uma causa que o texto não apresenta.",
+   "conteudo_anterior": "Questões de interpretação cobram o que o texto afirma sobre a condição humana descrita. É preciso localizar como o autor caracteriza as \"condições contraditórias\" e qual a origem que ele lhes atribui, evitando inserir motivos ou explicações que o texto não apresenta. Compare a afirmação com os trechos que tratam de ser social e ser individual.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-6",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Nas relações de coesão do texto, as expressões “esse dilema” (R.10) e “dessa dualidade” (R.12-13) remetem à condição do ser humano: unitário em “sua experiência cotidiana” (R.15), mas imbricado “com o ser de outros” (R.2).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "“Esse dilema” e “dessa dualidade” retomam a mesma ideia: o ser humano é, ao mesmo tempo, social (vive “em contínua imbricação com o ser de outros”) e individual (vive experiências próprias, a “unidade de sua experiência cotidiana”). As duas expressões nominais condensam essa condição dupla, que o texto chama de “condições contraditórias da existência”. Por isso o item está certo.",
+   "conteudo_anterior": "A coesão referencial se dá por expressões que retomam ideias anteriores, como \"esse dilema\" e \"dessa dualidade\". Substantivos como dilema e dualidade resumem uma oposição apresentada antes, e o demonstrativo indica que a ideia já foi introduzida. Para identificar o referente, localize no texto os termos opostos que formam a dualidade.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-10",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Preservam-se as relações argumentativas do texto bem como sua correção gramatical, caso se inicie o último período por Ainda, em lugar de “Mesmo” (R.20).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último período começa com a locução concessiva 'Mesmo que', seguida do subjuntivo ('possamos pensar'). 'Ainda que' é locução de mesmo valor concessivo e também exige o subjuntivo, de modo que 'Ainda que possamos pensar que estereótipos são resultado de matrizes, a cultura é dinâmica' mantém a relação argumentativa e a correção. O item está certo.",
+   "conteudo_anterior": "\"Mesmo que\", \"ainda que\", \"embora\", \"conquanto\" e \"posto que\" são conectivos concessivos: indicam um fato que seria obstáculo, mas não impede o que se afirma na outra oração. As locuções concessivas com \"que\" normalmente pedem verbo no subjuntivo. Para trocar um conectivo por outro, verifique se têm o mesmo valor semântico e se exigem o mesmo modo verbal.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com a argumentação do texto, a diferenciação das classes em “dois níveis polares” (R.1-2), como dois extremos, não atende à complexidade de classes da sociedade brasileira, mas é comum ao “mundo das estatísticas” (R.8-9) e ao “mundo do imaginário social” (R.9-10).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que 'classificar por extremos não reflete a complexidade de classes da sociedade brasileira' e que a autora prefere 'alçar a dicotomia maior que tanto habita o mundo das estatísticas quanto, e principalmente, o mundo do imaginário social'. O item reproduz fielmente as duas ideias: a divisão em dois polos não atende à complexidade, mas é comum às estatísticas e ao imaginário. Por isso está certo.",
+   "conteudo_anterior": "Questões de interpretação cobram a fidelidade entre a afirmação e a argumentação do texto. É preciso identificar o que a autora diz sobre a classificação das classes sociais, sobre a complexidade da sociedade brasileira e sobre os \"mundos\" a que se refere (estatístico e do imaginário social), e comparar com o item. Cada trecho tem suas ideias, e a resposta deve manter as relações entre elas.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-12",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "O uso da forma verbal “se trata” (R.3), no singular, atende às regras de concordância com o termo “um corte epistemológico” (R.4) e seriam mantidas a coerência entre os argumentos e a correção gramatical do texto se fosse usado o termo no plural, cortes epistemológicos, desde que o verbo fosse flexionado no plural: se tratam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'se trata de um corte epistemológico', o verbo 'tratar' é transitivo indireto e o 'se' é índice de indeterminação do sujeito; 'de um corte epistemológico' é objeto indireto, não sujeito. Por isso o verbo permanece no singular, e o correto seria 'se trata de cortes epistemológicos', nunca 'se tratam'. O item erra ao dizer que o singular decorre da concordância com 'um corte epistemológico' e ao admitir o plural.",
+   "conteudo_anterior": "Com verbos transitivos indiretos como \"tratar de\", o \"se\" funciona como índice de indeterminação do sujeito, e o verbo fica na terceira pessoa do singular, pois o termo preposicionado é objeto indireto, e não sujeito. Já com verbos transitivos diretos, o \"se\" é partícula apassivadora e o verbo concorda com o sujeito paciente. Para decidir a flexão, descubra a regência do verbo e a função do termo que o segue.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-13",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Na linha 4, para se evitar a repetição de “que”, seria adequado substituir o trecho “que classificar” (R.4-5) por ao classificar, preservando-se tanto a coerência textual quanto a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'fica óbvio que classificar por extremos não reflete a complexidade...', a oração iniciada por 'que' é o sujeito de 'fica óbvio' (o que fica óbvio é que classificar por extremos não reflete...). Trocar 'que classificar' por 'ao classificar' elimina essa oração subjetiva: 'fica óbvio ao classificar por extremos não reflete' deixa 'não reflete' sem sujeito e torna o período agramatical e incoerente. O item está errado.",
+   "conteudo_anterior": "A oração subordinada substantiva subjetiva funciona como sujeito de outro verbo e é introduzida por \"que\", como em \"fica óbvio que...\". Ao reescrever, é preciso conservar a estrutura sintática: trocar \"que\" por outra expressão pode eliminar a oração subjetiva e deixar o verbo seguinte sem sujeito ou sem conectivo. Avalie se a nova forma mantém coerência e correção.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-14",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Subentende-se da argumentação do texto que “os picos” (R.6) correspondem aos mais salientes indicadores de classes — a privilegiada e a não privilegiada —, referidos no texto também como “extremos” (R.5) e “polos” (R.7).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto divide as classes em 'dois níveis polares: classe privilegiada e classe não privilegiada' e diz que classificar 'por extremos' não reflete a complexidade social, 'apesar de indicar os picos'; em seguida fala em 'cada um dos polos'. Assim, 'picos', 'extremos' e 'polos' designam as mesmas duas classes situadas nas pontas da escala, que são os indicadores mais salientes. O item está certo.",
+   "conteudo_anterior": "A coesão referencial é o uso de palavras que retomam termos já ditos, evitando repetição, como sinônimos, pronomes e metáforas. Em textos argumentativos, expressões figuradas (\"picos\", \"polos\", \"extremos\") podem se referir ao mesmo conjunto. Para decidir sobre a equivalência, localize a ideia que o autor está retomando e verifique se as expressões designam os mesmos elementos.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-15",
+   "topico": "Crase",
+   "enunciado": "Na linha 11, a ausência de sinal indicativo de crase no segmento “a classes” indica que foi empregada apenas a preposição a, exigida pelo verbo dar, sem haver emprego do artigo feminino.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'ora dão quitação a classes', o verbo 'dar' pede objeto indireto introduzido pela preposição 'a' (dar quitação a alguém). Como 'classes' está no plural e o 'a' está no singular, ali só há a preposição, sem o artigo 'as'; se houvesse artigo, a forma seria 'às classes'. Por isso não ocorre crase, e o item está certo.",
+   "conteudo_anterior": "A crase é a fusão da preposição \"a\" com o artigo definido feminino \"a(s)\". Para que ocorra, o termo regente deve exigir a preposição e o termo regido deve aceitar artigo feminino. Se o substantivo está no plural, o artigo correspondente é \"as\" e a fusão seria \"às\"; se a palavra a antes dele está no singular, trata-se apenas de preposição. Verifique a regência do verbo e a concordância em número entre o \"a\" e o substantivo.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-16",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Na linha 19, é obrigatório o uso do verbo trazer no modo subjuntivo — “traga” — porque essa forma verbal integra uma oração iniciada pelo vocábulo “embora” (R.17).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A oração iniciada por 'embora' é subordinada adverbial concessiva, e essa conjunção exige o verbo no modo subjuntivo. Por isso a forma 'traga' (presente do subjuntivo de 'trazer') é obrigatória em 'embora a formação de novos sujeitos... traga as marcas de nossa trajetória histórica'; 'traz' seria incorreto. O item está certo.",
+   "conteudo_anterior": "O modo subjuntivo expressa dúvida, hipótese ou possibilidade, e é exigido por certas conjunções subordinativas, como as concessivas (embora, ainda que, conquanto), as condicionais (caso, se) e as finais (para que). \"Embora\" introduz oração subordinada adverbial concessiva e, na norma-padrão, pede o verbo no subjuntivo. A forma \"traga\" é o presente do subjuntivo de \"trazer\", e \"traz\" é o presente do indicativo.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-17",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "A coerência entre os argumentos apresentados no texto mostra que o pronome “seu” (R.3) refere-se a “universalismo” (R.2).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No trecho 'a institucionalização do universalismo — e seu duplo, a igualdade —', o possessivo 'seu' indica que a igualdade é o duplo do universalismo, princípio que a autora vincula à modernidade. Retomar 'modernidade' ou 'institucionalização' não faria sentido, pois o texto associa a igualdade ao universalismo. O item está certo.",
+   "conteudo_anterior": "Os pronomes possessivos (seu, sua, seus, suas) retomam um termo anterior e podem gerar ambiguidade. Para identificar o referente, observe a lógica do trecho: o termo retomado deve fazer sentido como \"dono\" ou parte do que o possessivo qualifica. Em construções com travessões e apostos, o pronome costuma retomar o substantivo imediatamente anterior ao segmento intercalado.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-18",
+   "topico": "Pontuação",
+   "enunciado": "De acordo com as normas de pontuação, seria correto empregar, nas linhas 2 e 3, vírgulas no lugar dos travessões; entretanto, nesse caso, a leitura e a compreensão do trecho poderiam ser prejudicadas, dada a existência da vírgula empregada após “duplo”, no interior do trecho destacado entre travessões.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os travessões isolam a intercalação 'e seu duplo, a igualdade', e um termo intercalado pode, gramaticalmente, ser isolado por vírgulas. Contudo, como já existe uma vírgula dentro da intercalação (após 'duplo', separando o aposto 'a igualdade'), o uso de vírgulas no lugar dos travessões deixaria o período com vírgulas em sequência e tornaria mais difícil perceber onde a intercalação começa e termina. O item está certo.",
+   "conteudo_anterior": "Termos intercalados (apostos, explicações) podem ser isolados por vírgulas, travessões ou parênteses. Quando o trecho isolado já contém vírgulas internas, o uso de vírgulas também nas extremidades pode dificultar a leitura, e por isso os travessões são preferidos, pois deixam os limites do trecho evidentes. Verifique se a troca respeita a gramática e se mantém a clareza do período.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-19",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "Na estrutura sintática em que ocorre, a preposição “em” (R.7) poderia ser omitida, o que não prejudicaria a coerência nem a correção gramatical do texto, pois a preposição ficaria subentendida.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'se reforçam e se articulam em diversas arenas e situações', a preposição 'em' introduz o adjunto adverbial que indica onde os particularismos se articulam. Sem ela ('se articulam diversas arenas e situações'), 'diversas arenas e situações' passaria a ser lido como sujeito de 'se articulam', o que altera o sentido e compromete a coerência; não há como a preposição ficar subentendida. O item está errado.",
+   "conteudo_anterior": "A regência é a relação de dependência entre um termo regente e seu complemento, muitas vezes por meio de preposição. Em frases com verbos pronominais como \"articular-se\", a preposição \"em\" pode introduzir adjunto adverbial de lugar ou situação. A retirada de uma preposição altera a função sintática dos termos e pode mudar o sentido ou comprometer a coerência: é preciso identificar o que passaria a ser sujeito ou objeto sem ela.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-20",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "As relações entre as ideias do texto mostram que a forma verbal “dificultando” (R.10) está ligada a “diferenças” (R.9); por isso, seriam respeitadas as relações entre os argumentos dessa estrutura, como também a correção gramatical, caso se tornasse explícita essa relação, por meio da substituição dessa forma verbal por e dificultam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'O particularismo das diferenças produz exclusão social e simbólica, dificultando os sentimentos...', quem dificulta é o núcleo do sujeito, 'O particularismo' (ou a exclusão que ele produz), e não 'diferenças', que é apenas complemento do nome. A oração desenvolvida correta seria 'e dificulta', no singular; 'e dificultam' estabeleceria concordância indevida com 'diferenças'. O item está errado.",
+   "conteudo_anterior": "O gerúndio em orações reduzidas (\"..., dificultando...\") se refere ao sujeito da oração anterior ou ao fato por ela expresso. Ao transformar a oração reduzida em desenvolvida (\"e dificulta\"), o verbo deve concordar com o termo que de fato pratica a ação, e esse termo precisa ser identificado no contexto. Também se verifica se a nova forma preserva a relação lógica entre os argumentos.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-21",
+   "topico": "Termos da oração",
+   "enunciado": "Por meio da conjunção “e”, empregada duas vezes na linha 17 e uma vez na linha 18, é estabelecida a seguinte organização de ideias: a primeira ocorrência liga duas características de “novos sujeitos” (R.17); a segunda liga dois complementos de “formação” (R.17); a terceira, dois complementos de “arenas de participação da sociedade” (R.18).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No trecho 'a formação de novos sujeitos sociais e políticos e de arenas de participação da sociedade na formulação e gestão das políticas públicas', o primeiro 'e' coordena os adjetivos 'sociais' e 'políticos', que caracterizam 'novos sujeitos'. O segundo 'e' coordena os dois complementos de 'formação' ('de novos sujeitos...' e 'de arenas...'). O terceiro coordena 'formulação' e 'gestão', núcleos do complemento ligado a 'arenas de participação da sociedade' (participação na formulação e na gestão). A descrição do item está correta.",
+   "conteudo_anterior": "A conjunção coordenativa aditiva \"e\" liga elementos de mesma função sintática: adjetivos que caracterizam o mesmo substantivo, complementos do mesmo nome ou verbo, ou orações. Para identificar o que cada \"e\" liga, procure os termos de mesma natureza e função à esquerda e à direita da conjunção, observando a preposição que os rege. Em frases longas, é útil decompor o período em partes menores.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-22",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "O uso da preposição “em”, na linha 16, é obrigatório para marcar a relação estabelecida com a forma verbal “vivencia” (R.15); por isso, a omissão dessa preposição provocaria erro gramatical e impossibilitaria a retomada do referente do pronome “que” (R.16).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A preposição 'em' da linha 16 integra a locução 'ao mesmo tempo em que', de valor temporal/proporcional, e se relaciona a 'tempo', não ao verbo 'vivencia', que é transitivo direto ('vivencia uma situação paradoxal'). A forma 'ao mesmo tempo que', sem a preposição, também é aceita pela norma-padrão, de modo que a omissão não gera erro nem afeta a leitura do 'que'. O item está errado.",
+   "conteudo_anterior": "A preposição exigida depende da regência do verbo ou nome com o qual se relaciona, mas há preposições que fazem parte de locuções conjuntivas, como \"ao mesmo tempo em que\" e \"ao mesmo tempo que\". Verbos transitivos diretos como \"vivenciar\" não pedem preposição. Para avaliar a obrigatoriedade, identifique a qual termo a preposição se liga e se há outras formas aceitas pela norma-padrão para a mesma ideia.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-23",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se da leitura do texto que a “realidade contemporânea” (R.2) caracteriza-se pela velocidade vertiginosa e pelo acúmulo de bens materiais, assim como pela ausência de integração existencial e falta de tempo para usufruir “as dádivas materiais da vida” (R.17).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto define a realidade contemporânea pela 'cultura do excesso, do acréscimo sempre quantitativo de bens materiais', pela 'velocidade vertiginosa', pela 'doença crônica da falta de tempo disponível e da ausência de autêntica integração existencial' e pela 'impossibilidade de se desfrutar plenamente' dos recursos oferecidos para gozar 'as dádivas materiais da vida'. O item reúne essas características sem distorção, por isso está certo.",
+   "conteudo_anterior": "Em interpretação de texto, a característica atribuída a um fenômeno precisa estar sustentada pelo que o autor diz sobre ele. Identifique como o texto define a \"realidade contemporânea\" e quais aspectos são mencionados (por exemplo, ritmo, consumo, vivência do tempo e integração existencial), comparando cada elemento da afirmação com esses trechos.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-24",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "A ausência de vírgula depois de “vertiginosa” (R.12) indica que a oração iniciada por “que marca” (R.12) restringe a ideia de “velocidade vertiginosa” (R.11-12).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'essa velocidade vertiginosa que marca o processo de constituição da sociedade hipermoderna', a oração adjetiva 'que marca...' não vem separada por vírgula, o que a caracteriza como restritiva: ela delimita de que velocidade se fala. Se houvesse vírgula, a oração seria explicativa. O item está certo.",
+   "conteudo_anterior": "As orações subordinadas adjetivas podem ser restritivas, quando delimitam o antecedente e não têm vírgula, ou explicativas, quando acrescentam informação acessória e vêm entre vírgulas. A pontuação, portanto, interfere no sentido: a restritiva especifica de qual elemento se fala, e a explicativa só comenta algo que já está determinado. Observe se existe vírgula e qual é o efeito sobre o antecedente.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-25",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "A forma verbal “surge” (R.13) está flexionada no singular porque estabelece relação de concordância com o conjunto das ideias que compõem a oração anterior.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito de 'surge' é composto e vem depois do verbo: 'a flexibilidade do mundo do trabalho e a fluidez das relações interpessoais'. Com sujeito composto posposto, a norma admite o verbo no plural ou em concordância com o núcleo mais próximo ('a flexibilidade'), que é o caso do singular 'surge'. O verbo não concorda com as ideias da oração anterior, por isso a justificativa do item está errada.",
+   "conteudo_anterior": "Na concordância verbal com sujeito composto posposto ao verbo, o verbo pode ir ao plural ou concordar com o núcleo mais próximo. O verbo não concorda com a oração anterior nem com ideias do contexto: concorda sempre com o sujeito da sua oração. Para decidir, localize o sujeito, verifique se ele vem antes ou depois do verbo e quantos núcleos tem.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, um dos desafios do Brasil é o de construir, de fato, um sistema público universal de saúde, de qualidade, como é o pretendido pelo SUS, que recebe financiamento derivado de recursos fiscais.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A entrevistada afirma que um SUS 'de qualidade e com oferta universal de serviços' aumentaria a disposição da classe média em pagar os 'impostos que financiam o sistema' e reconhece que hoje 'os serviços não são completamente universalizados'. Daí se conclui que construir de fato o sistema universal e de qualidade pretendido pelo SUS, financiado por recursos fiscais, é um desafio do país. O item está certo.",
+   "conteudo_anterior": "O Sistema Único de Saúde (SUS) é financiado por recursos fiscais (tributos e contribuições), conforme a Constituição (arts. 196 a 198), e tem como diretrizes a universalidade, a integralidade e a equidade. Em textos de entrevista, a posição da entrevistada deve ser identificada pelas suas falas sobre o sistema, o financiamento e os desafios que menciona. Compare cada ideia da afirmação com esses trechos.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o texto, o Brasil investe pouco em saúde; assim, para evitar um colapso no sistema público de saúde, é necessário ampliar a cobertura dos programas assistenciais e aumentar investimentos no setor.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A entrevista parte da constatação de que o Brasil investe pouco em saúde e, diante da pergunta sobre o que fazer para evitar um colapso do sistema público, a entrevistada aponta o aumento do investimento e, como 'outro desafio', a ampliação sustentada da cobertura da atenção básica (de 50% para 80% da população). O item resume corretamente essas medidas, por isso está certo.",
+   "conteudo_anterior": "Em interpretação de texto, o resumo de uma entrevista deve respeitar a sequência de ideias do entrevistado: diagnóstico, riscos e medidas defendidas. É preciso localizar o que a pessoa afirma sobre o nível de investimento, sobre a cobertura da atenção básica e sobre as medidas para evitar problemas no sistema, comparando com a afirmação, sem acrescentar relações que o texto não estabelece.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que o sistema público de saúde brasileiro corre risco de, em curto prazo, experimentar definitiva ruína quanto às suas funções assistenciais, dada a limitação das políticas econômicas e a abundância de impostos cobrados das classes alta e média para atendê-lo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A entrevistada declara: 'Não acredito que haja risco iminente de colapso do SUS'. Além disso, o texto não fala em abundância de impostos, mas em baixa disposição da classe média de contribuir com eles. O item contraria o texto nos dois pontos e está errado.",
+   "conteudo_anterior": "Em questões de inferência, a conclusão deve estar sustentada pelo que o texto diz. Atenção ao grau de certeza dos enunciados (riscos iminentes ou apenas possibilidades) e ao que o texto atribui a cada grupo social. Para avaliar, localize as falas da entrevistada sobre o risco para o sistema público e sobre os impostos e sua relação com a classe média.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conforme o texto, o SUS é autossuficiente, visto que tem capacidade de gerenciar as necessidades de atendimento de novas demandas e expectativas; por isso, prescinde de recursos financeiros do poder público.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz o contrário do item: o SUS é financiado por impostos, o país investe pouco no sistema e é preciso aumentar o investimento; além disso, 'O SUS terá de responder às mudanças sociais', o que é apresentado como desafio, e não como capacidade já existente. Não há base para dizer que o SUS é autossuficiente ou prescinde de recursos públicos. O item está errado.",
+   "conteudo_anterior": "A leitura de uma entrevista exige distinguir o que o entrevistado afirma como fato e o que apresenta como desafio ou proposta. O SUS é um sistema público financiado por recursos fiscais da União, dos estados e dos municípios, e depende de investimento contínuo. Ao julgar a afirmação, verifique o que o texto diz sobre a capacidade do sistema e sobre as fontes de financiamento.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-5",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "O vocábulo “mas” (R.14) exerce função de termo aditivo em relação à asserção da oração que o antecede.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Não acredito que haja risco iminente de colapso do SUS, mas as escolhas que fizermos a partir de agora podem levar à construção de diferentes tipos de sistema', o 'mas' introduz uma ressalva que se contrapõe à afirmação anterior (não há risco de colapso, porém há o risco de o sistema mudar de natureza). Trata-se de conjunção adversativa, não aditiva, e o item está errado.",
+   "conteudo_anterior": "As conjunções coordenativas dividem-se em aditivas (e, nem), adversativas (mas, porém, contudo, todavia), alternativas (ou, ora... ora), conclusivas (logo, portanto) e explicativas (pois, porque). \"Mas\" é, em regra, adversativa, expressando oposição ou ressalva entre as ideias que liga. Para classificar o conectivo, identifique a relação lógica entre as duas orações: soma, oposição, alternância, conclusão ou explicação.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-6",
+   "topico": "Crase",
+   "enunciado": "Na oração “podem levar à construção de diferentes tipos de sistema” (R.14-15), o emprego de acento indicativo de crase é facultativo, razão pela qual o acento grave poderia ser retirado, sem que isso causasse alterações sintáticas ou semânticas no trecho em que se insere.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'podem levar à construção', o verbo 'levar' (no sentido de conduzir a um resultado) exige a preposição 'a', e o substantivo feminino 'construção' vem determinado pelo artigo 'a'; a fusão das duas torna a crase obrigatória. Sem o acento, 'a construção' passaria a ser lido como objeto direto de 'levar' (carregar a construção), alterando a sintaxe e o sentido. O item está errado.",
+   "conteudo_anterior": "A crase é obrigatória quando o termo regente exige a preposição \"a\" e o termo regido é substantivo feminino precedido de artigo definido \"a\". O verbo \"levar\" pode ser transitivo direto (carregar algo) ou transitivo indireto, no sentido de conduzir a um resultado, quando pede a preposição \"a\". Observe se o acento altera a função sintática do termo seguinte e, com ela, o sentido da frase.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-7",
+   "topico": "Termos da oração",
+   "enunciado": "No trecho “precisará atender a expectativas da nova classe média baixa” (R.19-20), subentende-se que o sujeito da ação de “precisará atender” é o mesmo que o da ação verbal de “terá de responder” (R.17).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No período 'O SUS terá de responder às mudanças sociais', o sujeito é 'O SUS'. No período seguinte, 'Com a melhoria da situação econômica de uma parcela da sociedade, precisará atender a expectativas da nova classe média baixa', o sujeito está elíptico e é recuperado do contexto: o mesmo 'SUS'. O item está certo.",
+   "conteudo_anterior": "O sujeito de um verbo pode ficar implícito (sujeito oculto ou elíptico) quando é recuperável pelo contexto, geralmente por ter sido mencionado em oração anterior. Para identificar o sujeito de verbos em locuções como \"precisará atender\" e \"terá de responder\", pergunte quem pratica a ação em cada período e verifique se o termo é o mesmo ou se há mudança de sujeito.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-8",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "Na oração “precisará atender a expectativas” (R.19), a eliminação da preposição “a” não acarretaria erro gramatical ao texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O verbo 'atender', no sentido de dar resposta a pedidos ou necessidades, admite complemento com ou sem preposição: 'atender a expectativas' ou 'atender expectativas'. Por isso a eliminação da preposição 'a' não gera erro gramatical, e o item está certo.",
+   "conteudo_anterior": "O verbo \"atender\" tem regência variável: quando significa dar atenção a pessoa, é transitivo direto ou indireto, e quando significa satisfazer ou acolher pedidos, admite objeto direto ou indireto com preposição \"a\". Em construções com complemento sem preposição, o termo é objeto direto. A eliminação ou manutenção da preposição deve ser avaliada pela regência aceita na norma-padrão.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-9",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Desconsiderados o sentido original e a tipologia do texto, caso se quisesse transformar a última pergunta em parte da fala da entrevistada, juntando-a ao início da última resposta, seria gramaticalmente correta a seguinte proposta: Um dos desafios é aumentar o investimento; outro é estabelecer prioridades para o modelo assistencial.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O item pede apenas a correção gramatical, desconsiderando sentido e tipologia. Em 'Um dos desafios é aumentar o investimento; outro é estabelecer prioridades para o modelo assistencial', o verbo 'é' concorda com 'Um', o ponto e vírgula separa corretamente as duas orações coordenadas, e 'outro' retoma 'desafio' por elipse. A proposta é gramaticalmente correta, e o item está certo.",
+   "conteudo_anterior": "Ao transformar uma pergunta e sua resposta em um único enunciado, é preciso conferir a concordância verbal e a pontuação da nova frase. O ponto e vírgula separa orações coordenadas relacionadas, e o verbo omitido (elipse) pode ser subentendido quando já foi expresso antes. Verifique se o verbo concorda com o sujeito, se a pontuação é adequada e se não há quebra da estrutura sintática.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-10",
+   "topico": "Pontuação",
+   "enunciado": "A introdução de vírgula imediatamente antes da oração “que atrapalham a discussão sobre a quantidade de recursos” (R.3-4) alteraria o sentido original do texto e as relações sintáticas nele estabelecidas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Sem vírgula, a oração 'que atrapalham a discussão sobre a quantidade de recursos' é adjetiva restritiva: especifica, entre as disputas sociais e políticas, aquelas que atrapalham a discussão. Com a vírgula, ela passaria a explicativa, generalizando a ideia para todas as disputas, o que altera o sentido e a relação sintática. O item está certo.",
+   "conteudo_anterior": "A oração subordinada adjetiva restritiva delimita o sentido do antecedente e não é separada por vírgula, enquanto a explicativa, entre vírgulas, atribui uma característica a todo o antecedente. O acréscimo ou a retirada da vírgula pode mudar o sentido, pois passa a restringir ou a generalizar. Avalie qual relação o antecedente mantém com a oração com e sem vírgula.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O emprego de “Temos” (R.2) e “Sabemos” (R.4) indica que a pessoa entrevistada se inclui na multiplicidade de habitantes do Brasil e que ela detém conhecimentos a respeito dos questionamentos propostos pela entrevistadora.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Ao empregar a primeira pessoa do plural em 'Temos limites nas nossas políticas econômicas' e 'Sabemos que um Sistema Único de Saúde...', a entrevistada se inclui no conjunto dos brasileiros afetados pelas políticas e se apresenta como alguém que domina o assunto em discussão. O item descreve corretamente esse efeito, por isso está certo.",
+   "conteudo_anterior": "Em entrevistas, o uso da primeira pessoa do plural (\"temos\", \"sabemos\") pode incluir o falante em um grupo mais amplo (por exemplo, a população) e conferir autoridade ao que se diz. Em interpretação de texto, avalie o efeito de sentido produzido pela flexão do verbo, o referente da pessoa gramatical e o papel do entrevistado.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-12",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "A flexão no plural da forma verbal “atrapalham” (R.3) deve-se ao emprego de “limites” (R.2).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'disputas sociais e políticas que atrapalham a discussão', o sujeito de 'atrapalham' é o pronome relativo 'que', cujo antecedente é 'disputas sociais e políticas'. É com esse antecedente que o verbo concorda no plural, e não com 'limites', que está em outra parte do período. O item está errado.",
+   "conteudo_anterior": "Na concordância verbal com oração adjetiva, o verbo concorda com o pronome relativo \"que\", que por sua vez assume o número e a pessoa do antecedente. Por isso é preciso identificar o antecedente do relativo para saber a flexão. Termos de outras partes do período, mesmo próximos do verbo, não determinam a concordância.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-13",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Sem provocar erro gramatical, a forma verbal “aumentaria” (R.6) poderia ser flexionada no plural, passando a concordar com o antecedente “serviços” (R.5).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Sabemos que um Sistema Único de Saúde (SUS) de qualidade e com oferta universal de serviços aumentaria a disposição...', o sujeito de 'aumentaria' tem como núcleo 'Sistema Único de Saúde'; 'serviços' é apenas complemento de 'oferta universal'. Flexionar o verbo no plural para concordar com 'serviços' geraria erro de concordância, e o item está errado.",
+   "conteudo_anterior": "O verbo concorda com o núcleo do sujeito, e não com o termo mais próximo ou com complementos nominais. Em sintagmas longos, como \"um sistema de qualidade e com oferta de serviços\", é preciso identificar qual é o núcleo e quais termos são apenas adjuntos ou complementos. Só o núcleo do sujeito determina o número do verbo.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-14",
+   "topico": "Coesão e coerência",
+   "enunciado": "No fragmento “há baixa disposição porque a classe média não utiliza o serviço” (R.7-9), caberia, entre os termos “disposição” e “porque”, o emprego da expressão com o pagamento de impostos, sem que isso alterasse as relações sintáticas e o sentido original do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'há baixa disposição porque...', fica subentendido o complemento já expresso antes: 'disposição [...] em contribuir com o pagamento de impostos'. Inserir apenas 'com o pagamento de impostos' produziria 'disposição com o pagamento de impostos', ligando o termo diretamente a 'disposição', o que altera a relação sintática (o termo completava 'contribuir') e o sentido. O item está errado.",
+   "conteudo_anterior": "Em coesão e coerência, a inserção de termos em um trecho deve respeitar a regência e as relações sintáticas já estabelecidas. Substantivos como \"disposição\" regem preposições específicas, e a omissão de elementos (elipse) só é possível quando o complemento já foi expresso. Antes de inserir uma expressão, verifique a que termo ela se liga e se a preposição e a estrutura se mantêm.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-15",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "À oração “para que não ocorra um colapso no sistema público” (R.11-12) é atribuída a ideia de consequência.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A locução 'para que' introduz oração subordinada adverbial final: em 'O que precisa ser feito para que não ocorra um colapso no sistema público?', a oração indica o objetivo das medidas. Não exprime consequência, que seria marcada por estruturas como 'de modo que' ou 'tanto... que'. O item está errado.",
+   "conteudo_anterior": "As orações subordinadas adverbiais se classificam pelo sentido: causais (porque, já que), consecutivas (tão... que), finais (para que, a fim de que), condicionais, concessivas, temporais e outras. A locução \"para que\" é a que, em regra, indica finalidade, isto é, o objetivo da ação da oração principal. A consecutiva expressa o resultado de uma ação ou de uma intensidade.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com os resultados da pesquisa, as mulheres brasileiras entrevistadas, mesmo não tendo ainda alcançado os homens, demonstrou interesse pela política.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Quanto ao conteúdo, o item é fiel ao texto, que diz que 'os homens são os mais interessados, embora as mulheres os sigam de perto'. A provável causa da anulação é a redação do próprio item: 'as mulheres brasileiras entrevistadas [...] demonstrou' tem erro de concordância (o correto seria 'demonstraram'), o que pode ter confundido o candidato num caderno que também avalia aspectos gramaticais.",
+   "conteudo_anterior": "Em interpretação de texto, compara-se o que a afirmação diz com os resultados apresentados pelo texto, atentando para quem é comparado (homens e mulheres), em que aspecto e com que grau de intensidade. Locuções como \"embora\" e \"mesmo não tendo\" indicam concessão, ou seja, uma ressalva que não anula a ideia principal. Também é preciso observar a correção gramatical do próprio enunciado, como a concordância do verbo com o sujeito.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Os dados da pesquisa revelam o impacto das denúncias de irregularidades: elas despertam o interesse dos cidadãos, sim, mas a política só começa a ser priorizada por eles a partir de sua percepção de que as decisões tomadas influenciam sua vida.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma: 'Denúncias e desvios envolvendo políticos revelam interesse, mas apenas a partir do momento em que decisões são tomadas e as pessoas começam a perceber que essas decisões influenciam seu cotidiano é que a política passa a ser priorizada'. O item reproduz essa ideia com outras palavras: as denúncias despertam interesse, mas a priorização só vem quando o cidadão percebe que as decisões afetam sua vida. O item está certo.",
+   "conteudo_anterior": "Em questões de interpretação, a afirmação pode ser uma paráfrase do texto, reorganizando as ideias com outras palavras. Para verificar, identifique o que o texto diz sobre a relação entre denúncias e desvios de políticos, interesse do cidadão e priorização da política, e a condição a que cada uma dessas ideias está sujeita. Pequenas mudanças de ênfase ou de condição alteram o sentido.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Pelas informações do texto infere-se que a pesquisa foi feita por amostragem e que foram entrevistados brasileiros de ambos os sexos e de diferentes faixas etárias, rendas e níveis de escolaridade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz 'Foi o que revelou a amostragem', o que indica pesquisa por amostra, e apresenta resultados comparando homens e mulheres e relacionando o interesse por política à idade, à renda e à escolaridade. Para chegar a essas comparações, a amostra precisava incluir pessoas de ambos os sexos e de diferentes faixas etárias, rendas e escolaridades. A inferência é autorizada, e o item está certo.",
+   "conteudo_anterior": "Inferência é a conclusão que decorre das informações do texto, mesmo sem estar escrita literalmente. Termos como \"amostragem\" indicam que a pesquisa foi feita com parte da população, e comparações entre grupos (sexo, idade, renda, escolaridade) supõem que esses grupos tenham sido considerados na amostra. Verifique se os dados apresentados no texto sustentam logicamente a conclusão proposta.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o autor, as conclusões da pesquisa realizada pelo DataSenado surpreenderam por contrariar a ideia largamente aceita de que os brasileiros, em sua maioria, não são politicamente ativos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O autor considera a pesquisa 'intrigante' por concluir que 85% dos brasileiros se interessam por política, mas logo ressalva: 'Isso não significa ativismo político'. Assim, o texto não diz que os resultados contrariam a ideia de que os brasileiros não são politicamente ativos; ao contrário, separa interesse de ativismo. O item extrapola o texto e está errado.",
+   "conteudo_anterior": "Em interpretação de texto, é essencial distinguir o que o autor afirma do que a questão lhe atribui. É preciso identificar o que o autor considera intrigante ou surpreendente na pesquisa e que ressalvas faz (por exemplo, sobre interesse e ativismo político). Atribuir ao autor uma ideia, como contrariar uma crença geral, só é válido se o texto assim o diz ou se isso decorre dele.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-5",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "O pronome “Isso” (R.3) retoma e resume a ideia expressa no primeiro período do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Isso não significa ativismo político', o demonstrativo 'Isso' retoma e resume a informação do primeiro período, a conclusão da pesquisa de que 85% dos brasileiros se interessam por política. O autor ressalva que esse interesse não equivale a ativismo. O item está certo.",
+   "conteudo_anterior": "Os pronomes demonstrativos (isto, isso, aquilo) podem retomar uma ideia anterior ou antecipar uma ideia, e funcionam como elemento de coesão referencial. \"Isso\" costuma retomar algo já dito, que pode ser um termo, uma oração ou todo um período. Para identificar o referente, pergunte o que o pronome substitui sem perda de sentido no texto.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-6",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Em “Outra constatação” (R.10), “Outra” remete ao fato de que os dados da pesquisa não significam que tem havido ativismo político.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Outra constatação' acrescenta um novo resultado da pesquisa ao que acabou de ser apresentado: que os homens são os mais interessados, seguidos de perto pelas mulheres. A afirmação de que o interesse 'não significa ativismo político' é comentário do autor, não constatação da pesquisa, e não é a ela que 'Outra' remete. O item está errado.",
+   "conteudo_anterior": "Em \"outro(a)\" como elemento de coesão, o pronome indefinido acrescenta um novo elemento da mesma natureza do já mencionado. Assim, \"outra constatação\" soma uma constatação às anteriores, o que exige identificar quais informações o texto apresenta como constatações da pesquisa e quais são comentários do autor. A palavra \"outra\" retoma a categoria (constatações), e não qualquer ideia anterior.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-7",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "A forma verbal “se interessam” (R.3) poderia ser corretamente empregada também no singular.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Com expressões de porcentagem, o verbo concorda com o numeral ou com o termo especificador. Em '85% dos brasileiros se interessam', tanto o numeral (85) quanto o especificador ('dos brasileiros') pedem o plural, de modo que não há como empregar 'se interessa' no singular. O item está errado.",
+   "conteudo_anterior": "Na concordância verbal com porcentagens, o verbo concorda com o numeral ou com o especificador (o termo que vem depois), conforme o caso, sendo as duas concordâncias aceitas em muitas construções. A regra se aplica quando o numeral é percentual ou fracionário e o especificador está no plural; já com expressões como \"1%\" o verbo fica no singular. Para avaliar, verifique o valor do numeral e o número do especificador.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-8",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“mas, apenas a partir do momento (...) passa a ser priorizada.” (R.15-18): mas a política passa a ser priorizada somente a partir do momento que decisões são tomadas e as pessoas começam a perceber que essas decisões influenciam seu cotidiano.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "A reescrita reorganiza o período e substitui 'a partir do momento em que' por 'a partir do momento que'. A omissão da preposição antes do relativo em expressões de tempo é condenada por parte dos gramáticos e aceita por outros, o que torna o julgamento de correção controverso; esse é o provável motivo da anulação.",
+   "conteudo_anterior": "Ao reescrever frases, é preciso verificar a correção gramatical, a regência e a manutenção do sentido. Em expressões temporais como \"a partir do momento em que\", há discussão sobre o emprego da preposição antes do pronome relativo (\"em que\" ou apenas \"que\"). Também se avalia se as palavras como \"somente\" e \"apenas\" mantêm o sentido de restrição e se a ordem das orações permanece coerente.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-9",
+   "topico": "Colocação pronominal",
+   "enunciado": "“No período de campanha eleitoral, (...) por meio do voto.” (R.4-6): Como no período de campanha eleitoral as atenções são maiores, exige-se, do cidadão, que manifeste-se por meio do voto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na reescrita 'exige-se, do cidadão, que manifeste-se por meio do voto', a conjunção subordinativa 'que' é fator de próclise, de modo que a forma correta seria 'que se manifeste'; a ênclise torna a proposta gramaticalmente incorreta. Além disso, a reescrita inverte a relação do original, em que as atenções são maiores porque se exige do cidadão o voto. O item está errado.",
+   "conteudo_anterior": "Na colocação pronominal, a próclise é obrigatória quando há palavra atrativa antes do verbo: conjunção subordinativa (que, se, quando), pronome relativo, advérbio sem pausa, palavras negativas e pronomes indefinidos. Em orações subordinadas iniciadas por \"que\", o pronome átono vem antes do verbo (\"que se manifeste\"). Ao analisar uma reescrita, verifique a colocação do pronome e se as relações de causa e consequência do original foram preservadas.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-10",
+   "topico": "Crase",
+   "enunciado": "“Outra constatação (...) e à escolaridade.” (R.10-11): Constatou-se, ainda, que a importância da política também está ligada a idade, a renda e a escolaridade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na reescrita 'Constatou-se, ainda, que a importância da política também está ligada a idade, a renda e a escolaridade', os substantivos são tomados em sentido genérico, sem o artigo definido, e o 'a' é apenas a preposição exigida por 'ligada'. Sem artigo não há crase, e a construção é gramaticalmente correta, assim como a substituição de 'Outra constatação é a de que' por 'Constatou-se, ainda, que'. O item está certo.",
+   "conteudo_anterior": "A crase é a fusão da preposição \"a\" com o artigo definido feminino. Ela só ocorre se houver artigo antes da palavra regida: substantivos usados em sentido genérico e sem determinação não aceitam artigo, de modo que o \"a\" nesses casos é só preposição. Para decidir, verifique a regência do termo anterior e teste se o substantivo aceitaria o artigo naquele contexto.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-1",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Na linha 8, o segmento “as quais” remete a “situações” e, por isso, admite a substituição pelo pronome que; no entanto, nesse contexto, tal substituição provocaria ambiguidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em “situações com as quais ele se defronta”, o relativo “as quais” retoma “situações” e pode ser trocado por “que”, mantendo-se a preposição: “situações com que ele se defronta”. Essa troca não cria ambiguidade, pois o único antecedente possível, logo antes da preposição, continua sendo “situações”. O erro do item está em afirmar que a substituição provocaria ambiguidade.",
+   "conteudo_anterior": "O pronome relativo \"o qual\" (e flexões) pode ser substituído por \"que\" quando não houver risco de ambiguidade nem exigência de preposição obrigatória, mantendo-se a preposição se ela vier antes do relativo (\"com as quais\" e \"com que\"). A substituição entre as duas formas é válida quando o antecedente continua evidente. Verifique qual é o antecedente e se a troca cria dúvida sobre ele.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-2",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "O período sintático iniciado por “Inovar significa” (R.12) estabelece, com o período anterior, relação semântica que admite ser explicitada pela expressão Por conseguinte, escrevendo-se: Por conseguinte, inovar significa (...).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "“Por conseguinte” introduz uma conclusão ou consequência do que foi dito antes. O período anterior afirma que o caminho da inovação é de difícil travessia para a maioria das instituições; o período “Inovar significa transformar os pontos frágeis...” não é consequência dessa dificuldade, mas uma nova definição do que é inovar. A inserção do conectivo criaria uma relação de consequência que o texto não estabelece.",
+   "conteudo_anterior": "Conectivos como \"por conseguinte\", \"portanto\" e \"logo\" introduzem oração conclusiva, isto é, uma consequência do que foi dito antes. Para usar um conectivo conclusivo, o trecho seguinte deve decorrer logicamente do anterior. Quando o segundo período define, explica ou acrescenta uma ideia, a relação é outra (explicação, adição ou oposição) e exige conectivo diferente.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-3",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Subentende-se da argumentação do texto que o pronome demonstrativo, no trecho “desse tipo de investimento” (R.20-21), refere-se à ideia de “fermento do crescimento econômico e social de um país” (R.4).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em “os resultados desse tipo de investimento”, o demonstrativo retoma o período imediatamente anterior: “É necessário investir em pesquisa para devolver resultados satisfatórios à sociedade”. O investimento em questão é, portanto, o investimento em pesquisa, e não a ideia de “fermento do crescimento econômico e social”, que aparece no início do texto e se refere à inovação.",
+   "conteudo_anterior": "Os pronomes demonstrativos (este, esse, aquele e flexões) funcionam como elementos de coesão e retomam, no texto, termos ou ideias já mencionados. \"Esse\" costuma retomar o que foi dito imediatamente antes. Para saber o referente, procure a informação mais próxima que tenha relação de sentido com o termo que o demonstrativo qualifica (por exemplo, \"tipo de investimento\").",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-4",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "A forma verbal “é” (R.4) está flexionada no singular porque, na oração em que ocorre, subentende-se “Inovar” (R.1) como sujeito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto começa com “Inovar é recriar...” e continua: “Ou seja, é o fermento do crescimento econômico e social de um país”. O sujeito de “é”, elíptico, é o mesmo do período anterior, o verbo no infinitivo “Inovar”, que funciona como núcleo do sujeito e exige o verbo na 3ª pessoa do singular. A justificativa do item está correta.",
+   "conteudo_anterior": "O verbo concorda em número e pessoa com o sujeito. O sujeito pode estar elíptico (oculto), quando é recuperável pelo contexto, e pode ser uma oração reduzida de infinitivo, caso em que o verbo fica na terceira pessoa do singular. Para analisar a concordância, identifique o sujeito de cada verbo e verifique se o termo omitido pode ser recuperado em períodos anteriores.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "é obrigação dos estados ajudar os municípios na elaboração do PAR.",
+    "B": "a elaboração do PAR não deve prescindir da participação de gestores, de professores e da comunidade local.",
+    "C": "os municípios brasileiros cujo IDEB é alto não são considerados prioritários, portanto não participam do PDE.",
+    "D": "o plano de metas Compromisso Todos pela Educação foi criado com o objetivo de aumentar a participação do Distrito Federal, dos estados e dos municípios no PDE.",
+    "E": "o MEC considera a formação de professores uma de suas maiores prioridades."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto diz que o PAR “deve ser elaborado com a participação de gestores, de professores e da comunidade local”, ou seja, a elaboração não pode prescindir (dispensar) dessa participação, como afirma B. A é falsa porque apenas “alguns estados assumiram o compromisso” de ajudar, sem obrigação; E é falsa porque são os municípios que dão prioridade à formação de professores em seus planos, não o MEC. C e D não têm apoio no texto: todos os municípios aderiram ao Compromisso, e não se diz que ele foi criado para aumentar a participação no PDE.",
+   "conteudo_anterior": "Em interpretação de texto, a afirmação correta é a que se confirma pelo que o texto diz, ainda que com outras palavras. Termos como \"prescindir\" (dispensar) e \"não deve prescindir\" invertem a formulação sem alterar o sentido. Compare cada trecho com o texto e atente para quantificadores (todos, alguns) e para a distinção entre dever e faculdade.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-4",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "Em relação aos aspectos linguísticos do texto, assinale a opção certa.",
+   "alternativas": {
+    "A": "Mantendo-se a correção e o sentido original do texto, o período “O termo (...) financeira.” (R.45-48) poderia ser reescrito da seguinte maneira: O termo de cooperação detalha a participação do MEC: que pode ser com assistência técnica, por um período ou pelos quatro anos, do PAR e assistência financeira.",
+    "B": "A supressão do artigo “a” em “da comunidade local” (R.13) não prejudicaria a correção gramatical do texto e garantiria o paralelismo na enumeração, tomada em sentido genérico: de gestores, de professores e de comunidade local.",
+    "C": "O emprego da vírgula logo após a sigla “PAR” (R.27) é facultativo, razão por que poderia essa vírgula ser suprimida, sem prejuízo da correção do texto.",
+    "D": "Na linha 31, dada a regência da forma verbal “auxiliem”, poderia ser corretamente empregado o acento indicativo de crase no trecho “as prefeituras”.",
+    "E": "A substituição da expressão “do qual” (R.44) por no qual manteria a correção gramatical e a coerência do texto."
+   },
+   "gabarito": "E",
+   "explicacao": "O verbo “constar”, no sentido de estar incluído ou registrado, admite as preposições “de” e “em”: “termo de cooperação, do qual constam os programas” pode passar a “no qual constam os programas” sem prejuízo da correção ou do sentido (E). Em A, os dois-pontos antes de “que” e as novas vírgulas desfazem a estrutura do período e alteram o sentido; em B, retirar o artigo de “da comunidade local” torna genérica uma comunidade que é determinada (a do município); em D, “auxiliar”, no sentido de ajudar, é transitivo direto (“auxiliem as prefeituras”), e “as” é só artigo, sem crase.",
+   "conteudo_anterior": "Em questões de aspectos linguísticos, verifica-se regência, crase, pontuação e substituição de pronomes relativos. O verbo \"constar\" tem regência com \"de\" ou \"em\", e o pronome relativo \"o qual\" acompanha a preposição exigida pelo verbo da oração (\"do qual\", \"no qual\"). A crase só ocorre diante de palavra feminina que aceite artigo, e a vírgula, quando isola termos intercalados, tem de ser mantida em pares.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-5",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "As ideias originais e a correção gramatical do texto seriam mantidas caso se substituísse",
+   "alternativas": {
+    "A": "“Para” (R.14) por Afim de.",
+    "B": "“tem” (R.23) por têm.",
+    "C": "“que” (R.24) por onde.",
+    "D": "“condicionou” (R.2) por sujeitou.",
+    "E": "“devem elaborar” (R.6) por elaborarão."
+   },
+   "gabarito": "B",
+   "explicacao": "Em “A maior parte dos municípios com PAR pronto tem interesse”, o sujeito é uma expressão partitiva seguida de nome no plural, caso em que o verbo pode ficar no singular (concordando com “parte”) ou ir ao plural (concordando com “municípios”); por isso “têm” é correto (B). A é errada porque a locução é “a fim de”, e não “afim de”; C, porque “onde” só retoma lugar e “ações” não é lugar. Em D, “sujeitou” tem o sentido de submeter, subjugar, que não equivale a “condicionou” (tornar dependente de); em E, “elaborarão” troca a ideia de obrigação de “devem elaborar” por simples futuro.",
+   "conteudo_anterior": "Em substituições de palavras, a nova forma deve manter correção e sentido. Expressões partitivas (\"a maior parte dos\") aceitam verbo no singular ou no plural. \"A fim de\" é locução prepositiva (três palavras), \"onde\" indica lugar, e verbos como \"sujeitar\" e \"condicionar\" têm regências e sentidos próprios. A mudança de tempo verbal (de \"devem elaborar\" para \"elaborarão\") altera o sentido de dever para futuro.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Com base nas informações do texto acima, é correto afirmar que",
+   "alternativas": {
+    "A": "as compras públicas sustentáveis representaram, em 2010, 61% do total comprado e, em 2011, 83%.",
+    "B": "a política de contratações públicas sustentáveis iniciou-se no Brasil em 2010, após a edição da Instrução Normativa n.º 1.",
+    "C": "o governo federal, ao fazer compras sustentáveis, incentiva a produção de mercadorias que não prejudicam o meio ambiente, na medida em que incentiva a sociedade a fazer o mesmo, o que aumenta a demanda por esse tipo de produto.",
+    "D": "a aquisição de bens e a contratação serviços e obras pelos órgãos e entidades da administração pública federal direta, autárquica e fundacional são todas realizadas, atualmente, por meio de licitações sustentáveis.",
+    "E": "os valores gastos com contratações públicas sustentáveis aumentam a cada ano."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto diz que a política começou em 2010 e que isso “foi motivado pela entrada em vigor da Instrução Normativa n.º 1”, o que confirma B. A distorce os percentuais: 83% e 61% comparam o valor do primeiro trimestre de 2012 com os totais de 2011 e de 2010. C inventa um incentivo à sociedade; D generaliza o “podem adquirir” do decreto para “todas”; E extrapola, pois o texto não informa crescimento anual contínuo (2012 tem só o primeiro trimestre).",
+   "conteudo_anterior": "A interpretação exige conferir, em cada opção, números, datas, relações de causa e consequência e o alcance dos termos (todos, alguns, a cada ano). Percentuais precisam ser lidos com a base a que se referem (períodos, totais), e as normas citadas (decreto, instrução normativa) devem ser lidas nos limites do texto. A resposta deve ser fiel ao que o texto afirma.",
+   "texto": "t11"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-7",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Assinale a opção correta no que se refere à análise de aspectos linguísticos do texto.",
+   "alternativas": {
+    "A": "O trecho “a política de ‘licitações sustentáveis” (R.27-28) exerce a função de complemento da forma verbal “começou” (R.27).",
+    "B": "O emprego do sinal indicativo de crase na expressão “à natureza” (R.6) é facultativo, razão por que a omissão do sinal não prejudicaria a correção do texto.",
+    "C": "A supressão da vírgula empregada imediatamente após a expressão “Instrução Normativa n.º 1” (R.10) não prejudicaria o sentido original do texto.",
+    "D": "A expressão “Nesse mesmo ano” (R.12) faz referência ao ano vigente, ou seja, a 2013.",
+    "E": "A locução “de acordo com” (R.23) é equivalente a consoante."
+   },
+   "gabarito": "E",
+   "explicacao": "A locução “de acordo com” exprime conformidade e equivale a “consoante”, “conforme” e “segundo”, como diz E. A é errada porque “a política de ‘licitações sustentáveis’” é sujeito de “começou”, e não complemento; B, porque em “proteção à natureza” a crase é obrigatória (proteção a + a natureza). C é errada porque, sem a vírgula, a oração “editada pela Secretaria...” passaria de explicativa a restritiva, mudando o sentido; D, porque “Nesse mesmo ano” retoma 2010.",
+   "conteudo_anterior": "Em análise linguística, é preciso identificar a função sintática dos termos, o uso da crase (preposição \"a\" somada ao artigo \"a\"), o efeito da vírgula sobre o sentido das orações e o valor das locuções conjuntivas e prepositivas. Locuções como \"de acordo com\" exprimem conformidade e têm sinônimos como \"conforme\", \"segundo\" e \"consoante\". A crase ocorre quando o termo regente exige \"a\" e o termo regido admite artigo feminino, como em \"proteção à natureza\".",
+   "texto": "t11"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-8",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A correção e a coerência do texto seriam mantidas caso",
+   "alternativas": {
+    "A": "a forma verbal “iniciou-se” (R.7) fosse substituída por originou.",
+    "B": "o pronome “Isso” (R.9) fosse substituído por O que.",
+    "C": "a forma verbal “considerando” (R.20) fosse substituída por vilipendiando.",
+    "D": "a expressão “Desde a” (R.31) fosse substituída por Da.",
+    "E": "o trecho “é uma iniciativa para” (R.2) fosse substituído por visam."
+   },
+   "gabarito": "D",
+   "explicacao": "“Desde a implantação da norma (...) até março de 2012” pode ser reescrito como “Da implantação da norma (...) até março de 2012”: a correlação “de... até” marca o mesmo intervalo de tempo (D). Em A, “originar” sem o pronome é transitivo direto e exigiria complemento (o correto seria “originou-se”); em B, “O que foi motivado...” deixa o período sem sentido completo; em C, “vilipendiando” (desprezando) inverte o sentido de “considerando”; em E, “visam” não concorda com o sujeito singular “A política”.",
+   "conteudo_anterior": "A reescrita de trechos exige manter a correção gramatical e o sentido original. Verbos como \"originar\" mudam de regência conforme a construção (transitivo direto, ou \"originar-se\" com valor pronominal), e a correlação \"de... até\" marca um intervalo de tempo, assim como \"desde... até\". Ao trocar estruturas, observe também se o período continua com oração principal completa e se pontuação e concordância permanecem adequadas.",
+   "texto": "t11"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-9",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Em cada uma das opções a seguir, é apresentado um trecho do texto, seguido de proposta de reescrita. Assinale a opção que apresenta reescrita gramaticalmente correta e coerente com os sentidos do texto.",
+   "alternativas": {
+    "A": "“Importa mencionar que, na prática, há momentos temporais distintos” (R.23-24): Importa destacar que, na prática, existe momentos temporais distintos",
+    "B": "“já que o orçamento é elaborado, em tese, com lastro em parâmetros previamente discutidos e debatidos” (R.26-27): uma vez que o orçamento é elaborado, em tese, com fundamento em parâmetros previamente discutidos e debatidos",
+    "C": "“(função muitas vezes centralizada em pessoa de confiança do detentor do poder central)” (R.4-5): (que muitas vezes tinha tal função centralizada no detentor do poder central, que era uma pessoa de confiança)",
+    "D": "“diversas foram as propostas de técnicas de manejo do dinheiro arrecadado da sociedade” (R.8-10): propôs-se diversas técnicas de manejo do dinheiro arrecadado na sociedade",
+    "E": "“Os projetos devem ser submetidos ao Poder Legislativo e aprovados por ele, além de sancionados pelo chefe do Poder Executivo” (R.18-20): Os projetos devem-se submeter à aprovação pelo Poder Legislativo, além de serem sancionados pelo chefe do Poder Executivo"
+   },
+   "gabarito": "B",
+   "explicacao": "Em B, “uma vez que” mantém o valor causal de “já que”, e “com fundamento em” é sinônimo de “com lastro em”, sem perda de correção. A erra na concordância (“existe momentos” deveria ser “existem”); D também, pois na voz passiva sintética o verbo concorda com o sujeito plural (“propuseram-se diversas técnicas”), além de trocar “da sociedade” por “na sociedade”. C muda o sentido ao dizer que o detentor do poder era a pessoa de confiança, e E deixa de afirmar que os projetos devem ser aprovados pelo Legislativo, dizendo apenas que se submetem à aprovação.",
+   "conteudo_anterior": "Reescrever com correção e coerência depende de concordância, regência e equivalência de sentido entre conectivos. \"Já que\" e \"uma vez que\" têm valor causal, e locuções como \"com fundamento em\" e \"com lastro em\" são sinônimas. Na voz passiva sintética (verbo + \"se\"), o verbo concorda com o sujeito paciente (\"propuseram-se técnicas\"), e o verbo \"existir\" concorda com o sujeito: \"existem momentos\".",
+   "texto": "t12"
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-10",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Assinale a opção correta em relação a aspectos linguísticos do texto.",
+   "alternativas": {
+    "A": "Sem prejuízo da correção gramatical e do sentido original do texto, a forma verbal “implica” (R.29) poderia ser substituída por acarreta.",
+    "B": "Na linha 5, a expressão “em um processo histórico” exerce a função de complemento indireto da forma verbal “levou”.",
+    "C": "Sem prejuízo da correção gramatical e da coerência do texto, as expressões “quanto à forma” (R.10) e “quanto ao processo decisório” (R.11) poderiam ser substituídas por devido a forma e devido o processo, respectivamente.",
+    "D": "O pronome “seus” (R.14) refere-se a “Estado” (R.8).",
+    "E": "Seria mantida a correção gramatical do texto caso fossem empregadas vírgulas logo após os termos “primeiro” (R.24) e “segundo” (R.28)."
+   },
+   "gabarito": "A",
+   "explicacao": "Em “o que implica a efetiva arrecadação”, “implicar” é transitivo direto e significa acarretar, ter como consequência; a troca por “acarreta” mantém a correção e o sentido (A). B é errada porque “em um processo histórico” é adjunto adverbial, e o complemento de “levou” é “ao surgimento”. C troca a ideia de assunto (“quanto a”) pela de causa e ainda usa “devido” sem a preposição “a”; D erra o referente de “seus”, que remete à sociedade; E separaria por vírgula o sujeito (“O primeiro”, “O segundo”) de seu verbo.",
+   "conteudo_anterior": "Substituir termos em um texto exige conservar sentido e regência. \"Implicar\", no sentido de acarretar, é transitivo direto; \"acarretar\" tem o mesmo sentido e a mesma regência. Já o complemento de verbos como \"levar\" vem com preposição (\"levou ao surgimento\"), e expressões como \"quanto a\" indicam assunto, não causa. A pontuação e o adjunto adverbial também influenciam o que é complemento e o que é acessório.",
+   "texto": "t12"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-1",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "O trecho “Caso você ainda não saiba” (R.1) tem função eminentemente discursiva no período e sua supressão não acarretaria prejuízo sintático para o texto.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Item anulado. “Caso você ainda não saiba” é, do ponto de vista sintático, oração subordinada adverbial condicional, mas tem papel sobretudo interacional, de aproximação com o leitor; sua supressão não deixaria o período incorreto. O provável motivo da anulação é a ambiguidade da expressão “função eminentemente discursiva”, que pode ser lida como negação da função sintática da oração, permitindo julgamentos opostos.",
+   "conteudo_anterior": "Do ponto de vista sintático, \"caso você ainda não saiba\" é uma oração subordinada adverbial condicional, ligada à oração principal pela conjunção \"caso\". Orações adverbiais podem, porém, ter função discursiva, isto é, servir à interação com o leitor sem trazer informação essencial. Para avaliar a supressão de um trecho, verifica-se se o período continua gramatical e completo sem ele.",
+   "texto": "t13"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-2",
+   "topico": "Redação oficial",
+   "enunciado": "Se o texto acima fosse parte de uma correspondência oficial endereçada ao presidente de uma organização não governamental, deveria ser empregado o pronome de tratamento Vossa Excelência no lugar de “você” (R.1).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo Manual de Redação da Presidência da República, “Vossa Excelência” é reservado a altas autoridades dos Poderes (presidente, ministros, parlamentares, magistrados etc.). O presidente de uma organização não governamental é um particular, a quem se dirige com “Vossa Senhoria”. Por isso o item está errado.",
+   "conteudo_anterior": "O Manual de Redação da Presidência da República trata dos pronomes de tratamento. \"Vossa Excelência\" é usado para altas autoridades dos Poderes Executivo, Legislativo e Judiciário, das Forças Armadas e outras autoridades listadas no Manual. \"Vossa Senhoria\" é empregado para as demais autoridades e para particulares, em geral. Em comunicações oficiais, o pronome de tratamento depende do cargo do destinatário, e \"você\" não é adequado nesse tipo de texto.",
+   "texto": "t13"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-3",
+   "topico": "Pontuação",
+   "enunciado": "Na linha 7, a oração “O recado é claro” poderia ser seguida por dois-pontos, em vez do ponto-final, procedendo-se à devida alteração da letra maiúscula de “As”. Nesse caso, se respeitariam as regras de pontuação, visto que o trecho subsequente é um esclarecimento, uma explicação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os dois-pontos introduzem esclarecimento, explicação ou desenvolvimento do que se anunciou antes. “O recado é claro” anuncia uma mensagem, e o trecho seguinte (“as pessoas querem deixar de usar o carro...”) explicita qual é esse recado. Assim, “O recado é claro: as pessoas querem...” respeita as regras de pontuação, com a letra minúscula após os dois-pontos.",
+   "conteudo_anterior": "Os dois-pontos são usados para introduzir uma enumeração, uma citação, um esclarecimento, uma explicação ou uma consequência do que foi dito antes. Quando o trecho anterior anuncia algo que o seguinte desenvolve, a pontuação pode ser trocada por dois-pontos. Depois dos dois-pontos, a inicial é minúscula, salvo em citações e nomes próprios.",
+   "texto": "t13"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-4",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Na oração “em que automóveis, pedestres e governantes respeitem o ciclista” (R.11-12), os núcleos do sujeito estão coordenados entre si, o que justifica o uso da vírgula e determina a flexão do verbo na terceira pessoa do plural.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em “em que automóveis, pedestres e governantes respeitem o ciclista”, o sujeito é composto por três núcleos coordenados; a vírgula separa os termos da enumeração (o último ligado por “e”). Sujeito composto anteposto ao verbo leva-o ao plural, por isso “respeitem” está na 3ª pessoa do plural. A justificativa do item está correta.",
+   "conteudo_anterior": "O sujeito composto tem dois ou mais núcleos ligados por coordenação. Os termos de uma enumeração são separados por vírgula, e o último costuma vir ligado por \"e\", sem vírgula. Quando o sujeito composto vem antes do verbo, este vai para o plural, concordando com o conjunto dos núcleos. Na 3ª pessoa, o verbo fica na 3ª pessoa do plural.",
+   "texto": "t13"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-5",
+   "topico": "Crase",
+   "enunciado": "Em “voltadas para a infraestrutura urbana” (R.4), a preposição “para” poderia ser excluída, o que exigiria o uso do acento grave indicativo de crase, para que fosse mantida a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O adjetivo “voltadas” admite as preposições “para” e “a”. Retirando-se “para”, o complemento passa a ser regido por “a”, que se funde com o artigo feminino de “a infraestrutura”: “voltadas à infraestrutura urbana”. A crase torna-se, então, necessária para manter a correção, como afirma o item.",
+   "conteudo_anterior": "A crase é a fusão da preposição \"a\" com o artigo definido feminino \"a(s)\" (ou com pronomes demonstrativos iniciados em \"a\"). Ocorre diante de substantivo feminino determinado quando o termo anterior exige a preposição \"a\". Há adjetivos e verbos que admitem mais de uma preposição na regência (por exemplo, \"voltado a\" e \"voltado para\"), e a troca de preposição altera o que acontece com o artigo seguinte.",
+   "texto": "t14"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-6",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "O contexto em que aparece o trecho “o federalismo começava a se delinear no país” (R.12) permite, para a construção, a seguinte reescritura: o federalismo começava a ser delineado no país.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em “o federalismo começava a se delinear”, o pronome “se” pode ser lido como partícula apassivadora: o federalismo era delineado no processo de descentralização. A conversão para a voz passiva analítica, “começava a ser delineado”, mantém a correção e o sentido, pois o sujeito continua sendo “o federalismo” e o processo descrito é o mesmo.",
+   "conteudo_anterior": "O pronome \"se\" junto a verbo transitivo direto pode ser partícula apassivadora (voz passiva sintética): \"delineava-se o federalismo\" equivale a \"o federalismo era delineado\". A voz passiva analítica usa o verbo \"ser\" e o particípio, e o sujeito paciente é o mesmo. Em locuções verbais com \"começar a\" + infinitivo, a passiva se faz com \"começar a ser\" + particípio.",
+   "texto": "t14"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-7",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "No último período do texto, a reiteração da preposição “de” marca a subordinação dos termos por ela introduzidos à palavra “poder” (R.17). Caso fosse mantida a primeira ocorrência dessa preposição e suprimidas as demais, haveria prejuízo para a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Os infinitivos “legislar”, “tributar” e “ordenar” são complementos de “poder”, introduzidos pela preposição “de”. Em complementos coordenados regidos pela mesma preposição, sua repetição é recurso de ênfase e clareza, mas não é obrigatória: “o poder de legislar, tributar seus próprios impostos e, por fim, ordenar o solo urbano” é correto. O item erra ao dizer que a supressão prejudicaria a correção.",
+   "conteudo_anterior": "A preposição que rege um complemento pode ser repetida diante de cada complemento coordenado, por ênfase ou clareza, ou mencionada uma só vez quando os complementos têm a mesma regência, valendo para todos. Complementos de substantivos como \"poder\" (\"poder de legislar\") são introduzidos por \"de\". Para avaliar a omissão, verifique se ela compromete a relação sintática entre os termos.",
+   "texto": "t14"
+  },
+  {
+   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-8",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "O texto, excluído o seu título, devido às suas características quanto à linguagem e ao conteúdo, pode fazer parte de um relatório de atividades.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto é expositivo: apresenta, em linguagem formal, impessoal e objetiva, o histórico das políticas urbanas e as mudanças trazidas pela Constituição de 1988, sem marcas de opinião ou de interlocução com o leitor. Essas características de linguagem e conteúdo são compatíveis com a seção de contextualização de um relatório de atividades, por isso o item está certo.",
+   "conteudo_anterior": "Os gêneros textuais se distinguem pela finalidade, pela linguagem e pelo conteúdo. O relatório de atividades é um gênero expositivo e informativo, com linguagem formal, impessoal e objetiva, que descreve e contextualiza ações realizadas. Textos opinativos ou interlocutivos costumam ter marcas de subjetividade, como a primeira pessoa e o diálogo direto com o leitor. Para classificar um texto, observe essas marcas.",
+   "texto": "t14"
+  }
+ ]
+}

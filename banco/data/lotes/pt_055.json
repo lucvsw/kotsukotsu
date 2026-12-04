@@ -1,0 +1,537 @@
+{
+ "lote": "pt_055",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Tecnologia Para começar, ele nos olha na cara. Não é como a máquina de escrever, que a gente olha de cima, com superioridade. Com ele é olho no olho ou tela no olho. Ele nos desafia. Parece estar dizendo: vamos lá, seu desprezível pré‐eletrônico, mostre o que você sabe fazer. A máquina de escrever faz tudo que você manda, mesmo que seja a tapa. Com o computador é diferente. Você faz tudo que ele manda. Ou precisa fazer tudo ao modo dele, senão ele não aceita. Simplesmente ignora você. Mas se apenas ignorasse ainda seria suportável. Ele responde. Repreende. Corrige. Uma tela vazia, muda, nenhuma reação aos nossos comandos digitais, tudo bem. Quer dizer, você se sente como aquele cara que cantou a secretária eletrônica. É um vexame privado. Mas quando você o manda fazer alguma coisa, mas manda errado, ele diz “Errado”. Não diz “Burro”, mas está implícito. É pior, muito pior. Às vezes, quando a gente erra, ele faz “bip”. Assim, para todo mundo ouvir. Comecei a usar o computador na redação do jornal e volta e meia errava. E lá vinha ele: “Bip!” “Olha aqui, pessoal: ele errou.” “O burro errou!”\n\nOutra coisa: ele é mais inteligente que você. Sabe muito mais coisa e não tem nenhum pudor em dizer que sabe. Esse negócio de que qualquer máquina só é tão inteligente quanto quem a usa não vale com ele. Está subentendido, nas suas relações com o computador, que você jamais aproveitará metade das coisas que ele tem para oferecer. Que ele só desenvolverá todo o seu potencial quando outro igual a ele o estiver programando. A máquina de escrever podia ter recursos que você nunca usaria, mas não tinha a mesma empáfia, o mesmo ar de quem só aguentava os humanos por falta de coisa melhor, no momento. E a máquina, mesmo nos seus instantes de maior impaciência conosco, jamais faria “bip” em público.\n\nDito isto, é preciso dizer também que quem provou pela primeira vez suas letrinhas dificilmente voltará à máquina de escrever sem a sensação de que está desembarcando de uma Mercedes e voltando à carroça. Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina. É outro tipo de relacionamento, mais formal e exigente. Mas é fascinante. Agora compreendo o entusiasmo de gente como Millôr Fernandes e Fernando Sabino, que dividem a sua vida profissional em antes dele e depois dele. Sinto falta do papel e da fiel Bic, sempre pronta a inserir entre uma linha e outra a palavra que faltou na hora, e que nele foi substituída por um botão, que, além de mais rápido, jamais nos sujará os dedos, mas acho que estou sucumbindo. Sei que nunca seremos íntimos, mesmo porque ele não ia querer se rebaixar a ser meu amigo, mas retiro tudo o que pensei sobre ele. Claro que você pode concluir que eu só estou querendo agradá‐lo, precavidamente, mas juro que é sincero.\n\nQuando saí da redação do jornal depois de usar o computador pela primeira vez, cheguei em casa e bati na minha máquina. Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha.\n\n(<b>VERÍSSIMO</b>, <b>Luis Fernando</b>. O Globo)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-13",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "As alternativas a seguir servem de exemplos da intromissão da língua falada na língua escrita, <u><b>à exceção de uma</b></u>. Assinale‐a.",
+   "alternativas": {
+    "A": "“Quando saí da redação do jornal depois de usar o computador pela primeira vez, cheguei em casa e bati na minha máquina”.",
+    "B": "“Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha”.",
+    "C": "“Claro que você pode concluir que eu só estou querendo agradá‐lo, precavidamente, mas juro que é sincero”.",
+    "D": "“Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina”.",
+    "E": "“Outra coisa: ele é mais inteligente que você”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-14",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“E a máquina, mesmo nos seus instantes de maior impaciência conosco, jamais faria ‘bip’ em público”. Com esse segmento do texto, o autor quer referir‐se a uma característica da máquina, que é a de",
+   "alternativas": {
+    "A": "não denunciar os erros do usuário publicamente.",
+    "B": "não produzir barulho algum, de tipo eletrônico.",
+    "C": "consertar os erros cometidos discretamente.",
+    "D": "reproduzir exatamente erros e acertos do usuário.",
+    "E": "demonstrar absoluta calma em seu trabalho."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-15",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Pa arece estar dize endo: vamos lá á, seu desprezí ível pré‐eletrôn nico, mo ostre o que você ê sabe fazer”.\n\nSob bre os element tos desse segm mento, assinale e a alternativa que ind ica um coment tário <u><b>inadequad</b></u> <u><b>do</b></u>.",
+   "alternativas": {
+    "A": "Ao afirmar qu ue a máquina “parece estar dizendo”, o au utor evita o em prego da lin nguagem figur rada denomin nada personificação o.",
+    "B": "A expressão “v vamos lá” indic ca um incentivo o à mudança.",
+    "C": "Ao designar o o cronista como o “pré‐eletrônic co”, o computa ador quer mostrar o o anacronismo do usuário.",
+    "D": "A utilização d e “seu” em lug gar de “senhor r” indica a falta a de conhecimento o da norma cult ta por parte do computador.",
+    "E": "Ao desafiá‐lo a mostrar o q ue ele sabe faz zer, o computa ador pretende, na v verdade, humil há‐lo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-16",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“O jornal russo ‘Izvestia’ infor rmou nesta q quinta‐feira qu ue o Ser rviço Federal d de Proteção do o país comprou u 20 máquinas s de esc crever para evit tar que inform ações sigilosas s vazem por m eios ele trônicos. Segu ndo o diário, a medida fo i tomada apó ós a rev velação do esq uema de espio onagem dos Es stados Unidos, em jun ho”.\n\nNes sse caso, a info rmação",
+   "alternativas": {
+    "A": "dá razão ao c cronista, quant to às vantagen ns da máquina a de escrever.",
+    "B": "mostra a cau usa e a conseq quência da de ecisão de com prar máquinas.",
+    "C": "contribui para a o atraso tecno ológico da Rúss ia.",
+    "D": "indica uma va ntagem do uso o de máquinas d de escrever.",
+    "E": "demonstra qu ue a moderna te ecnologia não é é durável."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-17",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Ag gora compree ndo o entusi iasmo de ge ente como M Millôr Fer rnandes e Ferna ando Sabino, qu ue dividem a su ua vida profissio onal em antes dele e de epois dele”.\n\nEss e segmento do o texto tem a fu unção de",
+   "alternativas": {
+    "A": "mostrar a im mportância do computador para a literat tura moderna.",
+    "B": "indicar a difer ença entre auto ores cultos e po opulares.",
+    "C": "demonstrar quer autores importantes já aderiram ao computador.",
+    "D": "comprovar a n necessidade do o uso do comp utador para tex xtos rápidos.",
+    "E": "informar ao le eitor sobre as va antagens da co mputação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-18",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Ag gora compree ndo o entusi iasmo de ge ente como M Millôr Fer rnandes e Ferna ando Sabino, qu ue dividem a su ua vida profissio onal em antes dele e de epois dele”.\n\nNes sse segmento, c cinco termos es stabelecem a c oesão textual.\n\nAss sinale a alternat tiva em que a r referência coesi iva é adequada a.",
+   "alternativas": {
+    "A": "“Gente” se ref fere a termos fu uturos da progr ressão textual.",
+    "B": "O pronome re elativo “que” se refere a Ferna ndo Sabino.",
+    "C": "O possessivo “ “sua” se refere a “Fernando Sa abino”.",
+    "D": "Os dois pro onomes “ele” não se refe erem ao mes smo antecedente.",
+    "E": "Todos os term mos coesivos de e referem a term mos anteriorme ente expressos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-19",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A c rônica de Verís ssimo pode ser definida como",
+   "alternativas": {
+    "A": "uma narrativa a curta de cunho o pessoal.",
+    "B": "um depoimen nto sobre o choq que entre velho os e novos háb itos.",
+    "C": "uma argumen tação em defes sa do computad dor.",
+    "D": "uma descrição o das vantagens s das máquinas s de escrever.",
+    "E": "uma exposiçã ão de motivos técnicos para a adoção da n nova tecnologia."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-20",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Ob serve a charge a seguir.\n\nA c harge, em seus s elementos vis uais, mostra",
+   "alternativas": {
+    "A": "o fim da impre ensa escrita.",
+    "B": "uma homenag gem à máquina a de escrever.",
+    "C": "uma condenaç ção dos velhos pelo mercado de trabalho.",
+    "D": "o monopólio d da informação p pelos jornais.",
+    "E": "a condenação da palavra com mo veículo de c conhecimento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-20-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-20-1.png"
+   ]
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-32",
+   "banca": "FGV",
+   "orgao": "Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER",
+   "ano": 2013,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os erros gramaticais, em letreiros, cartazes e diálogos de telenovelas, têm provocado uma polêmica sobre se existe certo e errado em relação ao uso da língua.\n\nA esse respeito, leia a posição de dois intelectuais brasileiros:\n\n“Os critérios que decidem se é certo ou errado empregar uma construção derivam do campo em que se está e do gênero [textual], e não de um manual que lista erros e acertos independentemente de fatores sociais e históricos (...). Manter a língua intocada é imobilismo intelectual, por um lado, e, por outro, um duro golpe nos milhões de cidadãos que tiveram azar de não ter acesso ao português de antigamente”. (<b>Sírio Possenti</b>)\n\n“Quanto maior for nosso domínio [da língua], maior e mais diversificada será nossa capacidade de expressão, de comunicação e de interação social. O falante deve ser capaz de dominar tanto quanto possível as regras de uso de sua língua,(...) embora ninguém o consiga totalmente, para poder fazer suas escolhas quanto à melhor maneira de se comunicar nas diferentes situações em que se encontra”. (<b>Danilo Marcondes</b>)\n\nCom base nos trechos selecionados, assinale a alternativa que indica corretamente a posição desses autores sobre o uso da língua.",
+   "alternativas": {
+    "A": "Para ambos, a norma culta deve ser abolida, de modo que a variedade da fala não seja corrigida pela convenção gramatical da língua escrita.",
+    "B": "Para Sírio Possenti, a língua é um produto histórico que gerou a gramática, sistema normativo cujo cumprimento garante a eficácia da comunicação.",
+    "C": "Para ambos, a língua é um elemento vivo que interage com a sociedade que pode provocar exclusão ou maior performance social.",
+    "D": "Para Danilo Marcondes, há uma diferença entre a língua, um sistema de signos interiorizado culturalmente pelos falantes, e a fala, que expressa o ato individual de escolha das palavras.",
+    "E": "Para ambos, o domínio da norma culta é um instrumento para obter melhores oportunidades de progressão social e superar a segregação de classes."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "É preciso estar atento e forte.\n\nSobre a estrutura sintática da frase em destaque, assinale a opção <u>incorreta</u>.",
+   "alternativas": {
+    "A": "Existe uma oração subordinada que exerce função de sujeito em relação à oração principal.",
+    "B": "Nota-se uma oração subordinada substantiva, em que a segunda oração exerce função própria de um substantivo em relação à oração principal.",
+    "C": "Observa-se uma oração subordinada reduzida de infinitivo.",
+    "D": "Verifica-se a possibilidade de desenvolver a segunda oração em “que se esteja atento e forte”.",
+    "E": "Há uma oração subordinada que delimita a informação presente na oração principal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção em que o elemento destacado <u><b>não</b></u> funciona como adjunto adnominal.",
+   "alternativas": {
+    "A": "Não admira que, fora de si, e andando rápido, desse um encontrão em certo homem <u>que ia devagar</u>.",
+    "B": "Catete adiante, lembrou-se que a casa <u>de Sofia</u> era na Praia do Flamengo.",
+    "C": "Após <u>alguns</u> instantes rápidos, abanou a cabeça voluntariamente.",
+    "D": "Este apertou-lhe a mão satisfeitíssimo; ia ver-se livre <u>de um</u> <u>sócio</u>.",
+    "E": "Mas diga-me uma coisa, essa proposta traz algum motivo <u>oculto</u>?"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o fragmento a seguir, de Fernando Pessoa:\n\nO poeta é um fingidor Finge tão completamente Que chega a fingir que é dor A dor que deveras sente.\n\nAssinale a opção correta sobre a interpretação dos versos em destaque.",
+   "alternativas": {
+    "A": "Existe uma visão negativa do fazer poético, já que o poeta é descrito como “fingidor”.",
+    "B": "O jogo de palavras em fingidor - fingir dor - contribui para caracterizar o poeta como sujeito insubmisso ao sentimento.",
+    "C": "O fingimento é matéria de poesia, é a ferramenta da criação literária.",
+    "D": "O exercício de fazer poesia torna o poeta imune à dor.",
+    "E": "Há uma perspectiva irônica que se sustenta, sobretudo, em fingir a dor que, de fato, sente-se."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A felicidade é tão oposta à vida, que estando nela, a gente esquece que vive.\n\nAssinale a opção correta sobre o sentido da frase em destaque.",
+   "alternativas": {
+    "A": "É impossível ser feliz e viver.",
+    "B": "Viver pressupõe felicidade.",
+    "C": "Há uma relação paradoxal entre felicidade e vida.",
+    "D": "É preciso esquecer da felicidade para obtê-la.",
+    "E": "Descreve-se o caráter efêmero da felicidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta corretamente a regência dos verbos.",
+   "alternativas": {
+    "A": "Não faz sentido obedecer a leis absurdas.",
+    "B": "Admito que me simpatizei muito com a nova professora de Literatura.",
+    "C": "Nossos vizinhos se mudaram e residem agora à rua das Laranjeiras.",
+    "D": "Possuía uma dívida com o açougueiro, paguei-o assim que pude.",
+    "E": "Vovó sempre lembra do aniversário de todos os seus netos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que relaciona de modo <u><b>incorreto</b></u> o adjetivo à locução adjetiva destacada.",
+   "alternativas": {
+    "A": "Pessoas <u>que não se contentavam</u> com o que tinham - descontentes.",
+    "B": "Uma ferida <u>que não se apagava</u> - indelével.",
+    "C": "Havia algo em sua imagem <u>que não se podia distinguir</u> - indistinguível.",
+    "D": "Tinha a característica de alguém <u>que não se irrita com</u> <u>facilidade</u> – irascível.",
+    "E": "Água e álcool são elementos <u>que não se misturam</u> - imiscíveis."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção em que a vírgula se justifica pelo mesmo motivo do que em “se as duas tribos dividirem em paz as batatas do campo, não chegam a nutrir-se suficientemente e morrem de inanição”.",
+   "alternativas": {
+    "A": "Acrescia que, em verdade, o doente parecia estar melhorando.",
+    "B": "Verdade é, disse ainda Rubião para defender o enfermo, verdade é que o cachorro merece a estima do dono.",
+    "C": "Quando este acudiu, já ele mudara outra vez de ideia.",
+    "D": "Espreitara uma deixa, e sai-lhe do testamento a massa toda dos bens.",
+    "E": "No dia seguinte, Maria Benedita declarou à prima que estava pronta a aprender piano e francês."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O uso excessivo de telas faz mal à saúde da mente e do corpo e os efeitos podem ser ainda mais danosos nas duas primeiras décadas de vida:\n\n- Como tudo, o problema está no excesso e na falta de controle adequado, afirma o psicólogo Thiago Viola, do Instituto do Cérebro do Rio Grande do Sul.\n\nbbc.com (adaptado)\n\nSobre o uso do discurso direto, é <u><b>incorreto</b></u> afirmar que este procedimento",
+   "alternativas": {
+    "A": "cria o efeito de realidade, já que a fala busca reproduzir o momento da enunciação.",
+    "B": "atribui o sentido de verdade, tendo em vista que prevalece o teor de preservação do discurso citado.",
+    "C": "delimita a fronteira entre o discurso do narrador e o discurso citado por meio de aspas, travessão e verbos de elocução.",
+    "D": "demarca a soberania do narrador, pois ele interpreta a fala citada, absorvida no fio de seu discurso.",
+    "E": "precisa transpor as palavras do discurso citado, tal qual foram enunciadas originalmente."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que indica corretamente a noção semântica expressa pelo elemento destacado em: “A moça recostara-se em uma cadeira de balanço no claro de uma janela, <u>de modo que</u> seu gracioso vulto imergia-se na plena luz”.",
+   "alternativas": {
+    "A": "Consequência.",
+    "B": "Causa.",
+    "C": "Finalidade.",
+    "D": "Tempo.",
+    "E": "Proporcionalidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção em que o verbo destacado indica estado.",
+   "alternativas": {
+    "A": "Ele virou-lhe as costas e <u>tornou</u> lentamente por onde viera.",
+    "B": "Piedade <u>ficou</u> à janela.",
+    "C": "Os curiosos <u>permaneciam</u> defronte de sua porta.",
+    "D": "Coitada! Devia <u>viver</u> bem aborrecida da sorte.",
+    "E": "Fazes mal em <u>andar</u> por aí com este sol."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-11",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção correta em relação à concordância nominal.",
+   "alternativas": {
+    "A": "A candidata parece meia confusa.",
+    "B": "É proibido a entrada de visitantes nessa área.",
+    "C": "A diretora achou um e outro funcionário cumpridor.",
+    "D": "A entrada para o teatro, atualmente, está muito caro.",
+    "E": "As certidões estão anexas ao processo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-12",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Quando oiei a terra ardendo Qual fogueira de São João Eu preguntei a Deus do céu, uai Por que tamanha judiação?\n\nNos versos de Luiz Gonzaga, o eu poético narra, em primeira pessoa, suas impressões sobre um determinado assunto.\n\nPara isso, ele utiliza construções linguísticas próprias, constatadas pelo uso",
+   "alternativas": {
+    "A": "de uma norma linguística regional, a fim de caracterizar a cultura e o modo de vida do interior.",
+    "B": "do termo comparativo “qual”, que estabelece uma analogia entre terra e fogueira.",
+    "C": "de modalidade oral, que apresenta poucos recursos comunicativos, se comparada à modalidade escrita.",
+    "D": "do substantivo judiação, que reitera a tristeza do poeta nos trechos em destaque.",
+    "E": "de uma norma linguística desprestigiada, que serve para apontar a desigualdade social."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-61",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os métodos de custeio são estratégias utilizadas pelas organizações para atribuir custos aos produtos ou serviços, permitindo uma melhor gestão financeira e a tomada de decisões baseadas na análise dos custos envolvidos nas operações.\n\nO método que contempla a apropriação de todos os custos, independentemente de serem fixos ou variáveis, diretos ou indiretos, à produção do período, é chamado",
+   "alternativas": {
+    "A": "custeio por absorção.",
+    "B": "custeio padrão.",
+    "C": "custeio variável.",
+    "D": "custeio ABC.",
+    "E": "custeio fixo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-1",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia com atenção o texto a seguir. Processamento de dados é a conversão de dados brutos em informações úteis por meio de etapas estruturadas, <u>como</u> coleta, preparação, análise e armazenamento de dados . As organizações podem ter insights praticáveis e informar a tomada de decisão processando dados de forma eficaz. Historicamente, as empresas dependiam de processamento de dados e calculadoras para gerenciar conjuntos de dados menores. <u>Como</u> as empresas geravam volumes cada vez maiores de dados, tornaram-se essenciais os métodos avançados de processamento de dados. KRANTZ, Tom. JONKER, Alexandra. O que é processamento de dados? IBM.2025.\n\nAs opções a seguir apresentam observações corretas sobre esse pequeno texto, <u><b>à exceção de uma</b></u><u>.</u> Assinale-a.",
+   "alternativas": {
+    "A": "O texto se inicia pela definição de “processamento de dados”.",
+    "B": "As duas ocorrências do conectivo “<u>como</u>” possuem o mesmo significado.",
+    "C": "Por meio do processamento de dados, informações úteis resultam da conversão de dados brutos.",
+    "D": "De acordo com o texto, os métodos avançados de processamento são respostas a uma necessidade.",
+    "E": "O advérbio “historicamente” se refere a realidades passadas no terreno do processamento de dados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-2",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia com atenção o trecho a seguir. “Se os navios geralmente vão melhor do que os Estados, isso ocorre pela única razão de que naqueles cada um aceita a parte que lhe compete, enquanto nestes, na maioria das vezes, quanto menos se sabe, mais se tem o desejo de comandar.” Sobre esse trecho, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A conjunção “Se” inicial indica uma condição.",
+    "B": "O pronome demonstrativo “naqueles” tem como referente os navios.",
+    "C": "O advérbio “geralmente” se opõe semanticamente à expressão “na maioria das vezes”.",
+    "D": "Na comparação entre navios e Estados, o trecho indica a superioridade dos Estados sobre os navios.",
+    "E": "Enquanto o demonstrativo “isso” se refere a algo já dito, o pronome “cada um” se refere a algo futuro do trecho."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-3",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No texto a seguir, os pronomes demonstrativos sublinhados estão bem empregados. Se os navios geralmente vão melhor do que os Estados, <u>isso</u> ocorre pela única razão de que <u>naqueles</u> cada um aceita a parte que lhe compete, enquanto <u>nestes</u>, na maioria das vezes, quanto menos se sabe, mais se tem o desejo de comandar. Assinale a opção que mostra a frase em que o demonstrativo está <u><b>erradamente</b></u> empregado.",
+   "alternativas": {
+    "A": "Esta é a regra de ouro dos governantes: respeitem os votos dos eleitores.",
+    "B": "Antigamente, as leis eram observadas com mais rigor, mas, naqueles tempos tudo era diferente.",
+    "C": "Os advogados devem manter sigilo sobre seus clientes e isso deve ser rigorosamente respeitado.",
+    "D": "Dicionários e enciclopédias fazem parte de boas bibliotecas, mas entre estes e aqueles há diferença de volume.",
+    "E": "Para os que não conseguem governar a própria casa nem os povos, uma boa desculpa é dizer que estes são ingovernáveis."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

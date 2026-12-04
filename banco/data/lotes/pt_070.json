@@ -1,0 +1,537 @@
+{
+ "lote": "pt_070",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "ATENÇÃO: sobre as funções de Tribunais de Contas, responda às duas próximas questões.",
+  "T2": "ATENÇÃO: use o texto a seguir para responder às duas próximas questões."
+ },
+ "questoes": [
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as frases abaixo há uma antítese. Aquela frase em que as palavras em antítese estão, respectivamente, no sentido lógico e no sentido figurado, é:",
+   "alternativas": {
+    "A": "Um homem cheio de si é sempre vazio;",
+    "B": "Provar que eu estou certo seria admitir que eu poderia estar errado;",
+    "C": "Encontrar defeito é fácil, mas fazer melhor pode ser difícil;",
+    "D": "As pessoas não são contra você; são apenas a favor delas;",
+    "E": "O marido saiu de casa para entrar numa nova relação."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A frase abaixo em que NÃO está presente qualquer oração de valor condicional, é:",
+   "alternativas": {
+    "A": "Eu sou realmente fácil de lidar, uma vez que as pessoas aprendam a me venerar;",
+    "B": "Um megalômano é um homem que pensa que se ele não tivesse nascido, o mundo precisaria saber por quê;",
+    "C": "O mundo não gira em torno de você... Só quando você bebe demais;",
+    "D": "Caso o diabo pense que pode fazer as pessoas piores, ele é um otimista;",
+    "E": "Dê autoridade a um homem, desde que você queira conhecê- lo verdadeiramente."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-66",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Diversos mecanismos contribuem para o acompanhamento e controle da dívida pública. O Relatório de Gestão Fiscal (RGF) traz como anexo o Demonstrativo da Dívida Consolidada Líquida (DCL), que apresenta informações para a transparência das obrigações contraídas pelos entes federados. Uma referência importante usada nesse anexo é a Receita Corrente Líquida (RCL). Uma informação apresentada no demonstrativo da DCL de um Estado da Federação que exige a emissão de alerta por parte do tribunal de contas refere-se ao cenário em que:",
+   "alternativas": {
+    "A": "a dívida consolidada líquida no período representa 1,2 vez o montante da RCL;",
+    "B": "a dívida consolidada líquida, no período de referência, ultrapassa 90% do limite máximo;",
+    "C": "a dívida consolidada líquida ultrapassa em mais de 10% o limite prudencial;",
+    "D": "a dívida consolidada no período representa 1,5 vez o montante da RCL;",
+    "E": "a dívida consolidada ultrapassa 95% do limite máximo previsto na LRF."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os documentos públicos e os jornais são infeccionados diariamente com expressões impróprias, às quais o povo se acostuma, à força, ao lê-las. (Voltaire)\n\nAssinale a afirmativa correta sobre o significado ou estruturação da frase apresentada.",
+   "alternativas": {
+    "A": "As “expressões impróprias” aludidas na frase se referem a expressões grosseiras, pouco educadas.",
+    "B": "A imprensa, segundo Voltaire, tem a finalidade de educar o público leitor.",
+    "C": "A frase alude ao problema de alguns documentos públicos se utilizarem de linguagem inadequada, já que se trata de textos de grande número de leitores.",
+    "D": "A semelhança entre os documentos públicos e os jornais é a preocupação com a educação dos leitores.",
+    "E": "A preocupação com a modernidade pode provocar, segundo a frase, mudanças linguísticas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia a frase abaixo com atenção:\n\nA carta é telefonema antiquado, do tempo em que as pessoas sabiam escrever e ler.\n\nAssinale a afirmativa correta acerca da frase apresentada.",
+   "alternativas": {
+    "A": "A frase mostra a superioridade da língua escrita sobre a língua falada.",
+    "B": "A frase traz uma crítica à educação moderna.",
+    "C": "A carta é comparada a um telefonema por ambos os meios serem considerados antiquados.",
+    "D": "O autor da frase indica um aspecto da modernidade superior aos tempos passados.",
+    "E": "Saber escrever e ler não é visto na frase como traço se qualidade superior."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um dos problemas da escrita é o emprego desnecessário de palavras.\n\nAssinale a frase a seguir em que <u><b>não</b></u> ocorre esse problema.",
+   "alternativas": {
+    "A": "Todas as interações humanas são oportunidades ou para aprender ou para ensinar.",
+    "B": "O destino do mundo depende em primeiro lugar dos estadistas. Em segundo lugar, dos intérpretes.",
+    "C": "Para o seu próprio bem, não fale demais.",
+    "D": "Umas vezes penso; outras vezes, existo.",
+    "E": "Uma hora de conversação vale mais que 50 cartas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir:\n\nDe fato, na língua falada, o homem vive a sua vida sobre a terra. Cada uma das medidas naturais de sua existência está inscrita em quatro palavras. As duas primeiras ‘Bom dia’. Ao dizê-las, ingressamos em um dia a mais, nos preparamos para consumir uma mais dessas unidades de tempo, feitas do céu, do sol e da luz. E, quando, já usado, nos corre por entre as mãos esse pedaço da nossa existência, nos despedimos com outras duas palavras: ‘Boa noite’ ou ‘Até amanhã’. Essas duas formas verbais nos contam o transcorrer de nossos passos sobre a terra.\n\nEsse segmento textual deve estar inserido no modo expositivo de organização discursiva.\n\nUma marca que caracteriza esse modo de organização é a",
+   "alternativas": {
+    "A": "apresentação de uma série de fatos cronologicamente sucessivos que dão conta de um período de tempo.",
+    "B": "exposição de um tema de forma coerente, ordenada e clara, de modo que possa ser lido com fluidez e interpretado com facilidade.",
+    "C": "indicação de um conjunto de traços de uma realidade qualquer de forma que a possamos identificar.",
+    "D": "defesa de uma ideia diante de uma realidade que permite mais de um posicionamento ideológico.",
+    "E": "demonstração de uma ideia apoiada em diferentes meios de comprovação ou apoio para convencimento do leitor."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre A e HÁ.",
+   "alternativas": {
+    "A": "Os atletas estão há poucos dias das Olimpíadas.",
+    "B": "Não há muito o que fazer nessas circunstâncias.",
+    "C": "Dentro da caixa há uma série de brinquedos.",
+    "D": "O que há de novo na guerra Rússia X Ucrânia?",
+    "E": "Sem problemas, pois há dois meses até o pagamento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que <u><b>não</b></u> está presente qualquer processo de abreviação vocabular ou textual.",
+   "alternativas": {
+    "A": "Expressei-me clara e calmamente.",
+    "B": "Foram abordados os micro e macroproblemas do país.",
+    "C": "Os EUA participaram da conferência sobre o clima.",
+    "D": "Os países anglo-saxônicos são bem desenvolvidos.",
+    "E": "Os animais e os humanos participam do mesmo mundo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Verbos abundantes são aqueles que possuem mais de uma forma de valor equivalente, o que ocorre principalmente no particípio.\n\nAssinale a opção que mostra uma forma <u><b>inadequada</b></u> de particípio.",
+   "alternativas": {
+    "A": "aceitar / aceitado e aceite.",
+    "B": "entregar / entregado e entregue.",
+    "C": "chegar / chegado e chego.",
+    "D": "pegar / pegado e pego.",
+    "E": "expressar / expressado e expresso."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as frases abaixo – do livro A Cidade e as Serras, de Eça de Queiroz -, aquela em que a forma <u>debaixo</u> está <u><b>mal-empregada</b></u>, é:",
+   "alternativas": {
+    "A": "“-Ainda estive para me abrigar em casa do Esgueira, que é um caseiro de cá. Aquela casa, ali debaixo, onde está a figueira...”.",
+    "B": "“Os séculos rolam; e sempre imutáveis farrapos lhe cobrem o corpo, e sempre debaixo deles, através do longo dia, os homens labutarão e as mulheres chorarão”.",
+    "C": "“No Inverno, logo que na amável cidade começavam a morrer de frio, debaixo das pontes, criancinhas sem abrigo – ela preparava com comovido cuidado os seus vestidos de patinagem”.",
+    "D": "“Findou pôr voltar ao montão de jornais amarrotados, ergueu melancolicamente um velho Diário de Notícias, e com ele debaixo do braço subiu ao seu quarto, para dormir, para esquecer”.",
+    "E": "“Assobiando o fado meigo tirei debaixo da cama a minha velha mala, e meti solicitamente entre calças e peúgas um Tratado de direito civil, para aprender enfim, nos vagares da aldeia, estendido sob a faia, as leis que regem os homens”."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-9",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir mostram um adjetivo sublinhado. Assinale a frase em que esse adjetivo tem valor de estado.",
+   "alternativas": {
+    "A": "Fazemos o que não podemos deixar de fazer, e classificamos isto com os mais <u>belos</u> nomes.",
+    "B": "Pensar é o trabalho mais <u>duro</u> que há.",
+    "C": "Todo homem <u>trabalhador</u> tem sempre uma oportunidade.",
+    "D": "A direção recomendou que alunos <u>gripados</u> fossem separados dos demais a fim de evitar-se a contaminação.",
+    "E": "A concorrência é um estilo de vida. Se você não tem um concorrente <u>forte</u>, você é obrigado a inventar um."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-10",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir mostram locuções adjetivas que foram substituídas por adjetivos, indicados entre parênteses.\n\nEntre as substituições propostas, assinale aquela que é possível e adequada.",
+   "alternativas": {
+    "A": "O artista tem uma concepção original do infinito (infinita).",
+    "B": "A vida da cidade (suburbana) é um inferno, mas ninguém quer mudar-se para o paraíso.",
+    "C": "Escrever humor é um método de lucro (lucrativo) engraçado.",
+    "D": "O dever da literatura (literário) é levar a pessoa a inserir-se na história.",
+    "E": "Fora o cachorro, o livro é o melhor amigo do homem (humano)."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-30",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A respeito da obra do artista contemporâneo Éder Oliveira, leia um trecho de sua entrevista e observe uma de suas telas.\n\nEssa obra é um autorretrato do meu trabalho. Ali consta tudo que venho fazendo nos últimos anos. Em um primeiro plano, tem um homem que está sendo forçado por um policial a ser fotografado. O policial puxa o rosto dele. Depois a foto vai para um jornal, eu me aproprio do jornal. E nessa de transformar em pintura, eu propositalmente cubro um pouco a identidade desse homem. Quando ele vira pintura, ele deixa de ser aquela pessoa. Eu pinto essas pessoas todas de vermelho, de azul. Isso ajuda a torná-los menos reconhecíveis enquanto indivíduos, enquanto fulano que foi preso por tal coisa. Então, é por isso que o meu braço cobre a identidade dele fazendo uma tarja vermelha. Uma alegoria do meu trabalho, um autorretrato.\n\nTrecho adaptado de entrevista com o artista paraenese Éder de Oliveira in: https://www.revistaderivasanaliticas.com.br/index.php/eder Éder Oliveira, Autorretrato, 2016. Óleo sobre tela, 297 x 205 cm.\n\nCom base na entrevista e na imagem, analise as afirmativas a seguir sobre a obra de Éder Oliveira.\n\nI. O artista se especializou no gênero autorretrato, usado para investigar a própria individualidade, única e irrepetível, em um contexto paraense marcado pelo hibridismo cultural. II. As fotos, publicadas em jornais, de homens presos, ou supostos autores de crimes, são ressignificadas pictoricamente e denunciam a construção de uma identidade social negativa e violenta associada aos ditos homens comuns, os negros, mestiços e caboclos amazonenses. III. A obra explora as relações entre retrato, imagem e identidade, estabelecendo um diálogo entre arte e mídia para denunciar mecanismos de invisibilidade e estigmatização social.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-30-0.png"
+   ]
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-31",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Pedro, nascido em Timor-Leste, tinha grande familiaridade com a cultura brasileira, o que era facilitado pelo fato de a língua portuguesa ser uma das línguas oficiais. Após residir um ano no território brasileiro, período em que frequentou um curso de graduação em uma universidade pública, decidiu se naturalizar brasileiro.\n\nÉ correto afirmar, à luz da Constituição da República, que Pedro",
+   "alternativas": {
+    "A": "já adquiriu a nacionalidade brasileira.",
+    "B": "também deve apresentar idoneidade moral para obter êxito no pedido de naturalização.",
+    "C": "deve cumprir os requisitos aplicáveis à generalidade dos estrangeiros para se naturalizar.",
+    "D": "precisa residir por quinze anos ininterruptos no território brasileiro e sem condenação criminal.",
+    "E": "possui a quase-nacionalidade brasileira, desde que haja reciprocidade em favor dos brasileiros em Timor-Leste."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-39",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Constituição da República de 1988 estabelece que a fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto a aspectos expressamente mencionados no texto do Art. 70, no que concerne à aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.\n\nEntre os aludidos aspectos textualmente indicados no mencionado dispositivo, é correto apontar",
+   "alternativas": {
+    "A": "a transparência.",
+    "B": "a efetividade.",
+    "C": "a legitimidade.",
+    "D": "a eficiência.",
+    "E": "a juridicidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Uma página da Internet informa que uma das funções do Tribunal de Contas é a Função Fiscalizadora, aquela que compreende a realização das auditorias e inspeções, que podem ser por iniciativa própria, por requerimento do Congresso Nacional, para apuração de denúncias em órgãos e entidades federais ou em programas do governo, para apreciação da legalidade de atos de concessão de aposentadorias, reformas, pensões, admissão de pessoal no serviço público federal, fiscalização de renúncia de receitas, além de atos e contratos administrativos gerais.\n\nSobre esse texto, assinale a informação correta.",
+   "alternativas": {
+    "A": "O verbo “compreender” é aplicado no sentido de abarcar e não no sentido de entender.",
+    "B": "Ao usar a expressão “uma das funções”, o texto informa que essa é a principal de uma série de outras funções.",
+    "C": "Nos segmentos “realização das auditorias” e “programas do governo”, os termos preposicionados têm o mesmo valor sintático, indicando agentes da ação.",
+    "D": "Nos termos “que compreende a realização das auditorias” e “que podem ser por iniciativa própria”, os pronomes relativos “que” possuem o mesmo antecedente, ou seja, referem-se ao mesmo termo anterior.",
+    "E": "O termo “além de”, no final do texto, introduz elementos da maior importância informativa no texto."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A mesma página informa que, entre os instrumentos utilizados na função fiscalizadora, está o “levantamento”, instrumento com o qual o TCU utiliza para compreender o funcionamento do órgão ou entidade pública, descobrindo os meandros da sua organização, identificando os objetos e instrumentos a serem fiscalizados, avaliando as suas viabilidades de realização.\n\nSobre a significação ou estruturação desse texto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O termo “sua” no segmento “da sua organização” se refere ao próprio TCU.",
+    "B": "O termo “para compreender” pode ser adequadamente substituído por “para o compreendimento”.",
+    "C": "O segmento “com o qual o TCU utiliza para compreender o funcionamento” mostra um erro gramatical.",
+    "D": "O termo “descobrindo os meandros da sua organização” mostra ideia de finalidade.",
+    "E": "A forma verbal “serem fiscalizados” mostra uma ação passada, já realizada no processo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A sigla TCU (Tribunal de Contas da União) mostra a mesma estruturação que a seguinte forma abreviada:",
+   "alternativas": {
+    "A": "PETROBRAS (Petróleo Brasileiro)",
+    "B": "STF (Supremo Tribunal Federal)",
+    "C": "UNICAMP (Universidade de Campinas)",
+    "D": "SUSEPE (Superintendência dos Serviços Penitenciários)",
+    "E": "BRADESCO (Banco Brasileiro de Descontos)"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Caso ocorra ilegalidade ou irregularidade nos atos de gestão de quaisquer órgãos ou entidade pública, caberá ao Tribunal de Contas fixar o prazo para cumprimento da lei. Quando não atendido o ato administrativo, o Tribunal deverá determinar a sustação do ato impugnado.\n\nEssa função autoriza aos Tribunais de Contas a aplicarem sanções por ilegalidade de contas e despesas apresentadas pelos órgãos governamentais. Tais decisões sancionatórias dos Tribunais de Contas têm eficácia de título executivo, embora os Tribunais não tenham competência para executá-las, pois, caberá a execução às entidades públicas beneficiárias.\n\nA função do Tribunal, no caso desse texto, pode ser adequadamente chamada de função",
+   "alternativas": {
+    "A": "normativa.",
+    "B": "corretiva.",
+    "C": "de Ouvidoria.",
+    "D": "informativa.",
+    "E": "consultiva."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a introdução de um artigo jurídico:\n\nO artigo analisa a evolução das funções dos Tribunais de Contas (TCs) no contexto das exigências contemporâneas de governança pública. Tradicionalmente voltados à fiscalização contábil e orçamentária, os TCs expandiram suas atribuições para abarcar novas funções como educadora, indutora e articuladora, respondendo às mudanças normativas e sociais.\n\nAs novas funções encontram embasamento nos compromissos constitucionais de maximizar os direitos fundamentais e os objetivos da República, como a promoção da transparência e a eficácia da gestão pública. Além disso, a inclusão do monitoramento e avaliação de políticas públicas nas leis orçamentárias reforça a necessidade de um controle externo mais proativo e integrado.\n\nSegundo esse segmento introdutório, o interesse maior do artigo é",
+   "alternativas": {
+    "A": "analisar as funções tradicionais dos TCs.",
+    "B": "anunciar futuras funções dos TCs.",
+    "C": "indicar mudanças sociais que vão provocar alterações nos TCs.",
+    "D": "mostrar e justificar a evolução das funções dos TCs.",
+    "E": "denunciar modificações indevidas nos TCs."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "Uma notícia recente dizia:\n\nA Presidente da Associação Nacional dos Auditores de Controle Externo dos Tribunais de Contas do Brasil (ANTC), Thaisse Craveiro, convocou os Membros Institucionais do Conselho de Representantes para Reunião Extraordinária a ser realizada no dia 23 de fevereiro de 2026 (segunda-feira), às 17h, em modalidade virtual, por meio da plataforma Zoom.\n\nA convocação ocorre nos termos do Estatuto da entidade e tem como pauta o exame de situação institucional envolvendo procedimento disciplinar contra Auditor de Controle Externo, bem como a definição de estratégias políticas e jurídicas voltadas à preservação da independência funcional e das garantias inerentes à função de auditoria.\n\nNesse segmento textual, há exemplos corretos da utilização do acento grave indicativo da crase.\n\nAssinale a frase em que o emprego desse acento mostra <u><b>incorreção</b></u>.",
+   "alternativas": {
+    "A": "As leis respondem às necessidades da população.",
+    "B": "Os olhos dos tribunais estão voltados à fiscalização.",
+    "C": "As leis não devem ser obedecidas à força.",
+    "D": "Os sonegadores foram levados à Justiça.",
+    "E": "O artigo dirige seu foco para às novas funções."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "A convocação ocorre nos termos do Estatuto da entidade e tem como pauta o exame de situação institucional envolvendo procedimento disciplinar contra Auditor de Controle Externo, bem como a definição de estratégias políticas e jurídicas voltadas à preservação da independência funcional e das garantias inerentes à função de auditoria.\n\nEntre os termos abaixo, aquele que se refere a um termo citado no texto da questão anterior, é:",
+   "alternativas": {
+    "A": "convocação.",
+    "B": "situação institucional.",
+    "C": "procedimento disciplinar.",
+    "D": "estratégias políticas.",
+    "E": "independência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o texto a seguir.\n\nFunções de confiança, cargos comissionados e vínculos temporários – A ANTC propõe que cargos e funções de chefia, direção e assessoramento em atividades exclusivas de Estado – como a Auditoria de Controle Externo – sejam exercidos exclusivamente por servidores concursados da respectiva carreira. Essa medida reforça a imparcialidade, a continuidade institucional e a proteção da função pública contra interferências indevidas.\n\nA entidade também defende que, no mínimo, 50% dos cargos em comissão de qualquer órgão sejam ocupados por servidores efetivos.\n\nUm texto pode expressar-se por distintas estruturas; entre as opções a seguir, assinale aquela que mostra uma substituição adequada da forma original por outra equivalente.",
+   "alternativas": {
+    "A": "“Funções de confiança” = funções confiantes.",
+    "B": "“vínculos temporários” = vínculos de longo tempo.",
+    "C": "“sejam exercidos” = se exerçam.",
+    "D": "“exclusivamente” = sem exclusividade.",
+    "E": "“de qualquer órgão” = de um órgão qualquer."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-9",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo que mostra uma interferência da língua falada na língua escrita.",
+   "alternativas": {
+    "A": "Os Tribunais de Contas (TCs) exercem funções de fiscalização, consultoria, julgamento, sanção, correção, normatização, informação e ouvidoria, garantindo a legalidade e eficiência na gestão dos recursos públicos.",
+    "B": "Tomando-se por parâmetro o Tribunal de Contas da União (TCU) pode-se dizer que são funções/competências das Cortes de Contas: Função Fiscalizadora, Consultiva, Informativa, Judicante, Sancionadora, Corretiva, Normativa e de Ouvidoria, e em alguns casos assumem o caráter Educativo ou Orientador.",
+    "C": "A função de inspeção se refere à obtenção de informações que não têm no Tribunal, quanto para esclarecer dúvidas acerca dos procedimentos, apura fatos trazidos ao Tribunal por meio de representações ou denúncias.",
+    "D": "Monitoramento: é o instrumento utilizado para aferir o cumprimento das deliberações proferidas pelo Tribunal e seus resultados.",
+    "E": "Os TCs respondem às consultas, na forma de parecer, que tem valor normativo e forma prejulgamento de tese, não de fato ou de caso concreto, mas a direção dada aproveitará quando do exame do caso concreto correspondente."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

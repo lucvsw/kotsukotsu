@@ -1,0 +1,324 @@
+{
+ "lote": "fmt_011",
+ "grupos": [
+  {
+   "grupo": "g122",
+   "contexto": "O número de processos baixados no TJPA durante as primeiras 40 semanas de determinado ano pode ser descrito pela função \\( N(x) = 18(460 + 36x - x^2) \\), em que \\( x \\) varia no intervalo \\( [1, 40] \\) e \\( N(x) \\) é igual ao número de processos baixados na semana de número \\( x \\).\n\nCom base nessas informações, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-46",
+     "enunciado": "O número de processos baixados na 15.ª semana foi superior a 13 mil.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-47",
+     "enunciado": "O número máximo de processos baixados em qualquer uma dessas semanas foi inferior a 15 mil.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-48",
+     "enunciado": "Entre as 40 semanas consideradas, existem pelo menos três em que o número de processos baixados foi o mesmo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g123",
+   "contexto": "Figura: janela do Word 2010 com o documento \"Relatório\" em edição. Barra de título: \"Relatório - Microsoft Word ...\". Guia \"Página Inicial\" ativa, com os grupos Área de Transferência (Colar), Fonte (Calibri (Corpo), tamanho 11, botões N, I, S, abc, x₂, x², etc.), Parágrafo, Estilo e Edição. O documento mostra, com marcas de parágrafo visíveis: \"Relatório¶\", e em seguida, com recuo de primeira linha, \"Neste documento são apresentados os resultados do projeto de expansão para o ano de 2013.¶\" e \"Na seção 1, serão apresentados os objetivos iniciais, na seção 2, os ...\" (texto cortado). Barra de status: \"Página: 1 de 2\", zoom 150%.\n\nCom base na figura acima, que mostra uma janela do Word 2010 contendo um documento em processo de edição, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-21",
+     "enunciado": "Para se aplicar negrito à palavra Relatório e ao número 2013, é suficiente realizar a seguinte sequência de ações: selecionar a palavra Relatório, clicar o botão [botão Negrito, com a letra N], clicar o botão [botão Pincel de Formatação, ícone de pincel] e, finalmente, clicar entre dois algarismos do número 2013.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte do contexto traz também os itens 18 a 20 (outros assuntos), ignorados; o contexto foi montado só com a figura do Word que serve aos itens 21 e 22. Os botões são ícones, descritos entre colchetes."
+    },
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-22",
+     "enunciado": "No documento em edição, ao clicar-se entre as letras a e t da palavra Relatório e, em seguida, pressionar-se a tecla [tecla Delete], a letra t dessa palavra será apagada.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "A tecla é um ícone, descrito entre colchetes."
+    }
+   ]
+  },
+  {
+   "grupo": "g124",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-26",
+     "enunciado": "A figura a seguir é formada pela união de cubos todos idênticos e de volume \\( 2\\,\\text{mm}^3 \\) cada. Alguns desses cubos estão empilhados sobre outros.\n\nFigura: perspectiva de uma pilha de cubos idênticos em forma de escada, apoiada sobre um plano horizontal e encostada em dois planos verticais (cinza) que formam 90° entre si. A pilha cresce em degraus do lado direito para o canto esquerdo: há um único cubo no topo, à esquerda e ao fundo; abaixo dele, um nível com dois cubos mais um cubo à frente; e a base com cubos alinhados na frente, num total de três níveis de altura.\n\nA figura está apoiada sobre um plano horizontal e encostada em dois planos verticais que formam \\( 90^\\circ \\) entre si.\n\nO volume dessa figura é",
+     "alternativas": {
+      "A": "\\( 16\\,\\text{mm}^3 \\).",
+      "B": "\\( 18\\,\\text{mm}^3 \\).",
+      "C": "\\( 20\\,\\text{mm}^3 \\).",
+      "D": "\\( 22\\,\\text{mm}^3 \\).",
+      "E": "\\( 24\\,\\text{mm}^3 \\)."
+     },
+     "precisa_imagem": true,
+     "obs": "A contagem exata dos cubos depende da perspectiva; a descrição textual é aproximada, por isso mantive o recorte (precisa_imagem)."
+    }
+   ]
+  },
+  {
+   "grupo": "g125",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-26",
+     "enunciado": "Em relação às alterações processadas por determinada organização, considere verdadeiras as seguintes afirmações:\n\n- toda alteração classificada como emergencial foi implantada no mesmo dia em que foi autorizada;\n- toda alteração implantada no mesmo dia em que foi autorizada foi submetida a uma revisão posterior.\n\nUma dessas alterações, denominada <i>Alfa</i>, não foi submetida a uma revisão posterior.\n\nCom base exclusivamente nessas informações, conclui-se necessariamente que a alteração <i>Alfa</i>",
+     "alternativas": {
+      "A": "não foi autorizada.",
+      "B": "foi autorizada, mas não foi implantada.",
+      "C": "não foi classificada como emergencial.",
+      "D": "foi implantada em dia posterior ao de sua autorização.",
+      "E": "foi classificada como emergencial, mas não foi implantada no mesmo dia em que foi autorizada."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g126",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-28",
+     "enunciado": "Um sistema de monitoramento utiliza dois sensores e pode operar em modo de manutenção.\n\nConsidere as proposições:\n\n- <i>p</i>: o sensor A detecta uma anomalia;\n- <i>q</i>: o sensor B detecta uma anomalia; e\n- <i>r</i>: o modo de manutenção está ativado.\n\nO sistema aciona um alerta quando pelo menos um dos sensores detecta uma anomalia e o modo de manutenção não está ativado, ou quando ambos os sensores detectam uma anomalia.\n\nA proposição que representa o acionamento do alerta é",
+     "alternativas": {
+      "A": "\\( [(p \\vee q) \\wedge \\neg r] \\vee (p \\wedge q) \\)",
+      "B": "\\( [(p \\wedge q) \\wedge \\neg r] \\vee (p \\wedge q) \\)",
+      "C": "\\( [(p \\vee q) \\wedge r] \\vee (p \\wedge \\neg q) \\)",
+      "D": "\\( [(p \\vee q) \\vee \\neg r] \\vee (p \\wedge q) \\)",
+      "E": "\\( [(p \\vee q) \\wedge \\neg r] \\wedge (p \\vee q) \\)"
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g127",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-29",
+     "enunciado": "O triângulo ABC da figura abaixo é retângulo em A e são dadas as medidas \\( AB = 8 \\) m e \\( AC = 6 \\) m.\n\nFigura: triângulo retângulo ABC com o ângulo reto em A (vértice inferior esquerdo); C é o vértice superior, diretamente acima de A; B é o vértice à direita, na mesma horizontal de A. O ponto P está sobre o lado AB, entre A e B (mais próximo de B). Um segmento tracejado liga C a P.\n\nO ponto P do lado AB é tal que, para ir de P até C pelo contorno do triângulo, o percurso \\( PA + AC \\) tem o mesmo comprimento que o percurso \\( PB + BC \\).\n\nUse o necessário:\n\n- \\( \\sqrt{2} = 1{,}41 \\)\n- \\( \\sqrt{3} = 1{,}73 \\)\n- \\( \\sqrt{5} = 2{,}24 \\)\n\nA distância de P até C é, aproximadamente:",
+     "alternativas": {
+      "A": "7,5 m;",
+      "B": "7,8 m;",
+      "C": "8,1 m;",
+      "D": "8,5 m;",
+      "E": "9,0 m."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g128",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-11",
+     "enunciado": "Um sistema de criptografia atribuiu valores numéricos às letras do alfabeto. Cada letra recebeu um único valor. Letras distintas têm valores distintos.\n\nNesse sistema:\n\n- a soma das letras da palavra NARA é 19;\n- a soma das letras da palavra MARIA é 25;\n- a soma das letras da palavra MAIARA é 27;\n- a soma das letras da palavra MARIANA é 31.\n\nCom base nessas informações, é correto afirmar que o valor atribuído a R foi",
+     "alternativas": {
+      "A": "10.",
+      "B": "11.",
+      "C": "12.",
+      "D": "13.",
+      "E": "14."
+     },
+     "precisa_imagem": false,
+     "obs": "A imagem diz \"é correto afirmar que o valor atribuído a R foi\"; o texto extraído tinha \"a valor\" (erro de extração)."
+    }
+   ]
+  },
+  {
+   "grupo": "g129",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-13",
+     "enunciado": "Valter fala sobre seus hábitos no almoço:\n\n- Como carne ou frango.\n- Como legumes ou não como carne.\n- Como macarrão ou não como frango.\n\nCerto dia, no almoço, Valter não comeu macarrão.\n\nÉ correto afirmar que, nesse dia, Valter",
+     "alternativas": {
+      "A": "comeu frango e carne.",
+      "B": "não comeu frango nem carne.",
+      "C": "comeu carne e não comeu legumes.",
+      "D": "comeu legumes e carne.",
+      "E": "não comeu frango nem legumes."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g130",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-16",
+     "enunciado": "Sabe-se que as 3 sentenças a seguir são verdadeiras.\n\n- Se Pedro é capixaba ou Raquel não é carioca, então Renata não é pernambucana.\n- Se Pedro não é capixaba ou Renata é pernambucana, então Raquel é carioca.\n- Se Raquel não é carioca, então Pedro é capixaba e Renata é pernambucana.\n\nÉ correto concluir que",
+     "alternativas": {
+      "A": "Pedro é capixaba.",
+      "B": "Raquel é carioca.",
+      "C": "Renata é pernambucana.",
+      "D": "Pedro não é capixaba.",
+      "E": "Raquel não é carioca."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g131",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-22",
+     "enunciado": "Sendo \\( a \\) e \\( b \\) números naturais não nulos, considere as operações \\( \\oplus \\) e \\( \\otimes \\) definidas a seguir: \\( a \\oplus b = a + b + 1 \\) e \\( a \\otimes b = a \\times (b+1) \\), onde \\( + \\) e \\( \\times \\) são as operações usuais de adição e multiplicação de números naturais, respectivamente.\n\nSe \\( a \\), \\( b \\) e \\( c \\) são naturais não nulos quaisquer, analise as afirmativas a seguir:\n\nI. \\( 2 \\oplus 1 = 2 \\otimes 1 \\)\n\nII. \\( a \\otimes b = b \\otimes a \\)\n\nIII. \\( a \\otimes (b \\oplus c) = (a \\otimes b) \\oplus (a \\otimes c) \\)\n\nAssinale:",
+     "alternativas": {
+      "A": "se apenas a afirmativa I for verdadeira.",
+      "B": "se apenas a afirmativa II for verdadeira.",
+      "C": "se apenas as afirmativas I e III forem verdadeiras.",
+      "D": "se apenas as afirmativas II e III forem verdadeiras.",
+      "E": "se todas as afirmativas forem verdadeiras."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g132",
+   "contexto": "Julgue os próximos itens, considerando que, em determinado país, a probabilidade de um habitante viver mais que \\( x \\) anos (função de sobrevivência) é dada por \\( s(x) = \\left(1 - \\dfrac{x}{100}\\right)^{1/2} \\), para \\( 0 \\leq x \\leq 100 \\), e por \\( s(x) = 0 \\), para \\( x < 0 \\) e \\( x > 100 \\).",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-91",
+     "enunciado": "A força de mortalidade correspondente à função de sobrevivência é dada por \\( \\mu(x) = \\dfrac{1}{200 - 2x} \\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-92",
+     "enunciado": "Caso uma pessoa nascida no referido país já tenha 36 anos de idade, a probabilidade de ela viver um total maior que 75 anos é menor que 50%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-93",
+     "enunciado": "A probabilidade de uma pessoa nascida nesse país viver mais de 64 anos é o dobro da probabilidade de ela viver mais de 91 anos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g133",
+   "contexto": "| \\( x \\) | \\( \\ell_x \\) |\n|---|---:|\n| 0 | 100.000 |\n| 10 | 98.000 |\n| 20 | 97.500 |\n| 30 | 92.000 |\n| 40 | 80.000 |\n| 50 | 75.000 |\n| 60 | 72.000 |\n| 70 | 60.000 |\n| 80 | 40.000 |\n\nConsiderando os dados da tabela de mortalidade precedente, em que \\( \\ell_x \\) indica a quantidade de pessoas, em uma dada população, que estão vivas quando completam \\( x \\) anos de vida (apenas algumas linhas são mostradas), julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-94",
+     "enunciado": "Caso um dos cônjuges de um casal dessa população tenha 40 anos de idade e o outro, 50 anos de idade, a probabilidade de pelo menos um dos cônjuges morrer dentro de 20 anos é \\( {}_{20}q_{40:50} = 2{,}5\\% \\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-95",
+     "enunciado": "A probabilidade de uma pessoa de 50 anos dessa população alcançar os 70 anos de idade é \\( p_{20} = 97{,}5\\% \\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Conferido no PDF: a prova imprime p com índice 20 (sem a idade 50)."
+    }
+   ]
+  },
+  {
+   "grupo": "g134",
+   "contexto": "Funções de comutação são úteis para planejamento e projeções em seguros de vida, pois permitem a simplificação de expressões matemáticas que seriam naturalmente longas. Fixada uma tábua de sobrevivência com idade terminal \\( \\omega \\), dada a idade \\( x \\), o número de pessoas vivas com \\( x \\) anos completos é \\( \\ell_x \\), e o número de pessoas que morrem com \\( x \\) anos completos — entre as idades \\( x \\) e \\( x + 1 \\) — é \\( d_x = \\ell_x - \\ell_{x+1} \\). Fixada uma taxa de juros \\( i \\), seja \\( v = 1/(1 + i) \\). As principais funções de comutação são expressas a seguir.\n\n\\[ D_x = v^x \\ell_x \\qquad\\qquad N_x = \\sum_{t=x}^{\\omega} D_t \\]\n\n\\[ C_x = v^{x+1} d_x \\qquad\\qquad M_x = \\sum_{t=x}^{\\omega} C_t \\]\n\nCom base nas informações precedentes, julgue os seguintes itens, considerando que Pedro, que completa 45 anos hoje, deseje contratar um seguro dotal puro para, ao fim de 7 anos, resgatar $ 100.000, pagando um prêmio único hoje.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-96",
+     "enunciado": "Daqui a 7 anos, caso Pedro esteja vivo e aplique o prêmio à taxa de juros contratada no seguro dotal, o prejuízo da seguradora referente ao contrato descrito será igual a $ 100.000\\( (1 - \\ell_{52}/\\ell_{45}) \\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-97",
+     "enunciado": "O prêmio único a ser pago por Pedro hoje é igual a\n\n$ 100.000 · \\( {}_{7}E_{45} \\) = $ 100.000 · \\( \\dfrac{M_{52} - M_{45}}{D_{45}} \\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "A fórmula do item estava partida entre dois recortes; conferida no PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g135",
+   "contexto": "A respeito do valor embutido como ferramenta de avaliação de seguros de vida, julgue o item a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-98",
+     "enunciado": "No cálculo do valor embutido, incluem-se variáveis econômicas, como projeções de taxa de juros e inflação futuras, e variáveis não econômicas, como as tábuas de mortalidade usadas pelo atuário responsável pelo cálculo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O contexto_extraido trazia o fim do item 97 (fórmula); ignorado aqui. Um dos recortes é só \"Espaço livre\"."
+    }
+   ]
+  },
+  {
+   "grupo": "g136",
+   "contexto": "Em determinada localidade, observam-se, em média, 4 acidentes de automóveis por dia. A quantidade de acidentes que ocorre por dia, nessa localidade, é representada por uma variável aleatória \\( X \\) que segue uma distribuição de Poisson, dada por\n\n\\[ P(X = x) = \\dfrac{\\lambda^x \\cdot e^{-\\lambda}}{x!}. \\]\n\nCom base nas informações precedentes, julgue os itens que se seguem, considerando \\( e = 2{,}7 \\), caso necessário.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-99",
+     "enunciado": "A variância de \\( X \\) é igual a 16.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-100",
+     "enunciado": "Em um dia qualquer nessa localidade, a probabilidade de ocorrerem 3 acidentes é igual à probabilidade de ocorrerem 4 acidentes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g137",
+   "contexto": "Julgue os itens subsequentes, a respeito da análise de risco individual e coletivo no contexto de uma seguradora que apenas venda seguros de danos.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-101",
+     "enunciado": "No modelo de risco coletivo, o valor agregado das indenizações é uma variável aleatória \\( S = \\sum_{i=1}^{N} X_i \\), em que cada \\( X_i \\) e \\( N \\) são variáveis aleatórias contínuas normalmente distribuídas.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-102",
+     "enunciado": "No modelo de risco individual, o valor agregado das indenizações é uma variável aleatória \\( S = X_1 + X_2 + \\cdots + X_n \\), em que cada \\( X_i \\) é uma variável aleatória independente das demais e \\( n \\) é o número fixo de apólices.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "lote": "fmt_032",
+ "grupos": [
+  {
+   "grupo": "g0",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Com relação a probabilidade e variáveis aleatórias, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-65",
+     "numero": 65,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que seja uma variável aleatória contínua com a função densidade de probabilidade apresentada a seguir. 5 ��� = � 2 � , � ∈[−1, 1] 0, � ∈ℝ | [−1, 1] � � �� Nessa situação, a probabilidade � �− � ≤ < � = �.� .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-65-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-65-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g1",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "� = � = � = 1 1 1 = 16 6 8 1 1 1 = ! 16 16 8 1 1 1 = 6 6 16 Considerando a tabela precedente, que apresenta a função massa de probabilidade conjunta de duas variáveis aleatórias discretas, X e Y, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-70",
+     "numero": 70,
+     "formato": "CE",
+     "enunciado_extraido": "�� = 2 = . ��",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-70-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g2",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Julgue os itens seguintes, referentes a regressão linear e séries temporais.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-82",
+     "numero": 82,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que {���, �� , ���, �� , … , ���, �� } seja um conjunto de dados que pode ser modelado pelo modelo de regressão linear simples � = -� + -� � + ,, com ε∼N(0,σ²). Nesse caso, se �� = �� −(-1� + -1��� �) é o resíduo para os coeficientes estimados -1� e -1�, então ∑ � �� �� � = 0. � �",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-82-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-82-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g3",
+   "caderno": "727_MPC_SC_SERVIDOR_002_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Em relação a uma variável aleatória Y que segue uma distribuição binomial com parâmetros n e p = 0,4, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-118",
+     "numero": 118,
+     "formato": "CE",
+     "enunciado_extraido": "A partir de um valor n suficientemente grande, com base no teorema central do limite, é correto afirmar que a variável ���,�� padronizada �,�� segue, aproximadamente, a distribuição normal padrão.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-118-0.png"
+     ]
+    },
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-119",
+     "numero": 119,
+     "formato": "CE",
+     "enunciado_extraido": "A variância de é igual a 0,24 � n.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-119-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-119-1.png"
+     ]
+    },
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-120",
+     "numero": 120,
+     "formato": "CE",
+     "enunciado_extraido": "� � � � 0�.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-120-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-120-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g4",
+   "caderno": "660_TCESC_004_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Suponha que uma amostra de tamanho � = 1 seja retirada de uma população �~Binomial(�, �), em que � e � são parâmetros desconhecidos. Sabendo que � ∈{1,2} e que � � � ∈� � , ��, se a amostra aleatória simples for representada por ��, considere a seguinte estatística para a estimação do par (�, �).\n\n� = 1 e p = 1 5 , se �� = 0;\n\n� ��\n = � = 2 e p = 1 4 , se �� = 1 ou 2. Com base nessas informações, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-83",
+     "numero": 83,
+     "formato": "CE",
+     "enunciado_extraido": "� �� é estimador de máxima verossimilhança para o par de parâmetros (�, �).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-83-0.png"
+     ]
+    },
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-85",
+     "numero": 85,
+     "formato": "CE",
+     "enunciado_extraido": "� �� é uma estatística suficiente para a estimação do par de parâmetros (�, �).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-85-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-85-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g5",
+   "caderno": "660_TCESC_004_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "����� � Uma amostra aleatória simples de tamanho � = 10, representada como ��, … , ���, é retirada sem reposição de uma população de tamanho � = 1000 com o objetivo de se estimar o total populacional (�), a média populacional (�) e variância populacional (��), que são definidas como ���� � = � �� , ��� 1 ���� = 1000 � �� ��� e 1 � �� = 999 � �� −�\n� , ��� em que �� denota a variável de interesse referente ao �-ésimo elemento da população. Considerando que �� = �� ∑ � �� �� denota a média amostral e que ��� � = � � ∑ �� �� −��\n� , julgue os itens a seguir.\n\n���",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-89",
+     "numero": 89,
+     "formato": "CE",
+     "enunciado_extraido": "��� �� = 0,011 ∑ �� �� −�� � . ���",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-89-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g6",
+   "caderno": "TCERO13_CBNS01_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Com base na figura acima, que ilustra uma planilha do Excel 2010, julgue o item seguinte.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-20",
+     "numero": 20,
+     "formato": "CE",
+     "enunciado_extraido": "O conteúdo da célula E3 da planilha em edição será igual a 8, após a realização do seguinte procedimento: clicar a célula E3, digitar =B3+C3+D3/3 e teclar �.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-20-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g7",
+   "caderno": "TCERO13_CBNS01_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Considerando a figura acima, que ilustra parte de uma janela do ambiente Windows 7, julgue o item que se segue.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-19",
+     "numero": 19,
+     "formato": "CE",
+     "enunciado_extraido": "Os arquivos e possuem, cada um, mais de 500 milhões de bytes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-19-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

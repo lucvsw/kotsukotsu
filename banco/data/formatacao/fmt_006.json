@@ -1,0 +1,403 @@
+{
+ "lote": "fmt_006",
+ "grupos": [
+  {
+   "grupo": "g69",
+   "caderno": "ati-gestao-economico-financeiracns010-tipo-1.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-66",
+     "numero": 66,
+     "formato": "ME",
+     "enunciado_extraido": "Uma loja anuncia seus produtos dando aos clientes duas opções de pagamento: • À vista, com 10% de desconto; • Sem desconto, em duas prestações mensais iguais, sendo a primeira 30 dias após a compra.\n\nPara os clientes que optarem pela compra parcelada, a taxa mensal de juros compostos embutidos nas compras a prazo é de aproximadamente � (se necessário, utilize a aproximação 205 14,318 )",
+     "alternativas_extraidas": {
+      "A": "5%",
+      "B": "6%",
+      "C": "7%",
+      "D": "8%",
+      "E": "9%"
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-66-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g70",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-39",
+     "numero": 39,
+     "formato": "ME",
+     "enunciado_extraido": "As informações a seguir referem-se aos resultados parciais da aplicação de um modelo de regressão linear simples, 𝑌= 𝛽0 + 𝛽1𝑋1 + 𝜀, em uma amostra aleatória simples de 60 pares de observações.\n\nAlguns dos resultados aproximados foram: (𝑌𝑖−𝑌̄)2 = � 60 ∑ 5.350. 𝑖=1 1 (𝑌𝑖−𝑌̂)2 = � 60 58 ∑ 16,98. 𝑖=1 � 𝐹𝑐𝑎𝑙𝑐𝑢𝑙𝑎𝑑𝑜= 257,21. � 𝐹𝑠𝑖𝑔𝑛𝑖𝑓𝑖𝑐ã𝑛𝑐𝑖𝑎= 5,50E-23 � intercepto � 34,52; e � inclinação � –0,84 O valor da estatística 𝑡 de Student e o 𝑝−𝑣𝑎𝑙𝑜𝑟 para o teste da significância de 𝛽1 são, aproximadamente e respectivamente,",
+     "alternativas_extraidas": {
+      "A": "–41 e 5,50E-23.",
+      "B": "–16 e 5,50E-23.",
+      "C": "17 e 2,75E-23.",
+      "D": "34 e 2,75E-23.",
+      "E": "41 e 2,75E-23."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-39-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g71",
+   "caderno": "036_MCTIINSA_011_01.PDF",
+   "materia": "Meio Ambiente e Sustentabilidade",
+   "contexto_extraido": "No território de determinado país, dado pelo somatório das áreas X, Y e Z, foram empregados dois tipos de tecnologia para a produção de alimentos: um padrão �, no período t0, e outro, �, no período t1, sendo t0 < t1. A tecnologia � é superior à �, ou seja, apresenta maior produtividade. A figura a seguir expressa o ocorrido nesse país, em que se aplicam as relações V < W, W = X, Y = Z e V = Z/2. Tendo como referência as informações precedentes, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-77",
+     "numero": 77,
+     "formato": "CE",
+     "enunciado_extraido": "O tamanho da floresta preservada no país, com a adoção da � nova tecnologia, é igual a � do território.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-77-0.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-78",
+     "numero": 78,
+     "formato": "CE",
+     "enunciado_extraido": "Se o consumo de alimentos cresceu, devido ao aumento da população no tempo, mas a tecnologia permaneceu constante, a área plantada, no país, terá dimensão igual a 2�V + W.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-78-0.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-79",
+     "numero": 79,
+     "formato": "CE",
+     "enunciado_extraido": "Com a mudança tecnológica, no período entre t0 e t1, o efeito poupa-florestas será igual a Y, uma vez que se aumentou a produção de alimentos sem a necessidade de desmatar florestas para abrir novas fronteiras agrícolas para além de W � V.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-79-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-79-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g72",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Em relação à teoria do consumidor, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-52",
+     "numero": 52,
+     "formato": "CE",
+     "enunciado_extraido": "Se as preferências de um indivíduo pelos bens � e � forem representadas pela função utilidade ���, �� = ����, com � > 0 e � > 0, e se os preços dos bens � e � forem representados, respectivamente, por � e �, então a função demanda compensada, �� �∗, � , � , pelo bem �, para um dado nível de utilidade �∗, será dada por � �� �∗, � , � = �∗ ��� ���. ���",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-52-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-52-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-53",
+     "numero": 53,
+     "formato": "CE",
+     "enunciado_extraido": "Respeitadas as hipóteses da teoria ordinal da utilidade, é possível representar, na mesma curva de indiferença, as duas cestas de bens (��, ��) e (� , � ), em que �� > � e �� > � .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-53-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-53-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g73",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Julgue os próximos itens, à luz da teoria da firma.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-54",
+     "numero": 54,
+     "formato": "CE",
+     "enunciado_extraido": "Para uma função de produção � = ����, em que � representa a quantidade produzida do produto a partir dos insumos � e � e � e � são constantes positivas, cujos preços são dados, respectivamente, por � e �, o caminho de � expansão é representado pela equação � = � �.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-54-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-55",
+     "numero": 55,
+     "formato": "CE",
+     "enunciado_extraido": "Se, para determinada firma produtora de calçados, a função �� −30� + 1.200� + 90, em que �",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-55-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-55-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g74",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "custo total for �� = representa a quantidade produzida de calçados, então o estágio racional de produção se iniciará a partir da produção de 30 unidades de calçados. Acerca da teoria microeconômica e do equilíbrio de mercado, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-56",
+     "numero": 56,
+     "formato": "CE",
+     "enunciado_extraido": "No modelo de concorrência monopolista, o lucro econômico é positivo tanto no curto quanto no longo prazo, sendo o preço, no longo prazo, igual ao custo médio de produção.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-56-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-57",
+     "numero": 57,
+     "formato": "CE",
+     "enunciado_extraido": "Considere um modelo de Cournot com três empresas em que a demanda de mercado seja dada por = 63 −3�, sendo P o preço e � = �� + � + � a quantidade total de itens produzidos pelas três empresas, em que � representa a quantidade de itens produzidos pela empresa i, com i = 1, 2 ou 3. Nesse caso, se a função custo das empresas for ��� � = 3� , então o preço de equilíbrio será igual a 18.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-57-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-57-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-58",
+     "numero": 58,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que o produto produzido por um monopolista discriminador de preços de 3.º grau possua função custo ���� = 100 + 40�, em que � representa a quantidade produzida de um produto. Considere, ainda, que os seus consumidores dividam-se em dois grupos, com funções de demanda dadas, respectivamente, por � = 120 −4�� e",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-58-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-58-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g75",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "= 160 −2� , em que � e representam os preços praticados em cada grupo e �� e � , as quantidades consumidas em cada grupo. Nesse caso, o lucro do monopolista no equilíbrio será igual a 2.100 unidades monetárias. Julgue os itens subsequentes, considerando a teoria microeconômica.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-59",
+     "numero": 59,
+     "formato": "CE",
+     "enunciado_extraido": "Na hipótese de as instituições financeiras serem legalmente impedidas de acessar informações sobre seus clientes nos cadastros negativos e positivos de crédito antes da contratação de um empréstimo ou financiamento, agrava-se o problema relacionado ao risco moral, com consequente elevação da taxa de juros média cobrada em operações da espécie.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-59-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-59-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-60",
+     "numero": 60,
+     "formato": "CE",
+     "enunciado_extraido": "Considere uma economia de trocas sob equilíbrio geral competitivo com dois agentes (A e B) e dois bens (x e y): o agente A tem função utilidade dada por ����, �� = ��,���,� e dotação inicial de 8 unidades do bem x e 0 unidade do bem y; o agente B tem função utilidade dada por ����, �� = ��,� + � e dotação inicial de 8 unidades do bem y e 0 unidade do bem x. Nessa situação, se o preço do bem y for igual a 1, então o preço do bem x, no equilíbrio, será igual a 0,25.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-60-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-60-1.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-60-2.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-61",
+     "numero": 61,
+     "formato": "CE",
+     "enunciado_extraido": "O nível eficiente de oferta de um bem público é obtido quando a soma dos benefícios marginais dos usuários é igual ao custo marginal de produção.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-61-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-61-1.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-61-2.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-62",
+     "numero": 62,
+     "formato": "CE",
+     "enunciado_extraido": "De acordo com o primeiro teorema do bem-estar social, todo equilíbrio competitivo é eficiente no sentido de Pareto, maximizando o bem-estar social.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-62-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-62-1.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-62-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g76",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Em um modelo simplificado para representar o comportamento esperado do consumidor padrão, dois bens, X e Y, são consumidos em x unidades e y unidades, respectivamente. Esses bens são adquiridos no mercado competitivo aos preços �� e ��, respectivamente, e o consumidor tem uma renda R a ser gastada no consumo desses bens. O comportamento padrão é que o consumidor deseja maximizar a função utilidade u(x, y), que representa sua satisfação obtida pelo consumo dos bens X e Y, limitado ao seu orçamento, dado pela relação �� ∙� + �� ∙� ≤�. A partir da situação hipotética precedente, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-17",
+     "numero": 17,
+     "formato": "CE",
+     "enunciado_extraido": "Se X e Y forem bens perfeitamente substitutos e as preferências do consumidor forem estritamente monotônicas, é possível que u(20, 20) > u(19, 30).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-17-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-18",
+     "numero": 18,
+     "formato": "CE",
+     "enunciado_extraido": "Se X e Y forem bens perfeitamente substitutos e as preferências do consumidor forem estritamente monotônicas, o equilíbrio do consumidor, dada a restrição orçamentária, será uma solução de canto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-18-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-18-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-19",
+     "numero": 19,
+     "formato": "CE",
+     "enunciado_extraido": "Se as preferências do consumidor forem estritamente monotônicas, pode-se garantir que u(20, 30) > u(20, 25).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-19-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-19-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g77",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Na avaliação da produtividade de uma firma, a análise de curto prazo é distinta da análise de longo prazo; entre outros fatores distintivos, está o fato de que a primeira é regida pela lei dos rendimentos, enquanto a segunda analisa os retornos de escala. Sabendo desse contexto, e considerando uma empresa que invista um capital de K unidades monetárias, contrate L unidades de mão de obra e tenha uma produção dada por ���, \n = √� , julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-20",
+     "numero": 20,
+     "formato": "CE",
+     "enunciado_extraido": "No curto prazo, fixado o valor do capital, apesar de o produto q crescer sempre que L cresce, vale a lei dos rendimentos decrescentes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-20-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-21",
+     "numero": 21,
+     "formato": "CE",
+     "enunciado_extraido": "No longo prazo, a empresa apresenta rendimentos decrescentes de escala, pois, ao se multiplicarem por m as quantidades de todos os recursos investidos na produção, o produto será multiplicado por √ .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-21-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-21-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g78",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Para produzir uma quantidade q de seu produto, uma firma em concorrência perfeita tem um custo total C dado por � � 1.200 � 30\n � 3\n�. A respeito dessa situação hipotética, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-22",
+     "numero": 22,
+     "formato": "CE",
+     "enunciado_extraido": "Os custos são inicialmente decrescentes, mas, a partir da produção de 10 unidades, passam a ser crescentes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-22-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-23",
+     "numero": 23,
+     "formato": "CE",
+     "enunciado_extraido": "Para obter a curva de oferta da firma, basta dividir por q a expressão dada para C e igualar o resultado obtido ao preço.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-23-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-23-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-24",
+     "numero": 24,
+     "formato": "CE",
+     "enunciado_extraido": "O custo apresentado é resultado de uma análise de custo de curto prazo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-24-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-24-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

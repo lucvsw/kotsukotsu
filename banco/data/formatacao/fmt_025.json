@@ -1,0 +1,522 @@
+{
+ "lote": "fmt_025",
+ "grupos": [
+  {
+   "grupo": "g346",
+   "caderno": "ANTAQ09_001_1.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Com relação à aplicação dos conceitos básicos de microeconomia, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-72",
+     "numero": 72,
+     "formato": "CE",
+     "enunciado_extraido": "O gráfico que relaciona a demanda de determinado bem com o preço de outro bem, que seja substituto ou concorrente do primeiro, apresenta uma inclinação crescente.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANTAQ2009-ANTAQ09_001_1-72-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-73",
+     "numero": 73,
+     "formato": "CE",
+     "enunciado_extraido": "Um servidor recém-nomeado da ANTAQ foi testado pelo seu supervisor, que lhe pediu que desenhasse um gráfico da curva de oferta de transportes aquaviários, demonstrando uma elevação na quantidade ofertada decorrente do aumento de preço desse tipo de serviço. Nessa situação hipotética, para atender corretamente à solicitação recebida, o referido servidor deve apresentar um gráfico com deslocamento da curva de oferta para a direita.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANTAQ2009-ANTAQ09_001_1-73-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANTAQ2009-ANTAQ09_001_1-73-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g347",
+   "caderno": "BACEN13_003_07.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Acerca das teorias de atuação dos agentes econômicos em relação aos diversos tipos de bens, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-103",
+     "numero": 103,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que em cada célula da matriz de ganhos de um jogo hipotético, mostrada na tabela abaixo, o primeiro e o segundo número correspondem, respectivamente, ao ganho do jogador A e ao ganho do jogador B. Nessa situação, é correto afirmar que o par 1, 3 constitui o equilíbrio de Nash.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-103-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g348",
+   "caderno": "MCTI12_P01_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "A teoria contemporânea da administração apresenta o gerenciamento de projetos e processos como soluções efetivas para o enfrentamento dos atuais cenários de instabilidade do mercado. A respeito desse assunto e de múltiplos aspectos a ele relacionados, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-53",
+     "numero": 53,
+     "formato": "CE",
+     "enunciado_extraido": "Em organizações, é comum surgirem problemas, e caberá ao administrador solucioná-los. Dessa forma, o tomador de decisões deverá lançar mão de algumas técnicas acessórias ao ciclo do processo decisório, sendo o diagrama de causa e efeito e o princípio de Pareto recursos utilizados na etapa de diagnóstico de problemas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MCTI_12-MCTI12_P01_01-53-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MCTI_12-MCTI12_P01_01-53-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g349",
+   "caderno": "MS13_006_13.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "preço demanda oferta (quantidade)\n\n(R$) (quantidade)\n\n30 11 7 40 10 8 50 9 9 60 8 10 Considerando a tabela acima, que apresenta as quantidades demandadas e ofertadas de um produto, aos diferentes preços, relativos a um mercado em concorrência perfeita, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-51",
+     "numero": 51,
+     "formato": "CE",
+     "enunciado_extraido": "O preço de equilíbrio de mercado é igual a R$ 55,00.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-51-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-52",
+     "numero": 52,
+     "formato": "CE",
+     "enunciado_extraido": "Se o preço do produto for R$ 40,00, o módulo da elasticidade-preço da demanda será igual a 0,40, o que caracteriza a demanda como inelástica ao preço.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-52-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-52-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-53",
+     "numero": 53,
+     "formato": "CE",
+     "enunciado_extraido": "Se o preço do produto for R$ 40,00, o módulo da elasticidade-preço da oferta será igual a 0,50, o que caracteriza a oferta como elástica ao preço.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-53-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-53-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-54",
+     "numero": 54,
+     "formato": "CE",
+     "enunciado_extraido": "Se o preço máximo para a compra for fixado em R$ 60,00, haverá escassez de produto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-54-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-54-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g350",
+   "caderno": "368_SEFAZRS_002_01.PDF",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_RS_17-368_SEFAZRS_002_01-161",
+     "numero": 161,
+     "formato": "ME",
+     "enunciado_extraido": "Para um mercado hipotético, que opera em concorrência perfeita, as quantidades demandadas e ofertadas bem como os respectivos preços, em unidades monetárias (UM), estão descritos na tabela a seguir. preço demanda oferta 10 7 3 20 6 4 30 5 5 40 4 6 Com relação a essa economia, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Se o preço for fixado em 40 UM, haverá excesso de demanda.",
+      "B": "Ao preço de 20 UM, a elasticidade-preço da oferta, em valor absoluto, será igual a 0,5, sendo, portanto, inelástica.",
+      "C": "Ao preço de 30 UM, a elasticidade-preço da demanda será maior que a elasticidade-preço da oferta, em valores absolutos.",
+      "D": "Ao preço de 30 UM, a elasticidade-preço da demanda, em valor absoluto, será igual 0,5, sendo, portanto, inelástica.",
+      "E": "O preço de equilíbrio será de 35 UM."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEFAZ_RS_17-368_SEFAZRS_002_01-161-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g351",
+   "caderno": "IBRAM_009_9.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "Imposto sobre emissões $ custo marginal de benefício marginal redução da poluição A G nível ótimo B F C D redução e* emissão e = 0 Suponha que o nível ótimo de poluição e* seja dado pela interseção das curvas de benefício marginal e custo marginal de controle da poluição, representadas no gráfico acima. Considere, ainda, que esse nível ótimo é atingido mediante a fixação de um imposto, por unidade de poluição, representado pela linha horizontal no gráfico. Considerando essas informações, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_009_9-101",
+     "numero": 101,
+     "formato": "CE",
+     "enunciado_extraido": "No equilíbrio eficiente, no sentido de Pareto, a arrecadação do governo decorrente da imposição do imposto sobre poluição é dada pela área A + B + C.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEPLAG_IBRAM2009-IBRAM_009_9-101-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_009_9-102",
+     "numero": 102,
+     "formato": "CE",
+     "enunciado_extraido": "A curva de benefício marginal corresponde ao valor monetário, atribuído pela sociedade, de se atingir diferentes níveis de redução de poluição.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEPLAG_IBRAM2009-IBRAM_009_9-102-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEPLAG_IBRAM2009-IBRAM_009_9-102-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g352",
+   "caderno": "TCEES13_001_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-68",
+     "numero": 68,
+     "formato": "ME",
+     "enunciado_extraido": "quantidade 60 50 40 30 20 10 a tempo b M. Dias. Administração de materiais: uma abordagem logística. 5.ª ed. São Paulo: Atlas, 2010, p. 53 (com adaptações). A curva dente de serra mostrada acima representa os níveis de estoque de determinado material de consumo em uma empresa de calçados. Com base nesse gráfico, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "É correto afirmar que o sistema de controle de estoques utilizado para o item é o sistema das revisões periódicas.",
+      "B": "O segmento b representa o intervalo de reposição.",
+      "C": "O segmento a representa o período de revisão.",
+      "D": "O ponto de pedido é de 10 unidades.",
+      "E": "Não existe estoque mínimo."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-68-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g353",
+   "caderno": "analista-legislativo-economista-cns309-tipo-1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-53",
+     "numero": 53,
+     "formato": "ME",
+     "enunciado_extraido": "Considere as curvas de demanda abaixo:\n\n(Gráfico extraído do livro Microeconomia, Hal Varian)\n\nCom base nesse gráfico, é possível concluir que se trata de um mercado",
+     "alternativas_extraidas": {
+      "A": "monopolista.",
+      "B": "oligopolista.",
+      "C": "de concorrência monopolística.",
+      "D": "competitivo.",
+      "E": "discriminatório de preços."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-53-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g354",
+   "caderno": "analista-em-gestao-municipal-ciencias-economicascns102-tipo-1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--48",
+     "numero": 48,
+     "formato": "ME",
+     "enunciado_extraido": "Considere os dados de produção e custo de uma empresa hipo<u>tética no curto prazo apresentados na tabela a seguir.</u> Q CFT CVT CT CMg CFMe CVMe CTMe 0 50 0 - - - - 1 50 50 2 50 78 3 50 98 4 50 112 5 50 130 6 50 150 7 50 175 8 50 204 <b>Legenda:</b> Q = Nível de Produção, CFT = Custo Fixo (CF) Total, CVT = Custo Variável (CV) Total, CT = Custo Total, CMg = Custo Marginal, CFMe = CF Médio, CVMe = CV Médio, CTMe = CT Médio.\n\nCom base na análise da tabela (realizando os cálculos necessários para Custo Total, Custo Marginal, Custo Fixo Médio, Custo Variável Médio e Custo Total Médio) e nos princípios da Teoria da Produção e de Custos, assinale a afirmativa correta.",
+     "alternativas_extraidas": {
+      "A": "O CMg atinge seu ponto mínimo em Q=4 (CMg=14), e as curvas de CVMe e CTMe apresentam formato em \"U\" no curto prazo, com o CMg interceptando-as em seus respectivos pontos mínimos.",
+      "B": "O ponto de maior eficiência de produção, onde o CTMe é minimizado, ocorre em Q=6, momento a partir do qual a empresa deveria cessar a produção.",
+      "C": "A Lei dos Rendimentos Marginais Decrescentes implica que o CMg e o CVMe diminuem continuamente à medida que a produção aumenta, tornando a produção mais eficiente indefinidamente.",
+      "D": "O CFMe, ao ser diluído por um volume maior de produção, inicialmente cresce e depois decresce, sendo o principal fator para o formato em \"U\" do CTMe.",
+      "E": "Quando o CMg é menor que o CVMe, este último está em sua fase de crescimento, e quando o CMg é maior, o CVMe está em sua fase de declínio."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--48-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g355",
+   "caderno": "conder_2013_ns_economista_tipo_01.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-57",
+     "numero": 57,
+     "formato": "ME",
+     "enunciado_extraido": "Suponha que duas firmas tenham que decidir simultaneamente entre fixar um preço alto (A) ou baixo (B) em um mercado. Os lucros obtidos a partir do resultado de suas ações estão na tabela a seguir.\n\n<u>Firma2</u> A B Firma1 A <u>(10, 10)</u> <u>(20, 5)</u> B <u>(5, 20)</u> <u>(15, 15)</u> O primeiro número dentro de cada parêntese é o lucro da firma 1 e o segundo, o da firma 2.\n\nUm equilíbrio do jogo é dado por {X,Y}, sendo X a estratégia da firma 1 (A ou B) e Y a da firma 2 (A ou B).\n\nOs equilíbrios cooperativo e de Nash em estratégias puras são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "{A, A} e {B, B}.",
+      "B": "{B, B} e {A, A}.",
+      "C": "{B, B} e {B, B}.",
+      "D": "{A, A} e não existe.",
+      "E": "não existe e {A.A}."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-57-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g356",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-36",
+     "numero": 36,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir mostra a curva de custo de produção de uma empresa hipotética. Custo [em milhares de R$] Quantidade [milhares de unidades] 1 2 3 4 5 Após a análise da curva, é correto afirmar que",
+     "alternativas_extraidas": {
+      "A": "o custo fixo de produção é de R$ 20.000,00.",
+      "B": "o custo de produção não varia em função da quantidade de bens produzidos.",
+      "C": "o custo marginal de produção para aumentar a produção de 1 mil para 2 mil unidades é de R$ 1.000,00 por unidade.",
+      "D": "o custo marginal de produção para aumentar a produção de 1 mil para 2 mil unidades é de R$ 1,00 por unidade.",
+      "E": "o custo de produção para mil unidades é R$ 12.000,00."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-36-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g357",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_tardens003_tipo_1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-2",
+     "numero": 2,
+     "formato": "ME",
+     "enunciado_extraido": "Suponha uma sociedade que produza laranjas (eixo horizontal) e bananas (eixo vertical), cuja fronteira de possibilidades de produção é representada pelo gráfico a seguir.\n\nNote que há três capacidades produtivas:\n\nA está abaixo da fronteira, B está sob a fronteira e C está acima da fronteira.\n\nAssim, as situações de pleno emprego, capacidade ociosa e inexistência de tecnologia produtiva são representadas, respectivamente, por",
+     "alternativas_extraidas": {
+      "A": "A, B e C.",
+      "B": "A, C e B.",
+      "C": "B, A e C.",
+      "D": "B, C e A.",
+      "E": "C, A e B."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-2-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g358",
+   "caderno": "cns301-auditor-de-controle-externo-planejamento-economiacns301-tipo-1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-88",
+     "numero": 88,
+     "formato": "ME",
+     "enunciado_extraido": "Considere o gráfico a seguir, referente ao modelo IS-LM.\n\nFonte: Lopes e Vasconcellos. Manual de Macroconomia. USP.\n\nConsidere as seguintes siglas:\n\nEOB: excesso de oferta de bens; EOM: excesso de oferta de moeda; EDB: excesso de demanda por bens; EDM: excesso de demanda de moeda.\n\nAssinale a opção que indica uma correspondência correta entre essas siglas e suas respectivas regiões.",
+     "alternativas_extraidas": {
+      "A": "I: EOM e EOB.",
+      "B": "I: EOM e EDB.",
+      "C": "II: EDM e EOB.",
+      "D": "III: EDM e EOB.",
+      "E": "IV: EOM e EDB."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-88-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g359",
+   "caderno": "TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-ECO)_Tipo_1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-81",
+     "numero": 81,
+     "formato": "ME",
+     "enunciado_extraido": "Suponha que o mercado de chocolate do país Abust se encontre em equilíbrio E0 = (Q0 , P0) ilustrado no gráfico abaixo.\n\nPreço de barra de 7 Oferta chocolate E0 P0 Demanda Q 0 0 1 2 3 4 5 6 Quantidade de barras de chocolate Considere, agora, que haja um choque no mercado de açúcar (insumo para a fabricação das barras de chocolate) que eleve seus preços. O novo equilíbrio E1 = (Q1, P1) no mercado de chocolates será dado por:",
+     "alternativas_extraidas": {
+      "A": "Q1 > Q0 e P1 > P0;",
+      "B": "Q1 < Q0 e P1 > P0;",
+      "C": "Q1 < Q0 e P1 < P0;",
+      "D": "Q1 > Q0 e P1 < P0;",
+      "E": "Q1 = Q0 e P1 = P0."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia__NS-81-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g360",
+   "caderno": "TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Economia_(ANJU-ECO)_Tipo_1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-44",
+     "numero": 44,
+     "formato": "ME",
+     "enunciado_extraido": "Considerando o gráfico 1, a situação que ilustra o que pode ter ocorrido com a curva da demanda é:",
+     "alternativas_extraidas": {
+      "A": "redução do preço do gás (bem substituto da gasolina);",
+      "B": "queda da renda dos consumidores;",
+      "C": "expectativa pelos consumidores de queda do preço da gasolina em poucos meses;",
+      "D": "aumento do imposto sobre carros movidos à gasolina (bem complementar à gasolina);",
+      "E": "aumento do número de imigrantes estrangeiros que residem no país."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-44-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g361",
+   "caderno": "TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_Especialidade_-_Economia_(ANJU-ECO)_Tipo_1.pdf",
+   "materia": "Microeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-45",
+     "numero": 45,
+     "formato": "ME",
+     "enunciado_extraido": "Considerando o gráfico 1, a situação que ilustra o que pode ter ocorrido com a curva de oferta é:",
+     "alternativas_extraidas": {
+      "A": "expectativa pelos vendedores de queda do preço da gasolina nos próximos meses devido a uma recessão mundial;",
+      "B": "aumento no preço do petróleo cru (insumo para a produção de gasolina) no mercado internacional;",
+      "C": "imposição de restrições pelo governo no uso de tecnologia poluente no refino da gasolina;",
+      "D": "aumento do tributo cobrado sobre o preço da gasolina comercializada com o consumidor final;",
+      "E": "aumento das barreiras sobre a vinda de empresas estrangeiras para construção de postos de gasolina."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-45-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g362",
+   "caderno": "038_ANM_016_01.PDF",
+   "materia": "Não classificada",
+   "contexto_extraido": "A respeito dos métodos de custeio de mercadorias, produtos e serviços e da avaliação gerencial desses custos, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-88",
+     "numero": 88,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que uma indústria fabrique dois produtos, A e B, cuja estrutura de custos e despesas e cujo preço de venda são os descritos na tabela a seguir; considere, ainda, que o produto B tenha maior penetração no mercado, sendo vendidas duas unidades desse produto para cada unidade vendida do produto A; considere, por fim, que os custos fixos de produção somem R$ 400 mil, as despesas fixas de administração e venda, R$ 80 mil, e as despesas variáveis, R$ 2 por unidade vendida.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-88-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g363",
+   "caderno": "9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Um dos grandes projetos nacionais sobre mobilidade é a ligação de grandes capitais nordestinas por ferrovias. Determinado projeto planeja a construção de uma ferrovia que ligará as cidades de João Pessoa e Recife, seguindo o trajeto ilustrado na figura precedente. De acordo com o planejamento do projeto, o tempo que um trem levará para viajar de uma cidade para a seguinte será correspondente aos intervalos apresentados na figura. Conforme esse projeto, os trens que chegarem a cada uma das estações intermediárias (Alhandra, Goiana e Igarassu) permanecerão nessas estações por exatamente quinze minutos, e os trens que chegarem às estações principais (João Pessoa e Recife) permanecerão nessas estações por exatamente uma hora. Cada um dos trens que fará o trajeto ilustrado na figura iniciará sua viagem no início da manhã e permanecerá nesse circuito de forma ininterrupta até o encerramento de suas viagens, no final da noite. Considerando que todos os aspectos planejados no âmbito do projeto a que se refere a situação hipotética em apreço ocorram conforme o planejamento, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-21",
+     "numero": 21,
+     "formato": "CE",
+     "enunciado_extraido": "Se um trem que se desloca em direção a Recife chegar a Goiana às 12 h 35 min, então ele terá partido de João Pessoa antes das 11 h 13 min.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-21-0.png"
+     ]
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-22",
+     "numero": 22,
+     "formato": "CE",
+     "enunciado_extraido": "Um trem parta de Recife às 5 h estará às 15 h 25 min em algum ponto entre as cidades de Goiana e Alhandra.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-22-0.png"
+     ]
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-23",
+     "numero": 23,
+     "formato": "CE",
+     "enunciado_extraido": "Um trem que partir de Alhandra às 13 h 15 min em direção a Recife retornará a Alhandra antes das 18 h.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-23-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-23-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-50",
+  "materia_topico": "Direito Administrativo > Improbidade administrativa",
+  "molde": "Classificar conduta descrita entre as espécies de ato de improbidade (enriquecimento ilícito, lesão ao erário, violação de princípios)",
+  "tipo_cobranca": "Aplicação a caso hipotético",
+  "conceito_chave": "Ato do art. 11 da LIA: só dolo, sem exigência de dano, sem perda da função nem suspensão de direitos políticos",
+  "explicacao": "Revelar fato de que tem ciência em razão das atribuições e que deve permanecer em segredo, propiciando beneficiamento por informação privilegiada, é ato que atenta contra os princípios da administração (art. 11, III, da Lei 8.429/1992, com a redação da Lei 14.230/2021), que independe de dano ao erário (art. 11, § 4º). Para esse tipo, o art. 12, III, prevê apenas multa civil de até 24 vezes a remuneração e proibição de contratar com o poder público ou de receber benefícios fiscais ou creditícios por até 4 anos: não há perda da função pública nem suspensão dos direitos políticos, por isso a D está correta. A alternativa B erra ao incluir a perda da função; a E traz sanções do art. 9º (14 anos); a A erra porque a conduta culposa não é mais ímproba (só há improbidade dolosa, art. 1º, §§ 1º e 2º); a C exige dano que o art. 11 dispensa.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "Na Lei 8.429/1992, com a redação da Lei 14.230/2021, os atos de improbidade que atentam contra os princípios da administração (art. 11) formam um rol taxativo e exigem dolo com a finalidade de obter proveito ou benefício indevido. O art. 17 exige que a decisão indique com precisão a tipificação do ato (§ 10-C) e anula a sentença que condene por tipo diverso do definido na inicial (§ 10-F, I). Revelar fato sigiloso de que se tem ciência em razão das atribuições é conduta descrita no art. 11."
+ },
+ {
+  "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-51",
+  "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+  "molde": "Identificar o instrumento de parceria com o terceiro setor (termo de colaboração, termo de fomento, acordo de cooperação, contrato de gestão, termo de parceria) aplicável a situação hipotética",
+  "tipo_cobranca": "Aplicação a caso hipotético",
+  "conceito_chave": "Termo de colaboração: proposto pela administração e com transferência de recursos (Lei 13.019/2014)",
+  "explicacao": "Pela Lei 13.019/2014 (art. 2º, VII), o termo de colaboração é o instrumento das parcerias propostas pela administração pública, para consecução de planos de trabalho de sua iniciativa, que envolvem transferência de recursos financeiros, exatamente o caso descrito. O termo de fomento (art. 2º, VIII) também envolve recursos, mas a proposta parte da organização da sociedade civil; o acordo de cooperação (art. 2º, VIII-A) não envolve transferência de recursos. Contrato de gestão (OS) e PPP são institutos de outras leis.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "",
+  "transcricao": null,
+  "conteudo": "A Lei 13.019/2014 (marco regulatório das OSCs) prevê três instrumentos. O termo de colaboração é a parceria proposta pela administração pública, com transferência de recursos financeiros, para plano de trabalho de iniciativa dela (art. 2º, VII). O termo de fomento é proposto pela OSC, com recursos (art. 2º, VIII), e o acordo de cooperação não envolve transferência de recursos (art. 2º, VIII-A). Contrato de gestão e PPP são instrumentos de outros regimes legais."
+ },
+ {
+  "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-52",
+  "materia_topico": "Ética e Legislação > Acesso à informação e LGPD",
+  "molde": "Identificar regra da LGPD (Lei 13.709/2018) sobre a ANPD, o CNPD, direitos do titular ou tratamento de dados pessoais",
+  "tipo_cobranca": "Literalidade de lei ou norma",
+  "conceito_chave": "Estatal que executa política pública tem o tratamento do Poder Público na LGPD (art. 24, parágrafo único)",
+  "explicacao": "O art. 24 da LGPD dá às empresas públicas e sociedades de economia mista que atuam em regime de concorrência o mesmo tratamento das pessoas jurídicas de direito privado particulares; o parágrafo único ressalva que, quando estiverem operacionalizando políticas públicas e no âmbito da execução delas, terão o mesmo tratamento dispensado aos órgãos e às entidades do Poder Público. Por isso a A está correta. A D descreve a regra geral para estatais em concorrência, e as demais inventam tratamentos específicos do TCU, da ANPD ou do CNPD.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "Classificada fora de Direito Administrativo (LGPD).",
+  "transcricao": null,
+  "conteudo": "A LGPD trata do poder público no Capítulo IV. O art. 23 estabelece regras para o tratamento de dados pessoais por pessoas jurídicas de direito público, e o art. 24 trata das empresas públicas e sociedades de economia mista. O art. 24 diferencia as estatais conforme atuem em regime de concorrência ou operacionalizem políticas públicas, e o parágrafo único dispõe sobre a segunda situação. O tratamento aplicável depende do regime em que a estatal atua."
+ },
+ {
+  "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-83",
+  "materia_topico": "Direito Administrativo > Bens públicos e intervenção na propriedade",
+  "molde": "Identificar o instrumento de regularização fundiária ou de política urbana previsto em lei (Estatuto da Cidade, Reurb)",
+  "tipo_cobranca": "Conceito ou definição direta",
+  "conceito_chave": "Projeto urbanístico do entorno ligado à implantação de infraestrutura ferroviária (Lei 14.273/2021)",
+  "explicacao": "O projeto urbanístico do entorno foi previsto pela Lei 14.273/2021 (Lei das Ferrovias) como instrumento para o aproveitamento eficiente do solo urbano nas áreas próximas a infraestruturas ferroviárias, como estações e pátios, articulando a implantação da ferrovia com o desenvolvimento urbano e a captura de valor do entorno. Por isso a alternativa E está correta. As demais remetem a outros instrumentos: zonas especiais de interesse social, desapropriação-sanção do Estatuto da Cidade, cadastro de áreas de risco e tombamento.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "Não consegui confirmar o artigo exato da Lei 14.273/2021 que disciplina o projeto urbanístico do entorno; a explicação segue o gabarito oficial e o sentido geral da lei.",
+  "transcricao": null,
+  "conteudo": "O projeto urbanístico do entorno é um instrumento de planejamento urbano previsto em lei federal para propiciar o aproveitamento eficiente do solo urbano. Está previsto na Lei 14.273/2021 (Lei das Ferrovias), que articula o ordenamento das cidades com as infraestruturas de transporte nela reguladas. Outros instrumentos citados em questões de política urbana vêm do Estatuto da Cidade (Lei 10.257/2001), como zonas especiais de interesse social e desapropriação de imóveis subutilizados."
+ },
+ {
+  "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-100",
+  "materia_topico": "Direito Administrativo > Bens públicos e intervenção na propriedade",
+  "molde": "Julgar regra legal sobre restrições ao uso, à ocupação ou à alienação de áreas especiais (faixa de fronteira, terras públicas)",
+  "tipo_cobranca": "Associação de colunas ou V/F múltiplo",
+  "conceito_chave": "Lei 6.634/1979: 2/3 de trabalhadores brasileiros; assentimento prévio do Conselho de Defesa Nacional",
+  "explicacao": "II está certa: o art. 3º da Lei 6.634/1979 exige que as empresas que exploram recursos minerais e outras atividades na faixa de fronteira tenham, entre outras condições, pelo menos dois terços de trabalhadores brasileiros. I está errada: as lojas francas autorizadas em cidades gêmeas (Lei 12.723/2012, que alterou o Decreto-Lei 1.455/1976) podem vender mercadoria nacional ou estrangeira. III está errada: o assentimento prévio para alienação e concessão de terras públicas na faixa de fronteira é dado pelo Conselho de Defesa Nacional (sucessor do Conselho de Segurança Nacional, art. 2º da Lei 6.634/1979 e art. 91, § 1º, III, da CF), não pela comissão da faixa de fronteira. Logo, só II, alternativa B.",
+  "gabarito_confere": "sim",
+  "confianca": "media",
+  "observacao": "Tema de legislação sobre faixa de fronteira, classificado em bens públicos e intervenção na propriedade por tratar de restrições à ocupação e à alienação de terras; poderia também ir para Desenvolvimento regional.",
+  "transcricao": null,
+  "conteudo": "A faixa de fronteira, de até 150 km de largura, é considerada fundamental para a defesa do território (art. 20, § 2º, da CF) e sua ocupação é regulada pela Lei 6.634/1979. O art. 2º da lei lista atividades que dependem de assentimento prévio do Conselho de Defesa Nacional (art. 91, § 1º, III, da CF), como a alienação e concessão de terras públicas, e o art. 3º impõe condições a empresas que exploram certas atividades, incluindo a proporção de trabalhadores brasileiros. Lojas francas em cidades gêmeas são regidas por legislação própria (Decreto-Lei 1.455/1976, com alterações)."
+ },
+ {
+  "id": "FGV-senado22-assessoramento_legislativo_politica_economica_e_financas_pub-93",
+  "materia_topico": "Economia do Setor Público > Regras fiscais (LRF, arcabouço fiscal)",
+  "molde": "Julgar fundamento, alcance ou consequência de regra fiscal (regra de ouro, teto de gastos, meta de resultado, LRF)",
+  "tipo_cobranca": "Literalidade de lei ou norma",
+  "conceito_chave": "Gatilhos do teto de gastos (art. 109 do ADCT, EC 95/2016)",
+  "explicacao": "O art. 109 do ADCT, na redação da EC 95/2016, vedava, em caso de descumprimento do teto, a concessão de reajustes (salvo os derivados de sentença judicial ou de determinação legal anterior), a criação de cargo, emprego ou função que implicasse aumento de despesa, a criação de benefícios de qualquer natureza a membros de Poder ou do Ministério Público e a criação de despesa obrigatória, entre outras. A vedação sobre carreiras era apenas a alteração de estrutura de carreira que implicasse aumento de despesa; a alternativa D, ao omitir essa condição, foi considerada a exceção pela banca.",
+  "gabarito_confere": "sim",
+  "confianca": "alta",
+  "observacao": "Desatualizada: o teto de gastos da EC 95/2016 foi substituído pelo regime fiscal sustentável (EC 126/2022 e LC 200/2023), e os arts. 106 a 114 do ADCT foram revogados; o mesmo rol de vedações hoje está no art. 167-A da CF (EC 109/2021), mecanismo de ajuste fiscal de estados, DF e municípios. A pegadinha original é sutil (a D só omite 'que implique aumento de despesa'). Classificada fora de Direito Administrativo. Não confirmei com segurança como a LC 200/2023 remete às vedações do art. 167-A, por isso a versão atualizada usa só o art. 167-A.",
+  "transcricao": null,
+  "atualizada": {
+   "enunciado": "Conforme o art. 167-A da Constituição Federal, incluído pela EC 109/2021, apurado que, no período de 12 meses, a relação entre despesas correntes e receitas correntes supera 95% no âmbito de um estado, do DF ou de um município, é facultado aos Poderes e órgãos autônomos do ente aplicar mecanismo de ajuste fiscal que inclui as seguintes vedações, à exceção de",
+   "alternativas": {
+    "A": "concessão de reajuste de remuneração a servidores públicos, exceto os derivados de sentença judicial transitada em julgado ou de determinação legal anterior ao início da aplicação das medidas.",
+    "B": "criação de cargo, emprego ou função que implique aumento de despesa.",
+    "C": "criação de benefícios de qualquer natureza em favor de membros do Ministério Público.",
+    "D": "admissão de pessoal para reposição de cargos de chefia e de direção que não acarrete aumento de despesa.",
+    "E": "criação de despesa obrigatória."
+   },
+   "gabarito": "D",
+   "explicacao": "O art. 167-A da CF lista as vedações do mecanismo de ajuste fiscal: reajustes de remuneração (salvo os derivados de sentença transitada em julgado ou de determinação legal anterior), criação de cargo, emprego ou função que implique aumento de despesa, alteração de estrutura de carreira que implique aumento de despesa, admissão de pessoal, concursos, criação de benefícios a membros de Poder, do Ministério Público e da Defensoria, criação de despesa obrigatória, entre outras. A vedação de admissão de pessoal (inciso IV) ressalva expressamente as reposições de cargos de chefia e de direção que não acarretem aumento de despesa, por isso a D é a exceção. O teto da EC 95/2016, que trazia rol semelhante no art. 109 do ADCT, foi substituído pelo regime fiscal sustentável (EC 126/2022 e LC 200/2023).",
+   "fonte": "Adaptada da questão 93 do concurso Senado Federal 2022 (FGV), atualizada pela EC 126/2022 e pela LC 200/2023 (vedações do art. 167-A da CF, EC 109/2021)"
+  },
+  "regra_antiga": {
+   "enunciado": "Sobre o Novo Regime Fiscal instituído pela EC n.º 95/2016 (teto de gastos), assinale a opção correta.",
+   "alternativas": {
+    "A": "O teto de gastos continua em vigor, limitando as despesas primárias da União à despesa do exercício anterior corrigida pelo IPCA, até 2036.",
+    "B": "O teto de gastos foi substituído pelo regime fiscal sustentável, previsto na EC n.º 126/2022 e instituído pela LC n.º 200/2023.",
+    "C": "As vedações aplicáveis em caso de descumprimento do teto, previstas no ADCT, continuam obrigatórias para a União.",
+    "D": "O teto de gastos foi revogado sem que outro regime fiscal fosse instituído em seu lugar.",
+    "E": "A EC n.º 109/2021 revogou o teto de gastos e criou, para a União, o mecanismo de ajuste fiscal do art. 167-A da Constituição."
+   },
+   "gabarito": "B",
+   "explicacao": "Correta a B. A EC 95/2016 limitou por 20 exercícios as despesas primárias à despesa do ano anterior corrigida pelo IPCA (arts. 106 a 114 do ADCT), com vedações automáticas em caso de descumprimento. A EC 126/2022 determinou a instituição de um novo regime por lei complementar, e a LC 200/2023 criou o regime fiscal sustentável; os arts. 106 a 114 do ADCT foram revogados. A e C repetem a regra antiga; D: houve substituição; E: a EC 109/2021 não revogou o teto, e o art. 167-A se aplica a estados, DF e municípios.",
+   "fonte": "Elaborada a partir da questão 93 do concurso Senado Federal 2022 (FGV): cobra a regra antiga, que não vale mais"
+  },
+  "conteudo": "Atualmente, o art. 167-A da CF (EC 109/2021) permite aos entes adotar mecanismo de ajuste fiscal quando, em 12 meses, a relação entre despesas correntes e receitas correntes superar 95%. Entre as vedações listadas estão: concessão de reajustes (com ressalvas), criação de cargo, emprego ou função que implique aumento de despesa, alteração de estrutura de carreira que implique aumento de despesa, admissão ou contratação de pessoal, realização de concurso e criação de despesa obrigatória. Para a União, a LC 200/2023 instituiu o regime fiscal sustentável, que substituiu o teto de gastos da EC 95/2016."
+ }
+]

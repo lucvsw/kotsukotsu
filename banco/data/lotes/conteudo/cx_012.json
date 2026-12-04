@@ -1,0 +1,1204 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "A partir do fragmento a seguir, responda às questões 03 a 08 Os sete erros que devem ser evitados em tempos de seca O primeiro desses “erros” era “usar água da chuva para beber, tomar banho e cozinhar”. Segundo o aviso, “A água da chuva armazenada em casa não pode ser usada para beber, tomar banho e cozinhar porque ela contém uma alta concentração de poluentes atmosféricos, que podem causar mal à saúde. Essa água só é indicada para consumo com tratamento químico, feito somente por especialistas, não bastando ferver ou filtrar. Por isso, é melhor usá-la apenas na limpeza da casa”.",
+  "t1": "A parti do fragmento a seguir, responda às questões 09 a 11.\n\nGuardar água em vasilhame de material de limpeza Não adianta lavar mil vezes. Nunca reutilize galões de material de limpeza ou de qualquer outro produto que tenha substância química para guardar água para consumo. A água pode ser contaminada e causar problemas à saúde.",
+  "t2": "A partir do fragmento a seguir, responda às questões 12 a 14.\n\nDeixar recipientes com água no chão Nunca deixe as garrafas e galões usados para armazenar água no chão, local por onde passa insetos e naturalmente é mais sujo do que outras partes da casa. Prefira deixar os recipientes em locais mais altos, como bancadas ou em cima da mesa, do que em locais próximos ao chão, para evitar possível contaminação da água.",
+  "t3": "A partir do fragmento a seguir, responda às questões 15 a 19.\n\nDiminuir a higiene pessoal Deixar de escovar os dentes, de lavar a louça ou de dar descarga, acumulando sujeira no corpo e em casa, não são as melhores formas de economizar água, porque não adianta optar por isso em troco da saúde. O ideal é economizar usando um copo com água na escovação, diminuindo a louça usada para cozinhar (levar à panela à mesa em vez de usar um refratário) e usar água de reuso no vaso sanitário.",
+  "t4": "Atenção: as questões 04 e 05 devem ser respondidas a partir do fragmento a seguir.\n\n“Um povo só se deixa guiar quando lhe apontam um futuro; um chefe é um comerciante de esperanças.” Napoleão Bonaparte",
+  "t5": "Atenção: O texto a seguir refere-se às duas próximas questões.\n\n“Dicas para deixar sua vida mais divertida: escreva diariamente seu próprio horóscopo; pare de se levar tão a sério, principalmente porque quando você morrer, o tamanho do seu funeral vai depender do tempo que estiver fazendo. Diariamente, sorria e diga olá para cinco estranhos na rua.”",
+  "t6": "Atenção: O texto a seguir refere-se às duas próximas questões.\n\n“Quando nada parece ajudar, eu vou e olho o cortador de pedras martelando sua rocha talvez cem vezes sem que nem uma só rachadura apareça. No entanto, na centésima primeira martelada, a pedra se abre em duas, e eu sei que não foi aquela que a conseguiu mas todas as outras que vieram antes.”",
+  "t7": "Texto Alternativa Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir. Há dúvidas, claro. Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá. Enquanto isso vamos envelhecendo com a dignidade possível, sem nenhuma vontade de experimentar a alternativa.\n\nMas há casos em que a alternativa para as coisas como estão é conhecida. Já passamos pela alternativa e sabemos muito bem como ela é. Por exemplo: a alternativa de um país sem políticos, ou com políticos cerceados por um poder mais alto e armado. Tivemos vinte anos desta alternativa e quem tem saudade dela precisa ser constantemente lembrado de como foi. Não havia corrupção? Havia, sim, não havia era investigação pra valer. Havia prepotência, havia censura à imprensa, havia a Presidência passando de general para general sem consulta popular, repressão criminosa à divergência, uma política econômica subserviente a um “milagre” econômico enganador. Quem viveu naquele tempo lembra que as ordens do dia nos quartéis eram lidas e divulgadas como éditos papais para orientar os fiéis sobre o “pensamento militar”, que decidia nossas vidas.\n\nAo contrário da morte, de uma ditadura se volta, preferencialmente com uma lição aprendida. E, para garantir‐se que a alternativa não se repita, é preciso cuidar para não desmoralizar demais a política e os políticos, que seja. Melhor uma democracia imperfeita do que uma ordem falsa, mas incontestável. Da próxima vez que desesperar dos nossos políticos, portanto, e que alguma notícia de Brasília lhe enojar, ou você concluir que o país estaria melhor sem esses dirigentes e representantes que só representam seus interesses, e seus bolsos, respire fundo e pense na alternativa.\n\nSequer pensar que a alternativa seria preferível – como tem gente pensando – equivale a um suicídio cívico. Para mudar isso aí, prefira a vida – e o voto.\n\n(Adaptado. <b>Veríssimo</b>, O Globo, 30/6/2013)",
+  "t8": "Texto\n\n<b>Alternativa</b>\n\nEnvelhecer é chato, mas consolemo-nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir. Há dúvidas, claro. Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá. Enquanto isso vamos envelhecendo com a dignidade possível, sem nenhuma vontade de experimentar a alternativa.\n\nMas há casos em que a alternativa para as coisas como estão é conhecida. Já passamos pela alternativa e sabemos muito bem como ela é. Por exemplo: a alternativa de um país sem políticos, ou com políticos cerceados por um poder mais alto e armado. Tivemos vinte anos desta alternativa e quem tem saudade dela precisa ser constantemente lembrado de como foi. Não havia corrupção? Havia, sim, não havia era investigação pra valer. Havia prepotência, havia censura à imprensa, havia a Presidência passando de general para general sem consulta popular, repressão criminosa à divergência, uma política econômica subserviente a um “milagre” econômico enganador. Quem viveu naquele tempo lembra que as ordens do dia nos quartéis eram lidas e divulgadas como éditos papais para orientar os fiéis sobre o “pensamento militar”, que decidia nossas vidas.\n\nAo contrário da morte, de uma ditadura se volta, preferencialmente com uma lição aprendida. E, para garantir-se que a alternativa não se repita, é preciso cuidar para não desmoralizar demais a política e os políticos, que seja. Melhor uma democracia imperfeita do que uma ordem falsa, mas incontestável. Da próxima vez que desesperar dos nossos políticos, portanto, e que alguma notícia de Brasília lhe enojar, ou você concluir que o país estaria melhor sem esses dirigentes e representantes que só representam seus interesses, e seus bolsos, respire fundo e pense na alternativa.\n\nSequer pensar que a alternativa seria preferível – como tem gente pensando – equivale a um suicídio cívico. Para mudar isso aí, prefira a vida – e o voto.\n\n(Adaptado. <b>Veríssimo</b>, <i>O Globo</i>, 30/6/2013)",
+  "t9": "Texto 1 – Alterar o ECA independe da situação carcerária (O Globo, Opinião, 23/06/2015)\n\nNas unidades de internação de menores infratores reproduzem- se as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação, leniência com iniciativas que visem à correição, falhas graves nos procedimentos de reinclusão social etc. Um levantamento do Conselho Nacional do Ministério Público mostra que, em 17 estados, o número de internos nos centros para jovens delinquentes supera o total de vagas disponíveis; conservação e higiene são peças de ficção em 39% das unidades e, em 70% delas, não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual.\n\nAssim como os presídios, os centros não regeneram. Muitos são, de fato, e também a exemplo das carceragens para adultos, locais que pavimentam a entrada de réus primários no mundo da criminalidade. Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária, aí incluída a melhoria das condições das unidades socioeducativas para os menores de idade. Nunca, no entanto, como argumento para combater a adequação da legislação penal a uma realidade em que a violência juvenil se impõe cada vez mais como ameaça à segurança da sociedade.\n\nO raciocínio segundo o qual as más condições dos presídios desaconselham a redução da maioridade penal consagra, mais do que uma impropriedade, uma hipocrisia. Parte de um princípio correto – a necessidade de melhorar o sistema penitenciário do país, uma unanimidade – para uma conclusão que dele se dissocia: seria contraproducente enviar jovens delinquentes, supostamente ainda sem formação criminal consolidada, a presídios onde, ali sim, estariam expostos ao assédio das facções.\n\nFalso. A realidade mostra que ações para melhorar as condições de detentos e internos são indistintamente inexistentes. A hipocrisia está em obscurecer que, se o sistema penitenciário tem problemas, a rede de “proteção” ao menor consagrada no Estatuto da Criança e do Adolescente também os tem. E numa dimensão que implica dar anteparo a jovens envolvidos em atos violentos, não raro crimes hediondos, cientes do que estão fazendo e de que, graças a uma legislação paternalista, estão a salvo de serem punidos pelas ações que praticam.\n\nPreservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse. As condições dos presídios (bem como dos centros de internação) e a violência de jovens delinquentes são questões distintas, e pedem, cada uma em seu âmbito específico, soluções apropriadas. No caso da criminalidade juvenil, o correto é assegurar a redução do limite da inimputabilidade, sem prejuízo de melhorar o sistema penitenciário e a rede de instituições do ECA. Uma ação não invalida a outra. Na verdade, as duas são necessárias e imprescindíveis.",
+  "t10": "Texto 1 – “A história está repleta de erros memoráveis. Muitos foram cometidos por pessoas bem-intencionadas que simplesmente tomaram decisões equivocadas e acabaram sendo responsáveis por grandes tragédias. Outros, gerados por indivíduos motivados por ganância e poder, resultaram de escolhas egoístas e provocaram catástrofes igualmente terríveis.” (As piores decisões da história, Stephen Weir)",
+  "t11": "Texto 2 - “A saga do rapto de Helena e a subsequente Guerra de Troia continuam sendo um dos melhores exemplos dos perigos da luxúria. No todo, a história sugere quão imprudente é para um hóspede na casa de um homem levar <u>consigo</u>, ao partir, a esposa do anfitrião. Acrescentamos a <u>esse erro</u> crasso a dupla idiotice da raiva e da inveja, agravadas quando o marido abandonado, Menelau, insistiu nos direitos de um velho tratado e arrastou todo o <u>seu</u> reino e <u>os</u> dos vizinhos em missão de vingança. Muitos deles demoraram quase vinte anos na guerra e no retorno, para não falar na maioria <u>que</u> morreu, deixando os lares e as famílias no desamparo e na ruína – mal sobrevivendo, sugerem os registros, a assédios diversos e a desastres naturais.” (Menelau e a esposa perdida, Stephen Weir)",
+  "t12": "Texto 3 - Sobre esse acontecimento referido no texto 2, o historiador grego Heródoto disse o seguinte: “Até então, não houvera de uma parte e de outra mais do que raptos; depois do acontecido, porém, os Gregos, julgando-se ofendidos em sua honra, fizeram guerra à Ásia, antes que os asiáticos a declarassem à Europa. Ora, conquanto lícito não seja raptar mulheres, dizem os Persas, é loucura vingar-se de um rapto. Manda o bom senso não fazer caso disso, pois sem o próprio consentimento delas decerto não teriam as mulheres sido raptadas.” (Heródoto, História)."
+ },
+ "questoes": [
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o aviso, o problema principal da água da chuva é",
+   "alternativas": {
+    "A": "o armazenamento deficiente.",
+    "B": "a utilização inadequada.",
+    "C": "a composição química.",
+    "D": "a falta de tratamento.",
+    "E": "o emprego generalizado."
+   },
+   "gabarito": "C",
+   "explicacao": "O aviso diz que a água da chuva não deve ser usada para beber, tomar banho ou cozinhar 'porque ela contém uma alta concentração de poluentes atmosféricos': o problema é sua composição química (C). A falta de tratamento (D) é consequência desse problema, não o problema em si, e o texto não critica o armazenamento (A) nem o uso generalizado (E).",
+   "conteudo_anterior": "Em compreensão de texto, o que se pede é a informação que o próprio texto afirma, localizada no trecho em que o assunto é tratado. A causa de um problema é distinta de suas consequências e das medidas recomendadas. Deve-se identificar a relação de causa e efeito marcada pelos conectivos, como \"porque\", sem acrescentar dados de fora do texto.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-4",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Ao colocar a frase “sete erros que devem ser evitados em tempos de seca” na voz passiva, o autor do texto obtém um efeito discursivo, que é",
+   "alternativas": {
+    "A": "não indicar o agente da ação verbal.",
+    "B": "obter um peso maior na ordem dada.",
+    "C": "direcionar o conselho para os leitores.",
+    "D": "provocar certo suspense sobre os conselhos.",
+    "E": "minimizar os problemas citados."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'erros que devem ser evitados', a voz passiva permite omitir quem deve evitar os erros (o agente), dando à recomendação caráter geral e impessoal (A). A passiva não reforça a ordem (B), não a dirige especificamente aos leitores (C), não cria suspense (D) nem minimiza os problemas (E).",
+   "conteudo_anterior": "Na voz ativa o sujeito pratica a ação; na passiva analítica (verbo \"ser\" + particípio) o sujeito a sofre, e o agente pode aparecer como agente da passiva ou ser omitido. Em locuções verbais como \"devem evitar\", a passiva é \"devem ser evitados\", com o particípio concordando com o sujeito. A passiva é usada, entre outros efeitos, para deslocar o foco do agente para a ação ou para o objeto.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-5",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "A frase que identifica o primeiro erro – “<u>Usar</u> água da chuva para <u>beber</u>, <u>tomar</u> banho e <u>cozinhar</u>” – emprega a forma verbal do infinitivo.\n\nCom isso, o autor do texto consegue um resultado conveniente para esse tipo de texto, que é",
+   "alternativas": {
+    "A": "não personalizar as ações.",
+    "B": "não situar as ações no tempo.",
+    "C": "não identificar os locais das ações.",
+    "D": "descrever as ações de forma precisa.",
+    "E": "citar as ações em sequência cronológica."
+   },
+   "gabarito": "A",
+   "explicacao": "O infinitivo impessoal nomeia as ações sem atribuí-las a uma pessoa determinada, o que convém a um aviso dirigido a qualquer leitor: as ações não são personalizadas (A). O infinitivo também não marca tempo, mas o efeito relevante para um texto de recomendações é a impessoalidade; ele não identifica locais (C), não confere precisão (D) e não implica sequência cronológica (E).",
+   "conteudo_anterior": "O infinitivo é uma forma nominal do verbo: não indica tempo nem pessoa por si só. Em textos instrucionais e avisos, o infinitivo impessoal nomeia ações de modo genérico, sem se dirigir a um interlocutor específico. É diferente do imperativo, que se dirige diretamente a alguém (\"use\", \"não use\") e marca a pessoa a quem se fala.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-6",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“Essa água só é indicada para consumo com tratamento químico, feito somente por especialistas, <u>não bastando ferver ou filtrar</u>”.\n\nO segmento sublinhado mostra formas reduzidas; a forma reduzida do verbo “bastar” poderia ser adequadamente substituída por",
+   "alternativas": {
+    "A": "mas não basta ferver ou filtrar.",
+    "B": "pois não basta ferver ou filtrar.",
+    "C": "logo não bastaria ferver ou filtrar.",
+    "D": "quando não bastará ferver ou filtrar.",
+    "E": "caso não baste ferver ou filtrar."
+   },
+   "gabarito": "B",
+   "explicacao": "'Não bastando ferver ou filtrar' explica por que o tratamento químico por especialistas é necessário: equivale a 'pois não basta ferver ou filtrar' (B). Não há oposição a ser marcada por 'mas' (A), nem conclusão (C), tempo (D) ou condição (E); estas últimas ainda alteram o tempo e o modo verbal.",
+   "conteudo_anterior": "Orações reduzidas são aquelas cujo verbo está em forma nominal (infinitivo, gerúndio ou particípio), sem conectivo. Para reescrevê-las na forma desenvolvida, é preciso descobrir a relação de sentido (causa, tempo, condição, concessão, finalidade, adição) e usar a conjunção ou locução correspondente, com o verbo em modo finito. O gerúndio pode indicar causa, tempo, modo ou condição, conforme o contexto.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-7",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "O texto mostra três ocorrências do pronome demonstrativo.\n\nI. “O primeiro <u>desses</u> ‘erros’...” II. “<u>Essa</u> água só é indicada para consumo...” III. “Por <u>isso</u> é melhor usá-la...”\n\nSobre essas ocorrências, assinale a afirmativa <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "Todas as ocorrências se referem a termos já citados anteriormente.",
+    "B": "Os erros referidos em I são os sete erros apontados.",
+    "C": "A água citada em II se refere à água da chuva armazenada em casa.",
+    "D": "Em III, o demonstrativo aponta o motivo de evitar-se a água em certos casos.",
+    "E": "Todas as ocorrências se referem a termos proximamente citados."
+   },
+   "gabarito": "E",
+   "explicacao": "A questão pede a afirmativa inadequada. Os três demonstrativos retomam termos anteriores (A), mas nem todos estão próximos: 'desses erros' retoma os sete erros anunciados no título, e não um termo imediatamente anterior, o que torna E inadequada. As demais estão corretas: os erros de I são os sete apontados (B), 'essa água' é a água da chuva armazenada (C) e 'isso' retoma o motivo para evitar essa água em certos usos (D).",
+   "conteudo_anterior": "Pronomes demonstrativos (este, esse, aquele e variações, além de isto, isso, aquilo) situam algo no espaço, no tempo ou no próprio texto. Na coesão textual, \"este\" costuma remeter ao que será dito ou está próximo, e \"esse/isso\" retoma o que já foi mencionado. O mesmo pronome pode retomar um termo próximo ou uma informação mais distante, ou ainda uma ideia inteira, e o referente se descobre pelo contexto.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-8",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "“A água da chuva armazenada em casa não pode ser usada <u>para</u> beber, tomar banho e cozinhar <u>porque</u> ela contém uma alta concentração de poluentes atmosféricos, que podem causar mal à saúde. Essa água só é indicada para consumo <u>com</u> tratamento químico, feito somente <u>por</u> especialistas, não bastando ferver ou filtrar. Por isso, é melhor usá-la apenas <u>na</u> limpeza da casa”.\n\nAssinale a opção que apresenta o conectivo sublinhado nesse segmento que tem um sinônimo <u><b>incorretamente</b></u> indicado.",
+   "alternativas": {
+    "A": "para = a fim de.",
+    "B": "porque = visto que.",
+    "C": "com = após.",
+    "D": "por = com.",
+    "E": "na = para a."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'feito somente por especialistas', 'por' introduz o agente da passiva; 'com' indicaria companhia ou instrumento, de modo que a equivalência 'por = com' está incorreta (D). As demais equivalências cabem no contexto: 'para' = 'a fim de' (finalidade), 'porque' = 'visto que' (causa), 'com tratamento' = 'após tratamento' e 'na limpeza' = 'para a limpeza' (finalidade).",
+   "conteudo_anterior": "As preposições têm valores variados conforme o contexto: \"para\" pode indicar finalidade, direção ou destino, e \"por\" pode indicar causa, meio, lugar ou agente da passiva. Conjunções como \"porque\" exprimem causa ou explicação. Ao substituir uma palavra por outra de valor supostamente equivalente, é preciso conferir se o sentido da relação no trecho permanece o mesmo.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-9",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A frase “Não adianta lavar mil vezes” mostra",
+   "alternativas": {
+    "A": "a tendência ao exagero como efeito expressivo.",
+    "B": "o aborrecimento com ações erradas, mas repetidas.",
+    "C": "o destaque do motivo do erro citado.",
+    "D": "a utilização de gíria para melhor efeito da mensagem.",
+    "E": "a ênfase numa ação útil, mas ineficiente."
+   },
+   "gabarito": "A",
+   "explicacao": "'Lavar mil vezes' é exagero intencional para enfatizar que nenhuma lavagem torna o galão seguro: hipérbole, uma tendência ao exagero com efeito expressivo (A). Não há aborrecimento (B) nem gíria (D); a frase não explica o motivo do erro (C), que vem depois, e não apresenta a lavagem como ação útil (E).",
+   "conteudo_anterior": "Figuras de linguagem são recursos expressivos que afastam o texto do sentido literal. A hipérbole é o exagero intencional, usado para dar ênfase; a ironia diz o contrário do que se pensa; a eufemia suaviza; a gíria é linguagem informal de grupos. Para classificar a figura, observa-se o efeito de sentido que a expressão produz no contexto.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-10",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Sobre as formas destacadas nas frases “Nunca <u>reutilize</u> (1) galões de material de limpeza” e “outro produto que <u>tenha</u> (2) substância química para guardar água para consumo”, é correto afirmar que",
+   "alternativas": {
+    "A": "a forma 1 indica uma posição autoritária.",
+    "B": "as duas formas pertencem ao imperativo.",
+    "C": "a forma 1 indica ordem e a forma 2, conselho.",
+    "D": "a forma 2 indica possibilidade e não fato real.",
+    "E": "as duas formas interagem com os leitores."
+   },
+   "gabarito": "D",
+   "explicacao": "'Reutilize' está no imperativo e funciona como conselho, sem autoritarismo (A). 'Tenha', na oração adjetiva 'que tenha substância química', está no presente do subjuntivo e indica uma possibilidade (qualquer produto que porventura tenha), e não um fato real (D). Logo, as formas não pertencem ambas ao imperativo (B), 'tenha' não é conselho (C) e só 'reutilize' se dirige ao leitor (E).",
+   "conteudo_anterior": "O imperativo expressa ordem, conselho, pedido ou instrução; no imperativo negativo, as formas vêm do presente do subjuntivo. O presente do subjuntivo indica possibilidade, dúvida, desejo ou hipótese e aparece, por exemplo, em orações adjetivas com sentido de qualquer/algum (\"um produto que tenha...\"). Para classificar o modo e o tempo, observa-se a conjugação do verbo e a ideia que ele expressa.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-11",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "As opções a seguir apresentam formas sublinhadas que indicam o valor semântico de modo correto, <u><b>à exceção de uma</b></u>. Assinale-a.",
+   "alternativas": {
+    "A": "Vasilh<u>ame</u> = coletivo.",
+    "B": "<u>Re</u>utilize = ação repetida.",
+    "C": "Limp<u>eza</u> = ação de.",
+    "D": "Atmosfér<u>ico</u> = relativo a.",
+    "E": "Especial<u>ista</u> = adepto de."
+   },
+   "gabarito": "E",
+   "explicacao": "Em 'especialista', o sufixo '-ista' indica a pessoa que exerce uma atividade ou profissão (quem se especializou em algo), e não 'adepto de', sentido próprio de palavras como 'budista' ou 'socialista' (E). Os demais valores estão corretos: '-ame' coletivo (vasilhame), 're-' repetição (reutilize), '-eza' formando o nome da ação de limpar no contexto ('material de limpeza') e '-ico' 'relativo a' (atmosférico).",
+   "conteudo_anterior": "Os sufixos formam palavras novas e acrescentam valor semântico ao radical: \"-eiro\" e \"-or\" costumam indicar agente ou profissão, \"-ista\" pode indicar profissão ou adepto de uma doutrina, \"-ada\" pode indicar coletivo ou golpe, \"-inho\" indica diminutivo ou afeto. Reconhecer o valor depende de separar o radical do sufixo e observar o sentido que ele agrega à palavra.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-12",
+   "topico": "Coesão e coerência",
+   "enunciado": "Nesse segmento há alguns problemas no emprego culto da língua.\n\nNa frase “Deixar recipientes com água no chão” há um problema de",
+   "alternativas": {
+    "A": "mau emprego de forma verbal.",
+    "B": "falta de concordância adequada.",
+    "C": "existência possível de ambiguidade.",
+    "D": "seleção de vocábulo inadequado.",
+    "E": "ausência de pontuação correta."
+   },
+   "gabarito": "C",
+   "explicacao": "Em 'Deixar recipientes com água no chão', o adjunto 'no chão' pode ligar-se a 'deixar' (deixar os recipientes no chão) ou a 'água' (recipientes com água que está no chão), o que gera ambiguidade (C). Não há problema de forma verbal, concordância, vocabulário ou pontuação.",
+   "conteudo_anterior": "A ambiguidade (ou anfibologia) ocorre quando uma construção admite mais de uma interpretação, em geral porque um adjunto ou oração pode ligar-se a mais de um termo da frase. Outros problemas do emprego culto são a concordância, a regência, a pontuação e o uso inadequado de palavras. Identificar o problema exige perguntar a que termo cada parte da frase se refere.",
+   "texto": "t2"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-13",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Já na frase “local por onde passa insetos e naturalmente é mais sujo do que outras partes da casa”, há um <u><b>erro</b></u> em",
+   "alternativas": {
+    "A": "nas duas formas verbais (passa / é), que deveriam estar no plural.",
+    "B": "na ausência da preposição “em” antes de “outras partes da casa”.",
+    "C": "na falta de vírgulas antes e depois de “naturalmente”.",
+    "D": "na falta de concordância da forma verbal “passa”.",
+    "E": "no mau emprego da forma “onde”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'local por onde passa insetos', o sujeito de 'passar' é 'insetos', posposto ao verbo; o correto é 'passam' (D). Já 'é' concorda corretamente com 'local' (sujeito de 'é mais sujo'), por isso A está errada; 'do que outras partes' dispensa a preposição 'em' (B), as vírgulas em torno de 'naturalmente' são opcionais (C) e 'onde' retoma adequadamente um lugar (E).",
+   "conteudo_anterior": "Na concordância verbal, o verbo concorda com o núcleo do sujeito em número e pessoa, mesmo quando o sujeito vem depois do verbo (sujeito posposto). Em orações com pronome relativo regido de preposição, como \"por onde\", é preciso identificar qual é o sujeito do verbo. O verbo \"ser\" e o predicativo também seguem regras próprias, e a comparação \"mais ... do que\" não altera a concordância.",
+   "texto": "t2"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-14",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "“Prefira deixar os recipientes em locais mais altos, como bancadas ou em cima da mesa, do que em locais próximos ao chão, para evitar possível contaminação da água”.\n\nNesse segmento, uma substituição que está de acordo com a norma culta da língua é",
+   "alternativas": {
+    "A": "prefira / prefere.",
+    "B": "em cima / encima.",
+    "C": "do que / a.",
+    "D": "ao chão / do chão.",
+    "E": "da água / com água."
+   },
+   "gabarito": "C",
+   "explicacao": "Pela norma culta, 'preferir' rege a preposição 'a' para o termo preterido: 'prefira deixá-los em locais altos a (deixá-los) em locais próximos ao chão'. Assim, trocar 'do que' por 'a' corrige a frase (C). 'Encima' não existe como locução (B), 'prefere' rompe a forma de tratamento usada no texto (A), e 'com água' altera o sentido de 'contaminação da água' (E).",
+   "conteudo_anterior": "O verbo \"preferir\" rege objeto direto (o que se prefere) e objeto indireto com a preposição \"a\" (aquilo a que se dá menos valor): \"prefiro isto a aquilo\". A norma culta rejeita \"preferir ... do que\" e o uso de \"mais ... do que\" com \"preferir\". Por outro lado, \"em cima de\" é locução escrita separada, e \"encima\" é a forma do verbo \"encimar\".",
+   "texto": "t2"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-15",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Um jornal apresentava a seguinte manchete:\n\n“Escolas de São Paulo vetam até escova de dente para economizar água.”\n\nRelacionando o fragmento com a manchete acima, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A manchete cita um fato que contraria a recomendação do texto.",
+    "B": "A manchete indica um meio correto de economizar água.",
+    "C": "O texto foi certamente produzido a partir do fato citado na manchete.",
+    "D": "O fato citado na manchete serve de exemplo para os leitores.",
+    "E": "O texto da manchete poderia servir de exemplo positivo para o texto."
+   },
+   "gabarito": "A",
+   "explicacao": "O fragmento afirma que deixar de escovar os dentes não é boa forma de economizar água, pois não vale a pena trocar a saúde pela economia. A manchete noticia escolas que vetam até a escova de dente para economizar água, fato que contraria essa recomendação (A). Por isso a manchete não traz meio correto nem exemplo positivo (B, D, E), e nada indica que o texto tenha sido produzido a partir dela (C).",
+   "conteudo_anterior": "Para relacionar texto e manchete, é preciso extrair do fragmento a tese defendida (o que ele considera adequado ou não) e do título, o fato noticiado e o ponto de vista que a escolha de palavras sugere. Palavras como \"até\" podem indicar que o jornalista considera o fato extremo. Só se deve atribuir ao texto o que ele afirma, sem acrescentar suposições.",
+   "texto": "t3"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-16",
+   "topico": "Crase",
+   "enunciado": "“levar à panela à mesa em vez de usar um refratário”\n\nNesse segmento do texto, sobre o emprego da crase, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O emprego dos acentos graves estão corretos, embora por razões distintas.",
+    "B": "Só o primeiro caso de emprego da crase está correto.",
+    "C": "Nenhum dos acentos graves deveria ser empregado.",
+    "D": "Os empregos dos acentos estão corretos devido a motivos idênticos.",
+    "E": "Só o segundo caso do emprego da crase está correto."
+   },
+   "gabarito": "E",
+   "explicacao": "'A panela' é objeto direto de 'levar' (levar algo), sem preposição, logo não admite acento grave: o primeiro emprego está errado. Em 'à mesa', 'levar' exige a preposição 'a' (levar a algum lugar) diante do artigo feminino 'a', e a crase está correta. Só o segundo caso está certo (E).",
+   "conteudo_anterior": "A crase é a fusão da preposição \"a\" com o artigo feminino \"a\" (ou com o \"a\" inicial de \"aquele\", \"aquela\", \"aquilo\"). Só ocorre quando o termo regente exige a preposição \"a\" e o termo regido admite o artigo feminino. Não há crase diante de objeto direto, pois o verbo transitivo direto não exige preposição; \"levar\" tem esse regime quando se leva algo, e exige \"a\" quando indica destino.",
+   "texto": "t3"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-17",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Na frase “Escolas de São Paulo vetam <u>até</u> escova de dente para economizar água.”, o emprego do até mostra um modalizador, ou seja, um termo em que o enunciador do texto expressa uma opinião.\n\nNesse caso, a opinião é de que",
+   "alternativas": {
+    "A": "há um exagero na medida.",
+    "B": "mostra um cuidado exemplar na medida tomada.",
+    "C": "indica uma dúvida sobre o efeito pretendido.",
+    "D": "ocorrem inúmeros outros casos de economia de água.",
+    "E": "demonstra um apoio à medida tomada."
+   },
+   "gabarito": "A",
+   "explicacao": "'Até' inclui no conjunto de proibições um item inesperado (a escova de dente), sugerindo que a medida foi longe demais: o enunciador vê exagero na medida (A). A palavra não exprime aprovação (B, E) nem dúvida sobre o efeito (C), e não alude a outros casos de economia de água (D).",
+   "conteudo_anterior": "Modalizadores são palavras ou expressões pelas quais o enunciador manifesta sua atitude em relação ao que diz: certeza, dúvida, avaliação, surpresa. O \"até\", com sentido de inclusão, costuma indicar que o termo que o acompanha é inesperado ou extremo na escala do que se espera. Para identificar o valor, deve-se considerar o que a frase pressupõe sobre as outras possibilidades.",
+   "texto": "t3"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-18",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "“levar à panela à mesa <u>em vez de</u> usar um refratário”\n\nSeria conveniente que não se confundisse a expressão sublinhada com “ao invés de”, como ocorre na seguinte frase",
+   "alternativas": {
+    "A": "“Os fregueses bebem suco se frutas em vez de água.”",
+    "B": "“Preferimos lanches em vez de grandes jantares.”",
+    "C": "“Muitos casais viajam em vez de ficar em casa.”",
+    "D": "“Comeram churrasco em vez de feijoada.”",
+    "E": "“Usam os celulares em vez de telefones fixos.”"
+   },
+   "gabarito": "C",
+   "explicacao": "'Em vez de' indica substituição de uma coisa por outra; 'ao invés de' indica oposição, ao contrário de, e só cabe entre ideias opostas. Em C, viajar e ficar em casa são ações contrárias, de modo que ali 'em vez de' poderia ser confundido com 'ao invés de', que também caberia. Nas demais (suco/água, lanches/jantares, churrasco/feijoada, celulares/fixos) há mera troca, e só 'em vez de' é adequado.",
+   "conteudo_anterior": "\"Em vez de\" indica substituição: uma coisa no lugar de outra, e pode ser usada sempre. \"Ao invés de\" significa \"ao contrário de\" e só se emprega quando há oposição real entre os termos (subir/descer, abrir/fechar). Em caso de dúvida, \"em vez de\" é a forma segura, pois cobre também as situações de oposição.",
+   "texto": "t3"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-19",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "O verbo “economizar”, derivado de “economia”, é grafado com a letra Z. Assinale a opção que indica o verbo que também deve ser grafado com Z.",
+   "alternativas": {
+    "A": "fri___ar.",
+    "B": "parali___ar.",
+    "C": "pesqui___ar.",
+    "D": "bati___ar.",
+    "E": "repri___ar."
+   },
+   "gabarito": "D",
+   "explicacao": "Verbos formados com o sufixo '-izar' se escrevem com z: 'batizar'. Os demais se escrevem com s porque o s pertence ao radical da palavra primitiva: 'frisar' (friso), 'paralisar' (paralisia), 'pesquisar' (pesquisa) e 'reprisar' (reprise).",
+   "conteudo_anterior": "Escreve-se com \"z\" os verbos formados com o sufixo \"-izar\" a partir de substantivos ou adjetivos que não têm \"s\" no radical (\"economia\", \"economizar\"). Quando a palavra primitiva já tem \"s\" no radical, esse \"s\" se mantém na derivada (\"análise\", \"analisar\"; \"pesquisa\", \"pesquisar\"). Para decidir, compara-se o verbo com o substantivo ou adjetivo de que deriva.",
+   "texto": "t3"
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Nesse pensamento, Napoleão destaca uma qualidade indispensável para um governante ou um chefe. Assinale a opção que a apresenta.",
+   "alternativas": {
+    "A": "A capacidade de fazer progredir um país.",
+    "B": "A possibilidade de criar sonhos.",
+    "C": "O talento de enganar o povo com falsas promessas.",
+    "D": "A marca de investir na educação para um futuro melhor.",
+    "E": "A força de estruturar um governo de forte autoridade."
+   },
+   "gabarito": "B",
+   "explicacao": "Para Napoleão, o povo só se deixa guiar quando lhe apontam um futuro, e o chefe é um 'comerciante de esperanças'. A qualidade indispensável é, portanto, a capacidade de criar sonhos e perspectivas para os liderados. A opção C distorce o sentido ao falar em enganar com falsas promessas, ideia que o texto não afirma.",
+   "conteudo_anterior": "Em frases atribuídas a uma figura histórica, é preciso extrair do enunciado a imagem usada (aqui, o chefe como \"comerciante de esperanças\") e o que ela implica sobre o papel do líder. A interpretação se apoia no vocabulário do pensamento: o que o povo precisa receber e o que o chefe deve oferecer. A resposta é a qualidade que a imagem metafórica indica.",
+   "texto": "t4"
+  },
+  {
+   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-5",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A respeito da estruturação do pensamento de Napoleão, assinale a opção que se mostra adequada.",
+   "alternativas": {
+    "A": "A conjunção “quando“ tem valor de condição.",
+    "B": "O ponto-e-vírgula equivale à conjunção “porque”.",
+    "C": "A palavra “comerciante” critica os maus governantes.",
+    "D": "A última oração do texto não tem ligação com a anterior.",
+    "E": "Os pronomes “se” e “lhe” referem-se a termos distintos."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'Um povo só se deixa guiar quando lhe apontam um futuro', 'quando' equivale a 'se' (somente se lhe apontam um futuro): tem valor de condição. O ponto e vírgula introduz uma conclusão, não uma explicação com 'porque'; 'comerciante' não critica maus governantes; a última oração conclui a anterior; e 'se' e 'lhe' retomam o mesmo termo, 'povo'.",
+   "conteudo_anterior": "A conjunção \"quando\" é em geral temporal, mas pode ter outros valores: com \"só\" e verbo no presente, equivale a uma condição (\"só se deixa guiar se lhe apontam...\"). O ponto e vírgula separa orações coordenadas mais extensas e pode introduzir conclusão, explicação ou contraste, conforme o sentido. Para analisar a estrutura, identifica-se a relação lógica entre as orações.",
+   "texto": "t4"
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A dica de escrever diariamente seu próprio horóscopo faz com que o leitor",
+   "alternativas": {
+    "A": "desconheça integralmente os problemas de sua vida futura.",
+    "B": "despreze adivinhações e passe a viver racionalmente.",
+    "C": "torne sua vida melhor a cada dia.",
+    "D": "construa seu destino.",
+    "E": "crie somente previsões positivas para si mesmo."
+   },
+   "gabarito": "E",
+   "explicacao": "O texto reúne ‘dicas para deixar sua vida mais divertida’. Quem escreve o próprio horóscopo faz as previsões que quiser, e, nesse contexto, só faz sentido escrever previsões favoráveis, que animem o dia: daí a E. Não se trata de construir o destino (D) nem de tornar a vida melhor de fato (C), pois horóscopo é só previsão; também não há desprezo pelas adivinhações (B), já que o leitor continua a fazê-las.",
+   "conteudo_anterior": "Em questões de interpretação, a resposta deve decorrer do que o texto diz e do seu propósito geral, e não de opiniões externas. É preciso identificar a finalidade do texto (aqui, uma lista de dicas bem-humoradas) e o que cada dica pressupõe do leitor. O horóscopo é um gênero de previsão, e quem o escreve por conta própria controla o conteúdo das previsões.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O que há de inesperado na estruturação do texto é a recomendação de que o leitor",
+   "alternativas": {
+    "A": "escreva seu próprio horóscopo e cumprimente estranhos na rua.",
+    "B": "cumprimente estranhos na rua e deixe de levar-se a sério.",
+    "C": "deixe de levar-se a sério e não conte com muita gente em seu funeral.",
+    "D": "não conte com muita gente em seu funeral e sorria sempre.",
+    "E": "sorria sempre e escreva seu próprio horóscopo."
+   },
+   "gabarito": "A",
+   "explicacao": "Das três dicas, ‘pare de se levar tão a sério’ é um conselho comum; inesperadas são as de escrever o próprio horóscopo e de cumprimentar diariamente cinco estranhos na rua, comportamentos fora do habitual. Por isso a A. As alternativas C e D atribuem ao texto a recomendação de ‘não contar com muita gente no funeral’, que não existe (o funeral aparece só como justificativa bem-humorada), e B e E juntam uma dica inusitada com outra corriqueira.",
+   "conteudo_anterior": "A estruturação de um texto organiza as ideias em partes, como dicas, exemplos e justificativas. O efeito de inesperado surge quando um elemento foge do padrão do conjunto ou do comportamento habitual do leitor. Para analisar, é preciso separar o que o texto efetivamente recomenda do que aparece apenas como justificativa ou comentário.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-7",
+   "topico": "Pontuação",
+   "enunciado": "Nesse texto há uma falha na escritura. Assinale a opção que apresenta tal falha.",
+   "alternativas": {
+    "A": "O emprego inadequado de “No entanto” em lugar de “Logo”.",
+    "B": "A forma reflexiva “se abre” em lugar de “abre”.",
+    "C": "A informação redundante de “em duas”.",
+    "D": "A forma verbal “a conseguiu” em lugar de “o conseguiu”.",
+    "E": "A falta de vírgula antes de “mas todas as outras”."
+   },
+   "gabarito": "E",
+   "explicacao": "Em ‘não foi aquela que a conseguiu mas todas as outras que vieram antes’, a conjunção adversativa ‘mas’ introduz oração (ou termo) contrastante e deve ser precedida de vírgula: ‘não foi aquela que a conseguiu, mas todas as outras’. As demais alternativas apontam falhas inexistentes: ‘No entanto’ marca bem o contraste entre as cem marteladas inúteis e a que abre a pedra (A), ‘se abre’ é construção pronominal correta (B) e ‘em duas’ acrescenta informação (C).",
+   "conteudo_anterior": "A conjunção adversativa 'mas' liga termos ou orações contrastantes e, em regra, vem precedida de vírgula. Conectivos como 'no entanto' marcam oposição entre ideias e costumam vir seguidos ou cercados por vírgulas. Verbos pronominais e expressões de acréscimo, quando bem empregados, não configuram erro de pontuação ou de redação. A vírgula separa elementos de acordo com a função sintática e o sentido de cada trecho.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-8",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A primeira frase do texto - Quando nada parece ajudar, (...) - mostra uma situação de crise íntima.\n\nA lição de vida dada pelo cortador de pedras mostra o valor da",
+   "alternativas": {
+    "A": "perseverança.",
+    "B": "força do trabalho.",
+    "C": "fidelidade a uma causa.",
+    "D": "organização nas tarefas.",
+    "E": "Inconstância."
+   },
+   "gabarito": "A",
+   "explicacao": "O cortador de pedras martela cem vezes sem resultado visível e a pedra só se parte na centésima primeira; o narrador conclui que o mérito é de todas as marteladas anteriores. A lição é a da perseverança, insistir mesmo sem sinais de progresso. ‘Força do trabalho’ (B) é a distratora mais próxima, mas o texto destaca a repetição persistente, não a força.",
+   "conteudo_anterior": "Em interpretação, a lição ou mensagem de um texto narrativo é extraída da sequência de fatos e da conclusão do narrador. Valores como perseverança (insistir apesar da falta de resultados imediatos), força, paciência e esforço podem aparecer em narrativas parecidas, mas se diferenciam pelo aspecto que o texto destaca. Identifique o foco do desfecho para saber qual valor é ressaltado.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-1",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior”. Nesse caso, segundo o texto, a alternativa é",
+   "alternativas": {
+    "A": "permanecer sempre jovem.",
+    "B": "perder a vida.",
+    "C": "valorizar a vida.",
+    "D": "acreditar na vida após a morte.",
+    "E": "envelhecer com dignidade."
+   },
+   "gabarito": "B",
+   "explicacao": "A frase seguinte esclarece o sentido de ‘alternativa’: ninguém ‘morreu e voltou para contar como é estar morto’, e ‘existir é muito melhor do que não existir’. A alternativa a envelhecer é, portanto, perder a vida (B). Envelhecer com dignidade (E) é o que se faz enquanto se evita a alternativa, e não a alternativa em si.",
+   "conteudo_anterior": "Em um texto, expressões como 'a alternativa' retomam ideias anteriores ou posteriores (coesão referencial). O sentido de um termo depende do contexto imediato: o texto costuma explicá-lo nas frases seguintes. Para saber a que se refere a expressão, procure a explicação que o próprio autor oferece e não use sentidos externos.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Há dúvidas, claro.”\n\nA presença da expressão “claro” indica que",
+   "alternativas": {
+    "A": "a ciência não é capaz de estabelecer a verdade.",
+    "B": "a religião perturba a correta visão do mundo.",
+    "C": "as verdades humanas são sempre passíveis de incertezas.",
+    "D": "o conhecimento humano é sempre verdadeiro.",
+    "E": "a opinião do autor do texto contraria a opinião geral."
+   },
+   "gabarito": "C",
+   "explicacao": "Depois de afirmar o ‘consenso geral’ de que existir é melhor que não existir, o autor concede ‘Há dúvidas, claro’: o advérbio indica que é natural, esperado, que mesmo um consenso admita incertezas, o que corresponde à C. O texto não fala dos limites da ciência (A), não ataca a religião (B), não diz que o conhecimento é sempre verdadeiro (D) e o autor não se opõe à opinião geral (E).",
+   "conteudo_anterior": "Em interpretação de texto, expressões como 'claro', 'sem dúvida' e 'naturalmente' são marcas de modalização, ou seja, revelam a atitude do autor diante do que diz. Podem indicar concessão (admitir algo para seguir adiante), certeza, evidência ou ironia. O valor da expressão se define pelo que vem antes e depois dela no texto.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-3",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir”.\n\nNesse segmento há um reparo quanto à construção do texto, que é",
+   "alternativas": {
+    "A": "a forma verbal “consolemo‐nos” está errada já que a forma verbal do verbo “consolar” na primeira pessoa do plural é “consolemos”.",
+    "B": "O emprego de dois pontos após a forma verbal “consolemo‐ nos” é inadequado, já que não há qualquer enumeração a seguir.",
+    "C": "O emprego do subjuntivo “conheça” é equivocado, pois se trata de um fato real e não virtual.",
+    "D": "A expressão “consenso geral” é uma redundância desnecessária, visto que todo consenso é geral.",
+    "E": "O emprego de “do que” no segundo termo da comparação é errado, devendo ser substituído por “que”."
+   },
+   "gabarito": "D",
+   "explicacao": "Consenso já significa concordância geral, de todos ou quase todos; acrescentar ‘geral’ é redundância (pleonasmo vicioso), o reparo da D. As demais apontam erros inexistentes: ‘consolemo-nos’ perde o ‘s’ final diante do pronome (A); os dois-pontos introduzem uma explicação, não só enumerações (B); o subjuntivo ‘conheça’ é exigido na oração adjetiva ligada a ‘Ninguém’ (C); e ‘melhor do que’ é forma correta da comparação (E).",
+   "conteudo_anterior": "Pleonasmo vicioso é a repetição desnecessária de uma ideia já contida em outra palavra (como 'subir para cima'). Em questões de reparo de construção, também se avaliam colocação pronominal, uso dos dois-pontos, modo verbal e estruturas comparativas. Consolemo-nos vem de 'consolemos' + 'nos', com perda do 's' final, e dois-pontos podem introduzir explicações, enumerações ou citações. Na oração adjetiva ligada a 'ninguém', usa-se o subjuntivo.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá”.\n\nInfere‐se desse segmento do primeiro parágrafo que",
+   "alternativas": {
+    "A": "a visão religiosa da vida humana inclui valores terrenos na vida após a morte, como o fato de ser “mais barata”.",
+    "B": "o fato de serem “muitos” os que acreditam na vida após a morte valoriza a visão católica do mundo, já que esse credo é o único a defender esse preceito.",
+    "C": "a eternidade mostra que a vida após a morte faz com que não envelheçamos, daí que seja preferível à vida antes da morte.",
+    "D": "o autor não participa da visão de uma vida após a morte, já que ele declara que só descobriremos quando chegarmos lá.",
+    "E": "o autor do texto não crê na morte como fim de tudo, pois defende a existência de uma outra vida."
+   },
+   "gabarito": "D",
+   "explicacao": "O autor atribui a crença na vida após a morte a ‘muitos’ e se distancia dela ao dizer ‘Só descobriremos quando chegarmos lá’: ele não a compartilha, apenas suspende o juízo (D). O ‘mais barata’ é acréscimo irônico do autor, não valor da visão religiosa (A); o texto não fala de catolicismo (B) nem de deixar de envelhecer (C); e o autor não defende a existência de outra vida (E).",
+   "conteudo_anterior": "Inferência é a conclusão que decorre das informações do texto, ainda que não esteja escrita de forma explícita. Para inferir, é preciso observar quem sustenta cada afirmação (o autor ou 'muitos'), o tom (irônico, neutro) e o que o texto de fato diz. Atribuições como 'muitos acreditam' marcam a crença de outros, e não necessariamente a do autor.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O apelo ao tema de uma “alternativa” é uma estratégia textual para:",
+   "alternativas": {
+    "A": "possibilitar a comparação com uma realidade política da atualidade.",
+    "B": "valorizar a visão religiosa do mundo.",
+    "C": "referir‐se a um fato recente da vida do autor.",
+    "D": "demonstrar a instabilidade da vida humana.",
+    "E": "indicar a ideia de que a vida humana se realiza entre pontos contrários."
+   },
+   "gabarito": "A",
+   "explicacao": "O texto começa com a alternativa ao envelhecimento (a morte) para chegar ao seu verdadeiro tema: a alternativa a uma democracia imperfeita, isto é, a ditadura. O tema da ‘alternativa’ permite comparar a situação política do momento (a descrença nos políticos, em 2013) com a ditadura já vivida, como diz a A. O texto não valoriza a visão religiosa (B), não trata de fato da vida do autor (C) nem da instabilidade da vida (D).",
+   "conteudo_anterior": "Estratégias textuais são recursos usados pelo autor para introduzir o tema, criar efeito de sentido e conduzir o leitor. Um texto pode partir de um assunto aparentemente distante (como o envelhecimento) para chegar ao tema principal por analogia ou comparação. Para identificar a função de um trecho, é preciso observar o texto completo e o que o autor pretende discutir no fim.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Só descobriremos quando chegarmos lá”.\n\nA frase nos diz, implicitamente, que o autor do texto",
+   "alternativas": {
+    "A": "não segue a fé católica, pois só acredita no que é de sua experiência direta.",
+    "B": "é partidário do ateísmo, pois não crê em valores espirituais.",
+    "C": "obedece a uma visão espiritual do mundo, pois confirma a existência após a morte.",
+    "D": "nega o castigo previsto aos pecadores, pois usa o pronome “nós”, de conteúdo universal.",
+    "E": "ironiza a vida eterna, pois trata o além‐túmulo como um lugar real, com características terrestres."
+   },
+   "gabarito": "A",
+   "explicacao": "Ao dizer que só saberemos se há vida melhor depois da morte ‘quando chegarmos lá’, o autor condiciona a crença à experiência direta, e não à fé; daí a banca concluir que ele não segue a fé católica (A). Ele não nega valores espirituais, só suspende o juízo (B), não confirma a vida após a morte (C) e não fala de castigo (D). A ironia sobre o além com traços terrestres (E) está em ‘mais barata’, não nessa frase.",
+   "conteudo_anterior": "Pressuposto e subentendido são sentidos implícitos que o leitor reconstrói a partir do que o texto diz. Quando o autor afirma que só se saberá algo 'quando chegarmos lá', ele indica a que tipo de conhecimento se refere: o da experiência ou o da fé. Nas questões de inferência, vale apenas o que decorre do texto, sem acrescentar crenças ou posições que o autor não manifesta.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-7",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“Já passamos pela alternativa e sabemos muito bem como ela é”. A referência do autor do texto é",
+   "alternativas": {
+    "A": "a vida após a morte, experiência por que passou em época recente.",
+    "B": "a época da ditadura militar, explicitada a seguir.",
+    "C": "o fato de já ter experimentado a velhice, dada sua idade avançada.",
+    "D": "os problemas de vandalismo, presentes nas recentes passeatas.",
+    "E": "a insegurança da saúde por que passam todas as pessoas idosas."
+   },
+   "gabarito": "B",
+   "explicacao": "Logo depois, o autor explica qual alternativa já foi vivida: ‘um país sem políticos, ou com políticos cerceados por um poder mais alto e armado’, e ‘Tivemos vinte anos desta alternativa’, com censura e generais na Presidência. Trata-se da ditadura militar (B). A vida após a morte (A) é justamente o que ninguém experimentou, e as demais não aparecem no texto.",
+   "conteudo_anterior": "A referência de um termo anafórico ou catafórico é definida pelo contexto: o autor costuma explicar, em seguida, o que quis dizer. 'Alternativa', no texto, tem sentidos diferentes em partes distintas (a alternativa ao envelhecimento e a alternativa à democracia). Para saber qual está em jogo, localize no texto o que o autor diz ter 'já passado' e qual período histórico ele descreve.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-8",
+   "topico": "Pontuação",
+   "enunciado": "No texto, o fato de o vocábulo <u>milagre</u> aparecer entre aspas significa que o termo está empregado em sentido",
+   "alternativas": {
+    "A": "denotativo.",
+    "B": "neologístico.",
+    "C": "regional.",
+    "D": "religioso.",
+    "E": "irônico."
+   },
+   "gabarito": "E",
+   "explicacao": "O autor chama o milagre econômico de ‘enganador’ e o põe entre aspas para indicar que não endossa o termo: ele o usa com sentido contrário ao literal, ironicamente (E). Não é sentido denotativo (A), pois o autor não reconhece milagre algum; ‘milagre econômico’ não é neologismo (B) nem regionalismo (C), e o sentido religioso (D) não se aplica à economia.",
+   "conteudo_anterior": "As aspas podem indicar citação, estrangeirismo, gíria, neologismo ou ironia. Nas aspas irônicas, o autor usa a palavra mas se distancia dela, sugerindo que não concorda com o sentido que ela costuma ter. Para decidir o valor das aspas, observe como o autor qualifica o termo no restante da frase.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Assinale a frase do texto que <u><b>não</b></u> apresenta um marcador que denota a participação opinativa do autor.",
+   "alternativas": {
+    "A": "“Há dúvidas, claro”.",
+    "B": "“Sequer pensar que a alternativa seria preferível...”.",
+    "C": "“...cuidar para não desmoralizar demais a política e os políticos, que seja”.",
+    "D": "“Havia, sim, não havia era investigação pra valer”.",
+    "E": "“Ao contrário da morte, de uma ditadura se volta,...”."
+   },
+   "gabarito": "E",
+   "explicacao": "Os modalizadores revelam a posição do autor: ‘claro’ (A), o enfático ‘Sequer’ (B), ‘demais’ e ‘que seja’ (C), e ‘sim’ e ‘pra valer’ (D). Em ‘Ao contrário da morte, de uma ditadura se volta’ (E), há uma constatação apresentada como fato, sem marcador opinativo.",
+   "conteudo_anterior": "Marcadores de opinião (modalizadores) revelam a subjetividade do autor: advérbios como 'claro', 'sequer', 'demais', expressões enfáticas ('pra valer') e termos de avaliação. Já as constatações apresentadas como fatos, sem juízo de valor, são objetivas. Para distinguir, procure palavras que expressem avaliação, ênfase ou atitude, em vez de apenas informações.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-11",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "“E, para <u>garantir</u>‐se (1) que a alternativa não se repita, é preciso <u>cuidar</u> (2) para não <u>desmoralizar</u> (3) demais a política e os políticos, que seja. Melhor uma democracia imperfeita do que uma ordem falsa, mas incontestável. Da próxima vez que <u>desesperar</u> (4) dos nossos políticos, portanto, e que alguma notícia de Brasília lhe <u>enojar</u> (5), ou você concluir que o país estaria melhor sem esses dirigentes e representantes que só representam seus interesses, e seus bolsos, respire fundo e pense na alternativa”.\n\nAs formas verbais destacadas correspondem a formas de infinitivo ou de futuro do subjuntivo.\n\nAssinale a alternativa que apresenta apenas as que pertencem a formas de infinitivo.",
+   "alternativas": {
+    "A": "1 – 2 – 3.",
+    "B": "4 – 5.",
+    "C": "1 – 2 – 3 – 4.",
+    "D": "2 – 3 – 4 – 5.",
+    "E": "2 – 3 – 5."
+   },
+   "gabarito": "A",
+   "explicacao": "‘Garantir-se’ (para garantir-se), ‘cuidar’ (é preciso cuidar) e ‘desmoralizar’ (para não desmoralizar) são infinitivos, regidos por preposição ou pela expressão ‘é preciso’. Já ‘desesperar’ (Da próxima vez que [você] desesperar) e ‘enojar’ (que alguma notícia lhe enojar) estão em orações temporais que projetam um fato futuro e eventual, com sujeito próprio: são futuro do subjuntivo. Por isso, só 1, 2 e 3 são infinitivos (A).",
+   "conteudo_anterior": "Os modos e tempos verbais têm usos distintos: o infinitivo (garantir, cuidar) é forma nominal e pode ser regido por preposição; o futuro do subjuntivo (quando eu desesperar, se ele enojar) expressa fato eventual e aparece em orações subordinadas temporais ou condicionais. Muitos verbos regulares têm formas idênticas no infinitivo e no futuro do subjuntivo, e o que as distingue é a função na frase (sujeito próprio, conjunção anterior).",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-12",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Assinale a alternativa que indica o segmento que <u><b>não</b></u> mostra nenhuma ideia comparativa.",
+   "alternativas": {
+    "A": "“...existir é muito melhor do que não existir”.",
+    "B": "“...com a morte se vai desta vida para outra melhor”.",
+    "C": "“...e sabemos muito bem como ela é”.",
+    "D": "“Melhor uma democracia imperfeita do que uma ordem falsa...”.",
+    "E": "“...o país estaria melhor sem esses dirigentes...”."
+   },
+   "gabarito": "C",
+   "explicacao": "Em ‘sabemos muito bem como ela é’ (C), ‘como’ introduz uma interrogativa indireta de modo (de que maneira ela é) e ‘muito bem’ é advérbio intensificado; não há comparação. As demais trazem o comparativo ‘melhor’: explícito com ‘do que’ (A, D) ou com o segundo termo subentendido, ‘outra vida melhor’ que esta (B) e o país ‘melhor sem esses dirigentes’ do que com eles (E).",
+   "conteudo_anterior": "A ideia de comparação aparece em comparativos (mais/menos... que, melhor do que), em conectivos comparativos como 'como' e 'tal qual' e em estruturas em que um segundo termo fica subentendido. Melhor é o comparativo de superioridade de 'bom'. Nem toda ocorrência de 'como' indica comparação: ele pode introduzir pergunta indireta de modo ou ter outros valores, e advérbios como 'muito bem' apenas intensificam.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-13",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Assinale a alternativa que indica a palavra que <u><b>não</b></u> apresenta qualquer prefixo ou sufixo.",
+   "alternativas": {
+    "A": "Ditadura.",
+    "B": "Preferencialmente.",
+    "C": "Preferível.",
+    "D": "Saudade.",
+    "E": "Prepotência."
+   },
+   "gabarito": "D",
+   "explicacao": "‘Saudade’ não tem, em português atual, prefixo nem sufixo identificáveis (D). As outras são derivadas: ‘ditadura’ (ditar + -dura), ‘preferencialmente’ (preferência + -al + -mente), ‘preferível’ (preferir + -ível) e ‘prepotência’ (pre- + potência).",
+   "conteudo_anterior": "Palavras derivadas se formam por prefixação (acréscimo antes do radical) e sufixação (acréscimo depois). Palavras primitivas ou de origem histórica opaca não têm afixos reconhecíveis hoje. Para identificar, tente decompor a palavra e verificar se cada parte corresponde a um prefixo ou sufixo e se o radical existe como palavra.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-14",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "Após a leitura do texto devemos classificá‐lo como predominantemente:",
+   "alternativas": {
+    "A": "informativo",
+    "B": "narrativo",
+    "C": "descritivo",
+    "D": "didático",
+    "E": "argumentativo"
+   },
+   "gabarito": "E",
+   "explicacao": "A crônica defende uma tese (‘Melhor uma democracia imperfeita do que uma ordem falsa’), sustenta-a com argumentos (a experiência dos vinte anos de ditadura, com censura e repressão) e termina com um apelo ao leitor (‘prefira a vida – e o voto’). Predomina, portanto, o tipo argumentativo (E); os trechos informativos e narrativos servem à argumentação.",
+   "conteudo_anterior": "Tipologia textual é o modo de organização predominante de um texto: narrativo (fatos em sequência), descritivo (características), expositivo (explicação) e argumentativo (defesa de uma tese com argumentos para convencer). Um mesmo texto pode misturar sequências de vários tipos, mas se classifica pelo que predomina e pela finalidade global. O gênero (crônica, notícia, artigo) é uma categoria distinta da tipologia.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-10",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "A palavra <u>édito</u> é proparoxítona, como as duas escritas sem qualquer acento gráfico, propositalmente, na seguinte alternativa:",
+   "alternativas": {
+    "A": "Interim – perito",
+    "B": "decano – exegese",
+    "C": "prototipo – democracia",
+    "D": "gratuito – tropico",
+    "E": "antitese – sequito"
+   },
+   "gabarito": "E",
+   "explicacao": "Em E, ‘antítese’ (an-TÍ-te-se) e ‘séquito’ (SÉ-qui-to) são proparoxítonas, como ‘édito’. Nas demais, só uma palavra do par é proparoxítona ou nenhuma é: ‘ínterim’ é proparoxítona, mas ‘perito’ é paroxítona (A); ‘decano’ e ‘exegese’ são paroxítonas (B); ‘protótipo’ é proparoxítona, mas ‘democracia’ é paroxítona (C); ‘gratuito’ (gra-TUI-to) é paroxítona e ‘trópico’, proparoxítona (D).",
+   "conteudo_anterior": "Quanto à sílaba tônica, as palavras são oxítonas (última sílaba), paroxítonas (penúltima) ou proparoxítonas (antepenúltima). Todas as proparoxítonas são acentuadas graficamente, e 'édito' (é-di-to) é um exemplo. Para classificar palavras sem acento, é preciso separar as sílabas e identificar qual delas é pronunciada com mais força. Palavras como 'gratuito' e 'exegese' têm tonicidade que nem sempre corresponde à pronúncia intuitiva.",
+   "texto": "t8"
+  },
+  {
+   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-15",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Sobre a charge acima foram feitas várias afirmativas.\n\nI. A charge critica vários setores da sociedade, inclusive o cidadão comum. II. As vestimentas dos personagens da charge colaboram essencialmente para a sua identificação. III. Como a leitura da charge se processa da esquerda para a direita, a última fala ganha mais importância que as demais.\n\nAssinale:",
+   "alternativas": {
+    "A": "se todas as afirmativa forem adequadas.",
+    "B": "se somente as afirmativas I e II forem adequadas.",
+    "C": "se somente as afirmativas I e III forem adequadas.",
+    "D": "se somente as afirmativas II e III forem adequadas.",
+    "E": "se somente a afirmativa II for adequada."
+   },
+   "gabarito": "C",
+   "explicacao": "I está certa: a charge expõe crimes de políticos, empresários, agentes penitenciários, criminosos e, por fim, do eleitor que ‘votou no primeiro da fila’. II está errada: as roupas ajudam, mas não são essenciais, pois os dois homens de terno são visualmente iguais e só as falas distinguem o desvio de verba das notas frias. III está certa: lida da esquerda para a direita, a fala do cidadão comum fecha a sequência e funciona como desfecho que ganha destaque. Logo, só I e III (C).",
+   "conteudo_anterior": "A charge é um gênero que combina imagem e texto para criticar fatos da atualidade, usando humor e exagero. A leitura exige observar cada personagem, suas falas, suas características visuais e a ordem em que o conteúdo é apresentado. Afirmações sobre a charge devem ser conferidas com o que ela mostra e diz, e não com generalizações sobre o gênero.",
+   "texto": "t8"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Considerando o conjunto do texto 1, o título “Alterar o ECA independe da situação carcerária” representa:",
+   "alternativas": {
+    "A": "uma opinião que se choca com a do autor do texto;",
+    "B": "um argumento favorável à redução da maioridade penal;",
+    "C": "um contra-argumento que é explicitado no corpo do texto;",
+    "D": "uma tese apoiada em argumentos de autoridade;",
+    "E": "um argumento que se apoia na intimidação do leitor."
+   },
+   "gabarito": "C",
+   "explicacao": "O título responde ao argumento de quem se opõe à redução da maioridade penal ('as más condições dos presídios desaconselham a redução'): ele nega a ligação entre as duas questões. Essa refutação é explicitada no fim do texto: 'As condições dos presídios [...] e a violência de jovens delinquentes são questões distintas'. A opção B é tentadora, mas o título não defende a redução diretamente; ele afasta uma objeção a ela.",
+   "conteudo_anterior": "O título de um texto argumentativo pode sintetizar a tese, o tema ou uma resposta a um argumento contrário. Em debates sobre políticas públicas, uma posição costuma vir acompanhada de refutação de objeções. Para analisar a função do título, compare-o com o desenvolvimento do texto, em especial com o parágrafo final, e veja se ele defende, resume ou rebate algo.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Na progressão do texto 1 há uma série de segmentos em que a relação entre a situação de menores infratores e a de prisioneiros adultos é estabelecida; o segmento em que essa relação está <u>ausente</u> é:",
+   "alternativas": {
+    "A": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios...”;",
+    "B": "“Assim como os presídios, os centros não regeneram”;",
+    "C": "“...em 17 estados, o número de internos nos centros para jovens delinquentes supera o total de vagas disponíveis;”",
+    "D": "“Muitos são, de fato, e também a exemplo das carceragens para adultos, locais que pavimentam a entrada de réus primários no mundo da criminalidade”;",
+    "E": "“A realidade mostra que ações para melhorar as condições de detentos ou internos são indistintamente inexistentes”."
+   },
+   "gabarito": "C",
+   "explicacao": "O trecho sobre os 17 estados em que o número de internos supera as vagas fala apenas dos centros para jovens, sem compará-los aos presídios. Nos demais há comparação explícita: 'as mesmas mazelas dos presídios' (A), 'Assim como os presídios' (B), 'a exemplo das carceragens para adultos' (D) e 'detentos e internos' (E).",
+   "conteudo_anterior": "Em um texto que compara duas situações, a relação entre elas é marcada por expressões comparativas, como 'assim como', 'a exemplo de', 'as mesmas... de' e por termos que reúnem os dois grupos. Um trecho pode, porém, tratar de apenas um dos grupos sem compará-lo ao outro. É preciso verificar em cada segmento se há menção ou comparação com ambos.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-3",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“Nas unidades de internação de menores infratores reproduzem- se as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação, leniência com iniciativas que visem à correição, falhas graves nos procedimentos de reinclusão social etc.”.\n\nNesse segmento do primeiro parágrafo do texto 1, o emprego da forma ETC. indica que:",
+   "alternativas": {
+    "A": "a enumeração inclui todas as mazelas dos presídios;",
+    "B": "além das falhas graves nos procedimentos de reinclusão social há outras falhas graves em outros procedimentos que foram esquecidas;",
+    "C": "mazelas de menor importância não foram citadas;",
+    "D": "problemas de maior relevância não foram citados por não ser esse o melhor momento para fazê-lo;",
+    "E": "a lista de elementos citados não inclui a totalidade das mazelas dos presídios para adultos."
+   },
+   "gabarito": "E",
+   "explicacao": "'Etc.' (et cetera, 'e as demais coisas') indica que a enumeração não esgota os itens: há outras mazelas dos presídios além das citadas. Ele não diz nada sobre a importância das mazelas omitidas (C, D) nem as limita a outras 'falhas graves' (B), e o contrário de A é o que ocorre.",
+   "conteudo_anterior": "'Etc.' é abreviação de 'et cetera' (e outras coisas) e encerra uma enumeração que não é exaustiva, sugerindo que há mais elementos além dos citados. Não informa sobre a importância dos elementos omitidos, mas apenas que a lista poderia continuar. Para interpretar, observe a natureza dos itens já enumerados e o que o 'etc.' acrescenta.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Na estruturação do texto 1, a função do primeiro parágrafo é:",
+   "alternativas": {
+    "A": "mostrar que a situação dos centros de internação de menores é caótica e que, por isso mesmo, não podem receber mais delinquentes;",
+    "B": "indicar uma crítica ao sistema penitenciário que antecipa a rejeição da redução da maioridade penal;",
+    "C": "denunciar falhas na rede de instituições do ECA, idênticas às dos adultos, a fim de que se negue força ao argumento de que a situação carcerária desaconselharia a redução da maioridade penal;",
+    "D": "apoiar a ideia de que a redução da maioridade penal não deve fazer com que menores delinquentes sejam internados junto a adultos;",
+    "E": "criticar o desapreço das autoridades diante de problemas carcerários que afetam tanto os menores quanto os adultos."
+   },
+   "gabarito": "C",
+   "explicacao": "O primeiro parágrafo mostra que as unidades de internação de menores têm as mesmas mazelas dos presídios. Isso prepara a tese do texto: se a rede do ECA é tão ruim quanto a carcerária, a situação dos presídios não serve de argumento contra a redução da maioridade penal. As opções A, B e D atribuem ao parágrafo conclusões contrárias à posição do autor.",
+   "conteudo_anterior": "O primeiro parágrafo de um texto argumentativo costuma apresentar o contexto e o problema, preparando a tese. Sua função é entendida em relação ao conjunto: o que ele afirma serve de base para o raciocínio que se segue. Para identificar a função, relacione o conteúdo do parágrafo com a posição que o autor defende no fim do texto.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-5",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A linguagem empregada no texto 1 exemplifica tanto a linguagem lógica como a linguagem figurada; o segmento em que ocorrem somente casos de linguagem lógica é:",
+   "alternativas": {
+    "A": "“...não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual”;",
+    "B": "“...locais que pavimentam a entrada de réus primários no mundo da criminalidade”;",
+    "C": "“Preservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse”;",
+    "D": "“No caso da criminalidade juvenil, o correto é assegurar a redução do limite da inimputabilidade...”;",
+    "E": "“...conservação e higiene são peças de ficção em 39% das unidades...”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em D, todas as palavras estão em sentido literal: 'o correto é assegurar a redução do limite da inimputabilidade'. Nas demais há linguagem figurada: 'porta aberta' (A), 'pavimentam a entrada' (B), 'esquizofrenia do ECA' e 'ficar paralisado' (C) e 'peças de ficção' (E).",
+   "conteudo_anterior": "Linguagem lógica (ou denotativa) emprega as palavras no sentido literal, com precisão e objetividade, em argumentações e informações. Linguagem figurada (ou conotativa) usa metáforas, imagens e expressões de sentido simbólico ('porta aberta', 'pavimentar a entrada'). Para classificar um segmento, examine cada expressão e veja se pode ser entendida literalmente ou apenas por analogia.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-6",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "No texto 1 há um grupo de vocábulos com sentido negativo produzido pela presença do prefixo IM/IN/I; a opção em que esse prefixo apresenta esse sentido nos dois vocábulos é:",
+   "alternativas": {
+    "A": "inadiáveis / internação;",
+    "B": "infratores / instituições;",
+    "C": "impropriedade / indistintamente;",
+    "D": "inexistentes / implicar;",
+    "E": "iniciativas / inimputabilidade."
+   },
+   "gabarito": "C",
+   "explicacao": "Em 'impropriedade' (não propriedade, inadequação) e 'indistintamente' (sem distinção), o prefixo tem valor negativo. Em 'internação', 'infratores', 'instituições', 'implicar' e 'iniciativas', o 'in-/im-' não nega nada (faz parte do radical ou indica movimento para dentro); por isso cada uma das outras opções tem ao menos uma palavra sem sentido negativo.",
+   "conteudo_anterior": "Os prefixos in-/im-/i- têm valor negativo quando negam a ideia do radical, como em \"impossível\" (não possível) ou \"ilegal\" (não legal). Em outras palavras, essas letras iniciais fazem parte do próprio radical ou têm sentido de movimento para dentro (\"internar\", \"imigrar\"), sem negação alguma. Para distinguir, tente retirar o prefixo e ver se sobra um radical autônomo cujo sentido foi invertido.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-7",
+   "topico": "Pontuação",
+   "enunciado": "No texto 1, há duas oportunidades em que o autor empregou dois pontos(:):\n\n1 – “...as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação...”;\n\n2 – “...para uma conclusão que dele se dissocia: seria contraproducente enviar jovens delinquentes...”.\n\nSobre essas duas ocorrências desses sinais de pontuação, a afirmação correta é:",
+   "alternativas": {
+    "A": "as duas ocorrências precedem enumerações;",
+    "B": "as duas ocorrências introduzem exemplificações;",
+    "C": "as duas ocorrências mostram explicações;",
+    "D": "só a primeira ocorrência introduz uma explicação;",
+    "E": "só a segunda ocorrência prepara uma explicitação."
+   },
+   "gabarito": "E",
+   "explicacao": "Na ocorrência 1, os dois-pontos introduzem uma enumeração das mazelas (superpopulação, maus-tratos etc.). Na ocorrência 2, introduzem a explicitação da 'conclusão que dele se dissocia', isto é, dizem qual é essa conclusão. Só a segunda prepara uma explicitação, e só a primeira é enumeração.",
+   "conteudo_anterior": "Os dois-pontos servem a vários fins: anunciam enumeração, explicação, esclarecimento, exemplificação ou citação. A enumeração apresenta uma lista de itens da mesma natureza; já a explicitação ou explicação apresenta um segmento que diz o que é, ou por que, algo mencionado antes. Para classificar, observe o que vem depois do sinal: uma sequência de termos separados por vírgulas ou uma oração que desenvolve o termo anterior.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-8",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "A substituição do termo destacado por um adjetivo é INADEQUADA em:",
+   "alternativas": {
+    "A": "“internação <u>de menores</u>” / internação juvenil;",
+    "B": "“peças <u>de ficção</u>” / peças fictícias;",
+    "C": "“mundo <u>da criminalidade</u>” / mundo criminal;",
+    "D": "“adequação <u>da legislação</u>” / adequação legislativa;",
+    "E": "“condições <u>dos presídios</u>” / condições presidiárias."
+   },
+   "gabarito": "A",
+   "explicacao": "'Internação de menores' se refere a menores de idade, categoria jurídica do ECA (abaixo de 18 anos); 'juvenil' diz respeito à juventude em geral, faixa mais ampla, por isso a troca altera o sentido. Nas demais, o adjetivo corresponde à locução: 'peças fictícias' mantém a ideia de algo que não existe de fato, e 'criminal', 'legislativa' e 'presidiárias' equivalem a 'da criminalidade', 'da legislação' e 'dos presídios'.",
+   "conteudo_anterior": "Adjetivo é o termo que caracteriza o substantivo, e muitas locuções adjetivas (preposição + substantivo) têm um adjetivo correspondente, como \"da cidade\" e \"urbano\". Porém, a troca só é adequada quando o adjetivo mantém o mesmo sentido da locução; certos adjetivos têm sentido mais amplo ou diferente do substantivo de origem. Por isso, convém verificar se o adjetivo delimita exatamente a mesma ideia que a locução original.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-9",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“Nas unidades de internação de menores infratores reproduzem- se as <u>mesmas</u> mazelas dos presídios para adultos”; a frase abaixo em que se repete o mesmo sentido do vocábulo sublinhado é:",
+   "alternativas": {
+    "A": "Os menores têm mesmo que pagar por seus crimes.",
+    "B": "Os crimes são punidos pela mesma lei de antigamente.",
+    "C": "É mesmo verdade que as leis irão mudar?",
+    "D": "Os dois presídios têm as mesmas condições.",
+    "E": "As celas são abertas pela mesma chave."
+   },
+   "gabarito": "D",
+   "explicacao": "No texto, 'as mesmas mazelas dos presídios' compara duas realidades diferentes que têm problemas iguais; é o sentido de D, em que dois presídios distintos têm condições iguais. Em B e E, 'mesma' indica que se trata de uma única coisa (a própria lei de antes, uma única chave), e em A e C 'mesmo' é advérbio com sentido de 'realmente'.",
+   "conteudo_anterior": "A palavra \"mesmo/mesma\" pode ser pronome ou adjetivo, com sentido de \"igual, idêntico\" (\"os mesmos problemas\" em coisas distintas), ou de \"o próprio, uma única coisa\" (\"a mesma pessoa\"), e pode ser advérbio com sentido de \"realmente\" ou \"até\". Distinguir o sentido exige observar se a palavra compara duas realidades diferentes que são semelhantes ou se identifica um único elemento. Concordância em gênero e número com um substantivo indica uso adjetivo; invariável indica advérbio.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-10",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto entre aspas que exemplifica adequadamente o problema dos presídios destacados no primeiro parágrafo do texto 1 é:",
+   "alternativas": {
+    "A": "Superpopulação – “Os presos são divididos em vários grupos e cada grupo só tem direito a banho de sol de quinze minutos”.",
+    "B": "Maus-tratos - “Os presos são obrigados a permanecer em fila durante a revista diária e, só após o toque da sirene, podem ir para as celas”.",
+    "C": "Desprezo por ações de educação – “Os prisioneiros fazem as refeições em conjunto e nem sempre as normas de polidez à mesa são seguidas\".",
+    "D": "Conservação e higiene são peças de ficção – “Ao serem libertados, os prisioneiros sofrem preconceitos quando se apresentam para empregos”.",
+    "E": "Leniência com iniciativas que visem à correição – “Os presos que se rebelam por algum motivo são levados para as solitárias, onde ficam às vezes por vários dias”."
+   },
+   "gabarito": "A",
+   "explicacao": "Dividir os presos em vários grupos com só quinze minutos de banho de sol para cada um é consequência do excesso de presos, ou seja, exemplifica a superpopulação. Nas demais, o exemplo não corresponde ao problema: a fila na revista não é maus-tratos, regras de etiqueta à mesa não são ações de educação, o preconceito após a soltura nada tem com higiene, e mandar rebelados para a solitária é o oposto de leniência.",
+   "conteudo_anterior": "Em questões de interpretação que pedem um exemplo para um problema nomeado no texto, é preciso verificar a relação lógica entre o fato descrito e o conceito. Superpopulação carcerária é o excesso de presos em relação à capacidade da unidade, o que gera escassez de espaço, tempo e recursos. Maus-tratos envolvem agressão ou tratamento degradante, e ações de educação são atividades formativas, como aulas e cursos; cada rótulo exige um exemplo que de fato corresponda à sua definição.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Ao citar o levantamento feito pelo Conselho Nacional do Ministério Público, o autor do texto 1 tem a finalidade argumentativa de:",
+   "alternativas": {
+    "A": "demonstrar a atualidade das informações prestadas;",
+    "B": "indicar a seriedade do tema tratado;",
+    "C": "valorizar a precisão da informação dada;",
+    "D": "mostrar a polêmica motivada pelo tema;",
+    "E": "criticar a incúria das autoridades."
+   },
+   "gabarito": "C",
+   "explicacao": "Ao citar o levantamento do Conselho Nacional do Ministério Público, com números concretos (17 estados, 39%, 70% das unidades), o autor dá precisão e credibilidade às informações que sustentam sua comparação. A citação não serve para marcar atualidade, polêmica ou crítica direta às autoridades.",
+   "conteudo_anterior": "Em textos argumentativos, a citação de pesquisas, dados e instituições reconhecidas cumpre uma função argumentativa, seja de reforçar a credibilidade, seja de dar precisão ao que se afirma. Números e fontes oficiais costumam servir para sustentar a tese do autor com base em informação verificável. Ao identificar a finalidade, observe o que o dado acrescenta ao raciocínio, e não apenas o tema.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-12",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "O segmento do texto 1 em que está <u>ausente</u> uma estrutura de base comparativa é:",
+   "alternativas": {
+    "A": "“Assim como os presídios, os centros não regeneram”;",
+    "B": "“As condições dos presídios (bem como dos centros de internação) e a violência de jovens delinquentes...”;",
+    "C": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios para adultos”;",
+    "D": "“...legislação penal a uma realidade em que a violência juvenil se impõe cada vez mais como ameaça à segurança da sociedade”;",
+    "E": "“...se o sistema penitenciário tem problemas, a rede de proteção ao menos consagrada no ECA também os tem”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em D, o trecho apenas caracteriza a realidade em que a violência juvenil se impõe como ameaça; 'cada vez mais' indica intensificação progressiva, não comparação entre dois termos. Nas demais há comparação explícita: 'Assim como' (A), 'bem como' (B), 'as mesmas mazelas' (C) e 'também os tem' (E).",
+   "conteudo_anterior": "Há comparação quando se estabelece relação entre dois termos por meio de conectivos comparativos (\"como\", \"assim como\", \"bem como\", \"tal qual\", \"mais que\") ou de expressões de igualdade ou semelhança (\"o mesmo\", \"igual\", \"também\"). Não é comparativa a mera caracterização de um único elemento, nem a ideia de intensificação progressiva (\"cada vez mais\"), que descreve variação em um mesmo termo ao longo do tempo. Para decidir, procure os dois termos confrontados.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-13",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“Assim como os presídios, os centros não regeneram”; a forma de reescrever-se esse período do texto 1 que mostra uma possibilidade de mudança de sentido é:",
+   "alternativas": {
+    "A": "os centros não regeneram, assim como os presídios;",
+    "B": "os centros, assim como os presídios, não regeneram;",
+    "C": "os presídios, tais quais os centros, não regeneram;",
+    "D": "os centros não regeneram tanto quanto os presídios;",
+    "E": "tanto os presídios quanto os centros não regeneram."
+   },
+   "gabarito": "D",
+   "explicacao": "'Os centros não regeneram tanto quanto os presídios' pode ser lida como 'os centros regeneram menos que os presídios', o que dá a entender que os presídios regeneram; o original diz que nenhum dos dois regenera. As demais apenas deslocam termos ou trocam o conectivo comparativo ('tais quais', 'tanto... quanto') sem alterar a ideia de que ambos não regeneram.",
+   "conteudo_anterior": "Reescrever um período sem mudar o sentido exige preservar as relações lógicas entre os termos. Mudar a ordem de termos ou trocar um conectivo comparativo por outro de valor equivalente (\"assim como\", \"tais quais\", \"tanto... quanto\") em geral mantém o sentido. Já construções que combinam negação e comparação de grau (\"não... tanto quanto\") podem ser lidas como comparação de intensidade, o que altera o que é afirmado sobre cada termo.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-14",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A seção de jornal de onde foi retirado o texto denomina-se Opinião; no caso do texto 1, a opinião que é estruturalmente a mais importante é a de que:",
+   "alternativas": {
+    "A": "não se pode aceitar o argumento, contrário à redução da maioridade penal, de que a situação carcerária impede essa redução;",
+    "B": "é urgente em todo o país a melhora do sistema penitenciário e a rede de instituições do ECA;",
+    "C": "nas unidades de internação ocorre um aprendizado do crime pelos que são réus primários;",
+    "D": "o ECA é um estatuto superado, pois desconhece os próprios problemas, protegendo os menores de forma paternalista e esquizofrênica;",
+    "E": "é inadiável a obtenção de soluções apropriadas para a violência de jovens delinquentes, que só pode ser obtida pela redução da maioridade penal."
+   },
+   "gabarito": "A",
+   "explicacao": "Todo o texto se organiza para refutar o raciocínio de que as más condições dos presídios desaconselham a redução da maioridade penal, como já anuncia o título. As opções B e C são ideias secundárias, D exagera ('estatuto superado') e E acrescenta um 'só' que o texto não afirma ('sem prejuízo de melhorar o sistema penitenciário').",
+   "conteudo_anterior": "Em artigos de opinião, a tese é a ideia central em torno da qual o texto se organiza, e costuma aparecer no título e ser retomada ao longo do texto. As ideias secundárias servem de apoio, exemplo ou desdobramento, enquanto a tese é aquilo que o autor defende contra um argumento ou posição contrária. Para identificar a opinião estruturalmente mais importante, distinga o que é o eixo da argumentação e o que é acessório, e evite opções que exageram ou acrescentam termos que o texto não traz.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-15",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Em algumas passagens do texto 1 o autor emprega construções com voz passiva, o que traz a vantagem de omitir-se o agente da ação; a frase abaixo que NÃO exemplifica essa estratégia, por não estar na voz passiva, é:",
+   "alternativas": {
+    "A": "“...graças a uma legislação paternalista, estão a salvo de serem punidos pelas ações que praticam”;",
+    "B": "“...em 70% delas, não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual”;",
+    "C": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios...”;",
+    "D": "“A realidade mostra que as ações para melhorar as condições de detentos e internos são indistintamente inexistentes”;",
+    "E": "“Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária...”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em D, 'são indistintamente inexistentes' é verbo de ligação seguido de predicativo; não há ação sofrida pelo sujeito, logo não há voz passiva. As demais estão na passiva: analítica em 'serem punidos' (A) e 'ser tratada' (E), e sintética com 'se' em 'não se separam os adolescentes' (B) e 'reproduzem-se as mesmas mazelas' (C).",
+   "conteudo_anterior": "Na voz passiva, o sujeito é paciente, isto é, sofre a ação. Ela pode ser analítica (verbo auxiliar ser/estar + particípio, como \"foi punido\", \"ser tratada\") ou sintética (verbo transitivo direto + pronome apassivador \"se\", como \"vendem-se casas\"). Verbos de ligação (ser, estar, ficar, parecer) seguidos de predicativo não formam voz passiva, pois o predicativo expressa uma característica do sujeito, não uma ação sofrida.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-16",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“...que seria contraproducente enviar jovens delinquentes, supostamente ainda sem formação criminal consolidada, a presídios onde, <u>ali sim</u>, estariam expostos ao assédio das facções”.\n\nNesse segmento do texto 1, a forma sublinhada indica:",
+   "alternativas": {
+    "A": "uma reafirmação de algo dito anteriormente;",
+    "B": "uma retificação de erro cometido pelo autor;",
+    "C": "uma observação enfática sobre um ponto argumentativo;",
+    "D": "uma oposição a outra opinião contrária;",
+    "E": "uma ironia sobre declarações do ECA."
+   },
+   "gabarito": "C",
+   "explicacao": "'Ali sim' dá ênfase à ideia de que é nos presídios, e não nos centros de internação, que os jovens estariam expostos às facções; é um realce dentro da exposição do argumento adversário. Não retoma algo dito antes, não corrige erro do autor nem marca ironia.",
+   "conteudo_anterior": "Expressões como \"ali sim\", \"isso sim\" e \"aí sim\" são marcadores discursivos de ênfase: realçam um elemento da frase em contraste com outro implícito. Em textos argumentativos, esse recurso destaca um ponto da argumentação, sem necessariamente repetir o que foi dito, corrigir algo ou manifestar ironia. Para interpretar, considere a função da expressão no raciocínio do trecho.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-17",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária, <u>aí</u> incluída a melhoria das condições socioeducativas para os menores de idade”.\n\nA afirmação correta sobre o termo “aí” é:",
+   "alternativas": {
+    "A": "indica o local da reforma geral onde deve ser incluída a melhoria pretendida;",
+    "B": "refere-se ao termo “reforma geral da política penitenciária”, de forma a retomá-lo na frase seguinte;",
+    "C": "é um termo anafórico, substituindo o termo “questão”, citado anteriormente no mesmo segmento;",
+    "D": "funciona como um conectivo de forma coloquial, correspondendo à conjunção aditiva E;",
+    "E": "mostra uma indicação de tempo, referindo-se ao momento da produção da reforma geral."
+   },
+   "gabarito": "B",
+   "explicacao": "'Aí incluída a melhoria...' equivale a 'nela incluída', ou seja, o advérbio 'aí' retoma 'reforma geral da política penitenciária', na qual se inclui a melhoria das unidades socioeducativas. Não retoma 'questão' (C), não tem valor de tempo (E) nem de conjunção aditiva (D), e não indica lugar físico (A).",
+   "conteudo_anterior": "Advérbios como \"aí\", \"ali\", \"aqui\" e \"lá\" podem ser dêiticos de lugar, mas também funcionam como elementos de coesão referencial, retomando um termo já citado (anáfora). Nesse uso, \"aí incluída X\" equivale a \"nela incluída X\", com o advérbio substituindo uma expressão anterior. Para identificar o referente, pergunte a que termo do segmento o advérbio poderia ser substituído sem alterar a frase.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-18",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A passagem do texto 1 em que o termo sublinhado tem uma forma equivalente corretamente indicada é:",
+   "alternativas": {
+    "A": "“Nunca, <u>no entanto</u>, como argumento para combater a adequação da legislação...” / no entretanto;",
+    "B": "“<u>Assim como</u> os presídios, os centros não regeneram”. / Desse modo;",
+    "C": "“...reproduzem-se as mesmas mazelas dos presídios <u>para</u> adultos:...” / em relação a;",
+    "D": "“...superpopulação, maus-tratos, desprezo <u>por</u> ações de educação, ...” / em função de;",
+    "E": "“Muitos são, <u>de fato</u>, e também a exemplo das carceragens para adultos...” / na verdade."
+   },
+   "gabarito": "E",
+   "explicacao": "'De fato' e 'na verdade' têm o mesmo valor de confirmação ou reforço. 'Assim como' é comparativo, e 'desse modo' é conclusivo (B); 'para adultos' indica destinação, não 'em relação a' (C); 'desprezo por' indica o objeto do desprezo, não 'em função de' (D); e 'no entretanto' é forma condenada pela norma culta, não equivalente de 'no entanto' (A).",
+   "conteudo_anterior": "Locuções e conjunções com sentidos próximos podem ser equivalentes apenas se pertencerem à mesma relação lógica (adição, oposição, comparação, conclusão, confirmação etc.). \"No entanto\" e \"contudo\" indicam oposição; \"assim como\" indica comparação; \"portanto\" indica conclusão; \"de fato\" confirma ou reforça. Também é preciso observar a norma culta: certas formas, como \"no entretanto\", são consideradas inadequadas.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-19",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Diante do leitor, a voz do autor do texto 1 é:",
+   "alternativas": {
+    "A": "autoritária, pois mostra suas opiniões como certezas;",
+    "B": "politicamente aliciadora, pois tenta convencer por meio de falácias argumentativas;",
+    "C": "intimidadora, pois desconsidera intelectualmente os que participam de sua opinião;",
+    "D": "sedutora, pois tenta manipular argumentos para que os leitores possam ficar convencidos;",
+    "E": "pouco efetiva, pois o texto carece de conclusão que indique solução para o problema levantado."
+   },
+   "gabarito": "A",
+   "explicacao": "O autor apresenta suas posições como verdades indiscutíveis: 'Falso.', 'consagra [...] uma hipocrisia', 'o correto é assegurar a redução', 'as duas são necessárias e imprescindíveis'. Isso caracteriza uma voz autoritária. O texto não usa falácias para aliciar (B), não intimida quem concorda com ele (C) e tem conclusão clara (E).",
+   "conteudo_anterior": "Em questões sobre a voz ou o tom do autor, é preciso avaliar como ele se posiciona diante do leitor pelas escolhas de linguagem: afirmações categóricas, modalizadores, perguntas, ironia, apelo ao leitor. Um texto pode ter um ethos autoritário (apresenta opiniões como verdades), conciliador, irônico ou didático. A classificação deve se apoiar em marcas textuais, e não em suposições sobre intenções do autor.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-20",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O autor do texto fala do paternalismo e da <u>esquizofrenia</u> do ECA; no texto 1, o termo sublinhado se refere a(à):",
+   "alternativas": {
+    "A": "distúrbios mentais graves;",
+    "B": "dissociação das funções psíquicas;",
+    "C": "perda de contato com a realidade;",
+    "D": "problemas de afetividade;",
+    "E": "hipocondria e regressão."
+   },
+   "gabarito": "C",
+   "explicacao": "'Esquizofrenia' está em sentido figurado: o autor critica o ECA por tratar como pessoas a proteger jovens que cometem crimes graves 'cientes do que estão fazendo', isto é, por estar desligado da realidade da violência juvenil. As demais opções descrevem sentidos clínicos da palavra que não se aplicam a uma lei.",
+   "conteudo_anterior": "Esquizofrenia, no sentido clínico, é um transtorno mental grave marcado por alteração do pensamento e da percepção, com perda de contato com a realidade. Em textos de opinião, a palavra pode aparecer em sentido figurado, designando incoerência, contradição ou desconexão com a realidade. Para interpretar, é preciso considerar o contexto em que o termo foi aplicado, que no caso é a uma norma jurídica, e não a uma pessoa.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-21",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“...seria contraproducente enviar jovens delinquentes a presídios”; se desenvolvermos a oração reduzida desse segmento do texto 1, a forma adequada seria:",
+   "alternativas": {
+    "A": "que se enviasse jovens delinquentes a presídios;",
+    "B": "que se enviem jovens delinquentes a presídios;",
+    "C": "que se enviassem jovens delinquentes a presídios;",
+    "D": "que enviemos jovens delinquentes a presídios;",
+    "E": "que se envie jovens delinquentes a presídios."
+   },
+   "gabarito": "C",
+   "explicacao": "Com 'seria' (futuro do pretérito) na principal, a subordinada vai para o pretérito imperfeito do subjuntivo: 'que se enviassem'. Na passiva sintética, o verbo concorda com o sujeito paciente plural 'jovens delinquentes', por isso 'enviassem', e não 'enviasse' (A). B e E usam o presente do subjuntivo, que não se correlaciona com 'seria', e D muda o sujeito para 'nós'.",
+   "conteudo_anterior": "Ao desenvolver uma oração reduzida de infinitivo, é preciso escolher o tempo e o modo do verbo conforme a correlação com o verbo da oração principal. Com o futuro do pretérito (\"seria\"), a subordinada em geral vai ao pretérito imperfeito do subjuntivo (\"enviassem\"). Na passiva sintética (\"envia-se / enviam-se\"), o verbo concorda com o sujeito paciente: se ele é plural, o verbo vai ao plural.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-22",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Preservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse”.\n\nA afirmativa correta sobre um dos componentes desse segmento do texto 1 é:",
+   "alternativas": {
+    "A": "o adjetivo “falso” indica uma opinião do autor;",
+    "B": "a conjunção E está unindo dois termos sinônimos;",
+    "C": "a forma verbal “equivale” deveria ser substituída por “equivalem”;",
+    "D": "o adjetivo “paralisado” está no masculino porque concorda com “autor”;",
+    "E": "a forma “do”, antes de ECA, deveria perder o artigo, já que uma sigla não tem gênero."
+   },
+   "gabarito": "A",
+   "explicacao": "Chamar o impasse de 'falso' é um julgamento do autor, uma marca de opinião. 'Paternalismo' e 'esquizofrenia' não são sinônimos (B); 'equivale' fica no singular porque o sujeito é a oração infinitiva 'Preservar...' (C); 'paralisado' não concorda com 'autor', que nem aparece na frase (D); e siglas admitem artigo, que segue o gênero do termo por extenso, como em 'o Estatuto' (E).",
+   "conteudo_anterior": "A análise de um segmento exige verificar a concordância verbal e nominal, a função dos termos e as marcas de opinião. Adjetivos de valor avaliativo (\"falso\", \"injusto\", \"absurdo\") expressam o julgamento do enunciador. Quando o sujeito é uma oração subordinada substantiva reduzida de infinitivo, o verbo fica no singular; siglas admitem artigo, que acompanha o gênero do termo que ela substitui; e sinônimos são palavras de sentido equivalente.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-24",
+   "topico": "Coesão e coerência",
+   "enunciado": "O segmento do texto 1 em que a conjunção E une termos que, no contexto, podem ser vistos como redundantes é:",
+   "alternativas": {
+    "A": "“conservação e higiene são peças de ficção”;",
+    "B": "“melhorar as condições de detentos e internos”;",
+    "C": "“o sistema penitenciário e a rede de instituições do ECA”;",
+    "D": "“Preservar o paternalismo e a esquizofrenia”;",
+    "E": "“Estatuto da Criança e do Adolescente”."
+   },
+   "gabarito": "A",
+   "explicacao": "No contexto, 'conservação e higiene' das unidades remetem a uma mesma ideia, a de estado de limpeza e manutenção, por isso podem ser vistos como redundantes. Nas demais, os termos unidos por 'e' designam realidades distintas: adultos presos e menores internados (B), dois sistemas (C), duas críticas diferentes ao ECA (D) e duas faixas etárias (E).",
+   "conteudo_anterior": "A redundância ocorre quando termos ligados por conjunção (\"e\") expressam a mesma ideia no contexto, repetindo o sentido sem acrescentar informação nova. Termos que designam realidades distintas, mesmo próximas, não são redundantes: o \"e\" aí soma elementos diferentes. Para avaliar, verifique se, no contexto, um dos termos já abrange o significado do outro.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A primeira frase do texto 1, no desenvolvimento desse texto, desempenha o seguinte papel:",
+   "alternativas": {
+    "A": "aborda o tema de “erros memoráveis”, que são enumerados nos períodos seguintes;",
+    "B": "introduz um assunto, que é subdividido no restante do texto;",
+    "C": "mostra a causa de algo cujas consequências são indicadas a seguir;",
+    "D": "denuncia a história como uma sequência de erros cometidos por razões explicitadas a seguir;",
+    "E": "faz uma afirmação que é comprovada pelas exemplificações seguintes."
+   },
+   "gabarito": "B",
+   "explicacao": "A primeira frase apresenta o assunto ('erros memoráveis'), que os períodos seguintes dividem em dois grupos: erros de pessoas bem-intencionadas e erros de indivíduos movidos por ganância e poder. Não há enumeração de erros específicos (A), nem relação de causa e consequência (C), nem exemplos que comprovem a afirmação (E).",
+   "conteudo_anterior": "O parágrafo de abertura de um texto pode cumprir diferentes funções: apresentar o tema, enunciar uma tese a ser comprovada, indicar uma causa ou propor uma divisão do assunto. Para reconhecê-la, observe como os períodos seguintes se relacionam com ele: se enumeram exemplos, se dividem o assunto em partes, se mostram consequências ou se desenvolvem argumentos. A função é definida pela relação com o restante, e não apenas pelo conteúdo da frase.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "As palavras “tragédias” e “catástrofes” foram empregadas no texto 1 para:",
+   "alternativas": {
+    "A": "repetir a mesma ideia contida em “erros memoráveis”;",
+    "B": "construir a coesão textual entre os períodos;",
+    "C": "dimensionar a gravidade dos erros cometidos;",
+    "D": "intensificar a razão humana que conduz a erros;",
+    "E": "mostrar a visão parcial de um dos lados dos fatos históricos."
+   },
+   "gabarito": "C",
+   "explicacao": "'Tragédias' e 'catástrofes' indicam a grandeza das consequências dos erros, ou seja, dimensionam sua gravidade. Não repetem 'erros memoráveis' (A), pois designam os resultados dos erros, e não se referem às razões humanas que levaram a eles (D).",
+   "conteudo_anterior": "Substantivos como \"tragédia\" e \"catástrofe\" são lexicalmente carregados e cumprem funções semânticas no texto, como intensificar, dimensionar a gravidade de fatos ou avaliar. Palavras de sentidos próximos não são necessariamente repetição: podem designar aspectos diferentes do mesmo fato, como o erro e suas consequências. Para identificar a função, observe a que elemento do texto o termo se refere e o que acrescenta a ele.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-3",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "Os dois últimos períodos do texto 1 mostram um paralelismo semântico ou sintático, que só NÃO se realiza no seguinte par de termos:",
+   "alternativas": {
+    "A": "muitos / outros;",
+    "B": "foram cometidos / gerados;",
+    "C": "pessoas bem-intencionadas / indivíduos motivados por ganância e poder;",
+    "D": "tomaram decisões equivocadas / provocaram catástrofes;",
+    "E": "grandes tragédias / catástrofes igualmente terríveis."
+   },
+   "gabarito": "D",
+   "explicacao": "Os dois períodos correspondem termo a termo: 'Muitos'/'Outros', 'foram cometidos'/'gerados', 'pessoas bem-intencionadas'/'indivíduos motivados por ganância e poder', 'tomaram decisões equivocadas'/'resultaram de escolhas egoístas' e 'grandes tragédias'/'catástrofes igualmente terríveis'. 'Tomaram decisões equivocadas' corresponde a 'escolhas egoístas', e não a 'provocaram catástrofes', que corresponde a 'acabaram sendo responsáveis por grandes tragédias'.",
+   "conteudo_anterior": "Paralelismo é a correspondência de estrutura sintática ou de sentido entre dois segmentos, em que elementos equivalentes de um período se repetem no outro. Quando dois períodos são construídos em paralelo, termos de mesma função e de sentido correlato se correspondem posição por posição (sujeito com sujeito, verbo com verbo, complemento com complemento). Para analisar, alinhe os períodos e compare termo a termo.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto 1 mostra seguidamente a participação do enunciador no assunto veiculado; o segmento em que essa participação está exemplificada de forma <u>inadequada</u> é:",
+   "alternativas": {
+    "A": "seleção de adjetivos subjetivos: “grandes tragédias”;",
+    "B": "dúvida tendenciosa: “motivados por ganância e poder”;",
+    "C": "opinião particular: “pessoas bem-intencionadas”;",
+    "D": "parcialidade no julgamento: “catástrofes terríveis”;",
+    "E": "análise pessoal: “escolhas egoístas”."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'motivados por ganância e poder' o enunciador faz uma afirmação categórica sobre as motivações dos indivíduos; não há nenhuma marca de dúvida, então classificá-la como 'dúvida tendenciosa' é inadequado. As demais classificações são aceitáveis: 'grandes', 'bem-intencionadas', 'terríveis' e 'egoístas' revelam avaliação pessoal do autor.",
+   "conteudo_anterior": "A subjetividade ou participação do enunciador no texto se marca por adjetivos avaliativos, advérbios modalizadores, expressões de opinião, de dúvida ou de certeza e escolhas lexicais que revelam julgamento. Cada um desses recursos tem natureza própria: a dúvida se marca por expressões como \"talvez\", \"parece\"; a certeza, por afirmações categóricas; o juízo de valor, por adjetivos como \"terrível\" ou \"egoísta\". Ao classificar um segmento, verifique se a categoria apontada corresponde de fato à marca linguística presente.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-5",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "No texto 1, a palavra “bem-intencionada” aparece grafada com hífen; o Novo Acordo Ortográfico diz que “Nas palavras em que o primeiro elemento é bem-, a regra geral é o emprego do hífen, não importando se o segundo elemento começa por vogal ou consoante”. Sobre esse caso, a afirmação correta é:",
+   "alternativas": {
+    "A": "a palavra foi mal grafada, pois deve ser escrita sem hífen;",
+    "B": "a palavra foi bem grafada já que se trata da junção de um advérbio de modo + adjetivo;",
+    "C": "a palavra foi bem grafada, pois se trata de um adjetivo composto com um elemento de valor prefixal;",
+    "D": "a palavra foi mal grafada, visto que não se trata de um vocábulo, mas de dois;",
+    "E": "a palavra foi bem grafada, pois houve mudanças nesse emprego, com as novas regras."
+   },
+   "gabarito": "C",
+   "explicacao": "Pela regra citada no enunciado, o elemento 'bem-' funciona como elemento de valor prefixal e, em regra, exige hífen diante de vogal ou consoante; assim, 'bem-intencionada' é um adjetivo composto corretamente grafado. Não houve mudança dessa regra com o Novo Acordo (E), e a palavra não deve ser escrita sem hífen nem separada (A, D).",
+   "conteudo_anterior": "O Novo Acordo Ortográfico trata do hífen em palavras formadas por composição ou por elementos de valor prefixal. Entre os elementos que pedem hífen, o grupo \"bem-\", \"mal-\" (diante de vogal, h ou, no caso de \"mal\", conforme a regra específica), \"além-\", \"aquém-\", \"recém-\" e \"sem-\" segue regras próprias. Um elemento que funciona como prefixo pode se unir a um adjetivo e formar adjetivo composto; classifique pela natureza morfológica dos elementos e pela regra de hífen aplicável.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O erro histórico aludido nesse texto 2 inclui um conjunto de defeitos humanos; aquele que está caracterizado de forma imperfeita, por NÃO fazer parte do texto, é:",
+   "alternativas": {
+    "A": "a imprudência do hóspede, que sequestrou a mulher de Menelau;",
+    "B": "o espírito de vingança de Menelau, que arrastou os reinos gregos para a Guerra de Troia;",
+    "C": "a irresponsabilidade de alguns heróis, que deixaram suas famílias ao desamparo;",
+    "D": "a raiva e a inveja do marido traído, que provocou o conflito entre gregos e troianos;",
+    "E": "a beleza de Helena, que seduziu o hóspede do marido."
+   },
+   "gabarito": "E",
+   "explicacao": "O texto aponta a imprudência do hóspede que levou a esposa do anfitrião, a raiva e a inveja de Menelau e o espírito de vingança que arrastou os reinos à guerra, deixando famílias no desamparo. A beleza de Helena não é mencionada nem é um defeito humano; por isso E não faz parte do texto.",
+   "conteudo_anterior": "Em questões de interpretação de texto, só se pode atribuir ao texto aquilo que ele efetivamente diz ou permite inferir; características de personagens e relações de causa e efeito devem estar apoiadas em trechos. Quando o enunciado pede o item que NÃO faz parte do texto ou que está caracterizado de modo imperfeito, é preciso conferir cada defeito humano apontado com o que o autor atribui a cada personagem. Releia o texto separando o que é fato narrado, o que é julgamento do autor e o que é acréscimo externo, vindo do conhecimento prévio do leitor.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-7",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“A saga do rapto de Helena e a subsequente Guerra de Troia continuam sendo um dos melhores exemplos dos perigos da luxúria.”\n\nSobre os componentes desse segmento do texto 2, a afirmação correta é:",
+   "alternativas": {
+    "A": "os termos “de Helena” e “de Troia” desempenham a mesma função sintática;",
+    "B": "a saga do rapto de Helena e a Guerra de Troia são acontecimentos sucessivos, sendo o segundo causa do primeiro;",
+    "C": "o verbo “continuar” é um verbo de ligação, expressando mudança de estado;",
+    "D": "a Guerra de Troia, segundo o texto, é o exemplo mais importante dos problemas trazidos pela luxúria;",
+    "E": "na expressão “perigos da luxúria”, o termo “da luxúria” representa a causa dos “perigos” aludidos."
+   },
+   "gabarito": "E",
+   "explicacao": "Em 'perigos da luxúria', a luxúria é a origem dos perigos, isto é, a causa deles. 'De Helena' é complemento nominal (Helena é quem sofre o rapto) e 'de Troia' é adjunto adnominal, logo não têm a mesma função (A). O rapto veio antes e causou a guerra, não o contrário (B); 'continuar' é verbo de ligação de permanência, não de mudança de estado (C); e o texto diz 'um dos melhores exemplos', não 'o mais importante' (D).",
+   "conteudo_anterior": "Complemento nominal completa o sentido de um nome (substantivo, adjetivo ou advérbio) que exige complemento, e representa o alvo ou paciente de uma ação (\"rapto de Helena\", em que Helena sofre o rapto). Adjunto adnominal especifica ou caracteriza um substantivo sem ser exigido por ele, como em \"Guerra de Troia\". Em \"verbo de ligação\" há predicativo do sujeito e ideia de estado, e verbos que indicam continuidade (\"continuar\" + gerúndio) formam locução verbal; já a relação \"X de Y\" pode exprimir causa, origem, posse ou outras ideias, a depender do contexto.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-8",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No texto 2, os elementos sublinhados se referem a termos anteriores; a correspondência identificada corretamente é:",
+   "alternativas": {
+    "A": "consigo / um hóspede;",
+    "B": "esse erro / a imprudência de Helena;",
+    "C": "seu / do hóspede;",
+    "D": "os / os erros;",
+    "E": "que / muitos deles."
+   },
+   "gabarito": "A",
+   "explicacao": "'Consigo' é reflexivo e retoma o sujeito de 'levar', que é 'um hóspede'. As demais correspondências estão erradas: 'esse erro' retoma o ato do hóspede de levar a esposa do anfitrião (não uma imprudência de Helena), 'seu' se refere a Menelau, 'os' retoma 'reinos' ('os [reinos] dos vizinhos') e 'que' retoma 'a maioria'.",
+   "conteudo_anterior": "Coesão referencial é o mecanismo pelo qual pronomes, advérbios e expressões retomam termos anteriores (anáfora) ou antecipam termos seguintes (catáfora). O pronome \"se\"/\"si\"/\"consigo\" é reflexivo e remete ao sujeito da própria oração; os possessivos \"seu/sua\" retomam o possuidor mencionado; \"os\", \"as\", \"o\", \"a\" retomam substantivos já citados; e \"que\" é pronome relativo que retoma o antecedente imediato. Para identificar o referente, substitua o elemento sublinhado pelo termo proposto e verifique se o sentido e a concordância se mantêm.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto 3, Heródoto relativizou o ocorrido, por meio da seguinte estratégia:",
+   "alternativas": {
+    "A": "retirando importância de uma declaração de guerra;",
+    "B": "mostrando os raptos como acontecimentos aceitáveis;",
+    "C": "indicando a colaboração de Helena no próprio rapto;",
+    "D": "revelando a licitude do ato de raptar mulheres;",
+    "E": "demonstrando que a vingança não é fruto do bom-senso."
+   },
+   "gabarito": "C",
+   "explicacao": "O texto relativiza o rapto ao afirmar que 'sem o próprio consentimento delas decerto não teriam as mulheres sido raptadas', isto é, sugere que Helena colaborou com o próprio rapto. O texto não diz que raptar é lícito (D: 'conquanto lícito não seja raptar mulheres'), nem que os raptos são aceitáveis (B).",
+   "conteudo_anterior": "Em textos históricos e narrativos, o autor pode adotar estratégias para atenuar ou relativizar fatos, como minimizar a gravidade, indicar a participação das próprias vítimas, apontar a existência de atos semelhantes ou justificá-los. Identificar a estratégia exige distinguir o que o autor declara do que apenas sugere pelo contexto. Atribua ao texto apenas o que o trecho permite concluir, sem acrescentar conclusões morais ou jurídicas que ele não faz.",
+   "texto": "t12"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-10",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No texto 3 há uma série de marcas que indicam antiguidade; entre elas, a que formalmente mostra uma variação antiga é:",
+   "alternativas": {
+    "A": "a referência a fatos antigos da história grega;",
+    "B": "a utilização constante da forma simples do mais-que-perfeito;",
+    "C": "uso de termos raros como “conquanto”;",
+    "D": "a repetida inversão de ordem sintática;",
+    "E": "o emprego da voz passiva."
+   },
+   "gabarito": "C",
+   "explicacao": "A conjunção concessiva 'conquanto', hoje rara e própria de registro antigo ou muito formal, é uma marca formal (linguística) de variação antiga. A referência a fatos antigos (A) é de conteúdo, não de forma; o mais-que-perfeito simples aparece só uma vez ('houvera'), não de forma constante (B); e a voz passiva (E) não é marca de antiguidade.",
+   "conteudo_anterior": "Variação linguística histórica (diacrônica) aparece em palavras, construções ou formas verbais que caíram em desuso, e não apenas em assuntos do passado. Marcas formais de antiguidade incluem vocábulos raros hoje, conjugações e tempos verbais pouco usados e certas conjunções. Já o conteúdo (referência a fatos antigos) e recursos sintáticos comuns, como a voz passiva, não indicam por si sós uma variedade antiga da língua.",
+   "texto": "t12"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-11",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "A forma verbal “houvera”, no texto 3, corresponde à forma simples do mais-que-perfeito do indicativo do verbo haver;\n\nas formas compostas equivalentes a essa forma simples são:",
+   "alternativas": {
+    "A": "era havido / tinha havido;",
+    "B": "tinha havido / havia havido;",
+    "C": "havia havido / seja havido;",
+    "D": "seja havido / tinha sido havido;",
+    "E": "tinha sido havido / era havido."
+   },
+   "gabarito": "B",
+   "explicacao": "O mais-que-perfeito composto do indicativo se forma com o auxiliar 'ter' ou 'haver' no pretérito imperfeito mais o particípio: 'tinha havido' e 'havia havido' equivalem a 'houvera'. 'Era havido' e 'tinha sido havido' são construções passivas, e 'seja havido' está no subjuntivo.",
+   "conteudo_anterior": "O mais-que-perfeito do indicativo exprime ação passada anterior a outra também passada, e possui forma simples (\"cantara\", \"houvera\") e forma composta. A forma composta se constrói com os verbos auxiliares \"ter\" ou \"haver\" no pretérito imperfeito do indicativo seguidos do particípio do verbo principal (\"tinha cantado\", \"havia cantado\"). Formas com o verbo \"ser\" como auxiliar compõem a voz passiva e não correspondem ao mais-que-perfeito composto ativo.",
+   "texto": "t12"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-12",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "“conquanto lícito não seja raptar mulheres”; a forma dessa frase que modifica o seu sentido original é:",
+   "alternativas": {
+    "A": "ainda que lícito não seja raptar mulheres;",
+    "B": "apesar de lícito não ser raptar mulheres;",
+    "C": "mesmo que lícito não seja raptar mulheres;",
+    "D": "malgrado lícito não seja raptar mulheres;",
+    "E": "se lícito não é raptar mulheres."
+   },
+   "gabarito": "E",
+   "explicacao": "'Conquanto' é concessivo, equivalente a 'ainda que', 'apesar de', 'mesmo que' e 'malgrado', usados de A a D. Em E, 'se lícito não é' introduz uma condição (ou uma causa admitida), não uma concessão, e isso altera o sentido original.",
+   "conteudo_anterior": "\"Conquanto\" é conjunção subordinativa concessiva, equivalente a \"embora\", \"ainda que\", \"mesmo que\", \"apesar de\" e \"malgrado\". A oração concessiva indica um fato que, contrariando a expectativa, não impede o que se afirma na outra oração. As conjunções condicionais (\"se\", \"caso\", \"desde que\") expressam condição para algo acontecer, relação lógica diferente da concessão.",
+   "texto": "t12"
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-13",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“julgando-se ofendidos em sua honra”; essa frase do texto 3 poderia estar corretamente expressa numa oração desenvolvida por:",
+   "alternativas": {
+    "A": "após se julgarem ofendidos em sua honra;",
+    "B": "quando se julgaram ofendidos em sua honra;",
+    "C": "caso se tenham julgado ofendidos em sua honra;",
+    "D": "dado que se julgaram ofendidos em sua honra;",
+    "E": "por se julgarem ofendidos em sua honra."
+   },
+   "gabarito": "D",
+   "explicacao": "Os gregos fizeram guerra porque se julgaram ofendidos: a oração de gerúndio tem valor causal, e 'dado que se julgaram ofendidos' é sua forma desenvolvida, com conjunção e verbo flexionado. Em E ('por se julgarem') o valor é causal, mas a oração continua reduzida (de infinitivo); A e B dão valor temporal e C dá valor condicional.",
+   "conteudo_anterior": "A oração reduzida de gerúndio pode ter valores adverbiais variados: causa, tempo, modo, condição ou concessão, conforme o contexto. Para desenvolvê-la, identifica-se primeiro o valor semântico da relação com a oração principal e escolhe-se a conjunção correspondente (por exemplo \"porque\", \"já que\", \"dado que\", \"quando\", \"se\"), flexionando o verbo no tempo e modo adequados. Preposições com infinitivo (\"por se julgarem\") também podem exprimir causa, mas formam outra oração reduzida, não oração desenvolvida.",
+   "texto": "t12"
+  }
+ ]
+}

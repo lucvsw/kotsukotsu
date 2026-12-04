@@ -1,0 +1,537 @@
+{
+ "lote": "pt_057",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "TEXTO 2 - O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção. Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica. Os poderes públicos, inclusive o Judiciário, estão em dívida com a sociedade por conta da inobservância do estatuto em sua integralidade.\n\nReconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente. (Aloysio Nunes Ferreira, Época)."
+ },
+ "questoes": [
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-14",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de <u>outras</u> menos severas, como a <u>advertência</u>, a prestação de serviços à comunidade e a liberdade assistida, <u>que</u> (1) são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em <u>que</u> (2) <u>isso</u> não se justifica”.\n\nNesse segmento do texto 2, o elemento que NÃO estabelece coesão formal com nenhum termo anterior é:",
+   "alternativas": {
+    "A": "outras;",
+    "B": "advertência;",
+    "C": "que (1);",
+    "D": "que (2);",
+    "E": "isso."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-15",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção. Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica”.\n\nO adjetivo que, por sua tipologia, mostra um tipo diferente dos demais é:",
+   "alternativas": {
+    "A": "ignorada;",
+    "B": "previstas;",
+    "C": "severas;",
+    "D": "justa;",
+    "E": "generosa."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-16",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A frase abaixo em que está ausente qualquer processo de intensificação de adjetivos é:",
+   "alternativas": {
+    "A": "“O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa”;",
+    "B": "“...ainda largamente ignorada em suas medidas de proteção e promoção”;",
+    "C": "“Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência...”;",
+    "D": "“...a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas”;",
+    "E": "“...é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe o gráfico a seguir e destaque a afirmação que se coaduna com os dados apresentados.",
+   "alternativas": {
+    "A": "Países desenvolvidos apoiam a redução da maioridade penal;",
+    "B": "A segurança se consegue com a retirada de elementos perigosos das ruas;",
+    "C": "A lei brasileira é mais rígida que a de muitos outros países desenvolvidos;",
+    "D": "As dúvidas sobre a idade ideal de responsabilidade penal é visível;",
+    "E": "Países subdesenvolvidos pretendem ressocializar os delinquentes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17-1.png"
+   ]
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-18",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "No texto 2 aparece o seguinte segmento: “Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica”.\n\nSobre as sanções previstas, a afirmação correta é:",
+   "alternativas": {
+    "A": "as sanções estão dispostas, no texto, em ordem crescente de penalização;",
+    "B": "a internação aparece como menos grave do que a privação de liberdade;",
+    "C": "as sanções menos severas incluem a internação;",
+    "D": "as sanções aparecem citadas em ordem decrescente de rigor;",
+    "E": "as sanções citadas aparecem citadas aleatoriamente."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-19",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Reconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente”.\n\nOs termos que, se trocados de posição, acarretam modificação de sentido, são:",
+   "alternativas": {
+    "A": "o único remédio / o remédio único;",
+    "B": "população jovem / jovem população;",
+    "C": "determinados casos / casos determinados;",
+    "D": "punição mais eficaz / mais eficaz punição;",
+    "E": "Estatuto da Criança e do Adolescente / Estatuto do Adolescente e da Criança."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-20",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Entre as palavras abaixo, aquela que mostra uma formação distinta das demais é:",
+   "alternativas": {
+    "A": "promoção;",
+    "B": "proteção;",
+    "C": "internação;",
+    "D": "população;",
+    "E": "prevenção."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-21",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Reconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente”.\n\nNesse segmento do texto 2, o termo empregado em sentido conotativo (ou figurado) é:",
+   "alternativas": {
+    "A": "punição;",
+    "B": "remédio;",
+    "C": "violência;",
+    "D": "população;",
+    "E": "Estatuto."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-50",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação ao governo Lula (2003-2010), considere V para a(s) afirmativa(s) verdadeira(s) e F para a(s) falsa(s):\n\n( ) A redução da desigualdade de renda pode ser atribuída tanto às políticas sociais quanto ao crescimento econômico do período.\n\n( ) A promoção da política denominada “campeões nacionais” contribuiu para o aumento de incentivos ou subsídios estatais concedidos a grandes empresas.\n\n( ) O custo unitário do trabalho cresceu bastante no período, mesmo que à custa de uma desvalorização real do salário mínimo.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "V – V – V;",
+    "B": "V – V – F;",
+    "C": "V – F – F;",
+    "D": "F – V – F;",
+    "E": "F – F – V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-1",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir. “A boneca Marilu traz um vestido de baile, traz brincos nas orelhas, calça sapatos de salto alto, que podem ser retirados dos seus delicados pés, e um par de luvas longas. Seu cabelo é uma peruca, que pode ser trocada por outros modelos disponíveis na embalagem.” A função da descrição nesse texto é:",
+   "alternativas": {
+    "A": "informativa, caracterizando o ambiente onde se situa uma ação;",
+    "B": "argumentativa, atribuindo valor ao objeto descrito;",
+    "C": "metafórica, passando a imagem de uma outra realidade;",
+    "D": "explicativa, mostrando o funcionamento de um brinquedo;",
+    "E": "documental, fixando uma fase de brincadeiras infantis."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-2",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir. “Joaquim Carneiro nasceu em 1910, em Vila Nova, Portugal, uma pequena cidade onde seu pai possuía uma carpintaria de pequena importância, a qual pretendia deixar como herança ao filho único; mas as disposições que ele manifestou prematuramente para os estudos modificaram as expectativas paternas.” Sobre esse segmento, é correto afirmar que se trata de um texto:",
+   "alternativas": {
+    "A": "narrativo, com narrador onisciente;",
+    "B": "narrativo cujo narrador é personagem do relato;",
+    "C": "descritivo cujo objeto é um personagem;",
+    "D": "descritivo inserido numa narrativa;",
+    "E": "argumentativo cuja tese é o valor dos estudos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-3",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir. “Academia Brasileira de Letras (ABL) - É uma instituição literária brasileira fundada na cidade do Rio de Janeiro em 20 de julho de 1897 pelos escritores Machado de Assis, Lúcio de Mendonça, Inglês de Sousa, Olavo Bilac, Afonso Celso, Graça Aranha, Medeiros e Albuquerque, Joaquim Nabuco, Teixeira de Melo, Visconde de Taunay e Ruy Barbosa. É composta por quarenta membros efetivos e perpétuos (por isso alcunhados imortais) e por vinte sócios estrangeiros. Tem por objetivo o cultivo da língua portuguesa e da literatura brasileira. É-lhe reconhecido o mérito por esforços históricos em prol da unificação do idioma, do português brasileiro e do português europeu. A instituição é responsável pela edição de obras de grande valor histórico e literário, e atribui diversos prêmios literários. A ABL remonta ao final do século XIX, quando escritores e intelectuais brasileiros desejaram criar uma academia nacional nos moldes da Academia Francesa.” Com base no texto informativo acima, retirado da Wikipédia, a marca característica desse tipo de texto, que é destacada corretamente, é o(a):",
+   "alternativas": {
+    "A": "presença de apostos, que esclarecem termos anteriores: “por isso alcunhados imortais”;",
+    "B": "uso de conectores lógicos com valor explicativo: “esforços históricos em prol da unificação do idioma, do português brasileiro e do português europeu”;",
+    "C": "emprego de comparações explicativas: “escritores e intelectuais brasileiros desejaram criar uma academia nacional nos moldes da Academia Francesa”;",
+    "D": "repetição de informações: “A ABL remonta ao final do século XIX”;",
+    "E": "presença de termos relacionados por causa e consequência: “A instituição é responsável pela edição de obras de grande valor histórico e literário, e atribui diversos prêmios literários”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-4",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as opções abaixo há uma frase composta de duas orações; a opção em que a relação entre elas é de justaposição, ou seja, não mostra relação de coordenação ou subordinação, é:",
+   "alternativas": {
+    "A": "Político profissional jamais tem medo do escuro. Tem medo é da claridade;",
+    "B": "Um estadista é um político que se coloca a serviço da nação. Um político é um estadista que coloca a nação a seu serviço;",
+    "C": "Democracia é como nadar. Aprende-se praticando;",
+    "D": "Políticos são interessados em pessoas. Moscas são interessadas em cachorros;",
+    "E": "A democracia é bonita na teoria. Na prática, é uma falácia."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-5",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os artigos definidos indicam uma realidade conhecida; a frase abaixo em que o artigo sublinhado acompanha uma realidade que é do conhecimento do leitor ou ouvinte, não por seu conhecimento de mundo, mas por ter sido mencionado antes, é:",
+   "alternativas": {
+    "A": "Alguns indígenas aproximaram-se da canoa, mas a um pedido do comandante, <u>os</u> índios se afastaram;",
+    "B": "O carro entrou no estacionamento do prédio com <u>os</u> faróis acesos;",
+    "C": "O dicionário tinha <u>as</u> páginas amareladas por ser antigo;",
+    "D": "Quando os piratas esconderam o imenso tesouro na ilha, não esperavam que a riqueza fosse atrair <u>a</u> atenção de outros navegantes;",
+    "E": "Um baralho é um objeto interessante e <u>as</u> figuras nele inseridas mostram valor histórico."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-6",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a seguinte frase argumentativa: “Você não é um ser humano em busca de uma experiência espiritual. Você é um ser espiritual imerso em uma experiência humana”. (Teilhard de Chardin) Sobre a estruturação desse pensamento, é correto afirmar que ele:",
+   "alternativas": {
+    "A": "mostra duas teses em sequência, sem a apresentação de qualquer argumento;",
+    "B": "apresenta uma tese oposta, seguida de uma tese própria, sem a inclusão de argumentos;",
+    "C": "traz uma tese antecedida de um argumento, apoiado na autoridade de seu autor, um famoso filósofo;",
+    "D": "parte de uma negação para uma afirmação, empregando termos antônimos nessa oposição;",
+    "E": "constrói o texto com uma premissa inicial, seguida de uma conclusão"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-7",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe as seguintes frases, retiradas de um dicionário de citações: “Para você sua religião e para mim minha religião” (Alcorão) “Deus não tem religião” (Gandhi) “Se o mundo fosse bom, o dono morava nele” (anônimo) Considerando as frases acima, a afirmação adequada sobre esse tipo de texto é:",
+   "alternativas": {
+    "A": "as frases mostram predominantemente um tom satírico;",
+    "B": "os autores das frases dão autoridade ao que é dito;",
+    "C": "os emissores das citações são intelectuais conhecidos;",
+    "D": "o conteúdo das frases é sempre de preceitos morais;",
+    "E": "os receptores das citações são indeterminados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-8",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O pensamento cuja estruturação é <u>diferente</u> das demais por não apresentar uma oposição entre as orações é:",
+   "alternativas": {
+    "A": "Na paz os filhos enterram seus pais, na guerra os pais enterram seus filhos;",
+    "B": "Ou a guerra é obsoleta ou os homens o são;",
+    "C": "A vitória tem mil pais, mas a derrota é órfã;",
+    "D": "O revolucionário bem-sucedido é um estadista, o malsucedido é um criminoso;",
+    "E": "Os cidadãos têm medo do futuro. Os políticos têm medo do passado."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-9",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Quatro das opções abaixo mostram um termo sublinhado, pronome ou advérbio; a frase em que ocorre valor interrogativo (interrogação indireta) desse termo, é:",
+   "alternativas": {
+    "A": "Procura-se telepata. Você sabe <u>como</u> se inscrever;",
+    "B": "Oração é quando você fala com Deus, meditação é <u>quando</u> você escuta Deus;",
+    "C": "Homens não rejeitam a Bíblia porque ela contradiz a si mesma, mas <u>porque</u> ela os contradiz;",
+    "D": "Uma escola dominical é uma prisão <u>onde</u> as crianças pagam penitência pela consciência pecadora de seus pais;",
+    "E": "Os pecadores estão tão distantes de Deus que não sabem nem mesmo <u>que</u> pedidos lhe fazer."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-10",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um adesivo de carro mostrava a frase a seguir. “Eu acredito na vida antes da morte.” A afirmação adequada à estruturação e ao significado dessa frase é:",
+   "alternativas": {
+    "A": "trata-se de uma frase argumentativa, com uma tese e argumentos que a defendem;",
+    "B": "mostra uma posição ideológica favorável à crença tradicional de que há vida após a morte;",
+    "C": "apresenta um caráter humorístico, valorizando a riqueza material;",
+    "D": "indica uma visão realista da vida humana, desprezando valores espirituais;",
+    "E": "faz uma referência implícita aos numerosos acidentes de trânsito."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-11",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir. “Não se surpreenda se o verão deste ano for muito rigoroso. A última vez em que o verão foi muito quente ocorreu há doze anos e a vez anterior também ocorreu doze anos antes. Prepare- se, portanto, para o calor!” A opção que indica um meio eficiente de apoiar a argumentação acima é:",
+   "alternativas": {
+    "A": "um gráfico mostrando as temperaturas médias do verão nos últimos onze anos;",
+    "B": "um gráfico que compare as temperaturas deste verão com as dos últimos 36 meses;",
+    "C": "um gráfico com as temperaturas médias dos verões dos últimos 36 anos;",
+    "D": "as previsões meteorológicas trazidas pelos noticiários especializados;",
+    "E": "uma discussão sobre os elementos causadores dos verões mais rigorosos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-12",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir. “Nos Estados Unidos, aumentar o limite de velocidade de 80 km para 100 km nas rodovias interestaduais é muito perigoso e eleva o número de acidentes fatais. Cada vez em que foi aumentado esse limite nas rodovias, o número de mortes também cresceu. O Estado do Maine, por exemplo, aumentou o limite de velocidade para 100 km em novembro último, e em dezembro ocorreram mais acidentes que em todos os demais meses desse mesmo ano. O número de mortos em dezembro e em janeiro seguinte foi 18% maior do que no mês de novembro.” Entre as críticas abaixo sobre a argumentação apresentada nesse pequeno texto, a única <u>impertinente</u> é:",
+   "alternativas": {
+    "A": "não foi explicado o porquê de a limitação de velocidade anterior ser de 80 km;",
+    "B": "não foi explicitado se o número de acidentes no Maine se refere às rodovias interestaduais ou a todas as rodovias;",
+    "C": "há festas importantes no Maine que atraem muitos turistas nessa época, que não foram consideradas;",
+    "D": "são apresentadas unicamente as estatísticas de um estado;",
+    "E": "atribui-se unicamente à velocidade o aumento do número de mortes, esquecendo-se de outros motivos."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-13",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir. “Durante anos, nos Estados Unidos, houve alertas contra os perigos da obesidade. Para satisfazer as necessidades daqueles que cuidam da linha de maneira draconiana, os fabricantes de alimentos lotaram as prateleiras dos supermercados de produtos com baixa ou nenhuma gordura. Entretanto, nos dias atuais, alguns estudos apontam exatamente esses alimentos como causa da obesidade americana. Como esses alimentos não trazem saciedade aos consumidores, isso os leva a comer mais. Daí que as pessoas sejam levadas a consumir um pacote inteiro de batatas fritas com baixa ou nenhuma gordura enquanto teria comido somente metade de um pacote de fritas clássicas.” A conclusão mais coerente para esse parágrafo é:",
+   "alternativas": {
+    "A": "evitar os produtos com 0% de gordura, mas privilegiar os naturais;",
+    "B": "as batatas fritas, com gordura ou não, são prejudiciais para a saúde;",
+    "C": "a chave para manter a linha é evitar comer de maneira compulsiva;",
+    "D": "comeremos menos se a comida não for com baixa ou nenhuma gordura;",
+    "E": "a comida industrializada deveria ser retirada dos supermercados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-14",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A frase abaixo que exemplifica o raciocínio indutivo é:",
+   "alternativas": {
+    "A": "Marcos sobe na mesa, Filipe não trouxe seu material de aula, Márcia discute com as amigas: é a baderna na escola atual;",
+    "B": "Os alunos desta sala devem fazer os deveres e como você é aluno, deve fazer também;",
+    "C": "Os meninos da minha idade ficam na rua até as 22h, eu também quero ficar na rua até essa hora;",
+    "D": "Os adjetivos concordam em gênero e número com os substantivos e, assim, o termo correto é “meninos atenciosos”;",
+    "E": "O roubo é punido com prisão e por isso ele foi preso."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-15",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O item abaixo que mostra um raciocínio <u>inadequado</u> é:",
+   "alternativas": {
+    "A": "Os mamíferos são animais / A baleia é um mamífero / A baleia é um animal;",
+    "B": "Se Heitor perder o ônibus, ele vai chegar atrasado / Heitor chegou atrasado / Heitor perdeu o ônibus;",
+    "C": "A tevê fica acesa ou apagada / A tevê não está apagada / A tevê está acesa;",
+    "D": "Todos os computadores têm teclas / Isso que aí está é um computador / Isso que aí está tem teclas;",
+    "E": "Toda instituição humana é imperfeita / As formas de governo são instituições humanas / As formas de governo são imperfeitas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-16",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A frase que mostra um <u>problema</u> de construção por haver trocado o emprego entre dois parônimos, é:",
+   "alternativas": {
+    "A": "Houve uma enorme afluência de público no dia da inauguração (afluência / influência);",
+    "B": "O fogo consumiu todos os produtos do galpão (consumiu / consumou);",
+    "C": "O reitor da universidade é considerado uma pessoa eminente (eminente / iminente);",
+    "D": "O médico, pela infecção, lhe havia prescrito antibióticos (prescrito / proscrito);",
+    "E": "Havia dormido mal e estava com humor pouco social (social / sociável)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

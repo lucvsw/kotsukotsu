@@ -1,0 +1,1481 @@
+{
+ "instrucoes": "Para cada questão, escreva `conteudo`: a matéria que a pessoa precisa saber para responder, mostrada num botão\nANTES da resposta. De 2 a 5 frases, no nível que a questão cobra (nem aula completa, nem só um rótulo): o conceito,\na regra ou o método, com o dispositivo legal quando houver. NÃO revele o gabarito nem julgue o item ou as\nalternativas: quem lê ainda vai responder. Use a `explicacao` (que já confere o gabarito) como base, sem copiá-la.\nSe houver `atualizada`, a questão é desatualizada: explique a regra vigente. Fórmulas em LaTeX entre \\( e \\) (em destaque, entre \\[ e \\]); \"$\" não delimita fórmula, porque o app lê R$ como moeda.\nGrave ct_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "questoes": [
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-38",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "Os efeitos da anulação de um ato administrativo, como regra, retroagem ao momento do surgimento do ato.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A anulação retira o ato por ilegalidade e, como regra, produz efeitos retroativos (ex tunc), alcançando o ato desde sua origem, ressalvados os direitos de terceiros de boa-fé (Súmula 473 do STF; art. 53 da Lei 9.784/1999). A revogação, por conveniência e oportunidade, só produz efeitos para o futuro (ex nunc). O item está certo."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-39",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Distinguir hipóteses de inexigibilidade e de dispensa de licitação previstas em lei (Lei 14.133/2021, Lei 8.666/1993 ou Lei 13.303/2016)",
+   "enunciado": "Cabe contratação direta de fornecedor da administração pública, mediante dispensa de licitação, quando a competição for inviável para o objeto do contrato.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo art. 74 da Lei 14.133/2021, é inexigível a licitação quando inviável a competição. A dispensa (art. 75) ocorre em hipóteses taxativas em que a competição seria possível, mas a lei autoriza não licitar. O item troca inexigibilidade por dispensa, por isso está errado."
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-43",
+   "materia_topico": "Ética e Legislação > Código de ética e conduta",
+   "molde": "Julgar a literalidade de regra deontológica, dever ou vedação de código de ética do servidor público (Decreto 1.171/1994 e códigos equivalentes)",
+   "enunciado": "Em regra, os servidores civis federais devem velar pela publicidade dos atos administrativos, como requisito de eficácia dos atos e como dever ético.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O item VII das regras deontológicas do Decreto 1.171/1994 diz que, salvo casos de segurança nacional, investigações policiais ou interesse superior do Estado preservados em processo sigiloso, a publicidade de qualquer ato administrativo constitui requisito de eficácia e moralidade, e sua omissão compromete eticamente quem a negar. Daí o dever ético de velar pela publicidade, ressalvadas as exceções ('em regra'), como afirma o item."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-36",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar características (natureza jurídica, criação, regime de bens e de pessoal, prerrogativas) das entidades da administração indireta",
+   "enunciado": "Os bens das autarquias são, invariavelmente, de natureza pública, bem como impenhoráveis e inalienáveis.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Os bens das autarquias são públicos, por pertencerem a pessoa jurídica de direito público (art. 98 do Código Civil), e são impenhoráveis, com execução pelo regime de precatórios. Mas a inalienabilidade não é absoluta: os bens dominicais, ou os desafetados, podem ser alienados observadas as exigências da lei (arts. 100 e 101 do CC). O advérbio 'invariavelmente' torna o item errado."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-37",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "A fim de evitar que servidor público submetido a processo administrativo disciplinar (PAD) interfira no curso do referido processo, a lei autoriza o seu afastamento do exercício do cargo até a conclusão do PAD.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 147 da Lei 8.112/1990 autoriza o afastamento preventivo do servidor como medida cautelar, para que não influa na apuração, pelo prazo de até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo, findo o qual cessam seus efeitos, ainda que o processo não tenha terminado. O item erra ao dizer que o afastamento vai até a conclusão do PAD."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-38",
+   "materia_topico": "Direito Administrativo > Princípios da administração pública",
+   "molde": "Julgar o conteúdo, o alcance ou a aplicação de princípio da administração pública, expresso ou implícito",
+   "enunciado": "Em razão do princípio da indisponibilidade do interesse público, os direitos geridos por administradores públicos são, em regra, inalienáveis e indisponíveis.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo princípio da indisponibilidade do interesse público, o administrador não é dono dos bens e interesses que gere: atua em nome da coletividade e só pode deles dispor nos termos da lei. Por isso, em regra, esses direitos são inalienáveis e indisponíveis, como diz o item, que ressalva com 'em regra' as hipóteses legais de disposição."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-39",
+   "materia_topico": "Ética e Legislação > Acesso à informação e LGPD",
+   "molde": "Identificar regra da LGPD (Lei 13.709/2018) sobre a ANPD, o CNPD, direitos do titular ou tratamento de dados pessoais",
+   "enunciado": "Nos termos da LGPD, dados pessoais sensíveis, como os relativos à saúde e à vida sexual do titular, podem ser tratados para fins sanitários.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Dados sobre saúde e vida sexual são dados pessoais sensíveis (art. 5º, II, da LGPD). O art. 11, II, admite seu tratamento sem consentimento em hipóteses como a tutela da saúde, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária (alínea f), e o art. 13 trata dos estudos em saúde pública. Logo, podem ser tratados para fins sanitários, como diz o item."
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-40",
+   "materia_topico": "Ética e Legislação > Código de ética e conduta",
+   "molde": "Julgar a literalidade de regra deontológica, dever ou vedação de código de ética do servidor público (Decreto 1.171/1994 e códigos equivalentes)",
+   "enunciado": "O ato de servidor público federal permitir que usuários aguardem atendimento por tempo excessivo é caracterizado pelo referido código de ética não só como infração ética, mas também como ação causadora de dano moral.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O item X das regras deontológicas do Decreto 1.171/1994 diz que deixar qualquer pessoa à espera de solução, permitindo a formação de longas filas ou outro atraso na prestação do serviço, não caracteriza apenas atitude contra a ética ou ato de desumanidade, mas principalmente grave dano moral aos usuários. O item reproduz essa ideia."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-21",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Identificar regra da Lei 14.133/2021 sobre a instrução, a formalização ou a publicidade do processo de contratação direta",
+   "enunciado": "Caso um órgão público necessite adquirir, por inexigibilidade de licitação, equipamentos de informática, o processo de contratação deverá ser obrigatoriamente instruído, entre outros, com",
+   "alternativas": {
+    "A": "documento que comprove que o fornecedor não foi condenado por qualquer infração.",
+    "B": "pesquisa de mercado que avalie o preço proposto.",
+    "C": "a razão da escolha do contratado.",
+    "D": "atestado de conformidade.",
+    "E": "a comprovação de o fornecedor já ter vencido licitação do órgão contratante."
+   },
+   "gabarito": "C",
+   "explicacao": "O art. 72 da Lei 14.133/2021 lista os documentos que devem instruir o processo de contratação direta, inclusive por inexigibilidade: entre eles, a razão da escolha do contratado (inciso VI), a justificativa de preço (VII), a estimativa de despesa, os pareceres e a comprovação de habilitação. A razão da escolha (C) está no rol. As demais não são exigências legais: a lei não pede prova de que o fornecedor já venceu licitação do órgão (E) nem certidão de que nunca foi condenado por qualquer infração (A), e a 'pesquisa de mercado' (B) não é obrigatória, pois a estimativa e a justificativa de preço podem se apoiar em outros parâmetros (art. 23, § 4º)."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-22",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Identificar o atributo do ato administrativo (presunção de legitimidade, imperatividade, autoexecutoriedade, tipicidade) presente em situação hipotética",
+   "enunciado": "Um servidor público aplicou uma multa a uma empresa por esta não seguir as determinações contidas em determinado contrato. A empresa contestou a multa, alegando que o servidor público não tinha a competência para aplicar sanções administrativas. Nessa situação hipotética, entre os atributos do ato administrativo, aquele que garante que a multa aplicada pelo servidor público será considerada válida até prova em contrário é a",
+   "alternativas": {
+    "A": "presunção de legitimidade.",
+    "B": "autoexecutoriedade.",
+    "C": "imperatividade.",
+    "D": "vinculação.",
+    "E": "discricionariedade."
+   },
+   "gabarito": "A",
+   "explicacao": "A presunção de legitimidade faz o ato administrativo ser tido como válido e conforme a lei até prova em contrário, cabendo ao interessado demonstrar o vício; por isso a multa vale enquanto a empresa não provar a incompetência do servidor (A). Autoexecutoriedade é a possibilidade de executar o ato sem ordem judicial, e imperatividade é a imposição a terceiros independentemente de concordância; vinculação e discricionariedade não são atributos, mas graus de liberdade na prática do ato."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-23",
+   "materia_topico": "Direito Administrativo > Controle da administração",
+   "molde": "Julgar afirmação sobre espécies, alcance ou limites do controle da administração pública (administrativo, legislativo, judicial)",
+   "enunciado": "O controle judicial da administração pública, que tem por objetivo assegurar a legalidade dos atos administrativos,",
+   "alternativas": {
+    "A": "é exercido de ofício pelo Poder Judiciário, independentemente de provocação.",
+    "B": "pode anular ato administrativo ilegal, mas não substituí-lo por outro.",
+    "C": "pode anular atos administrativos por conveniência e oportunidade.",
+    "D": "pode apreciar a legalidade e o mérito dos atos administrativos.",
+    "E": "não pode anular atos administrativos praticados com abuso de poder."
+   },
+   "gabarito": null,
+   "explicacao": "Questão anulada. Pela doutrina clássica, o controle judicial depende de provocação (A errada), recai sobre a legalidade e não sobre conveniência e oportunidade (C errada), alcança atos praticados com abuso de poder (E errada) e permite anular o ato ilegal, mas não substituí-lo por outro (B, provável resposta). A anulação provavelmente decorreu de D: a jurisprudência admite que o Judiciário examine a razoabilidade e a proporcionalidade, ou seja, os limites do mérito, o que tornava a alternativa defensável e a questão com mais de uma resposta."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-28",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Distinguir hipóteses de inexigibilidade e de dispensa de licitação previstas em lei (Lei 14.133/2021, Lei 8.666/1993 ou Lei 13.303/2016)",
+   "enunciado": "Determinada sociedade de economia mista pretende realizar as seguintes contratações.",
+   "alternativas": {
+    "A": "contratação de associação de pessoas com deficiência física, sem fins lucrativos e de comprovada idoneidade, para a prestação de serviços com preço compatível com o praticado no mercado",
+    "B": "contratação de remanescente de obra, em consequência de rescisão contratual, atendida a ordem de classificação da licitação anterior e aceitas as mesmas condições do contrato encerrado por rescisão, inclusive quanto ao preço, devidamente corrigido",
+    "C": "contratação de serviço técnico especializado em treinamento e aperfeiçoamento de pessoal com empresa de notória especialização, em situação caracterizada por inviabilidade de competição Nessa situação hipotética, nos termos da Lei n.º 13.303/2016, será dispensável a realização de licitação A na contratação C somente. B nas contratações A e B somente. C nas contratações B e C somente.",
+    "D": "nas contratações A e C somente.",
+    "E": "nas contratações A, B e C."
+   },
+   "gabarito": "B",
+   "explicacao": "Na Lei 13.303/2016, são casos de licitação dispensável a contratação de associação de pessoas com deficiência física, sem fins lucrativos, com preço compatível com o mercado (art. 29), e a contratação de remanescente de obra após rescisão, respeitada a ordem de classificação e as mesmas condições (art. 29, VI). Já o serviço técnico especializado com empresa de notória especialização, havendo inviabilidade de competição, é hipótese de inexigibilidade (art. 30, II). Logo, a dispensa vale só para as contratações A e B (opção B)."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-29",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar a literalidade de dispositivo de lei setorial aplicada pelo órgão sobre organização, direitos dos usuários ou atribuições",
+   "enunciado": "Conforme a Resolução n.º 2/2010 da Agência de Regulação do Estado da Paraíba (ARPB), a pessoa física responsável legal de imóvel situado em logradouro que não disponha dos serviços de abastecimento de água e esgotamento sanitário é denominada usuário",
+   "alternativas": {
+    "A": "factível.",
+    "B": "fictício.",
+    "C": "temporário.",
+    "D": "veranista.",
+    "E": "potencial."
+   },
+   "gabarito": "E",
+   "explicacao": "Nas normas de saneamento, como a Resolução ARPB 2/2010, o usuário potencial é o responsável por imóvel situado em logradouro que não dispõe dos serviços de abastecimento de água e de esgotamento sanitário (E). Ele se distingue do usuário factível, cujo imóvel está em logradouro servido pelas redes, mas ainda não ligado a elas."
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-30",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar a literalidade de dispositivo de lei setorial aplicada pelo órgão sobre infrações, licenças, requisitos ou sanções",
+   "enunciado": "De acordo com a Resolução n.º 1/2012 da ARPB, constitui conduta sujeita à imposição da penalidade de multa I deixar de prover as áreas de risco, definidas na legislação, com a instalação de sinalizadores e avisos de advertência, de forma adequada à visualização de terceiros. II deixar de manter normas e instruções de operação atualizadas para a operação e manutenção dos sistemas de abastecimento de água e de esgotamento sanitário. III deixar de disponibilizar aos usuários estrutura de atendimento adequada, que lhes possibilite fácil acesso à prestadora dos serviços. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Apenas o item II está certo.",
+    "B": "Apenas o item III está certo.",
+    "C": "Apenas os itens I e II estão certos.",
+    "D": "Apenas os itens I e III estão certos.",
+    "E": "Todos os itens estão certos."
+   },
+   "gabarito": "B",
+   "explicacao": "Segundo o gabarito oficial, apenas a conduta III (não disponibilizar aos usuários estrutura de atendimento adequada) está sujeita a multa na Resolução ARPB 1/2012. As condutas I e II, ligadas à sinalização de áreas de risco e à atualização de normas de operação, estariam em outro grupo de infrações, com penalidade diversa (provavelmente advertência). A questão exige memorizar a gradação das infrações da resolução."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-16",
+   "materia_topico": "Ética e Legislação > Código de ética e conduta",
+   "molde": "Julgar a literalidade de regra deontológica, dever ou vedação de código de ética do servidor público (Decreto 1.171/1994 e códigos equivalentes)",
+   "enunciado": "O servidor público que tenha conhecimento de qualquer fato contrário ao interesse público deverá comunicá-lo, no prazo de 24 horas, ao seu superior, não cabendo, entretanto, em respeito à hierarquia, àquele exigir deste tomada de providências.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Entre os deveres do servidor (item XIV, m, do Decreto 1.171/1994) está o de comunicar imediatamente a seus superiores todo e qualquer ato ou fato contrário ao interesse público, exigindo as providências cabíveis. O item erra duas vezes: inventa o prazo de 24 horas e nega o dever de exigir providências."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-19",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Classificar conduta descrita entre as espécies de ato de improbidade (enriquecimento ilícito, lesão ao erário, violação de princípios)",
+   "enunciado": "Pratica ato de improbidade administrativa que causa prejuízo ao erário o agente público que, de forma dolosa e durante o exercício de suas atividades, presta consultoria a pessoa jurídica cujo interesse possa ser amparado por sua ação no exercício de suas atribuições.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Exercer atividade de consultoria ou assessoramento para pessoa física ou jurídica que tenha interesse suscetível de ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente, durante a atividade, é ato de improbidade que importa enriquecimento ilícito (art. 9º, VIII, da Lei 8.429/1992). O item o enquadra como lesão ao erário (art. 10), por isso está errado."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-20",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Classificar conduta descrita entre as espécies de ato de improbidade (enriquecimento ilícito, lesão ao erário, violação de princípios)",
+   "enunciado": "Se um gestor público utiliza, dolosamente, os serviços de servidor a ele subordinado, responsável pela manutenção predial do órgão público em que ambos trabalham, em reparos em sua residência particular, então, nessa situação, a conduta do gestor público constitui ato de improbidade administrativa que configura enriquecimento ilícito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 9º, IV, da Lei 8.429/1992 tipifica como enriquecimento ilícito utilizar, em obra ou serviço particular, o trabalho de servidores, empregados ou terceiros contratados pelas entidades públicas. O gestor que, dolosamente, usa o servidor da manutenção para reparos em sua casa se enquadra nesse inciso, como afirma o item."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-42",
+   "materia_topico": "Direito Administrativo > Poderes administrativos",
+   "molde": "Julgar afirmação sobre conceito, alcance ou limites dos poderes administrativos (hierárquico, disciplinar, regulamentar, de polícia)",
+   "enunciado": "Considera-se manifestação do poder hierárquico a faculdade de a administração pública punir internamente infrações praticadas por seus servidores e demais pessoas sujeitas à disciplina administrativa de seus órgãos e serviços.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A faculdade de punir internamente as infrações de servidores e demais pessoas sujeitas à disciplina administrativa é a definição clássica do poder disciplinar (Hely Lopes Meirelles). O poder hierárquico é o de distribuir e escalonar funções, ordenar, fiscalizar, delegar e avocar. O item troca um poder pelo outro."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-43",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "A administração pública tem a prerrogativa de revogar ato administrativo ao identificar que ele tenha sido praticado com ilegalidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A Administração deve anular seus atos eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade (art. 53 da Lei 9.784/1999; Súmula 473 do STF). Diante de ilegalidade, a medida é a anulação, não a revogação, por isso o item está errado."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-44",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "Presunção de legitimidade, imperatividade e autoexecutoriedade são atributos do ato administrativo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A doutrina aponta como atributos do ato administrativo a presunção de legitimidade (e veracidade), a imperatividade e a autoexecutoriedade; parte dela acrescenta a tipicidade (Di Pietro). O item lista atributos reconhecidos, sem dizer que são os únicos, e por isso está certo."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-45",
+   "materia_topico": "Direito Administrativo > Controle da administração",
+   "molde": "Julgar afirmação sobre espécies, alcance ou limites do controle da administração pública (administrativo, legislativo, judicial)",
+   "enunciado": "Conforme a doutrina clássica, a supervisão ministerial constitui mecanismo de controle interno da administração pública aplicável às entidades da administração pública indireta.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Item anulado. A supervisão ministerial (arts. 19 a 26 do Decreto-lei 200/1967) é o controle finalístico, ou tutela, que a administração direta exerce sobre as entidades da indireta. A doutrina diverge sobre sua classificação: há quem a trate como controle interno, por ocorrer dentro do Poder Executivo, e quem a trate como controle externo ou 'interno exterior', por se dar entre pessoas jurídicas distintas. A referência genérica à 'doutrina clássica' tornou o item ambíguo, motivo provável da anulação."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-46",
+   "materia_topico": "Direito Administrativo > Princípios da administração pública",
+   "molde": "Julgar o conteúdo, o alcance ou a aplicação de princípio da administração pública, expresso ou implícito",
+   "enunciado": "Haja vista a imperatividade de estrita observância da legalidade no âmbito da administração pública, os princípios que a regem devem ser expressos na legislação, não se admitindo a aplicação de princípios implícitos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Além dos princípios expressos no art. 37, caput, da CF (legalidade, impessoalidade, moralidade, publicidade e eficiência), a administração se submete a princípios implícitos ou reconhecidos, como a supremacia e a indisponibilidade do interesse público, a razoabilidade, a proporcionalidade e a segurança jurídica, aplicados pela doutrina e pela jurisprudência. A legalidade não exige que todo princípio esteja escrito, por isso o item está errado."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-47",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar características (natureza jurídica, criação, regime de bens e de pessoal, prerrogativas) das entidades da administração indireta",
+   "enunciado": "Embora tanto as autarquias quanto as empresas públicas integrem a administração pública indireta, aquelas são pessoas jurídicas de direito público, ao passo que estas são pessoas jurídicas de direito privado.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Autarquias e empresas públicas integram a administração indireta (art. 4º, II, do Decreto-lei 200/1967). A autarquia é pessoa jurídica de direito público, criada por lei, enquanto a empresa pública é pessoa jurídica de direito privado, cuja criação é autorizada por lei (art. 5º do DL 200/1967; art. 3º da Lei 13.303/2016; art. 37, XIX, da CF). O item está certo."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-48",
+   "materia_topico": "Direito Administrativo > Serviços públicos, concessões e PPPs",
+   "molde": "Julgar regra da Lei 8.987/1995 sobre concessão ou permissão de serviço público (conceitos, licitação, subconcessão, garantias, fiscalização, extinção)",
+   "enunciado": "Considera-se concessão de serviço público a delegação de sua prestação, mediante licitação, por meio de contrato administrativo ou a título precário, a pessoa jurídica ou consórcio de empresas que demonstrem capacidade para seu desempenho, por sua conta e risco.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 2º, II, da Lei 8.987/1995 define a concessão como delegação, mediante licitação na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou consórcio de empresas, por sua conta e risco e por prazo determinado. A delegação 'a título precário' é característica da permissão (art. 2º, IV), que também admite pessoa física. O item mistura os dois institutos."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-49",
+   "materia_topico": "Ética e Legislação > Acesso à informação e LGPD",
+   "molde": "Identificar regra da LGPD (Lei 13.709/2018) sobre a ANPD, o CNPD, direitos do titular ou tratamento de dados pessoais",
+   "enunciado": "Haja vista a necessidade de proteção de crianças e de adolescentes, o tratamento de seus dados é, em regra, vedado, sendo possível apenas quando houver o consentimento específico e em destaque dado por ambos os pais ou pelo responsável legal.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 14 da LGPD não veda o tratamento de dados de crianças e adolescentes: exige que seja feito no seu melhor interesse. Para crianças, o § 1º exige consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal, e o § 3º admite exceções (contato com os pais, proteção da criança). O item erra ao dizer que o tratamento é vedado em regra e que o consentimento deve vir de ambos os pais."
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-50",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "Os atos administrativos que apresentem defeitos sanáveis podem ser convalidados pela própria administração pública em decisão na qual se evidencie a ausência de lesão ao interesse público ou de prejuízo a terceiros.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 55 da Lei 9.784/1999 permite que a própria Administração convalide atos com defeitos sanáveis em decisão na qual se evidencie que não acarretam lesão ao interesse público nem prejuízo a terceiros. O item parafraseia o dispositivo e está certo."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-17",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar a literalidade de dispositivo de lei setorial aplicada pelo órgão sobre organização, direitos dos usuários ou atribuições",
+   "enunciado": "Se um órgão público tiver interesse em contratar a EBSERH para realizar atividades relacionadas ao objeto social da empresa, a licitação será dispensada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 5º da Lei 12.550/2011, que autorizou a criação da EBSERH, dispõe que é dispensada, no âmbito dos órgãos e entidades da administração pública, a licitação para contratar a EBSERH para realizar atividades relacionadas ao seu objeto social. O item reproduz o dispositivo."
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-25",
+   "materia_topico": "Ética e Legislação > Diversidade, inclusão e direitos humanos",
+   "molde": "Julgar a literalidade de dispositivo de estatuto ou lei de proteção de grupos vulneráveis (pessoa com deficiência, idoso, igualdade racial)",
+   "enunciado": "Em processos seletivos para ingresso nos cursos oferecidos pelas instituições de ensino superior, o candidato com deficiência terá direito à disponibilização de provas em formatos acessíveis à sua necessidade, sendo vedada a concessão de dilatação de tempo para a realização de tais provas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 30 da Lei 13.146/2015 (Estatuto da Pessoa com Deficiência) garante, nos processos seletivos das instituições de ensino superior, a disponibilização de provas em formatos acessíveis (inciso IV) e também a dilação de tempo, conforme a demanda do candidato, na prova e nas atividades acadêmicas, mediante prévia solicitação e comprovação da necessidade (inciso V). O item erra ao dizer que a dilação é vedada."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-33",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre remuneração, teto, piso ou vantagens do servidor público (estatuto e Constituição)",
+   "enunciado": "O limite remuneratório máximo dos servidores do Poder Executivo do estado de Alagoas é a remuneração do governador do estado, ao passo que o limite inferior dos cargos de carreira corresponde ao salário mínimo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O gabarito considera o item errado à luz da Lei estadual 5.247/1991. Pela Constituição, o teto no Executivo estadual é o subsídio do governador (art. 37, XI) e nenhum servidor recebe remuneração inferior ao salário mínimo (arts. 7º, IV, e 39, § 3º). O erro provável está na transposição do texto do estatuto, editado em 1991 nos moldes da redação original da Lei 8.112/1990, que fixava como limite máximo no Executivo a remuneração de ministros (no estado, secretários) e cujo piso se referia ao vencimento, não ao 'limite inferior dos cargos de carreira'."
+  },
+  {
+   "id": "CEB-FAPEAL_26-364DD8751E3B0065D4AEBA66D4B0449C5CB4AB8A0DA9E3ECFE124BA2DBF5FE70-34",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "Denomina-se acesso a designação de servidor de carreira para exercer função de direção, chefia ou assessoramento.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Segundo o gabarito, a Lei estadual 5.247/1991 chama de acesso a designação de servidor de carreira para exercer função de direção, chefia ou assessoramento. Atenção: o termo tem sentido próprio nesse estatuto. Na redação original da Lei 8.112/1990, 'acesso' e 'ascensão' eram formas de provimento por passagem a cargo de outra carreira, depois afastadas pelo STF por violarem o concurso público (art. 37, II, da CF; Súmula Vinculante 43)."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-21",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "o ato de improbidade praticado por José teve natureza dolosa, uma vez que não se admite conduta culposa para a configuração de ato administrativo que gere prejuízo ao erário.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na data dos fatos (2017) e da prova (2018), o art. 10 da Lei 8.429/1992 punia como improbidade a lesão ao erário causada por 'ação ou omissão, dolosa ou culposa'. Era a única espécie que admitia culpa; enriquecimento ilícito e violação de princípios exigiam dolo. Por isso não se podia afirmar que o ato de José foi necessariamente doloso, e o item está errado.",
+   "atualizada": {
+    "enunciado": "o ato de improbidade praticado por José teve natureza dolosa, uma vez que não se admite conduta culposa para a configuração de ato de improbidade administrativa que cause prejuízo ao erário.",
+    "gabarito": "C"
+   }
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-22",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "com a demissão de José, ocorreu a vacância do cargo público que ele ocupava, sendo possível, por interesse da administração, a redistribuição do cargo vago para outro órgão do mesmo poder.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A demissão é uma das hipóteses de vacância (art. 33, II, da Lei 8.112/1990). A redistribuição é o deslocamento de cargo efetivo, ocupado ou vago, para outro órgão ou entidade do mesmo Poder, com prévia apreciação do órgão central do SIPEC, observado, entre outros requisitos, o interesse da administração (art. 37, I). O item está certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-23",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre a responsabilidade civil, penal e administrativa do servidor e a independência das instâncias",
+   "enunciado": "José não poderá ser responsabilizado pelo ato de improbidade administrativa que praticou nas esferas civil e penal, uma vez que já foi apenado administrativamente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições, e as sanções podem cumular-se, sendo independentes entre si (arts. 121 e 125 da Lei 8.112/1990). A Lei 8.429/1992 também prevê suas sanções independentemente das sanções penais, civis e administrativas (art. 12). A punição administrativa não impede a responsabilização nas demais esferas, por isso o item está errado."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-24",
+   "materia_topico": "Ética e Legislação > Código de ética e conduta",
+   "molde": "Julgar a literalidade de regra deontológica, dever ou vedação de código de ética do servidor público (Decreto 1.171/1994 e códigos equivalentes)",
+   "enunciado": "em razão de sua conduta, José atentou contra os princípios da moralidade e da legalidade, além de não ter cumprido seu dever fundamental de, como servidor público, ser probo, reto, leal e justo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Ao praticar improbidade que lesou o erário, José violou a legalidade e a moralidade (art. 37, caput, da CF) e descumpriu o dever fundamental do servidor de 'ser probo, reto, leal e justo', previsto no item XIV, c, do Código de Ética do Decreto 1.171/1994. O item está certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-25",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra sobre modalidades de licitação, critérios de julgamento ou procedimentos auxiliares (Lei 14.133/2021 ou legislação anterior)",
+   "enunciado": "Concorrência, tomada de preços, convite, concurso, leilão e pregão são modalidades de licitação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na data da prova (2018), o art. 22 da Lei 8.666/1993 previa como modalidades a concorrência, a tomada de preços, o convite, o concurso e o leilão, e a Lei 10.520/2002 instituiu o pregão. O item, que pede o julgamento à luz dessas duas leis, lista corretamente as seis modalidades.",
+   "atualizada": {
+    "enunciado": "Concorrência, tomada de preços, concurso, leilão, pregão e diálogo competitivo são modalidades de licitação.",
+    "gabarito": "E"
+   }
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-30",
+   "materia_topico": "Direito Constitucional > Direitos e garantias fundamentais",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre direitos e deveres individuais e coletivos (art. 5º)",
+   "enunciado": "A ampla defesa e o contraditório são princípios constitucionais fundamentais decorrentes do devido processo legal aplicáveis tanto ao cidadão em geral quanto aos servidores públicos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 5º, LV, da CF assegura aos litigantes, em processo judicial ou administrativo, e aos acusados em geral o contraditório e a ampla defesa, garantias que decorrem do devido processo legal (art. 5º, LIV). Valem para qualquer pessoa, inclusive para o servidor em processo disciplinar (art. 41, § 1º, II, da CF; art. 143 da Lei 8.112/1990). O item está certo."
+  },
+  {
+   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-34",
+   "materia_topico": "Direito Constitucional > Administração pública na Constituição",
+   "molde": "Aplicar regra constitucional sobre acumulação remunerada de cargos, empregos e funções públicas a situação hipotética",
+   "enunciado": "Pedro poderá acumular os dois cargos públicos, mesmo que o cargo de nível médio para o qual ele foi aprovado não seja especializado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 37, XVI, da CF só permite, havendo compatibilidade de horários, acumular dois cargos de professor, um de professor com outro técnico ou científico, ou dois cargos ou empregos privativos de profissionais de saúde. Cargo de nível médio não especializado não é técnico nem científico, então Pedro não pode acumulá-lo com o de professor, mesmo sem conflito de horários. O item está errado."
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-48",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar competência ou atribuição prevista na lei de criação do órgão ou agência",
+   "enunciado": "O diretor de administração do INPI tem a atribuição de coordenar, consolidar e submeter ao presidente do instituto o plano de ação global dessa autarquia.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na estrutura regimental do INPI, a atribuição de coordenar, consolidar e submeter ao presidente o plano de ação global da autarquia não cabe à Diretoria de Administração, que cuida da gestão administrativa (pessoal, orçamento, logística). Ela pertence a outro órgão de direção, ligado ao planejamento institucional (a Diretoria Executiva). O item troca a unidade competente."
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-218",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "Tanto o abandono de cargo quanto a inassiduidade habitual são infrações a serem apuradas por comissão composta por dois servidores estáveis, mediante processo administrativo disciplinar de rito sumário, com prazo de conclusão de trinta dias, prorrogável por até quinze dias.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 140 da Lei 8.112/1990 manda apurar o abandono de cargo e a inassiduidade habitual pelo procedimento sumário do art. 133. Nesse rito, a comissão é composta por dois servidores estáveis (art. 133, I) e o prazo de conclusão é de 30 dias, prorrogável por até 15 dias (art. 133, § 7º). O item está certo."
+  },
+  {
+   "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-21",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "No âmbito do processo disciplinar, as reuniões e audiências das comissões constituídas para apuração de fato que possa constituir falta funcional devem ser públicas e de livre acesso a qualquer cidadão.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 150 da Lei 8.112/1990 determina que a comissão exerça suas atividades com independência e imparcialidade, assegurado o sigilo necessário, e seu parágrafo único dispõe que as reuniões e audiências terão caráter reservado. Não são públicas nem de livre acesso, por isso o item está errado."
+  },
+  {
+   "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-22",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "No inquérito administrativo, o defensor dativo designado para defender o indiciado revel deve ser ocupante de cargo efetivo de mesmo nível ou superior ao do indiciado, ou ter escolaridade igual ou superior à dele.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo art. 164, § 2º, da Lei 8.112/1990, para defender o indiciado revel a autoridade instauradora designa um servidor como defensor dativo, que deve ocupar cargo efetivo superior ou de mesmo nível ou ter escolaridade igual ou superior à do indiciado. O item reproduz o dispositivo."
+  },
+  {
+   "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-23",
+   "materia_topico": "Ética e Legislação > Código de ética e conduta",
+   "molde": "Julgar a literalidade de regra deontológica, dever ou vedação de código de ética do servidor público (Decreto 1.171/1994 e códigos equivalentes)",
+   "enunciado": "A omissão em dar publicidade a todo e qualquer ato administrativo constitui violação ao Código de Ética Profissional do Serviço Público.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O item VII das regras deontológicas do Decreto 1.171/1994 faz da publicidade requisito de eficácia e moralidade, mas ressalva os casos de segurança nacional, investigações policiais ou interesse superior do Estado e da Administração, preservados em processo previamente declarado sigiloso. Dizer que a omissão de publicidade de 'todo e qualquer' ato viola o código ignora essas exceções."
+  },
+  {
+   "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-24",
+   "materia_topico": "Ética e Legislação > Código de ética e conduta",
+   "molde": "Julgar a literalidade de regra deontológica, dever ou vedação de código de ética do servidor público (Decreto 1.171/1994 e códigos equivalentes)",
+   "enunciado": "Ao servidor público é vedado, mesmo que por espírito de solidariedade, ser conivente com erro ou infração ao Código de Ética Profissional do Serviço Público.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Entre as vedações do Decreto 1.171/1994 (item XV, c) está a de ser, em função de seu espírito de solidariedade, conivente com erro ou infração ao Código de Ética ou ao código de ética de sua profissão. O item reproduz essa vedação."
+  },
+  {
+   "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-25",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "A Lei de Improbidade Administrativa não é aplicável aos agentes políticos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 2º da Lei 8.429/1992, na redação da Lei 14.230/2021, inclui expressamente o agente político entre os agentes públicos sujeitos à lei. O STF também firmou que os agentes políticos, salvo o Presidente da República, se submetem tanto à responsabilização por crime de responsabilidade quanto à ação de improbidade (Tema 576). O item está errado."
+  },
+  {
+   "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-26",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "A vontade livre e consciente na prática de um ato que possa gerar prejuízo ao erário é suficiente para a caracterização de ato de improbidade administrativa.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Desde a Lei 14.230/2021, a improbidade exige dolo, entendido como a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11, não bastando a voluntariedade do agente (art. 1º, § 2º). O item diz que basta a vontade de praticar um ato que 'possa gerar' prejuízo, o que é justamente a mera voluntariedade; por isso está errado."
+  },
+  {
+   "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-27",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "Aquele que praticar ato de improbidade administrativa contra o patrimônio de entidade privada que recebe subvenção pública se sujeitará às sanções da Lei de Improbidade Administrativa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 1º, § 6º, da Lei 8.429/1992 (redação da Lei 14.230/2021) sujeita às sanções da lei os atos de improbidade praticados contra o patrimônio de entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos; o ressarcimento, nesse caso, limita-se à repercussão do ilícito sobre a contribuição pública. O item está certo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-51",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre os elementos do ato administrativo (competência, finalidade, forma, motivo, objeto) e seus vícios",
+   "enunciado": "O ato administrativo é nulo quando os motivos que o fundamentam são falsos ou inexistentes.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O motivo é elemento do ato, e a Lei 4.717/1965 (art. 2º, d, e parágrafo único, d) considera nulo o ato quando a matéria de fato ou de direito em que se fundamenta é materialmente inexistente ou juridicamente inadequada. Pela teoria dos motivos determinantes, os motivos declarados vinculam a validade do ato: se forem falsos ou inexistentes, o ato é nulo. O item está certo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-52",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "O objeto da revogação é sempre um ato inválido ou uma relação jurídica inválida dele decorrente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A revogação retira, por conveniência e oportunidade, um ato válido, com efeitos ex nunc; o ato ou a relação jurídica inválida é objeto de anulação (art. 53 da Lei 9.784/1999; Súmula 473 do STF). O item descreve o objeto da anulação e o atribui à revogação, por isso está errado."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-53",
+   "materia_topico": "Direito Administrativo > Controle da administração",
+   "molde": "Julgar afirmação sobre espécies, alcance ou limites do controle da administração pública (administrativo, legislativo, judicial)",
+   "enunciado": "A apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão pelos tribunais de contas não se sujeita à observância do contraditório e da ampla defesa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Súmula Vinculante 3 do STF assegura contraditório e ampla defesa nos processos perante o TCU quando a decisão puder anular ou revogar ato que beneficie o interessado, mas excetua a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão. Esse ato é complexo e só se aperfeiçoa com o registro pelo tribunal de contas (art. 71, III, da CF). O item está certo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-54",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "A licença é ato vinculado por meio do qual a administração faculta o exercício de uma atividade a alguém, desde que preenchidos os requisitos legais pelo interessado.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Licença é o ato administrativo unilateral e vinculado pelo qual a Administração faculta a quem preencha os requisitos legais o exercício de uma atividade (por exemplo, licença para construir). Preenchidos os requisitos, o interessado tem direito a obtê-la, o que a distingue da autorização e da permissão, que são discricionárias. O item está certo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-55",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra sobre modalidades de licitação, critérios de julgamento ou procedimentos auxiliares (Lei 14.133/2021 ou legislação anterior)",
+   "enunciado": "Pregão, concorrência, concurso, leilão, credenciamento e diálogo competitivo são modalidades de licitação previstas nas legislações em vigor que regem as licitações e os contratos no âmbito da administração pública.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 28 da Lei 14.133/2021 prevê como modalidades pregão, concorrência, concurso, leilão e diálogo competitivo; o credenciamento é procedimento auxiliar (art. 78, I), assim como a pré-qualificação, o PMI, o registro de preços e o registro cadastral. Nem a Lei 8.666/1993, ainda aplicável em 2022, previa o credenciamento como modalidade. Ao incluí-lo na lista, o item erra."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-56",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar o enquadramento de entidade na administração direta, na indireta ou entre as paraestatais do terceiro setor",
+   "enunciado": "Os serviços sociais autônomos, criados por lei e mantidos por dotações orçamentárias ou contribuições parafiscais, integram a administração direta.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Os serviços sociais autônomos (SESI, SENAI, SESC etc.) são pessoas jurídicas de direito privado, sem fins lucrativos, cuja criação é autorizada por lei e que se mantêm com contribuições parafiscais (art. 240 da CF). Eles atuam ao lado do Estado, como entes de cooperação (paraestatais), e não integram nem a administração direta nem a indireta. O STF já afirmou essa natureza privada e a ausência de vinculação à administração pública (por exemplo, ao dispensá-los de concurso público). Por isso o item está errado."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-57",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar o conteúdo ou a aplicação de princípio próprio do processo administrativo (verdade material, oficialidade, informalismo, gratuidade)",
+   "enunciado": "A administração pública deve decidir os processos administrativos com base no princípio da verdade formal, de modo a prestigiar os princípios da eficiência e da celeridade processual.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No processo administrativo vale o princípio da verdade material: a administração deve buscar o que realmente aconteceu, podendo produzir provas de ofício e considerar fatos trazidos a qualquer tempo, e não se limitar ao que as partes levaram aos autos. Isso decorre da impulsão de ofício (art. 2º, parágrafo único, XII, da Lei 9.784/1999) e da instrução de ofício (art. 29). A verdade formal é típica do processo civil, em que o juiz fica mais preso às provas produzidas pelas partes. O item troca um conceito pelo outro e está errado."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-58",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "O servidor público investido em cargo público não está sujeito à exoneração por excesso de despesas com pessoal depois da conclusão do estágio probatório.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A estabilidade não impede a exoneração por excesso de despesa com pessoal. Pelo art. 169, §§ 3º e 4º, da CF, se o corte de cargos em comissão e funções de confiança e a exoneração de servidores não estáveis não bastarem para cumprir os limites da LRF, o servidor estável pode perder o cargo, por ato motivado, com indenização de um mês de remuneração por ano de serviço (§ 5º). Também o art. 41, § 1º, prevê outras hipóteses de perda do cargo pelo estável. O item está errado."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-101",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre os agentes públicos da contratação (designação, agente de contratação, comissão, apoio e assessoramento)",
+   "enunciado": "De acordo com a Lei n.º 14.133/2021, caso a licitação envolva serviços especiais cujo objeto não seja rotineiramente contratado pela administração, é permitido contratar, por prazo determinado, profissional especializado para assessorar os agentes públicos responsáveis pela condução do processo licitatório.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 8º, § 4º, da Lei 14.133/2021 autoriza, em licitação que envolva bens ou serviços especiais cujo objeto não seja rotineiramente contratado pela administração, a contratação, por prazo determinado, de serviço de empresa ou de profissional especializado para assessorar os agentes públicos responsáveis pela condução da licitação. O item reproduz essa regra e está certo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-41",
+   "materia_topico": "Ética e Legislação > Integridade e anticorrupção",
+   "molde": "Julgar a literalidade de dispositivo da Lei Anticorrupção (Lei 12.846/2013) sobre atos lesivos, responsabilização, processo ou sanções",
+   "enunciado": "Considera-se ato lesivo à administração pública o oferecimento de qualquer tipo de vantagem para afastar da licitação um dos licitantes.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 5º, IV, da Lei 12.846/2013 lista os atos lesivos relativos a licitações e contratos, entre eles 'afastar ou procurar afastar licitante, por meio de fraude ou oferecimento de vantagem de qualquer tipo' (alínea d). O item descreve exatamente essa conduta e está certo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-47",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "Os princípios constitucionais do direito administrativo sancionador têm aplicabilidade no sistema de improbidade disciplinado na Lei de Improbidade Administrativa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Lei 14.230/2021 incluiu o § 4º no art. 1º da Lei 8.429/1992: 'Aplicam-se ao sistema da improbidade disciplinado nesta Lei os princípios constitucionais do direito administrativo sancionador'. Isso reforça garantias como tipicidade, culpabilidade e devido processo na ação de improbidade. O item reproduz a regra e está certo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-48",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "No ato de improbidade administrativa decorrente de violação dos princípios da administração pública, o enriquecimento do agente público é irrelevante para a configuração do ilícito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo art. 11, § 4º, da Lei 8.429/1992 (redação da Lei 14.230/2021), os atos de improbidade que atentam contra os princípios da administração exigem lesividade relevante ao bem jurídico tutelado e 'independem do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos'. Logo, o enriquecimento do agente é irrelevante para configurar essa espécie, e o item está certo. Não confundir com o § 1º do mesmo artigo, que exige o fim de obter proveito ou benefício indevido: trata-se da intenção do agente, não de enriquecimento efetivo."
+  },
+  {
+   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-49",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "Receber vantagem econômica direta para facilitar a locação de bem público por preço superior ao valor de mercado constitui ato de improbidade administrativa que importa em enriquecimento ilícito.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 9º, III, da Lei 8.429/1992 tipifica como enriquecimento ilícito perceber vantagem econômica para facilitar a alienação, permuta ou locação de bem público por preço inferior ao valor de mercado, pois é nessa situação que o poder público sai lesado. O preço superior ao de mercado aparece no inciso II, mas para a aquisição, permuta ou locação de bem pela administração (quando ela paga caro demais). O item mistura as duas hipóteses e, por isso, foi considerado errado."
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-71",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar o âmbito de aplicação da Lei 9.784/1999 (entes, Poderes, aplicação subsidiária a estados e municípios ou a processos específicos)",
+   "enunciado": "É vedada a aplicação da Lei n.º 9.784/1999 aos estados e aos municípios, já que ela estabelece normas básicas sobre o processo administrativo no âmbito da administração pública federal.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A Lei 9.784/1999 regula o processo administrativo federal (art. 1º), mas não há vedação à sua aplicação por estados e municípios. A Súmula 633 do STJ admite sua aplicação subsidiária a estados e municípios quando inexistir norma local e específica, especialmente quanto ao prazo decadencial de cinco anos para a revisão de atos (art. 54). Por isso o item, que fala em vedação, está errado."
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-72",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "Ao Estado, é facultada a revogação de atos considerados ilegalmente praticados; porém, se houver decorrido efeitos concretos desses atos, seu desfazimento deverá ser precedido de regular processo administrativo.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Atos ilegais devem ser anulados, e não revogados: a revogação retira atos válidos por conveniência e oportunidade, enquanto a anulação é um dever da administração diante da ilegalidade (art. 53 da Lei 9.784/1999 e Súmula 473 do STF). A segunda parte do item reflete o entendimento do STF (RE 594.296, Tema 138) de que, se o ato já produziu efeitos concretos na esfera de particulares, seu desfazimento exige prévio processo administrativo com contraditório e ampla defesa. O item foi anulado."
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-73",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra sobre modalidades de licitação, critérios de julgamento ou procedimentos auxiliares (Lei 14.133/2021 ou legislação anterior)",
+   "enunciado": "De acordo com a nova Lei de Licitações e Contratos Administrativos, credenciamento é o procedimento seletivo prévio à licitação, cuja convocação é feita por edital e que se destina à análise das condições de habilitação, total ou parcial, dos interessados ou do objeto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O item reproduz a definição de pré-qualificação do art. 6º, XLIV, da Lei 14.133/2021: procedimento seletivo prévio à licitação, convocado por edital, destinado à análise das condições de habilitação, total ou parcial, dos interessados ou do objeto. Credenciamento (art. 6º, XLIII) é o processo de chamamento público em que a administração convoca interessados em prestar serviços ou fornecer bens para que, preenchidos os requisitos, se credenciem para executar o objeto quando convocados. Por trocar os conceitos, o item está errado."
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-74",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "No processo administrativo disciplinar, a falta de intimação do servidor público, após a apresentação do relatório final pela comissão processante, não configura ofensa às garantias do contraditório e da ampla defesa por ausência de previsão legal.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Lei 8.112/1990 prevê a defesa escrita após a indiciação (art. 161) e, concluído o relatório, a remessa do processo à autoridade julgadora (art. 166), sem prever nova intimação do servidor para se manifestar sobre o relatório. O STJ tem entendimento consolidado de que a falta dessa intimação não ofende o contraditório e a ampla defesa, justamente por ausência de previsão legal. O item reproduz esse entendimento e está certo."
+  },
+  {
+   "id": "CEB-POLC_AL_22-701_POLC_AL_CB1_01-75",
+   "materia_topico": "Direito Administrativo > Poderes administrativos",
+   "molde": "Julgar afirmação sobre conceito, alcance ou limites dos poderes administrativos (hierárquico, disciplinar, regulamentar, de polícia)",
+   "enunciado": "O poder de polícia sempre será dotado do atributo da discricionariedade, pois, na atuação de polícia, há certa margem de liberdade quanto a determinados elementos, como o motivo ou o objeto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A discricionariedade é atributo frequente do poder de polícia, mas não absoluto: há atos de polícia vinculados, em que a lei fixa todos os requisitos e não deixa margem de escolha, como a licença (para construir, para dirigir), que deve ser concedida a quem preenche os requisitos legais. Por isso o 'sempre' torna o item errado. Os demais atributos citados pela doutrina são a autoexecutoriedade e a coercibilidade."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-41",
+   "materia_topico": "Direito Administrativo > Conceito, fontes e regime jurídico-administrativo",
+   "molde": "Julgar afirmação sobre os critérios de conceituação do direito administrativo (serviço público, Poder Executivo, teleológico, negativo, administração pública)",
+   "enunciado": "Segundo o critério teleológico, o direito administrativo é definido como o sistema dos princípios jurídicos que regulam a atividade do Estado para o cumprimento de seus fins.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na classificação doutrinária dos critérios para conceituar o direito administrativo (exposta, por exemplo, por Maria Sylvia Di Pietro com base em Oswaldo Aranha Bandeira de Mello), o critério teleológico ou finalístico define o direito administrativo como o sistema dos princípios jurídicos que regulam a atividade do Estado para o cumprimento de seus fins. Ele se distingue do critério do serviço público, do critério do Poder Executivo e do critério negativo ou residual. O item está certo."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-42",
+   "materia_topico": "Direito Administrativo > Conceito, fontes e regime jurídico-administrativo",
+   "molde": "Julgar afirmação sobre as fontes do direito administrativo (lei, atos normativos, doutrina, jurisprudência, costumes)",
+   "enunciado": "Dada a origem francesa do direito administrativo pátrio, a jurisprudência, no Brasil, assim como ocorre na França, revela-se a principal fonte do direito administrativo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Embora o direito administrativo brasileiro tenha forte influência francesa, onde a jurisprudência do Conselho de Estado foi decisiva na formação da disciplina, no Brasil a fonte principal é a lei, em sentido amplo, por força do princípio da legalidade (art. 37, caput, da CF). Jurisprudência, doutrina e costumes são fontes secundárias. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-43",
+   "materia_topico": "Direito Administrativo > Bens públicos e intervenção na propriedade",
+   "molde": "Julgar afirmação sobre a classificação, o regime jurídico ou as características dos bens públicos (afetação, inalienabilidade, imprescritibilidade, impenhorabilidade)",
+   "enunciado": "Os bens de uso comum do povo e os bens de uso especial têm como características a imprescritibilidade, a impenhorabilidade e a impossibilidade de oneração, que decorrem da inalienabilidade; porém, a inalienabilidade dos bens dessas duas modalidades é relativizada caso, sendo suscetíveis esses bens de valoração patrimonial, ocorra a perda da sua destinação pública, que se dá por meio da desafetação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os bens de uso comum do povo e de uso especial são inalienáveis enquanto conservarem essa qualificação (art. 100 do Código Civil); dessa inalienabilidade decorrem a imprescritibilidade (art. 102 do CC e arts. 183, § 3º, e 191, parágrafo único, da CF), a impenhorabilidade (execução por precatório, art. 100 da CF) e a impossibilidade de oneração. A inalienabilidade é relativa: os bens suscetíveis de valoração patrimonial podem perder a destinação pública pela desafetação e, como dominicais, ser alienados na forma da lei (art. 101 do CC). O item, que segue a lição de Di Pietro, está certo."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-44",
+   "materia_topico": "Direito Administrativo > Bens públicos e intervenção na propriedade",
+   "molde": "Julgar afirmação sobre a classificação, o regime jurídico ou as características dos bens públicos (afetação, inalienabilidade, imprescritibilidade, impenhorabilidade)",
+   "enunciado": "No direito brasileiro, os bens públicos são classificados segundo o critério de sua destinação ou afetação, sendo definidos como bens dominicais os que se destinam à consecução específica de determinado objetivo da administração pública.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 99 do Código Civil classifica os bens públicos pela destinação: de uso comum do povo (rios, mares, ruas), de uso especial (edifícios e terrenos destinados a serviço ou estabelecimento da administração) e dominicais (que constituem o patrimônio das pessoas jurídicas de direito público como objeto de direito pessoal ou real, sem destinação pública). Bens destinados à consecução de objetivo específico da administração são de uso especial, não dominicais. O item troca os conceitos e está errado."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-45",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre as fases do processo licitatório (preparatória, julgamento, habilitação, recursos, homologação) e seus atos",
+   "enunciado": "Em atenção ao princípio da vinculação ao edital, as propostas que contiverem vícios, ainda que sanáveis, serão desclassificadas na fase de julgamento do processo de licitação.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo art. 59, I, da Lei 14.133/2021, serão desclassificadas as propostas que contiverem vícios insanáveis. Vícios sanáveis podem ser corrigidos, em atenção ao formalismo moderado e à busca da proposta mais vantajosa, sem que isso ofenda a vinculação ao edital. O item, ao incluir os vícios sanáveis, está errado."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-46",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre os agentes públicos da contratação (designação, agente de contratação, comissão, apoio e assessoramento)",
+   "enunciado": "A designação de agentes públicos para o desempenho das funções essenciais à execução da lei em referência caberá à autoridade máxima do órgão ou da entidade, que, entre outros critérios, indicará, necessariamente, servidor efetivo ou empregado público dos quadros permanentes da administração pública para desempenhar as referidas funções.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 7º da Lei 14.133/2021 atribui à autoridade máxima do órgão ou da entidade, ou a quem as normas de organização administrativa indicarem, a designação dos agentes públicos para as funções essenciais à execução da lei, exigindo que sejam 'preferencialmente' servidores efetivos ou empregados públicos dos quadros permanentes (inciso I). O item erra ao dizer 'necessariamente' (e ao omitir a possibilidade de outra autoridade indicada pelas normas de organização). A exigência obrigatória de servidor efetivo ou empregado permanente existe para o agente de contratação (art. 8º, caput), não para todos os agentes do art. 7º."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-47",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre as fases do processo licitatório (preparatória, julgamento, habilitação, recursos, homologação) e seus atos",
+   "enunciado": "A lei prevê, em regra, sete etapas sequenciais do processo de licitação, o qual se inicia na fase preparatória e se encerra na fase de homologação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 17 da Lei 14.133/2021 estabelece que o processo de licitação observará as seguintes fases, em sequência: preparatória; divulgação do edital; apresentação de propostas e lances, quando for o caso; julgamento; habilitação; recursal; e homologação. São sete fases, e a sequência é a regra, pois o § 1º admite que a habilitação anteceda a apresentação de propostas e o julgamento, mediante ato motivado e previsão no edital. O item está certo."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-48",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre remuneração, teto, piso ou vantagens do servidor público (estatuto e Constituição)",
+   "enunciado": "O servidor público perderá um terço do vencimento diário caso deixe de participar, sem justo motivo, de programa de formação, especialização ou aperfeiçoamento em horário de expediente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O item cobra a literalidade do Regime Jurídico Único dos servidores do Espírito Santo (LC estadual 46/1994) sobre a consequência, para o servidor, de faltar sem justo motivo a programa de formação ou aperfeiçoamento realizado em horário de expediente. O gabarito oficial considera o item errado, ou seja, a perda de um terço do vencimento diário não corresponde à consequência prevista no estatuto. Não há regra equivalente na Lei 8.112/1990 que permita conferir por analogia."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-49",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "Exercício corresponde ao efetivo desempenho, pelo servidor público, das atribuições de seu cargo, sendo de quinze dias o prazo para o servidor público entrar em exercício, contados da data da posse, quando esta for exigida.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Exercício é o efetivo desempenho das atribuições do cargo, ato que sucede a posse. O estatuto capixaba (LC estadual 46/1994) adota, segundo o gabarito, a mesma regra da Lei 8.112/1990 (art. 15, caput e § 1º): o servidor empossado tem quinze dias, contados da data da posse, para entrar em exercício. O item está certo."
+  },
+  {
+   "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-50",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "A localização do servidor por permuta poderá ser processada mediante pedido conjunto dos interessados, desde que ocupantes do mesmo cargo.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "O item cobra a regra do estatuto dos servidores do Espírito Santo (LC estadual 46/1994) sobre a localização por permuta, forma de movimentação em que dois servidores trocam de lotação mediante pedido conjunto. O item foi anulado pela banca, de modo que não há gabarito a explicar."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-31",
+   "materia_topico": "Direito Constitucional > Princípios fundamentais",
+   "molde": "Identificar a literalidade de dispositivo constitucional sobre princípios fundamentais ou direitos e garantias fundamentais",
+   "enunciado": "Acerca dos princípios fundamentais e dos direitos e das garantias fundamentais, assinale a opção correta.",
+   "alternativas": {
+    "A": "Será declarada automaticamente a perda da nacionalidade brasileira do brasileiro que adquirir outra nacionalidade.",
+    "B": "Lei que alterar o processo eleitoral entrará em vigor na data de sua publicação, mas somente será aplicada à eleição subsequente à próxima.",
+    "C": "A sucessão de bens de pessoa estrangeira situados no Brasil será regulada sempre pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, se houver.",
+    "D": "É princípio fundamental da República Federativa do Brasil, em suas relações internacionais, a busca de integração econômica, política, social e cultural dos povos da América Latina, com vistas à formação de uma comunidade latino-americana de nações.",
+    "E": "No caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização justa e prévia em dinheiro."
+   },
+   "gabarito": "D",
+   "explicacao": "A alternativa D reproduz o art. 4º, parágrafo único, da CF: a República buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações. A perda da nacionalidade não é automática (art. 12, § 4º, com a redação da EC 131/2023, exige pedido expresso), o que derruba A. A lei que altera o processo eleitoral não se aplica à eleição que ocorra até um ano da data de sua vigência (art. 16), e não à 'subsequente à próxima' (B). A sucessão de bens de estrangeiro segue a lei brasileira sempre que a lei pessoal do falecido não for mais favorável (art. 5º, XXXI), e não 'sempre' (C); na requisição administrativa, a indenização é ulterior e só se houver dano (art. 5º, XXV), não prévia (E)."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-32",
+   "materia_topico": "Direito Constitucional > Controle de constitucionalidade",
+   "molde": "Identificar a ação de controle de constitucionalidade cabível conforme a origem ou a natureza da norma impugnada (federal, estadual, municipal, pré-constitucional)",
+   "enunciado": "Norma municipal que viole o pacto federativo por usurpar de competência do respectivo estado prevista na Constituição Federal de 1988 pode ser objeto de",
+   "alternativas": {
+    "A": "ação popular, para fins de declaração de inconstitucionalidade abstrata da norma.",
+    "B": "arguição de descumprimento de preceito fundamental, para fins de declaração de inconstitucionalidade abstrata da norma.",
+    "C": "ação direta de inconstitucionalidade, para fins de declaração de inconstitucionalidade abstrata da norma.",
+    "D": "ação direta de inconstitucionalidade, para fins de declaração de inconstitucionalidade concreta da norma.",
+    "E": "ação declaratória de constitucionalidade, para fins de declaração de inconstitucionalidade abstrata da norma."
+   },
+   "gabarito": "B",
+   "explicacao": "A ADI no STF só tem por objeto lei ou ato normativo federal ou estadual (art. 102, I, a, da CF), o que afasta C e D; a ADC alcança apenas norma federal (E). Para lei ou ato normativo municipal contestado diante da Constituição Federal, cabe a ADPF, que admite controle abstrato de normas federais, estaduais ou municipais, inclusive anteriores à Constituição (art. 1º, parágrafo único, I, da Lei 9.882/1999), observada a subsidiariedade (art. 4º, § 1º). A ação popular (A) é instrumento de controle difuso, não serve para declaração abstrata de inconstitucionalidade. Correta: B."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-33",
+   "materia_topico": "Direito Constitucional > Ordem econômica e financeira",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre a ordem econômica (princípios, livre iniciativa, intervenção do Estado)",
+   "enunciado": "Acerca da ordem econômica e financeira prevista na Constituição Federal de 1988, assinale a opção correta.",
+   "alternativas": {
+    "A": "Lei ordinária disporá sobre a participação do capital estrangeiro nas instituições que integram o Sistema Financeiro Nacional.",
+    "B": "A defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração e prestação, constitui princípio da ordem econômica.",
+    "C": "Como agente normativo e regulador da atividade econômica, o Estado exercerá, na forma da lei, as funções de fiscalização, incentivo e planejamento, sendo este determinante para os setores público e privado.",
+    "D": "As jazidas, em lavra ou não, constituem a mesma propriedade do solo, para efeito de exploração ou aproveitamento.",
+    "E": "Ato administrativo federal disporá sobre o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização e rescisão da concessão ou permissão."
+   },
+   "gabarito": "B",
+   "explicacao": "A alternativa B reproduz o art. 170, VI, da CF (redação da EC 42/2003). As demais trocam palavras-chave do texto constitucional: a participação do capital estrangeiro no SFN é tema de leis complementares, não de lei ordinária (art. 192), o que derruba A; o planejamento estatal é determinante para o setor público e apenas indicativo para o privado (art. 174), o que derruba C; as jazidas constituem propriedade distinta da do solo (art. 176), o que derruba D; e o regime das concessionárias e permissionárias deve ser fixado por lei, não por ato administrativo (art. 175, parágrafo único), o que derruba E."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-34",
+   "materia_topico": "Direito Constitucional > Organização do Estado",
+   "molde": "Julgar regra de repartição de competências entre os entes federativos prevista na Constituição",
+   "enunciado": "A respeito da organização político-administrativa do Estado, assinale a opção correta, de acordo com a Constituição Federal de 1988 (CF).",
+   "alternativas": {
+    "A": "Cabe aos municípios explorar diretamente ou mediante concessão os serviços locais de gás canalizado, na forma da lei, vedada a edição de medida provisória para a sua regulamentação.",
+    "B": "Lei complementar federal poderá autorizar os estados a legislar sobre questões específicas das matérias cuja competência legislativa seja privativa da União.",
+    "C": "A organização político-administrativa da federação brasileira compreende a União, os estados, o Distrito Federal, os municípios e os territórios, todos autônomos, nos termos da CF.",
+    "D": "A criação, a incorporação, a fusão e o desmembramento de municípios ocorrerão por lei complementar federal, após a realização de consulta prévia, mediante plebiscito, aos munícipes diretamente interessados.",
+    "E": "No âmbito da legislação concorrente, a superveniência de lei federal sobre normas gerais revoga a lei estadual no que lhe for contrária."
+   },
+   "gabarito": null,
+   "explicacao": "Pela minha resolução, só B está de acordo com a CF: o art. 22, parágrafo único, permite que lei complementar autorize os estados a legislar sobre questões específicas das matérias do art. 22. O gás canalizado cabe aos estados, não aos municípios (art. 25, § 2º), o que derruba A; os territórios integram a União e não são entes autônomos (art. 18, caput e § 2º), o que derruba C; a criação, incorporação, fusão e desmembramento de municípios se faz por lei estadual, no período fixado por lei complementar federal, após estudos de viabilidade e plebiscito (art. 18, § 4º), o que derruba D; e a lei federal superveniente de normas gerais suspende a eficácia da lei estadual no que lhe for contrário, sem revogá-la (art. 24, § 4º), o que derruba E. A questão foi anulada."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-35",
+   "materia_topico": "Direito Constitucional > Ordem econômica e financeira",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre a ordem econômica (princípios, livre iniciativa, intervenção do Estado)",
+   "enunciado": "De acordo com as disposições da CF acerca da ordem econômica e financeira, julgue os itens a seguir. I A ordem econômica é fundada na valorização do trabalho humano e na livre iniciativa. II É finalidade da ordem econômica assegurar a todos existência digna, conforme os ditames da justiça social. III O tratamento favorecido para todas as empresas de pequeno porte é um dos princípios regentes da ordem econômica. IV Em regra, é assegurado a todos o livre exercício de qualquer atividade econômica, independentemente da autorização de órgãos públicos. V Cabe a leis complementares dispor sobre a participação do capital estrangeiro nas instituições integrantes do sistema financeiro nacional. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Apenas os itens I, III e V estão certos.",
+    "B": "Apenas os itens I, II , III e IV estão certos.",
+    "C": "Apenas os itens I, II, IV e V estão certos.",
+    "D": "Apenas os itens II, III, IV e V estão certos.",
+    "E": "Todos os itens estão certos."
+   },
+   "gabarito": "C",
+   "explicacao": "I e II reproduzem o caput do art. 170 da CF (fundamentos: valorização do trabalho humano e livre iniciativa; fim: assegurar a todos existência digna, conforme os ditames da justiça social). IV está certo porque o parágrafo único do art. 170 assegura o livre exercício de atividade econômica independentemente de autorização, 'salvo nos casos previstos em lei', o que o item expressa com 'em regra'. V está certo (art. 192: leis complementares disporão sobre o capital estrangeiro no SFN). III está errado: o tratamento favorecido não é para 'todas' as empresas de pequeno porte, mas para as constituídas sob as leis brasileiras e com sede e administração no país (art. 170, IX). Correta: C."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-36",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar características (natureza jurídica, criação, regime de bens e de pessoal, prerrogativas) das entidades da administração indireta",
+   "enunciado": "Acerca da organização da administração pública, assinale a opção correta.",
+   "alternativas": {
+    "A": "Os órgãos da administração direta estão sujeitos à supervisão do ministro de Estado competente, o que não ocorre com os órgãos da administração indireta, cuja autoridade máxima é o presidente, conselheiro ou diretor-geral.",
+    "B": "A criação de autarquias, empresas públicas, sociedades de economia mista e fundações públicas deve ser realizada por meio de lei específica.",
+    "C": "Cabe à lei ordinária definir as áreas de atuação das fundações públicas.",
+    "D": "A criação de órgão público da administração direta para a prática de atos especializados configura desconcentração administrativa, ao passo que a criação de autarquia configura descentralização.",
+    "E": "As empresas públicas são pessoas jurídicas de direito público pertencentes à administração indireta com capital exclusivo do poder público."
+   },
+   "gabarito": "D",
+   "explicacao": "Criar órgão na administração direta para atos especializados é desconcentração (distribuição interna de competências, sem nova pessoa jurídica), e criar autarquia é descentralização por outorga (nova pessoa jurídica), por isso D está correta. A supervisão ministerial alcança também a administração indireta (arts. 19 e 26 do Decreto-Lei 200/1967), o que derruba A. A lei específica cria a autarquia, mas apenas autoriza a instituição de empresa pública, sociedade de economia mista e fundação (art. 37, XIX, da CF), o que derruba B; cabe à lei complementar, não ordinária, definir as áreas de atuação das fundações (mesmo inciso), o que derruba C; e a empresa pública é pessoa jurídica de direito privado (E)."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-37",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar a classificação dos agentes públicos (políticos, administrativos, honoríficos, delegados) e a natureza de seus vínculos",
+   "enunciado": "Assinale a opção correta em relação aos atos administrativos e aos agentes públicos.",
+   "alternativas": {
+    "A": "Na hipótese de acumulação remunerada de cargos públicos autorizada pela Constituição Federal de 1988, o teto salarial deve obedecer ao somatório dos ganhos recebidos pelos agentes públicos.",
+    "B": "A presunção de legitimidade do ato administrativo é o atributo que permite à administração pública executar seus próprios atos baseados na lei, independentemente de ordem judicial.",
+    "C": "É competência exclusiva da União instituir o regime jurídico único e os planos de carreira para todos os servidores da administração pública direta, das autarquias e das fundações públicas de qualquer ente da Federação.",
+    "D": "Os chefes do Poder Executivo, seus auxiliares imediatos (ministros ou secretários) e os membros do Poder Legislativo são considerados agentes políticos.",
+    "E": "A investidura em cargos públicos se dará exclusivamente por intermédio de concurso público de provas ou provas e títulos."
+   },
+   "gabarito": "D",
+   "explicacao": "A doutrina classifica como agentes políticos os chefes do Poder Executivo, seus auxiliares imediatos (ministros e secretários) e os membros do Poder Legislativo, que ocupam os cargos estruturais da organização política do Estado, por isso D está correta. Na acumulação lícita de cargos, o teto incide sobre cada remuneração isoladamente, e não sobre o somatório (STF, Temas 377 e 384), o que derruba A. B descreve a autoexecutoriedade, não a presunção de legitimidade; cada ente institui o regime jurídico de seus próprios servidores, não a União para todos (art. 39 da CF), o que derruba C; e o concurso tem exceções, como os cargos em comissão (art. 37, II), o que derruba E."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-38",
+   "materia_topico": "Direito Administrativo > Poderes administrativos",
+   "molde": "Identificar o poder administrativo (hierárquico, disciplinar, regulamentar, de polícia) correspondente a definição ou situação descrita",
+   "enunciado": "A faculdade conferida à administração pública para punir internamente as infrações funcionais dos servidores e demais pessoas sujeitas aos ditames dos órgãos e serviços da administração pública é caracterizada como poder",
+   "alternativas": {
+    "A": "vinculado.",
+    "B": "regulamentar.",
+    "C": "hierárquico.",
+    "D": "de polícia.",
+    "E": "disciplinar."
+   },
+   "gabarito": "E",
+   "explicacao": "Poder disciplinar é a faculdade de apurar e punir internamente as infrações funcionais dos servidores e das demais pessoas sujeitas à disciplina dos órgãos e serviços da administração (vínculo especial, como contratados). Ele não se confunde com o poder hierárquico (C), que é o de organizar, ordenar, rever e delegar atribuições, embora o disciplinar se apoie nele, nem com o poder de polícia (D), que atinge particulares em geral, sem vínculo especial. Correta: E."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-39",
+   "materia_topico": "Direito Administrativo > Controle da administração",
+   "molde": "Julgar afirmação sobre espécies, alcance ou limites do controle da administração pública (administrativo, legislativo, judicial)",
+   "enunciado": "Em relação ao controle da administração pública, assinale a opção correta.",
+   "alternativas": {
+    "A": "Ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, os responsáveis pelo controle interno devem informá-la aos seus superiores hierárquicos, para a adoção das providências cabíveis, sem a necessidade de remessa ao respectivo tribunal de contas.",
+    "B": "O tribunal de contas tem competência para sustar atos administrativos, na hipótese de não ser atendido; quando se tratar de contrato, entretanto, o ato de sustação será adotado diretamente pelo Congresso Nacional.",
+    "C": "A obrigatoriedade de prestação de contas restringe-se às pessoas físicas ou jurídicas públicas que utilizem, arrecadem, guardem, gerenciem ou administrem dinheiros, bens ou valores públicos.",
+    "D": "Considera-se controle externo o realizado pela controladoria-geral do estado.",
+    "E": "O controle exercido pelo tribunal de contas é definitivo em razão da sua jurisdição."
+   },
+   "gabarito": "B",
+   "explicacao": "Pelo art. 71, X, da CF, o tribunal de contas susta a execução do ato impugnado se não atendido; no caso de contrato, o ato de sustação é adotado diretamente pelo Congresso Nacional (art. 71, § 1º), por isso B está correta. Os responsáveis pelo controle interno devem dar ciência das irregularidades ao tribunal de contas, sob pena de responsabilidade solidária (art. 74, § 1º), o que derruba A; deve prestar contas qualquer pessoa física ou jurídica, pública ou privada, que gerencie recursos públicos (art. 70, parágrafo único), o que derruba C; a controladoria-geral do estado faz controle interno (D); e as decisões do tribunal de contas podem ser revistas pelo Judiciário (art. 5º, XXXV), o que derruba E."
+  },
+  {
+   "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-40",
+   "materia_topico": "Direito Administrativo > Responsabilidade civil do Estado",
+   "molde": "Julgar afirmação sobre a responsabilidade civil do Estado (teorias, excludentes e atenuantes, concessionárias, atos judiciais e omissões)",
+   "enunciado": "Julgue os seguintes itens, em relação à responsabilidade civil do Estado. I A responsabilidade civil do Estado é subjetiva, fundada no risco integral, devendo haver a demonstração da ação do agente e o resultado. II A culpa exclusiva da vítima é causa excludente de responsabilidade do Estado, ao passo que a culpa concorrente não interfere na responsabilidade, uma vez que esta é objetiva. III A responsabilidade civil de concessionária de serviço público é objetiva em relação aos usuários e subjetiva em relação aos não usuários. IV O Estado deve indenizar o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Nenhum item está certo.",
+    "B": "Apenas o item I está certo.",
+    "C": "Apenas o item II está certo.",
+    "D": "Apenas o item III está certo.",
+    "E": "Apenas o item IV está certo. MATEMÁTICA FINANCEIRA,"
+   },
+   "gabarito": "E",
+   "explicacao": "Só IV está certo: o art. 5º, LXXV, da CF manda o Estado indenizar o condenado por erro judiciário e quem ficar preso além do tempo fixado na sentença. I erra porque a responsabilidade estatal por ação é objetiva, baseada no risco administrativo (art. 37, § 6º), e não subjetiva ou de risco integral. II erra porque a culpa concorrente da vítima atenua a indenização. III erra porque o STF (RE 591.874, Tema 130) fixou que a responsabilidade da concessionária de serviço público é objetiva também em relação a terceiros não usuários. Correta: E."
+  },
+  {
+   "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-21",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Classificar conduta descrita entre as espécies de ato de improbidade (enriquecimento ilícito, lesão ao erário, violação de princípios)",
+   "enunciado": "Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública permitir, facilitar ou concorrer para que terceiro enriqueça ilicitamente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A conduta de permitir, facilitar ou concorrer para que terceiro se enriqueça ilicitamente está no art. 10, XII, da Lei 8.429/1992, entre os atos que causam lesão ao erário, e não no art. 11 (violação de princípios). Também não é enriquecimento ilícito do próprio agente (art. 9º), pois quem se enriquece é o terceiro. O item está errado."
+  },
+  {
+   "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-22",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "A omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada, mesmo que não venha a ser posteriormente prevalecente nas decisões dos tribunais do Poder Judiciário, não configura improbidade administrativa.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "O item reproduz o art. 1º, § 8º, da Lei 8.429/1992, incluído pela Lei 14.230/2021: não configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada, mesmo que não venha a prevalecer depois nas decisões dos órgãos de controle ou dos tribunais. Pela letra da lei, o item estaria certo. Ele foi anulado."
+  },
+  {
+   "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-27",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre os elementos do ato administrativo (competência, finalidade, forma, motivo, objeto) e seus vícios",
+   "enunciado": "A motivação dos atos administrativos deve ser explícita, clara e congruente, vinculando o agir do administrador público e conferindo o atributo de validade ao ato, de maneira que a administração pública, ao adotar determinados motivos para a prática de um ato administrativo, ainda que de natureza discricionária, fica a eles vinculada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A motivação deve ser explícita, clara e congruente (art. 50, § 1º, da Lei 9.784/1999). Pela teoria dos motivos determinantes, os motivos declarados pela administração vinculam a validade do ato, mesmo quando discricionário: se forem falsos ou inexistentes, o ato é inválido. O item está certo."
+  },
+  {
+   "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-29",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar definição legal de termo previsto no art. 6º da Lei 14.133/2021",
+   "enunciado": "A referida lei define licitação internacional como a licitação que é processada em território nacional com a participação de licitantes estrangeiros, ou cujo objeto contratual deve ser executado totalmente em território estrangeiro, ou na qual o agente de contratação é estrangeiro.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 6º, XXXV, da Lei 14.133/2021 define licitação internacional como a processada em território nacional na qual é admitida a participação de licitantes estrangeiros, com possibilidade de cotação de preços em moeda estrangeira, ou aquela cujo objeto pode ou deve ser executado no todo ou em parte em território estrangeiro. Não há hipótese ligada à nacionalidade do agente de contratação, e a execução não precisa ser 'totalmente' no exterior. O item está errado."
+  },
+  {
+   "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-46",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar a classificação dos agentes públicos (políticos, administrativos, honoríficos, delegados) e a natureza de seus vínculos",
+   "enunciado": "Ministros e secretários estaduais são considerados agentes políticos cujos vínculos funcionais têm natureza permanente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Ministros e secretários estaduais são, de fato, agentes políticos, mas seu vínculo com o Estado é de natureza política e transitória: são nomeados e exonerados livremente pelo chefe do Executivo e exercem mandato ou função temporária. O vínculo permanente e profissional é típico dos servidores efetivos (agentes administrativos). O item está errado."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-41",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra do estatuto dos servidores sobre direitos e vantagens (licenças, afastamentos, concessões, horário especial, benefícios)",
+   "enunciado": "Ao servidor público matriculado em curso de educação superior poderá ser concedido horário especial de trabalho, caso sua grade horária no curso seja incompatível com o horário da unidade onde ele trabalha, desde que não haja prejuízo ao exercício das funções do cargo e que o servidor cumpra integralmente o regime semanal de trabalho.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 61, III e § 2º, da LC distrital 840/2011 permite conceder horário especial ao servidor matriculado em curso da educação básica ou superior, quando comprovada a incompatibilidade entre o horário escolar e o da unidade, sem prejuízo do exercício do cargo, exigindo compensação de horário para cumprir integralmente o regime semanal de trabalho. O item reproduz a regra e está certo (regra semelhante à do art. 98, § 1º, da Lei 8.112/1990)."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-43",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre a responsabilidade civil, penal e administrativa do servidor e a independência das instâncias",
+   "enunciado": "Servidor público que cometer infração disciplinar ficará sujeito a responder penal, civil e administrativamente pela infração e, no caso de ele ser absolvido na esfera penal por falta de prova, a sua responsabilidade administrativa será afastada.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "As esferas penal, civil e administrativa são independentes e as sanções podem se cumular (art. 181, § 1º, da LC distrital 840/2011). A responsabilidade administrativa só é afastada pela absolvição penal transitada em julgado que negue a existência do fato ou sua autoria (art. 181, § 2º; regra igual à do art. 126 da Lei 8.112/1990). A absolvição por falta de provas não vincula a administração, por isso o item está errado."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-44",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "A redistribuição consiste no deslocamento da lotação de servidor, no mesmo órgão e na mesma carreira, de uma localidade para outra.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O item descreve a remoção: deslocamento da lotação do servidor, no mesmo órgão, autarquia ou fundação e na mesma carreira, de uma localidade para outra (art. 41 da LC distrital 840/2011). Redistribuição é o deslocamento do cargo, ocupado ou vago, para outro órgão, autarquia ou fundação do mesmo Poder (art. 43). Por trocar os conceitos, o item está errado."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-45",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra do estatuto dos servidores sobre direitos e vantagens (licenças, afastamentos, concessões, horário especial, benefícios)",
+   "enunciado": "Servidor público estável que esteja em gozo de licença para tratar de interesses particulares poderá exercer outro cargo ou outro emprego público, desde que este seja cumulável com seu cargo ou emprego de origem.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 144 da LC distrital 840/2011 prevê a licença para tratar de interesses particulares ao servidor estável, a critério da administração, por até três anos consecutivos e sem remuneração, e seu § 2º proíbe apenas o exercício de cargo ou emprego público inacumulável durante a licença. Logo, se o outro cargo for acumulável com o de origem, o exercício é permitido, e o item está certo."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-46",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre a responsabilidade civil, penal e administrativa do servidor e a independência das instâncias",
+   "enunciado": "Servidor público que cometer infração disciplinar ao proceder com conduta profissional classificada como erro de procedimento será submetido a sanção disciplinar se a conduta for caracterizada cumulativamente pelo prejuízo moral, seja este relevante ou irrelevante.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 210 da LC distrital 840/2011 isenta de sanção disciplinar o servidor cuja conduta, classificada como erro de procedimento, reúna cumulativamente certos requisitos, entre eles o prejuízo moral irrelevante (inciso IV). O item inverte a regra: transforma uma hipótese de isenção em hipótese de punição e ainda admite prejuízo 'relevante ou irrelevante'. Está errado."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-47",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre a responsabilidade civil, penal e administrativa do servidor e a independência das instâncias",
+   "enunciado": "Servidor público que tiver sido exonerado de seu cargo permanecerá responsável administrativamente pelos atos praticados no exercício desse cargo, observado o prazo prescricional.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo art. 186, § 1º, I, da LC distrital 840/2011, a responsabilidade administrativa do servidor, observado o prazo prescricional, permanece em relação aos atos praticados no exercício do cargo mesmo após a exoneração. A saída do cargo não apaga a infração cometida enquanto ele o ocupava. O item está certo."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-48",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "Em se tratando de servidor que esteja respondendo a processo administrativo disciplinar em razão do cometimento de infração disciplinar, eventual pedido de exoneração do cargo ou de aposentadoria voluntária apresentado antes da conclusão do prazo para a defesa escrita deverá ser indeferido.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 221 da LC distrital 840/2011 veda deferir ao servidor acusado, desde a instauração do processo disciplinar até a conclusão do prazo para defesa escrita, a exoneração a pedido e a aposentadoria voluntária, 'salvo quando autorizado pela autoridade instauradora'. Como há essa exceção, não é correto dizer que o pedido 'deverá ser indeferido' em qualquer caso. O item está errado. (Na Lei 8.112/1990, o art. 172 traz regra diferente: a exoneração a pedido e a aposentadoria só ocorrem após a conclusão do processo e o cumprimento da penalidade.)"
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-49",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra do estatuto dos servidores sobre direitos e vantagens (licenças, afastamentos, concessões, horário especial, benefícios)",
+   "enunciado": "Em caso de servidor público que tenha se acidentado em serviço e necessite de tratamento especializado disponível exclusivamente em instituição privada, o governo do DF poderá ser responsabilizado pelo custeio desse tratamento.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 276 da LC distrital 840/2011 permite que o servidor acidentado em serviço que necessite de tratamento especializado seja tratado em instituição privada, às expensas do Distrito Federal, como medida de exceção, quando não houver meios e recursos adequados em instituição pública (parágrafo único). O item está certo; a regra corresponde à do art. 213 da Lei 8.112/1990."
+  },
+  {
+   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-50",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "Servidor público concursado que sofrer acidente que lhe reduza a capacidade de trabalho, sendo essa condição comprovada em inspeção médica, deverá ser readaptado para exercer atividades compatíveis com a sua limitação, conforme habilitação do concurso público que houver prestado, sem diminuição de sua remuneração.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A readaptação é a investidura do servidor em atribuições compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica. Segundo a LC distrital 840/2011, conforme a justificativa da banca, ela respeita a habilitação exigida no concurso e não implica diminuição da remuneração (regra semelhante à do art. 24 da Lei 8.112/1990). O item está certo."
+  },
+  {
+   "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-21",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "A administração é obrigada a anular o ato com vício formal, sendo vedada sua convalidação, segundo previsão da Lei n.º 9.784/1999.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 55 da Lei 9.784/1999 permite que a administração convalide atos com defeitos sanáveis quando não acarretarem lesão ao interesse público nem prejuízo a terceiros. A falta de motivação formal exigida por norma interna, em ato praticado por autoridade competente e detectada antes de qualquer prejuízo, é vício de forma sanável. Não há, portanto, obrigação de anular nem vedação à convalidação, e o item está errado."
+  },
+  {
+   "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-22",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "De acordo com a Lei n.º 9.784/1999, o vício identificado no ato poderá ser sanado pela própria administração, visto que não houve prejuízo a terceiros nem ao interesse público.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Como o vício é de forma (falta de motivação formal) e não houve lesão ao interesse público nem prejuízo a terceiros, estão presentes os requisitos do art. 55 da Lei 9.784/1999 para que a própria administração convalide o ato. O item está certo."
+  },
+  {
+   "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-23",
+   "materia_topico": "Direito Civil e Empresarial > LINDB",
+   "molde": "Julgar regra da LINDB sobre segurança jurídica na aplicação do direito público (arts. 20 a 30), inclusive em situação hipotética",
+   "enunciado": "É admissível que a administração pública declare a nulidade da situação jurídica constituída com base na nova orientação normativa, desde que fundada em interpretação jurisprudencial consolidada.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo art. 24 da LINDB, a revisão da validade de ato ou situação já constituída deve levar em conta as orientações gerais da época, sendo vedado declarar inválidas situações plenamente constituídas com base em mudança posterior de orientação geral. O parágrafo único inclui entre essas orientações a jurisprudência judicial ou administrativa majoritária; logo, nem a jurisprudência consolidada autoriza a aplicação retroativa da nova interpretação. No mesmo sentido, o art. 2º, parágrafo único, XIII, da Lei 9.784/1999 veda a aplicação retroativa de nova interpretação. O item está errado."
+  },
+  {
+   "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-24",
+   "materia_topico": "Direito Administrativo > Poderes administrativos",
+   "molde": "Julgar afirmação sobre conceito, alcance ou limites dos poderes administrativos (hierárquico, disciplinar, regulamentar, de polícia)",
+   "enunciado": "Ao apurar a infração cometida pela entidade supervisionada, a SUSEP exerce poder de polícia judiciária, com competência para investigar e instaurar inquérito sobre os delitos penais eventualmente praticados pela referida empresa.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Ao fiscalizar e punir infrações às normas do mercado de seguros, a SUSEP exerce polícia administrativa, que incide sobre bens, direitos e atividades e tem caráter preventivo e repressivo de ilícitos administrativos. A polícia judiciária, que investiga crimes e instaura inquérito, cabe às polícias federal e civil (art. 144, §§ 1º, I e IV, e 4º, da CF). Se houver indício de crime, a autarquia deve comunicá-lo às autoridades competentes, sem poder investigá-lo ela mesma. O item está errado."
+  },
+  {
+   "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-25",
+   "materia_topico": "Direito Administrativo > Poderes administrativos",
+   "molde": "Julgar afirmação sobre conceito, alcance ou limites dos poderes administrativos (hierárquico, disciplinar, regulamentar, de polícia)",
+   "enunciado": "A autoexecutoriedade do poder de polícia administrativa exercido pela SUSEP decorre de atribuição legal e autoriza a adoção direta de medidas cautelares previstas na regulamentação setorial, sem necessidade de intervenção judicial.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A autoexecutoriedade permite à administração executar suas decisões de polícia diretamente, sem prévia autorização judicial; segundo a doutrina, ela existe quando a lei a prevê expressamente ou em situações de urgência. A suspensão imediata da atividade irregular determinada pela SUSEP é medida cautelar com base legal e na regulamentação do setor, executada sem intervenção do Judiciário. O item está certo."
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-85",
+   "materia_topico": "Direito Administrativo > Agências reguladoras",
+   "molde": "Julgar afirmação sobre natureza jurídica, regime, autonomia ou forma de atuação das agências reguladoras",
+   "enunciado": "A materialização do princípio da descentralização de tarefas típicas de Estado (indelegáveis ao setor privado), em especial a de fiscalizar, ensejou a criação das agências reguladoras, que constituem",
+   "alternativas": {
+    "A": "autarquias corporativas.",
+    "B": "autarquias federativas.",
+    "C": "empresas públicas.",
+    "D": "empresas de economia mista.",
+    "E": "órgãos da administração pública direta."
+   },
+   "gabarito": "B",
+   "explicacao": "As agências reguladoras foram criadas como autarquias de regime especial (Lei 13.848/2019), pessoas jurídicas de direito público, porque a fiscalização é atividade típica de Estado e exige poder de império, que não pode ser exercido por empresas estatais de direito privado (C e D) e cuja descentralização não se faz por órgão da administração direta (E). Entre as autarquias, as corporativas (A) são os conselhos de fiscalização profissional, o que não é o caso. Sobra B, autarquias ligadas aos entes federativos, que a banca considerou correta."
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-19",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar regra sobre parcerias do poder público com entidades do terceiro setor (OS, OSCIP, OSC): requisitos, vedações e controle",
+   "enunciado": "A respeito das entidades paraestatais e do terceiro setor, assinale a opção correta.",
+   "alternativas": {
+    "A": "As organizações da sociedade civil de interesse público (OSCIP) devem atuar com base em contratos de gestão firmados com a administração pública.",
+    "B": "Consoante o entendimento majoritário da doutrina, as entidades paraestatais têm natureza de autarquia.",
+    "C": "Os serviços sociais autônomos prestam serviço público por delegação estatal prevista em lei.",
+    "D": "As entidades de apoio são instituídas por lei e adotam, necessariamente, a forma jurídica de fundação.",
+    "E": "Entidades do terceiro setor são, em linhas gerais, pessoas jurídicas de direito privado, não estatais, sem fins lucrativos e que desempenham atividade de interesse público."
+   },
+   "gabarito": "E",
+   "explicacao": "As entidades do terceiro setor são, em linhas gerais, pessoas jurídicas de direito privado, não estatais, sem fins lucrativos, que desempenham atividades de interesse público e podem receber fomento estatal, por isso E está correta. A OSCIP firma termo de parceria (Lei 9.790/1999), e não contrato de gestão, que é o instrumento das organizações sociais (Lei 9.637/1998), o que derruba A. As paraestatais têm natureza privada, não autárquica (B). Os serviços sociais autônomos não prestam serviço público delegado, mas atividades privadas de interesse social com fomento estatal (C). As entidades de apoio são instituídas por particulares (em regra servidores) e podem ser fundações, associações ou cooperativas, não sendo criadas por lei (D)."
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-21",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra da Lei 14.133/2021 sobre o controle das contratações (linhas de defesa, gestão de riscos, atuação dos tribunais de contas)",
+   "enunciado": "Considerando a Lei n.º 14.133/2021, que dispõe sobre licitações e contratos administrativos, assinale a opção correta.",
+   "alternativas": {
+    "A": "Com a finalidade de evitar nulidades e aumentar a eficiência do procedimento licitatório, a Lei n.º 14.133/2021 adota o conceito de linhas de defesa, as quais envolvem, entre outros, agentes de licitação e órgãos de assessoramento jurídico e de controle.",
+    "B": "O credenciamento, na hipótese de inexigibilidade de licitação, destina-se a casos em que o profissional a ser contratado detém notória especialização.",
+    "C": "Os concursos, como modalidade destinada à escolha de trabalhos intelectuais, devem ser abertos a qualquer pessoa interessada.",
+    "D": "A fim de dar celeridade ao procedimento de licitação, atualmente a fase de habilitação é sempre posterior à de julgamento.",
+    "E": "Quando a licitação adotar julgamento por técnica e preço, cada um dos fatores deverá ter peso de 50%."
+   },
+   "gabarito": "A",
+   "explicacao": "O art. 169 da Lei 14.133/2021 submete as contratações a práticas contínuas de gestão de riscos e controle preventivo, organizadas em três linhas de defesa: agentes de licitação e demais servidores (1ª), unidades de assessoramento jurídico e de controle interno (2ª) e órgão central de controle interno e tribunal de contas (3ª), por isso A está correta. O credenciamento é hipótese de inexigibilidade própria (art. 74, IV), distinta da contratação de profissional de notória especialização (art. 74, III), o que derruba B. O edital do concurso fixa a qualificação exigida dos participantes (art. 30, I), o que derruba C. A habilitação pode anteceder o julgamento, mediante ato motivado (art. 17, § 1º), o que derruba D. Na técnica e preço, a proposta técnica pode ter peso de até 70% (art. 36, § 2º), o que derruba E."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-187",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra sobre modalidades de licitação, critérios de julgamento ou procedimentos auxiliares (Lei 14.133/2021 ou legislação anterior)",
+   "enunciado": "Em regra, para os órgãos da administração pública federal direta, é obrigatória a adoção do pregão na forma eletrônica para a aquisição de bens e contratação de serviços comuns.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O pregão é a modalidade obrigatória para aquisição de bens e serviços comuns (art. 6º, XLI, da Lei 14.133/2021), e as licitações são realizadas preferencialmente na forma eletrônica, admitida a presencial apenas de forma motivada (art. 17, § 2º). No âmbito federal, o Decreto 10.024/2019 (art. 1º, § 1º) torna obrigatória a forma eletrônica do pregão para os órgãos da administração direta, autarquias, fundações e fundos especiais. Como há exceções motivadas, o item usa corretamente 'em regra' e está certo."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-44",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "O sucessor ou herdeiro de agente que tenha causado danos ao erário está sujeito às sanções da Lei de Improbidade Administrativa e deve responder pela integralidade das penalidades de ressarcimento integral do dano e multa civil, até o limite da herança.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo art. 8º da Lei 8.429/1992, na redação da Lei 14.230/2021, o sucessor ou herdeiro de quem causou dano ao erário ou se enriqueceu ilicitamente está sujeito apenas à obrigação de repará-lo, até o limite do valor da herança ou do patrimônio transferido. Ele não responde pelas sanções da lei, como a multa civil, que têm caráter pessoal. O item está errado."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-45",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "A recusa injustificada do agente público em prestar a declaração de bens e valores no momento da posse ou quando solicitado, porque sabe da existência de irregularidades, configura ato de improbidade autônomo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 13 da Lei 8.429/1992 condiciona a posse e o exercício à apresentação da declaração de bens, e seu § 3º determina a pena de demissão, sem prejuízo de outras sanções, ao agente que se recusar a prestá-la no prazo ou que a prestar falsa. A banca considerou que essa recusa injustificada constitui ilícito autônomo, punido na própria Lei de Improbidade independentemente do enquadramento nos arts. 9º a 11, e deu o item como certo."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-67",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra do estatuto dos servidores sobre direitos e vantagens (licenças, afastamentos, concessões, horário especial, benefícios)",
+   "enunciado": "O direito à licença-paternidade é extensível aos servidores públicos por força da própria Constituição Federal de 1988, sendo vedado o estabelecimento de prazos diferenciados da licença para trabalhadores celetistas e para servidores públicos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A licença-paternidade é direito social do art. 7º, XIX, da CF, estendido aos servidores ocupantes de cargo público pelo art. 39, § 3º; a primeira parte do item está certa. Mas a CF não proíbe prazos diferentes: a duração depende da lei de cada regime (para os servidores federais, cinco dias pelo art. 208 da Lei 8.112/1990, prorrogáveis por regulamento; para os celetistas, o prazo transitório do art. 10, § 1º, do ADCT e a prorrogação do programa Empresa Cidadã). O STF, na ADO 20, reconheceu a omissão do Congresso em regulamentar o tema, sem impor prazo único para os dois regimes. O item está errado."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-75",
+   "materia_topico": "Direito Administrativo > Licitações e contratos (Lei 14.133/2021)",
+   "molde": "Julgar regra sobre modalidades de licitação, critérios de julgamento ou procedimentos auxiliares (Lei 14.133/2021 ou legislação anterior)",
+   "enunciado": "O edital de licitação para registro de preços pode prever diferentes preços em razão da forma e do local de acondicionamento dos objetos a serem adquiridos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 82, III, da Lei 14.133/2021, reproduzido no Decreto 11.462/2023, permite que o edital de licitação para registro de preços preveja preços diferentes quando o objeto for realizado ou entregue em locais diferentes, em razão da forma e do local de acondicionamento, quando admitida cotação variável pelo tamanho do lote ou por outros motivos justificados. O item reproduz a alínea b e está certo."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-77",
+   "materia_topico": "Direito Administrativo > Improbidade administrativa",
+   "molde": "Julgar a literalidade de dispositivo da Lei de Improbidade Administrativa sobre sujeitos, atos, sanções ou procedimento",
+   "enunciado": "O acordo de não persecução cível pode ser proposto em qualquer fase do processo, inclusive no grau recursal, desde que haja a confissão formal e a reparação integral do dano.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 17-B da Lei 8.429/1992 condiciona o acordo de não persecução civil, no mínimo, ao integral ressarcimento do dano e à reversão da vantagem indevida à pessoa jurídica lesada, e o § 4º permite celebrá-lo na investigação, no curso da ação ou na execução da sentença. A lei não exige confissão formal do investigado, por isso o item está errado."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-78",
+   "materia_topico": "Direito Administrativo > Controle da administração",
+   "molde": "Julgar afirmação sobre espécies, alcance ou limites do controle da administração pública (administrativo, legislativo, judicial)",
+   "enunciado": "O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da regularidade do procedimento e da legalidade do ato, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O item reproduz a Súmula 665 do STJ: o controle jurisdicional do PAD restringe-se ao exame da regularidade do procedimento e da legalidade do ato, à luz do contraditório, da ampla defesa e do devido processo legal, sem incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção. Está certo."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-79",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "A destituição de cargo em comissão em razão de falta grave praticada no exercício das atribuições do cargo exige a instauração de processo administrativo disciplinar somente quando o cargo é ocupado por servidor efetivo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A destituição de cargo em comissão é penalidade disciplinar (art. 127, V, da Lei 8.112/1990) aplicada ao não ocupante de cargo efetivo nos casos de infração sujeita a suspensão ou demissão (art. 135). O art. 146 exige processo disciplinar para aplicar suspensão superior a 30 dias, demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão. Logo, o PAD é obrigatório também quando o ocupante não é servidor efetivo, e o item está errado. Não confundir com a exoneração ad nutum, que dispensa processo por não ser punição."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-80",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre deveres e proibições do servidor público previstos no estatuto e suas exceções",
+   "enunciado": "É permitido ao servidor público participar do conselho de administração e fiscal em sociedade cooperativa prestadora de serviços a seus membros.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 117, X, da Lei 8.112/1990 proíbe o servidor de participar de gerência ou administração de sociedade privada, mas o parágrafo único, I, excepciona a participação nos conselhos de administração e fiscal de empresas ou entidades em que a União detenha participação no capital e em sociedade cooperativa constituída para prestar serviços a seus membros. O item está certo."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-81",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre processo administrativo disciplinar e sindicância (fases, prazos, comissão, afastamento preventivo)",
+   "enunciado": "É obrigatória a instauração de processo disciplinar quando ilícito praticado por servidor público ensejar a imposição da penalidade de suspensão por período superior a trinta dias.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo art. 146 da Lei 8.112/1990, sempre que o ilícito ensejar suspensão por mais de 30 dias, demissão, cassação de aposentadoria ou disponibilidade ou destituição de cargo em comissão, é obrigatória a instauração de processo disciplinar. A suspensão de até 30 dias pode ser aplicada após sindicância (art. 145, II). O item está certo."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-82",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar regra sobre parcerias do poder público com entidades do terceiro setor (OS, OSCIP, OSC): requisitos, vedações e controle",
+   "enunciado": "É vedado à administração pública exigir das organizações da sociedade civil de interesse público (OSCIP) contrapartida financeira como requisito para a celebração de parceria, sendo, contudo, permitida a exigência de contrapartida em serviços.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A regra cobrada está no art. 35, § 1º, da Lei 13.019/2014 (Marco Regulatório das Organizações da Sociedade Civil): não se exige contrapartida financeira como requisito para a parceria, sendo facultada a exigência de contrapartida em bens e serviços, com valor monetário identificado no termo de colaboração ou de fomento. A banca aplicou essa regra à OSCIP, que também é organização da sociedade civil e pode firmar parcerias pelo MROSC, e deu o item como certo."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-83",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "A administração pública pode anular os próprios atos administrativos por motivos de conveniência e oportunidade, desde que respeitado o interesse público primário.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A administração anula seus atos quando eivados de vício de legalidade e os revoga por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos (art. 53 da Lei 9.784/1999 e Súmula 473 do STF). Conveniência e oportunidade são fundamento da revogação, não da anulação. O item troca os institutos e está errado."
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-84",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar regra sobre parcerias do poder público com entidades do terceiro setor (OS, OSCIP, OSC): requisitos, vedações e controle",
+   "enunciado": "As fundações públicas não podem ser qualificadas como organizações da sociedade civil de interesse público (OSCIP).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 2º da Lei 9.790/1999 lista as pessoas que não podem ser qualificadas como OSCIP, mesmo que se dediquem às atividades do art. 3º, e entre elas estão as fundações públicas e as entidades de direito privado criadas por órgão público ou por fundações públicas. A qualificação é destinada a pessoas jurídicas de direito privado, sem fins lucrativos, da sociedade civil. O item está certo."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-95",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "A autorização é exemplo de ato administrativo vinculado e deve ser concedida pela administração, caso o interessado pela sua obtenção tenha cumprido todas as exigências legais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A autorização é ato unilateral, discricionário e precário, pelo qual a administração faculta ao particular o uso de bem público ou o exercício de atividade, segundo juízo de conveniência e oportunidade. O ato vinculado, que deve ser concedido a quem preenche os requisitos legais, é a licença (por exemplo, a licença para construir). O item atribui à autorização as características da licença e está errado."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-96",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "São atributos dos atos administrativos: competência, finalidade, forma, motivo e objeto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Competência, finalidade, forma, motivo e objeto são os elementos ou requisitos de validade do ato administrativo (art. 2º da Lei 4.717/1965). Atributos são as prerrogativas que distinguem o ato administrativo dos atos privados: presunção de legitimidade e veracidade, imperatividade, autoexecutoriedade e tipicidade. O item confunde as duas categorias e está errado."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-97",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar a literalidade de dispositivo da Lei 9.784/1999 sobre princípios, critérios, direitos ou deveres no processo administrativo",
+   "enunciado": "Conforme disposto na Lei n.º 9.784/1999, nos processos administrativos, é obrigatória a aplicação retroativa de nova interpretação da norma administrativa, a fim de melhor garantir o atendimento do interesse público.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 2º, parágrafo único, XIII, da Lei 9.784/1999 manda interpretar a norma administrativa da forma que melhor garanta o atendimento do fim público, 'vedada aplicação retroativa de nova interpretação'. O item inverte a regra ao torná-la obrigatória e está errado. A vedação protege a segurança jurídica e a boa-fé dos administrados."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-98",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar a literalidade de dispositivo da Lei 9.784/1999 sobre prazos, recursos, revisão ou tramitação do processo administrativo",
+   "enunciado": "Nos termos da Lei n.º 9.784/1999, em regra, os atos do processo administrativo não dependem de forma determinada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo art. 22 da Lei 9.784/1999, os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir. É a expressão do formalismo moderado (art. 2º, parágrafo único, VIII e IX). O item, com o 'em regra', está certo."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-99",
+   "materia_topico": "Direito Constitucional > Administração pública na Constituição",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre a administração pública e os servidores (art. 37 e seguintes)",
+   "enunciado": "Os cargos, empregos e funções públicas são acessíveis apenas aos brasileiros natos ou naturalizados.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 37, I, da CF garante o acesso a cargos, empregos e funções públicas aos brasileiros que preencham os requisitos legais 'assim como aos estrangeiros, na forma da lei'. Por exemplo, a Lei 8.112/1990 (art. 5º, § 3º) permite que universidades federais provejam cargos com professores estrangeiros. O item, ao restringir o acesso aos brasileiros, está errado."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-100",
+   "materia_topico": "Direito Administrativo > Poderes administrativos",
+   "molde": "Julgar afirmação sobre conceito, alcance ou limites dos poderes administrativos (hierárquico, disciplinar, regulamentar, de polícia)",
+   "enunciado": "O abuso de poder é gênero do qual são espécies o desvio de poder (ou desvio de finalidade) e o excesso de poder.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Abuso de poder é o gênero que abrange o excesso de poder, quando o agente atua além dos limites de sua competência (vício de competência), e o desvio de poder ou de finalidade, quando atua dentro da competência mas visando fim diverso do previsto em lei, explícita ou implicitamente (vício de finalidade). O item está certo."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-101",
+   "materia_topico": "Direito Constitucional > Administração pública na Constituição",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre a administração pública e os servidores (art. 37 e seguintes)",
+   "enunciado": "As funções de confiança e os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 37, V, da CF dispõe que as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos percentuais mínimos fixados em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento. O item reproduz essa regra e está certo."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_009_01-102",
+   "materia_topico": "Direito Administrativo > Poderes administrativos",
+   "molde": "Julgar afirmação sobre conceito, alcance ou limites dos poderes administrativos (hierárquico, disciplinar, regulamentar, de polícia)",
+   "enunciado": "O poder de polícia tem origem em um vínculo geral entre os indivíduos e a administração pública.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O poder de polícia (art. 78 do CTN) é exercido sobre a coletividade em geral e se funda na supremacia geral da administração sobre os particulares, isto é, num vínculo geral que alcança qualquer pessoa sujeita ao ordenamento. É isso que o distingue do poder disciplinar, que pressupõe um vínculo especial (servidores, contratados, usuários de serviço) com a administração. Por isso o item está certo."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-43",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre remuneração, teto, piso ou vantagens do servidor público (estatuto e Constituição)",
+   "enunciado": "Assegurar o mesmo tratamento, a equivalência e a igualdade de remuneração entre os cargos de atribuições iguais ou assemelhadas é objetivo do princípio da isonomia.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 67, § 1º, da LC estadual 46/1994 (estatuto dos servidores do Espírito Santo) diz literalmente que o princípio da isonomia objetiva assegurar o mesmo tratamento, a equivalência e a igualdade de remuneração entre os cargos de atribuições iguais ou assemelhadas; o § 2º manda considerar escolaridade, atribuições, jornada e demais requisitos do cargo para aferir a isonomia. A regra tem paralelo no art. 41, § 4º, da Lei 8.112/1990. O item reproduz o dispositivo e está certo."
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-44",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre a responsabilidade civil, penal e administrativa do servidor e a independência das instâncias",
+   "enunciado": "As cominações civis, penais e administrativas decorrentes de responsabilização dos servidores públicos podem cumular-se, mas a absolvição criminal somente afasta a responsabilidade civil ou administrativa caso se conclua pela inexistência do fato ou pela negativa da autoria do servidor público.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 229 da LC estadual 46/1994 (Espírito Santo) prevê que as cominações civis, penais e administrativas podem cumular-se, sendo independentes entre si, e o art. 230 diz que a absolvição criminal só afasta a responsabilidade civil ou administrativa se concluir pela inexistência do fato ou negar a autoria. As regras repetem os arts. 125 e 126 da Lei 8.112/1990: absolvição por falta de provas ou atipicidade não vincula a esfera administrativa. Item certo."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-15",
+   "materia_topico": "Ética e Legislação > Código de ética e conduta",
+   "molde": "Julgar a literalidade de regra deontológica, dever ou vedação de código de ética do servidor público (Decreto 1.171/1994 e códigos equivalentes)",
+   "enunciado": "Conforme o Decreto n.º 1.171/1994, a aplicação da pena de censura ao servidor público pela comissão de ética dispensa a exposição de fundamentação no parecer que tenha orientado a imposição de tal penalidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo inciso XXII do Anexo do Decreto 1.171/1994, a pena aplicável pela Comissão de Ética é a de censura, e 'sua fundamentação constará do respectivo parecer', assinado por todos os integrantes, com ciência do faltoso. A fundamentação é, portanto, obrigatória, e o item erra ao dizer que ela é dispensada."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-18",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre deveres e proibições do servidor público previstos no estatuto e suas exceções",
+   "enunciado": "Como regra, admite-se o exercício cumulativo de cargos em comissão pelo servidor público, desde que haja compatibilidade de horários.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 119 da Lei 8.112/1990 proíbe o servidor de exercer mais de um cargo em comissão, ressalvada apenas a interinidade do art. 9º, parágrafo único, em que o ocupante de cargo em comissão responde por outro e deve optar por uma das remunerações. A regra é a vedação, e não a permissão condicionada à compatibilidade de horários; esse requisito se refere às acumulações de cargos efetivos que a própria Constituição admite (art. 37, XVI). Item errado."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-19",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.112/1990 sobre penalidades disciplinares (espécies, aplicação, competência, prescrição, cancelamento do registro)",
+   "enunciado": "O registro funcional da penalidade de advertência é passível de cancelamento, com efeitos retroativos, se o servidor público sancionado não praticar nova infração disciplinar no período de três anos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 131 da Lei 8.112/1990 prevê o cancelamento do registro da advertência após 3 anos (e da suspensão após 5 anos) de efetivo exercício sem nova infração disciplinar. Mas o parágrafo único do mesmo artigo diz que o cancelamento não surtirá efeitos retroativos. O prazo está certo; o erro do item está nos 'efeitos retroativos'."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-20",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)",
+   "enunciado": "Segundo a jurisprudência do STF, a administração pública, no exercício do poder de autotutela, pode anular ato administrativo editado em descompasso com os requisitos jurídicos constitucionais, ainda que transcorrido o prazo decadencial de cinco anos previsto na Lei n.º 9.784/1999.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 54 da Lei 9.784/1999 fixa prazo decadencial de cinco anos para a administração anular atos favoráveis aos destinatários, salvo má-fé. O STF, porém, firmou que situações flagrantemente inconstitucionais não se consolidam pelo decurso desse prazo, de modo que a autotutela pode alcançá-las depois dos cinco anos (RE 817.338, Tema 839 da repercussão geral, sobre anistias de cabos da Aeronáutica, e precedentes sobre titulares de serventias sem concurso). Item certo."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-21",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar a literalidade de dispositivo da Lei 9.784/1999 sobre prazos, recursos, revisão ou tramitação do processo administrativo",
+   "enunciado": "No âmbito de processo administrativo federal, o desatendimento de intimação não implica o reconhecimento da verdade dos fatos, tampouco a renúncia a direito pelo administrado.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 27 da Lei 9.784/1999 dispõe que o desatendimento da intimação não importa o reconhecimento da verdade dos fatos, nem a renúncia a direito pelo administrado. No processo administrativo não há revelia com presunção de veracidade, porque vale a busca da verdade material. O item copia o dispositivo e está certo."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-22",
+   "materia_topico": "Ética e Legislação > Integridade e anticorrupção",
+   "molde": "Julgar a literalidade de dispositivo da Lei Anticorrupção (Lei 12.846/2013) sobre atos lesivos, responsabilização, processo ou sanções",
+   "enunciado": "O processo administrativo de responsabilização administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública admite o instituto da desconsideração da personalidade jurídica quando verificado abuso de direito para dissimular a prática de ilícitos ou para provocar confusão patrimonial.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 14 da Lei 12.846/2013 permite desconsiderar a personalidade jurídica sempre que ela for utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos na lei ou para provocar confusão patrimonial. Os efeitos das sanções então se estendem aos administradores e sócios com poderes de administração, observados o contraditório e a ampla defesa. O dispositivo está no capítulo do processo administrativo de responsabilização, como afirma o item."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-33",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre provimento, estabilidade, vacância ou movimentação de servidor público (Lei 8.112/1990, Constituição e decretos)",
+   "enunciado": "Nos casos previstos em lei, poderá ser promovido o servidor público do estado do Pará que estiver cumprindo estágio probatório.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 38, § 1º, da Lei estadual 5.810/1994 (RJU do Pará) é taxativo: não poderá ser promovido o servidor que se encontre cumprindo estágio probatório. Coerentemente, o art. 35 define promoção como a progressão funcional do servidor estável. O item cria uma exceção ('nos casos previstos em lei') que a lei não prevê, por isso está errado."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-34",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra sobre remuneração, teto, piso ou vantagens do servidor público (estatuto e Constituição)",
+   "enunciado": "A gratificação devida aos funcionários para prestarem serviço em regime de tempo integral ou de dedicação exclusiva é limitada a 70% do vencimento do respectivo cargo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 137, § 1º, da Lei estadual 5.810/1994 (RJU do Pará) fixa limites diferentes para cada regime: pelo tempo integral, a gratificação varia entre 20% e 70% do vencimento do cargo; pela dedicação exclusiva, entre 50% e 100%. O item erra ao aplicar o teto de 70% também à dedicação exclusiva, que pode chegar a 100%."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-37",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar a literalidade de dispositivo de lei estadual de processo administrativo (competência, delegação, comunicação dos atos, prazos, recursos)",
+   "enunciado": "Salvo impedimento legal específico, os titulares dos órgãos, das entidades e das unidades administrativas do estado do Pará poderão delegar parte da sua competência para a edição de atos de caráter normativo, desde que a delegação seja justificada por razões técnicas, econômicas, jurídicas ou territoriais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O art. 21 da Lei estadual 8.972/2020 (Pará) permite delegar parte da competência, salvo impedimento legal, por circunstâncias de índole técnica, social, econômica, jurídica ou territorial. Mas o art. 22, I, exclui expressamente da delegação a edição de atos de caráter normativo, ao lado da decisão de recursos e das matérias de competência exclusiva, no mesmo modelo dos arts. 12 e 13 da Lei 9.784/1999. O item aplica a regra geral justamente a uma hipótese vedada, por isso está errado."
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-38",
+   "materia_topico": "Direito Administrativo > Processo administrativo (Lei 9.784/1999)",
+   "molde": "Julgar a literalidade de dispositivo de lei estadual de processo administrativo (competência, delegação, comunicação dos atos, prazos, recursos)",
+   "enunciado": "O recebimento da intimação no processo administrativo no âmbito da administração pública do estado do Pará poderá ser comprovado por qualquer ato do interessado que denote sua ciência da intimação, mesmo que um documento não tenha sido formalmente entregue.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 35, § 2º-A, I, da Lei estadual 8.972/2020 (Pará), incluído pela Lei estadual 10.560/2024, dispõe que o recebimento da intimação também poderá ser atestado mediante qualquer ato do intimado que denote a sua ciência da intimação (o inciso II admite certidão de servidor sobre a entrega ou a recusa). Por isso a ciência pode ser comprovada mesmo sem entrega formal de documento, e o item está certo."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-27",
+   "materia_topico": "Ética e Legislação > Integridade e anticorrupção",
+   "molde": "Julgar a literalidade de dispositivo da Lei Anticorrupção (Lei 12.846/2013) sobre atos lesivos, responsabilização, processo ou sanções",
+   "enunciado": "Caso perceba irregularidades nas atitudes do sócio administrador da empresa, o Ministério Público poderá prorrogar por mais sessenta dias o prazo que vier a estabelecer para a comissão concluir o processo administrativo, fundamentando seu ato, por exemplo, na necessidade de busca e apreensão de documentos que se encontrem na residência do referido sócio, bem como de novas entrevistas e do processamento dessas informações.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 10, § 3º, da Lei 12.846/2013 dá à comissão 180 dias para concluir o processo administrativo de responsabilização, e o § 4º permite a prorrogação desse prazo mediante ato fundamentado da autoridade instauradora. A banca considerou certo que a autoridade, diante de diligências necessárias (busca e apreensão, novas entrevistas), prorrogue o prazo de forma motivada. A lei não fixa duração para a prorrogação, de modo que os sessenta dias citados não são ilegais."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-28",
+   "materia_topico": "Ética e Legislação > Integridade e anticorrupção",
+   "molde": "Julgar a literalidade de dispositivo da Lei Anticorrupção (Lei 12.846/2013) sobre atos lesivos, responsabilização, processo ou sanções",
+   "enunciado": "Se, transcorridos sessenta dias após a subscrição do acordo, a empresa não entregar os referidos documentos, o Ministério Público deverá, de imediato, notificá-la para comparecer à instituição, a fim de celebrar novo acordo de leniência para a entrega dos documentos comprobatórios, de modo a assegurar o resultado útil do processo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo art. 16, § 8º, da Lei 12.846/2013, se a pessoa jurídica descumprir o acordo de leniência, fica impedida de celebrar novo acordo pelo prazo de 3 anos, contados do conhecimento do descumprimento pela administração. Não há, portanto, dever de chamar a empresa para firmar novo acordo; o descumprimento leva à perda dos benefícios e à retomada da apuração. Item errado."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-30",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre os elementos do ato administrativo (competência, finalidade, forma, motivo, objeto) e seus vícios",
+   "enunciado": "A inexistência do motivo no ato administrativo vinculado configura vício insanável, devido ao fato de, nesse caso, o interesse público determinar a indicação de finalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O motivo é o pressuposto de fato e de direito que autoriza a prática do ato; quando ele é materialmente inexistente ou juridicamente inadequado, o ato é nulo (art. 2º, d, e parágrafo único, d, da Lei 4.717/1965). Esse vício não admite convalidação, porque não se pode criar retroativamente um fato que não ocorreu; só os vícios sanáveis de competência e de forma são convalidáveis (art. 55 da Lei 9.784/1999). No ato vinculado, a lei já define o motivo que obriga a administração a agir para atingir a finalidade de interesse público, por isso a banca considerou o item certo."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-31",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "Na classificação dos atos administrativos, um critério comum é a formação da vontade, segundo o qual, o ato pode ser simples, complexo ou composto. O ato complexo se apresenta como a conjugação de vontade de dois ou mais órgãos, que se juntam para formar um único ato com um só conteúdo e finalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Quanto à formação da vontade, o ato é simples (manifestação de um único órgão), complexo (conjugação de vontades de dois ou mais órgãos que se fundem num só ato) ou composto (vontade de um órgão, dependente de outro ato acessório que a aprova ou ratifica). A definição de ato complexo dada no item está correta; exemplo frequente é a nomeação de dirigente que exige a atuação conjunta de mais de um órgão."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-32",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre discricionariedade e vinculação dos atos administrativos (mérito, limites, controle judicial)",
+   "enunciado": "Na discricionariedade administrativa, o agente possui alguns limites à ação voluntária, tais como: o ordenamento jurídico estabelecido para o caso concreto, a competência do agente ou do órgão. Qualquer ato promovido fora desses limites será considerado arbitrariedade na atividade administrativa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A discricionariedade é a margem de escolha (conveniência e oportunidade) que a lei confere ao agente, sempre limitada pelo ordenamento jurídico, pela competência, pela finalidade e pelos princípios como razoabilidade e proporcionalidade. Quando o agente ultrapassa esses limites, não age com discricionariedade, mas com arbitrariedade, e o ato é ilegal e sujeito a controle judicial. Item certo."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-28",
+   "materia_topico": "Ética e Legislação > Integridade e anticorrupção",
+   "molde": "Julgar a literalidade de dispositivo da Lei Anticorrupção (Lei 12.846/2013) sobre atos lesivos, responsabilização, processo ou sanções",
+   "enunciado": "Caso perceba irregularidades nas atitudes do sócio administrador da empresa, o Ministério Público poderá prorrogar por mais sessenta dias o prazo que vier a estabelecer para a comissão concluir o processo administrativo, fundamentando seu ato, por exemplo, na necessidade de busca e apreensão de documentos que se encontrem na residência do referido sócio, bem como de novas entrevistas e do processamento dessas informações.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 10, § 3º, da Lei 12.846/2013 dá à comissão 180 dias para concluir o processo administrativo de responsabilização, e o § 4º permite a prorrogação desse prazo mediante ato fundamentado da autoridade instauradora. A banca considerou certo que a autoridade, diante de diligências necessárias (busca e apreensão, novas entrevistas), prorrogue o prazo de forma motivada. A lei não fixa duração para a prorrogação, de modo que os sessenta dias citados não são ilegais."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-29",
+   "materia_topico": "Ética e Legislação > Integridade e anticorrupção",
+   "molde": "Julgar a literalidade de dispositivo da Lei Anticorrupção (Lei 12.846/2013) sobre atos lesivos, responsabilização, processo ou sanções",
+   "enunciado": "Se, transcorridos sessenta dias após a subscrição do acordo, a empresa não entregar os referidos documentos, o Ministério Público deverá, de imediato, notificá-la para comparecer à instituição, a fim de celebrar novo acordo de leniência para a entrega dos documentos comprobatórios, de modo a assegurar o resultado útil do processo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo art. 16, § 8º, da Lei 12.846/2013, se a pessoa jurídica descumprir o acordo de leniência, fica impedida de celebrar novo acordo pelo prazo de 3 anos, contados do conhecimento do descumprimento pela administração. Não há, portanto, dever de chamar a empresa para firmar novo acordo; o descumprimento leva à perda dos benefícios e à retomada da apuração. Item errado."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-30",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre os elementos do ato administrativo (competência, finalidade, forma, motivo, objeto) e seus vícios",
+   "enunciado": "A inexistência do motivo no ato administrativo vinculado configura vício insanável, devido ao fato de, nesse caso, o interesse público determinar a indicação de finalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O motivo é o pressuposto de fato e de direito que autoriza a prática do ato; quando ele é materialmente inexistente ou juridicamente inadequado, o ato é nulo (art. 2º, d, e parágrafo único, d, da Lei 4.717/1965). Esse vício não admite convalidação, porque não se pode criar retroativamente um fato que não ocorreu; só os vícios sanáveis de competência e de forma são convalidáveis (art. 55 da Lei 9.784/1999). No ato vinculado, a lei já define o motivo que obriga a administração a agir para atingir a finalidade de interesse público, por isso a banca considerou o item certo."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-31",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "Na classificação dos atos administrativos, um critério comum é a formação da vontade, segundo o qual, o ato pode ser simples, complexo ou composto. O ato complexo se apresenta como a conjugação de vontade de dois ou mais órgãos, que se juntam para formar um único ato com um só conteúdo e finalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Quanto à formação da vontade, o ato é simples (manifestação de um único órgão), complexo (conjugação de vontades de dois ou mais órgãos que se fundem num só ato) ou composto (vontade de um órgão, dependente de outro ato acessório que a aprova ou ratifica). A definição de ato complexo dada no item está correta; exemplo frequente é a nomeação de dirigente que exige a atuação conjunta de mais de um órgão."
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-32",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre discricionariedade e vinculação dos atos administrativos (mérito, limites, controle judicial)",
+   "enunciado": "Na discricionariedade administrativa, o agente possui alguns limites à ação voluntária, tais como: o ordenamento jurídico estabelecido para o caso concreto, a competência do agente ou do órgão. Qualquer ato promovido fora desses limites será considerado arbitrariedade na atividade administrativa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A discricionariedade é a margem de escolha (conveniência e oportunidade) que a lei confere ao agente, sempre limitada pelo ordenamento jurídico, pela competência, pela finalidade e pelos princípios como razoabilidade e proporcionalidade. Quando o agente ultrapassa esses limites, não age com discricionariedade, mas com arbitrariedade, e o ato é ilegal e sujeito a controle judicial. Item certo."
+  },
+  {
+   "id": "CEB-ANT_ANAC_12-ANAC12_CBNM3_01-11",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a definição e a finalidade de um tipo de documento ou ato oficial",
+   "enunciado": "Se um servidor da ANAC tiver de comunicar um fato da administração a um superior hierárquico, no âmbito interno da agência reguladora, o documento oficial utilizado terá de ser o memorando, em que se deve mencionar o destinatário do expediente pelo cargo que ocupa, seguido do assunto que motiva a comunicação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pela 2ª edição do Manual de Redação da Presidência da República (2002), vigente na data da prova, o memorando era a modalidade de comunicação entre unidades administrativas de um mesmo órgão, hierarquicamente iguais ou não, e nele o destinatário era indicado pelo cargo que ocupa (ex.: 'Ao Sr. Chefe do Departamento de Administração'), seguido do assunto. Por isso a comunicação interna de um servidor da ANAC a seu superior se faria por memorando, e o item estava certo.",
+   "atualizada": {
+    "enunciado": "Se um servidor da ANAC tiver de comunicar um fato da administração a um superior hierárquico, no âmbito interno da agência reguladora, o documento oficial utilizado terá de ser o memorando, em que se deve mencionar o destinatário do expediente pelo cargo que ocupa, seguido do assunto que motiva a comunicação.",
+    "gabarito": "E"
+   }
+  }
+ ]
+}

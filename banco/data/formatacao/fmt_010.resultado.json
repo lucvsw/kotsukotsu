@@ -1,0 +1,208 @@
+{
+ "lote": "fmt_010",
+ "grupos": [
+  {
+   "grupo": "g115",
+   "contexto": "Uma distribuição conjunta das variáveis \\(X\\) e \\(Y\\) é dada pela função de densidade \\(f(x,y) = 1 - \\frac{x}{2} - \\frac{y}{3}\\), em que \\(0 \\leq x \\leq 2\\), \\(0 \\leq y \\leq 2\\) e \\(3x + 2y \\leq 2\\). Considerando essas informações, bem como \\(f(x,y) = 0\\) para os demais pontos, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-65",
+     "enunciado": "\\(E[X] > E[Y]\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-66",
+     "enunciado": "A probabilidade de um ponto escolhido aleatoriamente do conjunto \\([0, 2] \\times [0, 3]\\) estar localizado no quadrado unitário \\([0, 1]^2\\) é maior que 50%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-67",
+     "enunciado": "\\(X\\) e \\(Y\\) são independentes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz ao final o início de outro texto (\"Uma agência de vigilância é responsável pela fiscalização\"), ignorado."
+    }
+   ]
+  },
+  {
+   "grupo": "g116",
+   "contexto": "Com base no teorema central do limite e na lei dos grandes números, julgue os próximos itens, considerando \\(\\Phi^{-1}(0{,}975) = 1{,}96\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-71",
+     "enunciado": "Considere que \\(X_1, X_2, \\ldots, X_n\\) sejam variáveis aleatórias com distribuições exponenciais de parâmetro \\(\\lambda = 1/2\\) independentes e identicamente distribuídas. Nesse caso, se \\(\\bar{X} = \\dfrac{X_1 + X_2 + \\cdots + X_n}{n}\\), então, para que \\(P(1{,}5 \\leq \\bar{X} \\leq 2{,}5) \\geq 0{,}95\\), é necessário que \\(n \\geq 62\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz acima o fim do item 70 (P(X=2)=19/48), ignorado. O contexto do item 70 não aparece nos recortes."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-72",
+     "enunciado": "Suponha que sejam escolhidos aleatoriamente 1.024 números do intervalo \\([0, 1]\\), satisfazendo-se uma distribuição uniforme, e que \\(X_i\\) represente o \\(i\\)-ésimo número escolhido. Nesse caso, se \\(\\bar{X} = \\dfrac{X_1 + X_2 + \\cdots + X_{1.024}}{1.024}\\), então, pela lei dos grandes números, garante-se que \\(P\\left(\\left|\\bar{X} - \\dfrac{1}{2}\\right| \\geq \\dfrac{1}{16}\\right) \\leq \\dfrac{1}{48}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte cortado; o fim do enunciado foi conferido no PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g117",
+   "contexto": "| \\(x\\) | \\(P(X = x)\\) |\n|---|---:|\n| \\(-2\\) | \\(5c\\) |\n| \\(-1\\) | \\(c\\) |\n| \\(0\\) | \\(2c\\) |\n| \\(+1\\) | \\(3c\\) |\n| \\(+2\\) | \\(4c\\) |\n\nConsiderando que \\(X\\) representa uma variável aleatória com suporte \\(x \\in \\{-2, -1, 0, +1, +2\\}\\), cuja função de distribuição de probabilidade é dada no quadro acima, na qual \\(c\\) é uma constante real positiva, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-26",
+     "enunciado": "A moda de \\(X\\) é igual a zero.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-27",
+     "enunciado": "\\(P(X = 1) = 0{,}2\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-28",
+     "enunciado": "\\(X\\) segue uma distribuição contínua, pois \\(c\\) é uma constante real positiva.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-29",
+     "enunciado": "A média de \\(X\\) é igual a zero.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-30",
+     "enunciado": "A mediana de \\(X\\) é igual ou superior a 1.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g118",
+   "contexto": "Supondo que \\(V\\) e \\(W\\) sejam duas variáveis contínuas e mutuamente independentes, tais que \\(P(V > 0) = 0{,}3\\) e \\(P(W > 0) = 0{,}7\\), julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-31",
+     "enunciado": "Considerando-se que as médias de \\(V\\) e \\(W\\) sejam iguais a 1 e que o coeficiente de variação de \\(V\\) seja igual ao dobro do coeficiente de variação de \\(W\\), é correto concluir que a variância de \\(V\\) deve ser igual ao dobro da variância de \\(W\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-32",
+     "enunciado": "O primeiro quartil da variável \\(V\\) é inferior a zero.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-33",
+     "enunciado": "A probabilidade de ocorrência simultânea dos eventos \\(V < 0\\) e \\(W < 0\\) é igual a 0,21.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-34",
+     "enunciado": "Em relação aos eventos \\(V \\geq 0\\) e \\(W \\geq 0\\), é correto afirmar que a probabilidade condicional \\(P(V \\geq 0 | W \\geq 0)\\) deve ser superior a 0,3.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-35",
+     "enunciado": "Se o desvio padrão de \\(V\\) for igual a 3 e se o desvio padrão de \\(W\\) for igual a 4, então o desvio padrão da diferença \\(V - W\\) será igual a 5.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g119",
+   "contexto": "Considere que uma variável aleatória \\(X\\) se comporte de acordo com a seguinte equação em diferenças estocásticas.\n\n\\[X_t = \\frac{5}{6}X_{t-1} - \\frac{1}{6}X_{t-2} + e_t - \\frac{3}{4}e_{t-1} + \\frac{1}{8}e_{t-2}\\]\n\nDiante dessas informações, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-119",
+     "enunciado": "O processo estocástico é um ARMA(1, 1).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-120",
+     "enunciado": "O processo estocástico representado possui raiz unitária.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g120",
+   "contexto": "A partir do perfil de sinistros em determinado tipo de apólices de automóveis, um analista categorizou os eventos em: sinistro com culpa (\\(A\\)); sinistro sem culpa (\\(B\\)); e ausência de sinistro (\\(C\\)). Além disso, ele considerou a variável aleatória contínua \\(T\\), que representa o tempo de habilitação do condutor (em anos), e definiu o evento tempo de habilitação inferior a 2 anos como \\(D\\).\n\nEm relação a essa situação hipotética, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-16",
+     "enunciado": "Os eventos \\(A\\), \\(B\\) e \\(C\\) são mutuamente independentes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-17",
+     "enunciado": "Suponha que a probabilidade de um condutor se envolver em sinistro com culpa seja \\(P(A) = 0{,}2\\) e que \\(P(A|D) = 0{,}4\\). Nessa situação, \\(P(A \\cap D) = 0{,}2 \\times P(D)\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-18",
+     "enunciado": "A variável aleatória \\(T\\) pode ser caracterizada por uma função de distribuição de probabilidade \\(P(T = t)\\), em que \\(t\\) denota um tempo de habilitação em anos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-19",
+     "enunciado": "Considere que \\(P(A) = 0{,}2\\), \\(P(B) = 0{,}1\\) e \\(P(C) = 0{,}7\\) e que \\(P(D|A) = 0{,}3\\), \\(P(D|B) = 0{,}2\\) e \\(P(D|C) = 0{,}1\\). Com base nessas considerações, conclui-se que 15% dos condutores possuem tempo de habilitação inferior a 2 anos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-20",
+     "enunciado": "Para a variável aleatória \\(T\\), se \\(P(D) = P(T < 2) = 0{,}5\\), então \\(P(T > 2) = 0{,}5\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g121",
+   "contexto": "Cada um dos itens a seguir apresenta uma situação hipotética seguida de uma assertiva a ser julgada com base em análise combinatória, probabilidade, operações com conjuntos e problemas geométricos.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-34",
+     "enunciado": "Suponha que um arquivo contenha 12 pastas numeradas de 1 a 12, ordenadas de forma aleatória, e que uma advogada precise retirar desse arquivo as pastas 2, 3, 7 e 9. Nessa situação, a probabilidade de que a advogada retire exatamente duas pastas certas e duas pastas erradas, em uma única tentativa, é \\(\\frac{56}{165}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

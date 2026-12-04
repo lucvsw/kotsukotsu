@@ -1,0 +1,234 @@
+{
+ "lote": "fmt_002",
+ "grupos": [
+  {
+   "grupo": "g14",
+   "contexto": "Em um modelo de regressão linear simples representado pela equação \\(y_j = \\beta_0 + \\beta_1 x_j + \\epsilon_j\\), \\(j\\) é um índice que varia de 1 a 81; \\(\\beta_0\\) e \\(\\beta_1\\) são os coeficientes do modelo; \\(y_j\\) representa a variável resposta; \\(x_j\\) denota a variável regressora; \\(\\epsilon_j\\) é o erro aleatório com média zero e variância \\(\\sigma^2\\); e \\(\\epsilon_1, \\ldots, \\epsilon_{81}\\) formam um conjunto de erros independentes e identicamente distribuídos.\n\nNo modelo ajustado pelo método de mínimos quadrados ordinários representado por \\(\\hat{y}_j = \\hat{\\beta}_0 + \\hat{\\beta}_1 x_j\\), tem-se:\n\n\\(\\hat{\\beta}_1 > 0\\),\n\n\\[ \\sum_{j=1}^{81} (\\hat{y}_j - \\bar{y})^2 = 720, \\]\n\n\\[ \\sum_{j=1}^{81} (y_j - \\bar{y})^2 = 1.000, \\]\n\n\\[ \\sum_{j=1}^{81} (x_j - \\bar{x})^2 = 80, \\]\n\nem que \\(\\bar{y} = \\dfrac{\\sum_{j=1}^{81} y_j}{81} = 20\\) e \\(\\bar{x} = \\dfrac{\\sum_{j=1}^{81} x_j}{81} = 10\\).\n\nCom base nessas informações, julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-107",
+     "enunciado": "O coeficiente de determinação do modelo (\\(R^2\\)) é igual ou superior a 0,9.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-108",
+     "enunciado": "A estimativa da variância de \\(\\hat{\\beta}_1\\) é igual ou superior a 0,05.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-109",
+     "enunciado": "A estimativa de \\(\\sigma^2\\) é igual ou inferior a 3,5.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-110",
+     "enunciado": "A correlação linear de Pearson entre a variável resposta e a regressora é igual ou superior a 0,8.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-111",
+     "enunciado": "\\(\\hat{\\beta}_1 = 3\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g15",
+   "contexto": "Julgue os próximos itens, considerando uma série temporal \\(\\{Y_t\\}\\) gerada por um processo ARMA(1,1) estacionário representado pela equação \\(Y_t = 0{,}45Y_{t-1} + \\epsilon_t - 0{,}45\\epsilon_{t-1}\\), em que \\(\\{\\epsilon_t\\}\\) constitui uma série temporal de ruídos aleatórios independentes com médias iguais a zero e variâncias iguais a 10, com \\(t \\in \\mathbb{Z}\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-112",
+     "enunciado": "Se a série temporal observada for constituída pelos valores 0, 2, \\(-1\\), \\(-2\\), 2, então, com base nesses cinco valores, segundo o modelo ARMA(1,1) em tela e o preditor linear, o valor previsto para a sexta observação será 0,1.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-113",
+     "enunciado": "A variância de \\(Y_t\\) é igual a 10.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-114",
+     "enunciado": "A média do processo ARMA(1,1) em questão é igual a zero.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-115",
+     "enunciado": "A autocorrelação entre \\(Y_t\\) e \\(Y_{t-1}\\) é igual a 0,45.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g16",
+   "contexto": "Uma agência de vigilância é responsável pela fiscalização de 10 regiões, das quais 4 são consideradas zonas de risco. Anualmente são agendadas 5 fiscalizações, e as regiões a serem fiscalizadas são sorteadas de maneira totalmente aleatória.\n\nA partir dessa situação hipotética, considerando que \\(X\\) seja a quantidade de regiões que, entre as sorteadas, são zonas de risco, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-68",
+     "enunciado": "A probabilidade de pelo menos duas das regiões fiscalizadas este ano serem zonas de risco é menor que 75%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-69",
+     "enunciado": "A variável aleatória \\(X\\) tem distribuição hipergeométrica.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz no fim o início do texto-base do grupo seguinte (\"Os átomos de determinado mineral radioativo sofrem\"), ignorado aqui. O contexto do grupo começa cortado (\"de 10 regiões\"), pois o início está em outro recorte."
+    }
+   ]
+  },
+  {
+   "grupo": "g17",
+   "contexto": "Os átomos de determinado mineral radioativo sofrem decaimento aleatoriamente. A partir de certo momento \\(t = 0\\), o instante em que um átomo decai tem distribuição dada pela função densidade de probabilidade \\(f(t) = \\lambda e^{-\\lambda t}\\), para \\(t \\geq 0\\), e \\(f(t) = 0\\), para \\(t < 0\\).\n\nCom base na situação hipotética apresentada, considerando que \\(t\\) seja medido em anos e que, dada uma amostra qualquer, 60% dos átomos decaia após 1 ano, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-70",
+     "enunciado": "Após 2 anos, 84% dos átomos da amostra terão decaído.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O contexto começa cortado (\"decaimento aleatoriamente.\"); o início (\"Os átomos de determinado mineral radioativo sofrem\") está no recorte da questão 69."
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-71",
+     "enunciado": "O instante em que um átomo sofre decaimento é uma variável aleatória com distribuição de Poisson.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g18",
+   "contexto": "Um laboratório de química testa estatisticamente duas amostras de rochas para determinar se elas apresentam a mesma composição mineral. No caso, a hipótese nula é que as rochas apresentam a mesma composição, e a hipótese alternativa é que há diferença em algum componente. A significância do teste é dada por \\(\\alpha = 5\\%\\).\n\nEm referência a essa situação hipotética, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-72",
+     "enunciado": "O poder do teste descrito é dado por \\(1 - \\alpha = 95\\%\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-73",
+     "enunciado": "A significância do teste indica que há 5% de probabilidade de se aceitar que a composição das rochas seja a mesma quando, na realidade, elas não são.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g19",
+   "contexto": "Com relação a probabilidade e variáveis aleatórias, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-63",
+     "enunciado": "Se \\(X\\) é uma variável aleatória exponencial de parâmetro unitário e \\(U = 1 - e^{-X}\\), então \\(U\\) é uma variável aleatória uniforme no intervalo \\([0, 1]\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g20",
+   "contexto": "\\[ f(x) = \\begin{cases} \\dfrac{5}{2}x^4, & x \\in [-1, 1] \\\\ 0, & x \\in \\mathbb{R} \\mid [-1, 1] \\end{cases} \\]\n\nNessa situação, a probabilidade \\(P\\left(-\\dfrac{1}{2} \\leq X < \\dfrac{1}{4}\\right) = \\dfrac{33}{2.048}\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-66",
+     "enunciado": "Suponha que \\(X\\) seja uma variável aleatória contínua com função densidade de probabilidade \\(f(x) = \\dfrac{3}{2}\\exp(-3|x|)\\), para todo \\(x \\in \\mathbb{R}\\). Nesse caso, se \\(Y = X^4\\), então a função densidade de probabilidade para \\(Y\\) é \\(g(y) = \\dfrac{3}{4} \\cdot \\dfrac{\\exp(-3\\sqrt[4]{y})}{\\sqrt[4]{y}}\\) para todo \\(y > 0\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Questão anulada (sem gabarito oficial). O contexto do grupo começa cortado (só a função f(x) e a conclusão sobre P), pois o início está em outro recorte; o topo da fórmula de f(x) aparece parcialmente cortado na imagem (leio 5/2 x^4, coerente com a integral igual a 1 e com 33/2.048)."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-67",
+     "enunciado": "Em uma situação na qual um dado balanceado tenha sido lançado quatro vezes, a probabilidade de que o resultado desses lançamentos não tenha sido um número maior que 2 em duas das tentativas é de \\(\\dfrac{2^4}{3^4}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte traz também o fim da questão 66, ignorado."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-68",
+     "enunciado": "Se \\(X\\) é uma variável aleatória geométrica de parâmetro 1/3, então o valor esperado da variável aleatória \\(Y = \\dfrac{1}{5^X}\\) é \\(E\\left[\\dfrac{1}{5^X}\\right] = \\dfrac{1}{15}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g21",
+   "contexto": "| | \\(Y = 2\\) | \\(Y = 3\\) | \\(Y = 4\\) |\n|---|---:|---:|---:|\n| \\(X = 0\\) | \\(\\dfrac{1}{16}\\) | \\(\\dfrac{1}{6}\\) | \\(\\dfrac{1}{8}\\) |\n| \\(X = 1\\) | \\(\\dfrac{1}{16}\\) | \\(\\dfrac{1}{16}\\) | \\(\\dfrac{1}{8}\\) |\n| \\(X = 2\\) | \\(\\dfrac{1}{6}\\) | \\(\\dfrac{1}{6}\\) | \\(\\dfrac{1}{16}\\) |\n\nConsiderando a tabela precedente, que apresenta a função massa de probabilidade conjunta de duas variáveis aleatórias discretas, \\(X\\) e \\(Y\\), julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-69",
+     "enunciado": "As distribuições \\(X\\) e \\(Y\\) são independentes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g22",
+   "contexto": "Considerando \\(\\Phi^{-1}(0{,}95) = 1{,}65\\) e \\(\\Phi^{-1}(0{,}975) = 1{,}96\\), julgue os itens a seguir, relativos à inferência estatística.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-73",
+     "enunciado": "No caso de \\(\\Theta\\) ser um estimador não viesado de uma variável \\(\\theta\\), se \\(T\\) for uma variável aleatória qualquer, então o estimador \\(\\Theta' = \\Theta + T\\) é também um estimador não viesado.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O texto-base do grupo (início cortado, \"Nesse caso, se X barra...\") vem em recorte separado do trecho \"Considerando...\"; o início da frase está em outro recorte."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-74",
+     "enunciado": "Em um teste de hipóteses, um erro do tipo II é cometido ao se rejeitar a hipótese nula quando ela é efetivamente verdadeira.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-75",
+     "enunciado": "Considere que \\(X_1 = 1\\), \\(X_2 = 2\\) e \\(X_3 = 4\\) sejam amostras que satisfazem à condição de que \\(X_i \\sim\\) binomial \\((5, \\theta)\\), para \\(i = 1, 2, 3\\). Nessa situação, a função de verossimilhança para estimação do parâmetro \\(\\theta\\) é dada por \\(\\mathcal{L}(\\theta \\mid 1, 2, 4) = 50 \\cdot \\theta^7 (1 - \\theta)^8\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-76",
+     "enunciado": "Suponha que \\(X_1, X_2, \\ldots, X_{144}\\) seja uma amostra aleatória cuja distribuição tem variância \\(\\mathrm{Var}(X_i) = 18\\), para \\(i = 1, \\ldots, 144\\). Nesse caso, se a média amostral das observações for \\(\\bar{X} = 55\\), então um intervalo de confiança aproximado com nível de confiança de 95% para a média \\(\\theta = EX_i\\) será [52, 525; 57, 475].",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-77",
+     "enunciado": "Se \\(X_1 = 11{,}5\\), \\(X_2 = 14{,}25\\), \\(X_3 = 17{,}75\\) e \\(X_4 = 13{,}5\\) são amostras aleatórias de uma distribuição normal \\(N(\\mu, 9)\\) com média \\(\\mu\\) desconhecida, então, nesse caso, para o teste com hipóteses '\\(H_0: \\mu = 12\\)' e '\\(H_1: \\mu \\neq 12\\)', a hipótese nula deve ser aceita, considerando-se um nível de confiança de 95%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

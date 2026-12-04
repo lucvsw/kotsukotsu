@@ -1,0 +1,276 @@
+{
+ "lote": "fmt_026",
+ "grupos": [
+  {
+   "grupo": "g364",
+   "contexto": "A respeito da análise de riscos que envolvem as escolhas a serem feitas pelos agentes econômicos, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-94",
+     "enunciado": "O gráfico seguinte relaciona o retorno (R) ao nível de risco (σ) e representa o comportamento de um investidor propenso ao risco.\n\nFigura: gráfico com o eixo vertical \\(E(R)\\) (retorno esperado) e o eixo horizontal \\(\\sigma\\) (risco). Há três retas horizontais paralelas ao eixo \\(\\sigma\\), cada uma em um nível constante de \\(E(R)\\): \\(R_1\\) (a mais baixa), \\(R_2\\) (intermediária) e \\(R_3\\) (a mais alta), rotuladas à direita de cada reta.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Imagem do recorte traz também o item 93 (ignorado) e o texto-base."
+    }
+   ]
+  },
+  {
+   "grupo": "g365",
+   "contexto": "Julgue os itens a seguir, referentes a assinaturas digitais, segurança em nuvens e ataques a redes de computadores.",
+   "questoes": [
+    {
+     "id": "CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-150",
+     "enunciado": "Em ataques de ARP <i>spoofing</i>, o atacante depende de técnicas de IP <i>spoofing</i> para alterar o mapeamento entre endereços MAC e IP na tabela ARP da vítima.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g366",
+   "contexto": "A respeito da organização do Estado e dos poderes, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_CD_14_AT-CAMARA14_004_07-213",
+     "enunciado": "Cidadão que tenha sido aprovado em concurso público para certo cargo público, ainda que não haja previsão no edital do concurso, poderá ser nomeado para quadro diverso daquele para o qual foi aprovado, se o novo cargo tiver a mesma nomenclatura, atribuições iguais e idêntica remuneração daquele previsto no referido edital, haja vista já ter sido atendido, nessa situação, o requisito constitucional de aprovação prévia em concurso público.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g367",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-52",
+     "enunciado": "Figura: planta baixa de um apartamento, com a legenda \"varanda\" apontando (seta) para um semicírculo no topo da planta. O corpo do apartamento é um polígono formado por um retângulo de 8 m de largura (cota inferior \"8 m\") e 6 m de altura (cota lateral direita \"6 m\"), com um recorte retangular no canto superior esquerdo: a parte superior esquerda é rebaixada, de modo que o lado esquerdo superior começa a 2 m da borda esquerda da parte alta (cota horizontal \"2 m\") e desce 2 m (cota vertical \"2 m\") até a lateral esquerda. Sobre a parte alta, à direita (largura de 6 m, da posição 2 m até 8 m), há uma linha tracejada horizontal e, acima dela, um semicírculo (a varanda) cujo diâmetro é essa linha tracejada.\n\nA figura acima ilustra a planta baixa de um pequeno apartamento, que possui uma varanda em forma de semicírculo, em que o preço de custo do metro quadrado varia entre R$ 500,00 e R$ 550,00. Nesse caso, o preço de custo desse apartamento é",
+     "alternativas": {
+      "A": "inferior a R$ 23 mil.",
+      "B": "superior a R$ 23 mil e inferior a R$ 29 mil.",
+      "C": "superior a R$ 29 mil e inferior a R$ 33 mil.",
+      "D": "superior a R$ 33 mil e inferior a R$ 38 mil.",
+      "E": "superior a R$ 38 mil."
+     },
+     "precisa_imagem": true,
+     "obs": "A geometria exata da planta (posição do recorte de 2 m x 2 m e do diâmetro da varanda) foi descrita a partir da imagem, mas convém manter o recorte."
+    }
+   ]
+  },
+  {
+   "grupo": "g368",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-53",
+     "enunciado": "Um dos projetos financiados pela FINEP, por meio do programa Habitare, propõe uma casa popular com cisterna para captação de água de chuva. O formato considerado adequado para essa cisterna, conforme apresentado na figura abaixo, é uma composição de uma parte central na forma de um paralelepípedo retângulo e duas laterais, que são partes de cilindros circulares retos.\n\nInternet: <habitare.infohab.org.br> (com adaptações).\n\nFigura: à esquerda, fotografia da cisterna em construção. À direita, desenho em perspectiva do sólido: um paralelepípedo central com duas partes laterais arredondadas (partes de cilindros circulares retos), uma na face frontal esquerda/superior e outra na face direita, desenhadas com linhas tracejadas nas arestas ocultas. Cotas: \"2 m\" na base arredondada da parte cilíndrica da esquerda (raio/lado indicado na face da base), \"1,50 m\" na altura lateral direita e \"1 m\" na aresta inferior frontal.\n\nSe a cisterna tiver as dimensões apresentadas na figura, em que cada área das bases das partes cilíndricas seja igual a \\(0,80\\ \\text{m}^2\\), então a sua capacidade será",
+     "alternativas": {
+      "A": "inferior a \\(3,50\\ \\text{m}^3\\).",
+      "B": "superior a \\(3,50\\ \\text{m}^3\\) e inferior a \\(4\\ \\text{m}^3\\).",
+      "C": "superior a \\(4\\ \\text{m}^3\\) e inferior a \\(4,50\\ \\text{m}^3\\).",
+      "D": "superior a \\(4,50\\ \\text{m}^3\\) e inferior a \\(5\\ \\text{m}^3\\).",
+      "E": "superior a \\(5\\ \\text{m}^3\\)."
+     },
+     "precisa_imagem": true,
+     "obs": "Desenho em perspectiva com cotas (2 m, 1,50 m, 1 m) cuja atribuição exata às arestas é difícil de descrever em texto; manter o recorte."
+    }
+   ]
+  },
+  {
+   "grupo": "g369",
+   "contexto": "| preço do produto | fator trabalho (quantidade de trabalhadores) | produto total (quantidade) | produto marginal | receita total |\n|---:|---:|---:|---:|---:|\n| 100 | 0 | 0 | – | 0 |\n| 100 | 1 | 100 | 100 | 10.000 |\n| 100 | 2 | 300 | 200 | 30.000 |\n| 100 | 3 | 700 | 400 | 70.000 |\n| 100 | 4 | 2.000 | 1.300 | 200.000 |\n| 100 | 5 | 3.000 | 1.000 | 300.000 |\n| 100 | 6 | 3.900 | 900 | 390.000 |\n| 100 | 7 | 4.700 | 800 | 470.000 |\n| 100 | 8 | 5.400 | 700 | 540.000 |\n| 100 | 9 | 6.000 | 600 | 600.000 |\n| 100 | 10 | 6.500 | 500 | 650.000 |\n| 100 | 11 | 6.750 | 250 | 675.000 |\n| 100 | 12 | 6.900 | 150 | 690.000 |\n| 100 | 13 | 7.000 | 100 | 700.000 |\n| 100 | 14 | 7.000 | 0 | 700.000 |\n| 100 | 15 | 6.750 | –250 | 675.000 |\n\nConsiderando a tabela acima, que apresenta as relações de produção de uma empresa que tem unicamente o fator de produção trabalho, e que o preço de mercado do produto seja igual a 100 unidades monetárias, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-55",
+     "enunciado": "Para maximizar o lucro, a empresa deverá contratar 13 trabalhadores, atingindo seu ponto de receita total máxima.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-56",
+     "enunciado": "Caso o mercado de trabalho seja do tipo concorrencial e o salário real seja igual a 35.000 unidades monetárias, serão empregados 12 trabalhadores.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-57",
+     "enunciado": "Caso os trabalhadores formem um sindicato que consiga que o salário nominal da categoria passe para 55.000 unidades monetárias, a empresa deverá contratar 9 trabalhadores para maximizar o lucro.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-58",
+     "enunciado": "A função de produção da empresa apresenta retornos constantes à escala.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g370",
+   "contexto": "No que diz respeito à evolução das políticas de saúde no Brasil e à criação do SUS, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-22",
+     "enunciado": "O SUS pode ser entendido como um esquema composto por um núcleo comum ético-filosófico, que concentra os princípios doutrinários, e uma forma de organização e operacionalização, que são os princípios organizativos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g371",
+   "contexto": "Figura: janela do navegador Internet Explorer 10 exibindo o endereço http://portalsaude.saude.gov.br/portalsaude/index.html, com a guia \"Portal da Saúde\", barras de ferramentas (Norton, Safe Web, Compartilhar, Opções, Pesquisar) e, na página, o portal \"Agência Saúde\" com o logotipo da ANS (Agência Nacional de Saúde Suplementar) e a chamada \"SAÚDE SUPLEMENTAR - Novo rol dos planos inclui tratamento domiciliar de câncer\". Na barra de endereço há ícones de página inicial, de estrela (favoritos) e de configurações.\n\nA figura acima mostra uma janela do navegador Internet Explorer 10. Em relação a esse navegador, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-39",
+     "enunciado": "Ao se clicar o botão [ícone de estrela], será aberta uma nova guia do navegador, na qual poderá ser exibida outra página da Web sem que a página atual seja fechada.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "O botão referido é um ícone (estrela) que no texto extraído foi perdido; mantido como [ícone de estrela]. Manter o recorte para ver o ícone."
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-40",
+     "enunciado": "Ao se clicar [ícone de seta circular de atualização], será mostrada a página que estava sendo exibida antes da página atual.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "O botão referido é um ícone (seta circular, atualizar) perdido no texto extraído; manter o recorte."
+    }
+   ]
+  },
+  {
+   "grupo": "g372",
+   "contexto": "Considerando os dados do Censo 2010 do IBGE relativos ao estado da Bahia, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-84",
+     "enunciado": "Os dados apresentados no gráfico seguinte indicam a necessidade de uma política habitacional que atenda a cerca de 300 mil famílias com mais de 5 pessoas.\n\nFigura: gráfico de barras horizontais intitulado \"famílias residentes em domicílios particulares e número de componentes das famílias\" (legenda: famílias). Eixo horizontal com marcas em 0, 300.000, 600.000, 900.000 e 1.200.000. Valores aproximados lidos do gráfico:\n\n| número de pessoas na família | famílias (aprox.) |\n|---|---:|\n| 2 pessoas | 1.140.000 |\n| 3 pessoas | 1.160.000 |\n| 4 pessoas | 870.000 |\n| 5 pessoas | 415.000 |\n| mais de 5 pessoas | 295.000 |",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "No recorte a primeira linha do enunciado está cortada à direita; usado o texto extraído. Valores do gráfico são aproximados."
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-85",
+     "enunciado": "A partir dos dados apresentados no gráfico abaixo conclui-se que, na proposição de uma política pública de fertilidade, deve ser considerado o grau de instrução das mulheres.\n\nFigura: gráfico de colunas intitulado \"grau de instrução de mulheres de 10 anos ou mais de idade que tiveram filhos\", com eixo vertical marcado em 0, 600.000, 1.200.000, 1.800.000 e 2.400.000. Valores aproximados lidos do gráfico:\n\n| grau de instrução | mulheres (aprox.) |\n|---|---:|\n| sem instrução e fundamental incompleto | 2.200.000 |\n| fundamental completo e médio incompleto | 500.000 |\n| médio completo e superior incompleto | 850.000 |\n| superior completo | 200.000 |\n| não determinado | 50.000 |",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "No recorte o enunciado está cortado à direita; usado o texto extraído. O recorte traz também o gráfico do item 84 (ignorado). Valores aproximados."
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-86",
+     "enunciado": "O gráfico apresentado abaixo — pirâmide etária do estado da Bahia — indica que a população do estado da Bahia é relativamente jovem.\n\nFigura: pirâmide etária com homens à esquerda e mulheres à direita (eixos com marcas em 200.000, 400.000 e 600.000 para cada lado), por faixas de 5 anos, de \"0 a 4 anos\" até \"100 ou mais a...\". A base é larga e o topo estreito: as maiores barras estão entre 5 e 29 anos (cerca de 600.000 a 690.000 por sexo nas faixas de 10 a 29 anos), com redução gradual a partir dos 30 anos. Valores aproximados lidos do gráfico:\n\n| faixa etária | homens (aprox.) | mulheres (aprox.) |\n|---|---:|---:|\n| 0 a 4 anos | 440.000 | 420.000 |\n| 5 a 9 anos | 610.000 | 585.000 |\n| 10 a 14 anos | 685.000 | 660.000 |\n| 15 a 19 anos | 670.000 | 660.000 |\n| 20 a 24 anos | 650.000 | 660.000 |\n| 25 a 29 anos | 645.000 | 670.000 |\n| 30 a 34 anos | 575.000 | 600.000 |\n| 35 a 39 anos | 485.000 | 505.000 |\n| 40 a 44 anos | 445.000 | 465.000 |\n| 45 a 49 anos | 380.000 | 400.000 |\n| 50 a 54 anos | 320.000 | 345.000 |\n| 55 a 59 anos | 255.000 | 280.000 |\n| 60 a 64 anos | 210.000 | 230.000 |\n| 65 a 69 anos | 160.000 | 180.000 |\n| 70 a 74 anos | 125.000 | 140.000 |\n| 75 a 79 anos | 80.000 | 100.000 |\n| 80 a 84 anos | 55.000 | 70.000 |\n| 85 a 89 anos | 25.000 | 40.000 |\n| 90 a 94 anos | 12.000 | 20.000 |\n| 95 a 99 anos | 5.000 | 8.000 |\n| 100 ou mais anos | desprezível | desprezível |",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Valores da pirâmide são estimativas visuais; a conclusão depende apenas do formato (base larga)."
+    }
+   ]
+  },
+  {
+   "grupo": "g373",
+   "contexto": "Acerca do Microsoft Office 2010, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-26",
+     "enunciado": "A referência cruzada pode ser utilizada em um documento do Microsoft Word para se fazer referência dinâmica, por exemplo, a uma figura. Para esse tipo de referenciação, normalmente, é criado um <i>hyperlink</i> que remete ao objeto, que, no caso em questão, será a figura.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g374",
+   "contexto": "|  | alimento | tecido |\n|---|---:|---:|\n| economia A | 3 | 4 |\n| economia B | 2 | 3 |\n\nA tabela acima apresenta os coeficientes técnicos de horas de trabalho da mão de obra na produção de uma unidade de alimento e de uma unidade de tecido em duas economias, identificadas como A e B. A partir dessas informações, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-51",
+     "enunciado": "A economia A tem menos custo de oportunidade na produção de tecidos que a economia B.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-52",
+     "enunciado": "Na economia B, o custo de oportunidade na produção de alimentos é menor que o da economia A.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-53",
+     "enunciado": "Na comparação entre as duas economias, verifica-se que a economia B tem vantagem comparativa na produção de tecidos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-54",
+     "enunciado": "Na comparação entre as duas economias, verifica-se que a economia B possui vantagem absoluta na produção de tecidos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-55",
+     "enunciado": "A economia B apresenta vantagem relativa na produção de alimentos e tecidos, em comparação com a economia A.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g375",
+   "contexto": "Figura: janela do Internet Explorer (IE) exibindo o endereço http://www.unb.br/, com a guia \"UnB - Universidade de Brasí...\", barra de menus (Arquivo, Editar, Exibir, Favoritos, Ferramentas, Ajuda), barra de ferramentas e a página da UnB com o destaque \"Segunda-feira, 17/06/2013 - CALENDÁRIO ACADÊMICO - UnB define períodos letivos de 2014\" e links rápidos (Assistência Estudantil, Hospital Universitário, Biblioteca Central, Assuntos Internacionais, Periódicos da Capes, EAD UnB). No canto superior direito há os ícones de página inicial, estrela (favoritos) e engrenagem (ferramentas).\n\nConsiderando a figura acima, que mostra uma janela do Internet Explorer (IE), julgue os itens subsequentes, a respeito de conceitos de Internet.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-23",
+     "enunciado": "Ao se clicar o botão [botão cinza com um X], o histórico de navegação do IE, que contém uma lista de páginas da Web visitadas anteriormente, será excluído.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "O botão referido é uma imagem (botão cinza com um X) perdida no texto extraído; manter o recorte."
+    },
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-24",
+     "enunciado": "Vírus, <i>worms</i> e cavalos de troia são <i>softwares</i> mal-intencionados, frequentemente denominados <i>malwares</i>. Para se evitar os riscos associados a esse tipo de <i>software</i>, é suficiente clicar o botão [ícone de engrenagem].",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "O botão referido é um ícone de engrenagem perdido no texto extraído; manter o recorte."
+    }
+   ]
+  },
+  {
+   "grupo": "g376",
+   "contexto": "Julgue os itens a seguir com base nas características do raciocínio analítico e na estrutura da argumentação.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-21",
+     "enunciado": "A superstição segundo a qual passar debaixo de escada traz azar ilustra uma relação equivocada entre uma causa e um efeito.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g377",
+   "contexto": "Acerca de bancos de dados relacionais, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-86",
+     "enunciado": "Chave primária é um campo, ou um conjunto de campos, que abriga valores que individualizam cada registro. Esse campo não pode repetir-se em uma mesma tabela.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

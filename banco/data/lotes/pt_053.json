@@ -1,0 +1,534 @@
+{
+ "lote": "pt_053",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Eu e ele No vertiginoso mundo dos computadores o meu, que devo ter há uns quatro ou cinco anos, já pode ser definido como uma carroça. Nosso convívio não tem sido muito confortável. Ele produz um texto limpo, e é só o que lhe peço. Desde que literalmente metíamos a mão no barro e depois gravávamos nossos símbolos primitivos com cunhas em tabletes até as laudas arrancadas da máquina de escrever para serem revisadas com esferográfica, não havia processo de escrever que não deixasse vestígio nos dedos. Nem o abnegado monge copiando escrituras na sua cela asséptica estava livre do tinteiro virado. Agora, não. Damos ordens ao computador, que faz o trabalho sujo por nós. Deixamos de ser trabalhadores braçais e viramos gerentes de texto. Ficamos pós‐industriais. Com os dedos limpos.\n\nMas com um custo. Nosso trabalho ficou menos respeitável. O que ganhamos em asseio perdemos em autoridade. A um computador não se olha de cima, como se olhava uma máquina de escrever. Ele nos olha na cara. Tela no olho. A máquina de escrever fazia o que você queria, mesmo que fosse a tapa. Já o computador impõe certas regras. Se erramos, ele nos avisa. Não diz “Burro!”, mas está implícito na sua correção. Ele é mais inteligente do que você. Sabe mais coisas, e está subentendido que você jamais aproveitará metade do que ele sabe. Que ele só desenvolverá todo o seu potencial quando estiver sendo programado por um igual. Isto é, outro computador. A máquina de escrever podia ter recursos que você também nunca usaria (abandonei a minha sem saber para o que servia “tabulador”, por exemplo), mas não tinha a mesma empáfia, o mesmo ar de quem só aguenta os humanos por falta de coisa melhor, no momento.\n\nEu e o computador jamais seríamos íntimos. Nosso relacionamento é puramente profissional. Mesmo porque, acho que ele não se rebaixaria ao ponto de ser meu amigo. E seu ar de reprovação cresce. Agora mesmo, pedi para ele enviar esta crônica para o jornal e ele perguntou: “Tem certeza?”\n\n(<b>Luís Fernando Veríssimo</b>)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-2",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O computador é personificado no texto, atribuindo‐se‐lhe ações humanas.\n\nAssinale o segmento que <u><b>não</b></u> comprova essa afirmativa.",
+   "alternativas": {
+    "A": "“Ele nos olha na cara. Tela no olho.”",
+    "B": "“Já o computador impõe certas regras.”",
+    "C": "“Se erramos, ele nos avisa.”",
+    "D": "“Não diz ‘Burro!’.”",
+    "E": "“Ele é mais inteligente do que você. Sabe mais coisas, e está subentendido que você jamais aproveitará metade do que ele sabe.”"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-3",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O computador do cronista “já pode ser definido como uma carroça” em função das seguintes características:",
+   "alternativas": {
+    "A": "sujeira / antiguidade.",
+    "B": "antiguidade / lentidão.",
+    "C": "lentidão / anacronismo.",
+    "D": "anacronismo / abnegação.",
+    "E": "abnegação / sujeira."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-4",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Ao dizer que “ficamos pós‐industriais”, o cronista nos caracteriza por meio da seguinte marca:",
+   "alternativas": {
+    "A": "um rápido crescimento do setor de industrial, em oposição ao de serviços.",
+    "B": "um aumento da tecnologia de informação.",
+    "C": "uma forte tendência para a luta trabalhista.",
+    "D": "a produção e demanda por serviços e a evolução do acesso à informação.",
+    "E": "o avanço na área dos direitos trabalhistas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-5",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Eu e o computador jamais seríamos íntimos.”\n\nAssinale a opção que indica a frase que <u><b>não</b></u> segue as regras de concordância verbal da norma culta.",
+   "alternativas": {
+    "A": "Tu e ele jamais serão íntimos.",
+    "B": "Tu e ele jamais sereis íntimos.",
+    "C": "Você e eu jamais seremos íntimos.",
+    "D": "Vocês e ele jamais sereis íntimos.",
+    "E": "Ela e ele jamais serão íntimos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-6",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Mesmo porque, acho que ele não se rebaixaria ao ponto de ser meu amigo.”\n\nOs conectores no início desse segmento têm valor de",
+   "alternativas": {
+    "A": "acréscimo e causa.",
+    "B": "causa e concessão.",
+    "C": "concessão e explicação.",
+    "D": "explicação e oposição.",
+    "E": "oposição e acréscimo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-7",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Segundo o texto, o computador",
+   "alternativas": {
+    "A": "não tem a mesma autoridade da máquina de escrever.",
+    "B": "tem a sinceridade de quem olha a tela no olho.",
+    "C": "é aparentemente mais inteligente do que qualquer um de nós.",
+    "D": "suporta os seres humanos por considerá‐los melhores.",
+    "E": "debocha dos usuários por vê‐los como máquinas ultrapassadas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-8",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“pedi para ele enviar esta crônica para o jornal”\n\nAssinale a opção que indica a forma de reescrever‐se essa frase que <u><b>altera</b></u> o seu sentido original.",
+   "alternativas": {
+    "A": "Pedi‐lhe que enviasse esta crônica para o jornal.",
+    "B": "Pedi a ele que enviasse esta crônica para o jornal.",
+    "C": "Pedi‐lhe o envio desta crônica para o jornal.",
+    "D": "Pedi a ele o envio desta crônica para o jornal.",
+    "E": "Pedi para ele que envie esta crônica para o jornal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-9",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A pergunta final do computador tem a finalidade de",
+   "alternativas": {
+    "A": "desconfiar das intenções do cronista.",
+    "B": "alertar o cronista para o atraso do envio.",
+    "C": "ironizar o valor da crônica a ser enviada.",
+    "D": "criticar a linguagem empregada na crônica.",
+    "E": "debochar da inteligência dos humanos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-10",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Há numerosos substantivos da Língua Portuguesa formados por derivação regressiva, ou seja, derivados de verbos.\n\nAssinale o vocábulo que <u><b>não</b></u> se encontra nesse caso.",
+   "alternativas": {
+    "A": "“Nosso <u>trabalho</u> ficou menos respeitável...”.",
+    "B": "“Mas com um <u>custo</u>”.",
+    "C": "“Nosso <u>convívio</u> não tem sido muito confortável”.",
+    "D": "“O que ganhamos em <u>asseio</u> perdemos em autoridade”.",
+    "E": "“Não havia <u>processo</u> de escrever...”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-1",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Muitas orações se estruturam na forma reduzida – com formas verbais no particípio, gerúndio ou infinitivo; nas frases a seguir, pretendeu-se reescrever as formas reduzidas de infinitivo sublinhadas em forma de orações desenvolvidas.\n\nAssinale a opção que indica a frase em que essa reescritura foi feita de forma adequada.",
+   "alternativas": {
+    "A": "“É melhor <u>acender uma vela</u> do que amaldiçoar a escuridão”. / o acendimento de uma vela.",
+    "B": "“Não é preciso <u>acender uma vela</u> para o sol”. / que se acenda.",
+    "C": "“Hipótese é uma coisa que não é, mas a gente faz de conta que é, <u>para ver</u> como seria se ela fosse”. / para que víssemos.",
+    "D": "“A última função da razão é <u>reconhecer</u> que há uma infinidade de coisas que a ultrapassam”. / o reconhecimento de.",
+    "E": "“A sutileza do pensamento consiste <u>em descobrir a</u> <u>semelhança</u> das coisas diferentes e a diferença das coisas semelhantes”. / na descoberta da semelhança."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-2",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que houve troca <u><b>indevida</b></u> entre sob/sobre.",
+   "alternativas": {
+    "A": "“Infância é vida <u>sob</u> uma ditadura”.",
+    "B": "“Falar <u>sobre</u> música é como dançar sobre arquitetura”.",
+    "C": "“O verso é uma vitória <u>sobre</u> os limites da linguagem”.",
+    "D": "“A interpretação é a vingança do intelecto <u>sob</u> a arte”.",
+    "E": "“Se tudo está <u>sob</u> controle é porque não se está indo suficientemente rápido”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-3",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As opções a seguir apresentam pensamentos em que os pronomes sublinhados estabelecem coesão com elementos anteriores.\n\nAssinale a frase em que esse referente anterior é uma oração.",
+   "alternativas": {
+    "A": "“Um diplomata é um sujeito <u>que</u> pensa duas vezes antes de não dizer nada”.",
+    "B": "“A minha vontade é forte, mas a minha disposição de obedecer-<u>lhe</u> é fraca”.",
+    "C": "“Não existe assunto desinteressante, o <u>que</u> existe são pessoas desinteressadas”.",
+    "D": "“A dúvida é uma margarida <u>que</u> jamais termina de se despetalar”.",
+    "E": "“Se você pensa que não tem falhas, <u>isso</u> já é uma”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-4",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que indica o pensamento em que <u><b>não</b></u> ocorre uma estruturação com base numa antítese.",
+   "alternativas": {
+    "A": "De nada serve ao homem conquistar a Lua, se acaba por perder a Terra.",
+    "B": "Modernidade é a tensão entre o efêmero e o eterno.",
+    "C": "Meios poderosos, mas objetivos confusos: essa é a nossa época.",
+    "D": "Não foi o mundo que piorou. As coberturas jornalísticas é que melhoraram muito.",
+    "E": "Um a um somos todos mortais. Juntos, somos eternos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-5",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todos os pensamentos a seguir são construídos por dois blocos.\n\nAssinale a opção que indica o conectivo que uniria um desses dois blocos de forma conveniente.",
+   "alternativas": {
+    "A": "“A única coisa sem mistério é a felicidade: _____ ela se justifica por si só”. – <b>portanto</b>.",
+    "B": "“Milhares de velas podem ser acesas de uma única vela e a vida da vela não será encurtada; _____ a felicidade nunca diminui ao ser compartilhada”. – <b>por isso</b>.",
+    "C": "“Felicidade é um modo de viajar, _____ não um destino”. – <b>embora</b>.",
+    "D": "“Felicidade é um como, _____ não um quê”. – <b>porém</b>.",
+    "E": "“Felicidade é como um beijo: _____ você deve compartilhar para aproveitá-lo”. – <b>porque</b>."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-6",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta o pensamento que se apoia em uma estrutura <u><b>diferente</b></u> da antítese.",
+   "alternativas": {
+    "A": "“Muitas pessoas perdem as pequenas alegrias enquanto aguardam a grande felicidade”.",
+    "B": "“As coisas nunca são tão boas quanto esperamos, nem tão ruins quanto tememos”.",
+    "C": "“Quem vive só de esperanças morrerá de fome”.",
+    "D": "“O otimista diz que vivemos no melhor de todos os mundos possíveis. O pessimista teme que isso seja verdade”.",
+    "E": "“Felicidade é um modo de viajar, não um destino”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-7",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que indica a frase em que a troca de posições dos termos sublinhados <u><b>não</b></u> pode ser feita.",
+   "alternativas": {
+    "A": "“O que é a felicidade além da simples harmonia entre <u>o</u> <u>homem</u> e <u>a vida</u> que ele leva?”",
+    "B": "“O verdadeiro segredo da felicidade é exigir <u>muito de si</u> e <u>pouco dos outros</u>”.",
+    "C": "“Você quer <u>estar certo</u> ou quer <u>ser feliz</u>?”",
+    "D": "“A felicidade é <u>logo</u> ou <u>nunca</u>”.",
+    "E": "“Felicidade está <u>no gosto</u> e não <u>nas coisas</u>”."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-8",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta a frase em que a substituição da oração adjetiva sublinhada pelo termo em destaque é <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "“O que é a felicidade além da simples harmonia entre o homem e a vida <u>que ele leva</u>?” – <b>vivida por ele</b>.",
+    "B": "“Sucesso é conseguir o <u>que você quer</u> e felicidade é gostar do que você conseguiu”. – <b>desejado</b>.",
+    "C": "“Você não será mais feliz com mais até ser feliz com o <u>que</u> <u>você já tem</u>”. – <b>já obtido</b>.",
+    "D": "“A felicidade é um bem <u>que se multiplica</u> ao ser dividido”. – <b>multiplicável</b>.",
+    "E": "“Felicidade é como uma flor <u>que não se deve colher</u>”. – <b>recolhida</b>."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-9",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Na frase “Você quer estar certo ou quer ser feliz”? ocorre",
+   "alternativas": {
+    "A": "uma antítese paradoxal.",
+    "B": "uma pergunta retórica.",
+    "C": "uma ambiguidade intencional.",
+    "D": "uma falsa oposição.",
+    "E": "uma ausência de paralelismo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-10",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que indica a frase em que a substituição do conectivo sublinhado foi feita de forma <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "“Nenhuma moralidade pode fundar-se na autoridade, <u>mesmo</u> <u>que</u> a autoridade fosse divina”. – <b>malgrado</b>",
+    "B": "“<u>Se</u> os teus princípios morais te deixam triste, pode estar certo de que estão errados”. – <b>quando</b>",
+    "C": "“A honestidade é elogiada por todos, <u>mas</u> morre de frio”. – no entanto",
+    "D": "“Tudo acontece <u>conforme</u> manda a natureza”. – <b>segundo</b>",
+    "E": "“Tudo é artificial, <u>uma vez que</u> a natureza é a arte de Deus”. – <b>visto que</b>"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-11",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que indica a frase que apresenta uma metáfora cuja comparação está explicada.",
+   "alternativas": {
+    "A": "“Não gosto nem um pouco do campo; é uma espécie de sepultura saudável”.",
+    "B": "“A casa de um homem é o seu castelo, assim como a esposa é sua rainha”.",
+    "C": "“Uma casa é uma máquina de morar, ou um esconderijo conveniente”.",
+    "D": "“O ciúme é um latido que atrai os ladrões”.",
+    "E": "“Um marido é um emplastro que cura todos os males das moças”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-12",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que indica a frase em que o emprego do demonstrativo sublinhado está adequado.",
+   "alternativas": {
+    "A": "“As principais ameaças <u>nessa</u> vida são as pessoas que querem mudar tudo... ou nada”.",
+    "B": "“O mundo anda mudando tão rápido que aquele que diz que alguma coisa não pode ser feita é geralmente interrompido por alguém fazendo <u>esta</u> coisa”.",
+    "C": "“Crianças e loucos dizem a verdade. Por isso se educam <u>essas</u> e se encarceram <u>estes</u>”.",
+    "D": "“O pior dos problemas da gente é que ninguém tem nada com <u>isto</u>”.",
+    "E": "“Lamentar <u>aquilo</u> que não temos é desperdiçar <u>aquilo</u> que possuímos”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-59",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considere o seguinte fluxo de caixa:\n\nPeríodo 1 = - 1000 Período 2 = 1100 Período 3 = 1210 Período 4 = 1331 A taxa interna de retorno deste fluxo de caixa é igual a",
+   "alternativas": {
+    "A": "10%.",
+    "B": "5%.",
+    "C": "1%.",
+    "D": "0%.",
+    "E": "-1%."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-60",
+   "banca": "FGV",
+   "orgao": "Companhia Pernambucana de Saneamento - COMPESA 2016",
+   "ano": 2016,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma forma de realizar uma avaliação de um projeto é através do conceito de payback descontado. Assim, uma empresa desembolsa R$ 1.000,00 para executar um projeto no ano <b>t</b> e recebe como retorno R$ 900,00, R$ 100,00 e R$ 500,00 nos anos <b>t+1</b>, <b>t+2</b> e <b>t+3</b>, respectivamente.\n\nNesse caso, o payback descontado será",
+   "alternativas": {
+    "A": "de um ano.",
+    "B": "de dois anos.",
+    "C": "de três anos.",
+    "D": "entre um e dois anos.",
+    "E": "entre dois e três anos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--1",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo e Saúde",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o texto abaixo:\n\nOntem eu descobri um dos mais característicos cemitérios que jamais vi; imagine um trecho da charneca cercado por uma sebe de pequenos pinheiros colados uns aos outros de forma que nos parecem simplesmente um pinhal. Contudo há uma entrada, uma curta aleia, por onde se chega aos túmulos cobertos de tufos de relva. Vários deles indicados por tabuletas brancas nas quais se leem os nomes. (Van Gogh)\n\nSobre a significação ou a estruturação desse pequeno fragmento textual, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "O motivo da descrição acima é uma paisagem, no caso, um cemitério.",
+    "B": "O texto não mostra, clara ou implicitamente, a figura de um interlocutor.",
+    "C": "Segundo o autor, o cemitério descrito é único, pois ele jamais havia visto outro, antes.",
+    "D": "A presença de “contudo” não mostra uma oposição, mas uma explicação de algo anterior.",
+    "E": "Adjetivos como “cobertos de tufos de relva” e “brancas” mostram qualificações atribuídas pelo observador."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--2",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo e Saúde",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o texto abaixo.\n\nÉ de certo um dos mais simpáticos, porventura o mais interessante e característico dentre os tipos nacionais – o tropeiro. (....) Para aquilatar a importância do tropeiro, basta lembrar que o Brasil tem cerca de oito milhões de quilômetros quadrados de superfície e, nessa extensão toda, possui apenas uns pouco milhares de quilômetros de vias férreas e nenhuma estrada propriamente de rodagem; que a sua navegação fluvial é nada, diante da porção navegável de seus rios. Quer isso dizer que o comércio interno de grande parte dos estados tem de ser feito em costas de cargueiros. (Afonso Arinos, 1904)\n\nSobre a significação ou a estruturação desse texto, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "O primeiro período do texto mostra opiniões não explicadas, com a finalidade de despertar a curiosidade do leitor.",
+    "B": "O sinal gráfico (....) indica que uma parte do texto original estava incompreensível.",
+    "C": "O texto desvaloriza a figura do tropeiro como representação do atraso econômico.",
+    "D": "Apesar de o texto declarar que a navegação fluvial é nada, o texto termina com alusão a navios cargueiros.",
+    "E": "O texto exalta o primitivismo natural do Brasil como fonte de beleza."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

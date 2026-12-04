@@ -1,0 +1,786 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "Texto CB1A1 O racismo estrutural é uma realidade cotidiana no Brasil, e as denúncias de atitudes racistas estão se tornando mais visíveis. Porém, o racismo institucional, que acontece dentro de organizações públicas e privadas em diversos setores, ainda é um conceito pouco familiar para muitas pessoas. Mesmo afetando diretamente milhões de brasileiros, esse tipo de racismo é menos conhecido.\n\nO racismo institucional vai além das atitudes individuais e ações isoladas. Ele está enraizado nas políticas, nos procedimentos e nas práticas das organizações. Isso significa que não se trata apenas de como as pessoas se comportam, mas também de como as estruturas e normas podem favorecer ou prejudicar grupos raciais específicos.\n\nEssas manifestações de racismo dentro das instituições podem ser observadas em várias áreas, desde a maneira como o pessoal é selecionado e promovido até a distribuição de recursos. Isso pode resultar em desigualdades sistêmicas que afetam grupos pertencentes a minorias raciais, limitando suas oportunidades e o reconhecimento de suas contribuições.\n\nEssa dimensão do racismo é frequentemente menos reconhecida do que as formas mais óbvias de preconceito racial, mas seu impacto é duradouro e pode contribuir significativamente para a manutenção de desigualdades com base na raça. O racismo institucional é um conceito-chave para compreender como as estruturas e práticas das organizações podem perpetuar a discriminação racial, mesmo que não haja intenções individuais de discriminar. É um problema complexo que requer atenção, portanto, reconhecer e abordar as maneiras como se manifesta o racismo institucional é fundamental para promover a igualdade racial nos espaços de trabalho.\n\nInternet: <www.gov.br> (com adaptações). Julgue os itens que se seguem, relativos às ideias veiculadas no texto CB1A1.",
+  "t1": "A cibersegurança, embora seja um tema há muito discutido em âmbito global, é um campo relativamente novo no Brasil. No entanto, tem ganhado destaque por conta da intensa migração de dados para ambientes em nuvem e da interconexão praticamente global de dispositivos na Internet. A proliferação de dispositivos conectados à Internet, desde eletrodomésticos até equipamentos industriais, aumentou consideravelmente a superfície de ataque, transformando o cenário de riscos. O que antes parecia ficção científica, como geladeiras ou medidores de pressão de gasodutos conectados à rede de computadores, agora é uma realidade tangível.\n\nEntretanto, a adoção apressada de tecnologias conectadas à Internet muitas vezes ocorre sem a devida atenção à segurança. Essa falta de consideração em relação à cibersegurança pode expor empresas a riscos substanciais, pois a falta de preparação e avaliação da superfície de ataque pode permitir que brechas sejam exploradas por agentes maliciosos.\n\nUma das principais questões, quando se fala em cibersegurança, é a de que não existe uma “bala de prata”, ou seja, uma solução única para todas as falhas que podem ocorrer. Cada organização possui características, riscos e necessidades distintos, o que exige a criação de soluções personalizadas para mitigar ameaças específicas.\n\nNesse sentido, a Lei Geral de Proteção de Dados (LGPD) desempenhou um papel significativo no cenário de cibersegurança ao estabelecer diretrizes para a prevenção de vazamentos e a proteção de dados. Empresas são agora obrigadas a adotar medidas proativas para evitar incidentes de segurança e garantir a privacidade dos dados. O investimento em cibersegurança deve ser entendido como um seguro de carro: deve-se investir na prevenção para minimizar os danos de um eventual incidente.\n\nInternet: <economiasc.com> (com adaptações). Julgue os itens que se seguem, com base nas ideias, no vocabulário e na estruturação linguística do texto precedente.",
+  "t2": "A expectativa de vida da população brasileira ao nascer subiu no ano de 2021, segundo dados da Tábua Completa de Mortalidade de 2021 divulgados em novembro do ano passado pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Os dados, publicados no Diário Oficial da União, mostram que o número subiu de 76,8 para 77 anos na comparação com 2020. Anualmente, o IBGE divulga esses números para o total da população brasileira, com data de referência em 1.º de julho do ano anterior e para todas as idades, conforme prevê o artigo 2.º do Decreto n.º 3.266/1999.\n\nAs informações sobre a expectativa de vida da população são usadas para a tomada de decisão em várias políticas públicas. Esse dado é utilizado, por exemplo, para determinar o fator previdenciário no cálculo das aposentadorias do Regime Geral de Previdência Social. Na divulgação dos números de 2020, o IBGE informou que as mortes decorrentes da pandemia de covid-19 não foram incluídas no levantamento e que essas informações só devem ser incorporadas na divulgação de 2023, referente ao ano de 2022. Mesmo assim, a inclusão seria apenas em caráter preliminar. Portanto, a divulgação seguiu a mesma metodologia do ano anterior, sem o impacto da pandemia.\n\n“É bem provável que em 2023 a gente tenha uma Tábua preliminar (corrigida pela covid-19) para o Brasil; para as unidades da Federação, são necessários os dados do Ministério da Saúde, que demoram um pouco mais”, explicou a demógrafa Izabel Guimarães Marri, gerente de população do IBGE na ocasião. “Em 2024, a gente vai ter a Tábua (referente a 2023) com todos os ajustes e estudos por unidades da Federação”, previu.\n\nInternet: <noticias.uol.com.br> (com adaptações). Julgue os itens que se seguem, relativos às ideias e a aspectos linguísticos do texto precedente.",
+  "t3": "As forças da natureza são obviamente indiferentes a modos de produção, tempo e espaço. Mas são as estruturas sociais que determinam as consequências, o grau de sofrimento e quem morre mais. Em 1989, o terremoto de São Francisco, de intensidade 7,1 na escala Richter, causou a morte de 63 pessoas e deixou cerca de 3.700 feridos. Em 2010, o terremoto em Porto Príncipe, no Haiti, de magnitude 7,0 na escala Richter, matou mais de 300 mil pessoas e deixou 300 mil feridos. Dez meses depois, uma epidemia de cólera matou 9 mil pessoas.\n\nQuando a natureza atinge a existência humana, o impulso primário é buscar o culpado mais à mão no imaginário. Pode ser Deus, a cruel natureza ou o enigmático ente a que se denomina destino. Mas muito frequentemente destino é uma expressão que encobre com um véu de irracionalidade o que é apenas obra humana.\n\nO vírus atinge o planeta. O vírus ameaça a humanidade. Planeta ou humanidade designam tanto os habitantes de Manhattan, da Avenue Foch, em Paris, do Leblon, no Rio de Janeiro, ou dos Jardins, em São Paulo, como também designam os 800 milhões de pessoas que passam fome no mundo, segundo dados da Organização das Nações Unidas (2017). No planeta vive o 1% das pessoas que detém renda maior que os restantes 99% da população mundial. Vivem 42 pessoas cuja riqueza é igual à de 3,7 bilhões dos mais pobres que lutam para sobreviver, para suprir necessidades básicas. Vivem os que têm renda para ficar em casa e fazer suas compras de alimentos pela Internet, os que não vão comer hoje por causa da pandemia e os que já não comiam antes da pandemia. Vivem os que podem se isolar e os que moram em aglomerados miseráveis, em um cômodo apenas, para os quais as palavras “confinamento”, “isolamento” ou “quarentena” são piadas de mau gosto. Vivem 4,5 bilhões de pessoas que não têm saneamento nem água encanada, desprovidas das condições mínimas de higiene.\n\nInternet:<revistacult.uol.com.br> (com adaptações). No que se refere às ideias, aos sentidos e aos aspectos linguísticos do texto precedente, julgue os itens que se seguem.",
+  "t4": "Espinosa atravessou lentamente a rua, olhar no chão, mãos nos bolsos, em direção à praça. O sol ainda brilhava forte na tarde de primavera. Procurou um banco vazio, de frente para o porto, tendo às costas o velho prédio do jornal A Noite. À sombra de um grande fícus, deixou as ideias surgirem anarquicamente. Poucas pessoas considerariam a praça Mauá um lugar adequado à reflexão, exceto ele e os mendigos. No começo era visto com desconfiança, mas aos poucos eles foram se acostumando a sua presença. Nunca frequentou a praça à noite, respeitava a metamorfose produzida pelos frequentadores do Scandinavia Night Club ou da Boite Florida. Enquanto prestava minuciosa atenção ao movimento dos guindastes no porto, deixou o pensamento emaranhar-se livremente em sua própria trama. Formara, havia tempos, a ideia de que momentos de solidão eram propícios à reflexão. Sentado naquele banco, acabara por concluir que isso não se aplicava a si próprio. A forma mais comum como transcorria sua vida mental era a de um fluxo semienlouquecido de imagens acompanhado de diálogos inteiramente fantásticos. Não se julgava capaz de uma reflexão puramente racional, o que, para um policial, era no mínimo embaraçoso.\n\nLuiz Alfredo Garcia-Roza. O silêncio da chuva.\n\nCompanhia das Letras, 2005 (com adaptações). No que concerne aos sentidos e aos aspectos linguísticos do texto anterior, julgue os itens que se seguem.",
+  "t5": "Diante da lei está um porteiro. Um homem do campo dirige-se a este porteiro e pede para entrar na lei. Mas o porteiro diz que agora não pode permitir-lhe a entrada. O homem do campo reflete e depois pergunta se então não pode entrar mais tarde. “É possível”, diz o porteiro, “mas agora não”. Uma vez que a porta da lei continua como sempre aberta, e o porteiro se põe de lado, o homem se inclina para o interior através da porta. Quando nota isso, o porteiro ri e diz: “Se o atrai tanto, tente entrar apesar da minha proibição. Mas veja bem: eu sou poderoso. E sou apenas o último dos porteiros. De sala para sala, porém, existem mais porteiros, cada um mais poderoso que o outro. O camponês não esperava tais dificuldades: a lei deve ser acessível a todos e a qualquer hora, pensa ele. Ele faz muitas tentativas para ser admitido, e cansa o porteiro com os seus pedidos. O homem, que se havia equipado para a viagem com muitas coisas, lança mão de tudo, por mais valioso que seja, para subornar o porteiro. Este aceita tudo. Durante todos esses anos, o homem observa o porteiro quase sem interrupção. Esquece outros porteiros e este primeiro parece-lhe o único obstáculo para a entrada na lei. Nos primeiros anos, amaldiçoa em voz alta o acaso infeliz. Antes de morrer, todas as experiências daquele tempo convergem na sua cabeça para uma pergunta que até então não havia feito ao porteiro. Faz-lhe um aceno para que se aproxime. “O que é que você ainda quer saber?”, pergunta o porteiro. “Você é insaciável.” “Todos aspiram à lei”, diz o homem. “Como se explica que, em tantos anos, ninguém além de mim pediu para entrar?” O porteiro percebe que o homem já está no fim e, para ainda alcançar sua audição em declínio, ele berra: “Aqui ninguém mais podia ser admitido, pois esta entrada estava destinada só a você. Agora eu vou embora e fecho-a”.\n\nFranz Kafka. O processo. Tradução de Modesto Carone.\n\nCompanhia das Letras, 1997 (com adaptações). Com referência às ideias, aos sentidos e aos aspectos linguísticos do texto precedente, julgue os itens a seguir.",
+  "t6": "Em O processo, a antevisão do inferno em que se transformaria a burocracia moderna, das culpas imputadas, da tortura anônima e da morte que caracterizam os regimes totalitários do século vinte já é um lugar-comum. O trucidamento (literal) de que K. tornou-se um ícone do homicídio político. “A colônia penal” de Kafka transformou-se em realidade pouco depois de sua morte, quando também os temas da aniquilação e dos “vermes”, de sua Metamorfose, adquiriram macabra realidade. A realização concreta de suas premonições, com pormenores de clarividência, está indissociavelmente relacionada às suas fantasias aparentemente desvairadas. Haveria algum sentido em pensar que, de alguma forma, as previsões claramente formuladas na ficção de Kafka, em O processo principalmente, teriam contribuído para que de fato ocorressem? Seria possível que uma profecia articulada de maneira tão impiedosa tivesse outro destino que não a sua realização? As três irmãs de K. e sua Milena morreram em campos de concentração. O judeu da Europa Central que Kafka ironizou e celebrou foi extinto de maneira abominável. Em termos espirituais, existe a possibilidade de Franz Kafka ter sentido seus dons proféticos como uma visitação de culpa, de que a capacidade de antever o tivesse exposto demais às suas emoções. K. torna-se o cúmplice, perplexo, porém quase impaciente, do crime perpetrado contra ele. Coexistem, em todos os suicídios, a apologia e a aquiescência. Como diz o sacerdote, em triste zombaria (seria mesmo zombaria?): “A justiça nada quer de ti. Acolhe-te quando vens e te deixa ir quando partes”. Essa formulação está muito próxima de ser uma definição da vida humana, da liberdade de ser culpado, que é a liberdade concedida ao homem expulso do Paraíso. Quem, senão Kafka, teria sido capaz de dizer isso em tão poucas palavras? Ou se saber condenado por ter sido capaz de fazê-lo?\n\nGeorge Steiner. Um comentário sobre O processo de Kafka. In: Nenhuma paixão desperdiçada.\n\nTradução de Maria Alice Máximo. Rio de Janeiro: Record, 2001 (com adaptações). Acerca dos sentidos, das ideias e dos aspectos linguísticos do texto apresentado, julgue os itens a seguir.",
+  "t7": "Texto CB1A1AAA [ℓ1] Já houve quem dissesse por aí que o Rio de Janeiro é a cidade das explosões. Na verdade, não há semana em que os jornais não registrem uma aqui e ali, na parte rural.\n\n[ℓ4] A ideia que se faz do Rio é a de que é ele um vasto paiol, e que vivemos sempre ameaçados de ir pelos ares, como se estivéssemos a bordo de um navio de guerra, ou habitando [ℓ7] uma fortaleza cheia de explosivos terríveis.\n\nCertamente que essa pólvora terá toda ela emprego útil; mas, se ela é indispensável para certos fins industriais, [ℓ10] convinha que se averiguassem bem as causas das explosões, se são acidentais ou propositais, a fim de que fossem removidas na medida do possível. Isso, porém, é que não se tem dado e [ℓ13] creio que até hoje não têm as autoridades chegado a resultados positivos.\n\nEntretanto, é sabido que certas pólvoras, submetidas [ℓ16] a dadas condições, explodem espontaneamente, e tem sido essa a explicação para uma série de acidentes bastante dolorosos, a começar pelo do Maine, na baía de Havana, sem esquecer [ℓ19] também o do Aquidabã.\n\nNoticiam os jornais que o governo vende, quando avariada, grande quantidade dessas pólvoras.\n\n[ℓ22] Tudo indica que o primeiro cuidado do governo devia ser não entregar a particulares tão perigosas pólvoras, que explodem assim sem mais nem menos, pondo pacíficas vidas [ℓ25] em constante perigo.\n\nCreio que o governo não é assim um negociante ganancioso que vende gêneros que possam trazer a destruição [ℓ28] de vidas preciosas; e creio que não é, porquanto anda sempre zangado com os farmacêuticos que vendem cocaína aos suicidas. Há sempre no Estado curiosas contradições.\n\nLima Barreto Pólvora e cocaína In: Vida urbana, 5/1/1915 Internet: <www dominiopublico gov br> (com adaptações) Com relação às ideias do texto CB1A1AAA, que data de janeiro de 1915, julgue os itens a seguir.",
+  "t8": "Texto CB1A1BBB [ℓ1] São José do Rio Preto, centro urbano de tamanho médio, com cerca de 408 mil habitantes em 2010, localizada na região noroeste do estado de São Paulo, em área de clima [ℓ4] tropical, é uma cidade reconhecida pelo seu calor intenso. Em 1985, a Superintendência de Controle de Endemias do Estado de São Paulo detectou a presença de focos do Aedes aegypti [ℓ7] em doze cidades paulistas, entre elas, São José do Rio Preto, e confirmou sua reintrodução no estado. Os focos foram encontrados em locais com concentração de recipientes, [ℓ10] denominados pontos estratégicos (PEs). Foi então estruturado o Programa de Controle de Aedes aegypti em São Paulo, que previa a visitação sistemática e periódica aos PEs dos [ℓ13] municípios e a realização de delimitações de foco, quando do encontro de sítios positivos. Considerava-se que o vetor estava presente em um município quando continuava presente nos [ℓ16] imóveis após a realização das medidas de controle que vinham associadas à delimitação de foco.\n\nLogo após a detecção de focos positivos do mosquito [ℓ19] em São José do Rio Preto, realizaram-se as delimitações e a aplicação de controle, as quais não foram suficientes para eliminar o vetor. Diante da situação, em 1985, o município foi [ℓ22] definido como área de infestação domiciliar e risco de dengue. Os primeiros casos autóctones da dengue no município foram registrados em 1991, atribuídos ao sorotipo DENV1. A [ℓ25] primeira grande epidemia ocorreu em 1995, com 1.462 casos autóctones. Posteriormente, com a introdução dos demais sorotipos, as incidências (casos/100 mil habitantes/ano) [ℓ28] apresentaram comportamento cíclico: em 1999, 1.351,1; em 2006, 2.935,7; em 2010, ano da maior incidência, 6.173,8; e, em 2015, até outubro, a segunda maior incidência, 5.070,8.\n\n[ℓ31] Apesar de não se descartar a hipótese de que o aumento progressivo das incidências da dengue no município já seria um efeito do aumento das temperaturas, parece que [ℓ34] esse fenômeno estaria mais relacionado com a circulação dos múltiplos sorotipos do vírus da dengue. De modo geral, a persistência e a intensidade da dengue em São José do Rio [ℓ37] Preto são esperadas por se tratar de cidade de clima tropical e com condições ideais para o desenvolvimento do vetor e de sua relação com o patógeno.\n\nInternet: <www revistas usp br> (com adaptações) Com relação às ideias do texto CB1A1BBB, julgue os itens que se seguem."
+ },
+ "questoes": [
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conforme as ideias expostas no texto, o racismo institucional difere das outras formas de racismo por ter impacto duradouro e contribuir significativamente para a manutenção de desigualdades com base na raça.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que o racismo institucional é menos reconhecido que as formas mais óbvias de preconceito, 'mas seu impacto é duradouro'. Não afirma que o impacto duradouro e a contribuição para as desigualdades o diferenciem das demais formas de racismo; o que o distingue, segundo o texto, é estar enraizado em políticas, procedimentos e práticas das organizações.",
+   "conteudo_anterior": "Em interpretação de texto, comparar duas formas de um fenômeno exige que o texto estabeleça a diferença expressamente. Quando o texto diz que uma forma é menos reconhecida que outra, mas tem impacto duradouro, o que está sendo afirmado são duas características do racismo institucional, e não necessariamente a diferença entre ele e as outras formas. Distinga atributos de uma categoria e traços que a diferenciam de outras.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conclui-se do texto que o conhecimento sobre o racismo institucional é relevante para a promoção da igualdade racial no ambiente laboral.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último período afirma que 'reconhecer e abordar as maneiras como se manifesta o racismo institucional é fundamental para promover a igualdade racial nos espaços de trabalho'. Conclui-se, portanto, que conhecer esse tipo de racismo é relevante para a promoção da igualdade racial no ambiente laboral.",
+   "conteudo_anterior": "Conclusões em interpretação de texto precisam decorrer de afirmações expressas, e o último período de um texto costuma reunir a ideia central. Para julgar, identifique o que o texto diz ser fundamental, relevante ou necessário e compare com a relação que o item estabelece entre os conceitos (conhecer, reconhecer, abordar, promover). Verifique se o item mantém a mesma ordem de causa e finalidade apresentada.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto trata o racismo institucional como um tipo de cultura existente dentro de instituições públicas e privadas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que o racismo institucional acontece dentro de organizações públicas e privadas, vai além de atitudes individuais e 'está enraizado nas políticas, nos procedimentos e nas práticas das organizações'. Tratá-lo como um tipo de cultura existente nessas instituições é leitura compatível com essa descrição, como entendeu a banca.",
+   "conteudo_anterior": "Classificar um fenômeno exige observar como o texto o define: como atitude individual, política institucional, cultura organizacional, estrutura etc. O racismo institucional é conceito das ciências sociais que designa mecanismos presentes em normas, práticas e rotinas das organizações, independentemente da intenção individual. Compare a descrição do texto com a do item (por exemplo, onde ele ocorre e em que está enraizado).",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se da leitura do texto que a distribuição desigual de recursos dentro de uma instituição consiste em um tipo de racismo institucional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que as manifestações de racismo institucional 'podem ser observadas em várias áreas, desde a maneira como o pessoal é selecionado [...] até a distribuição de recursos'. A distribuição de recursos é um campo em que o racismo pode se manifestar, e não um tipo de racismo em si; nem toda distribuição desigual de recursos é racismo institucional.",
+   "conteudo_anterior": "É importante distinguir entre o que é um tipo ou espécie de um fenômeno e o campo em que ele pode se manifestar. Quando o texto lista áreas em que algo pode ser observado (seleção de pessoal, promoção, distribuição de recursos), o que se afirma é onde o fenômeno aparece. Para julgar um item sobre classificação, verifique se o texto trata os elementos como categorias do fenômeno ou como contextos de manifestação.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que o racismo institucional se manifesta de forma velada dentro das organizações.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que o racismo institucional é menos conhecido, é 'frequentemente menos reconhecido do que as formas mais óbvias de preconceito racial' e pode perpetuar a discriminação 'mesmo que não haja intenções individuais de discriminar'. Daí se infere que ele se manifesta de forma velada nas organizações.",
+   "conteudo_anterior": "Inferir é concluir algo a partir de pistas do texto. Para a questão de manifestação velada ou explícita, observe como o texto descreve o grau de reconhecimento do fenômeno, a presença ou ausência de intenção de discriminar e a comparação com formas mais óbvias. Veja se o conjunto dessas informações é compatível com a conclusão do item.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o primeiro parágrafo do texto, a população brasileira ainda não é capaz de reconhecer o racismo institucional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O primeiro parágrafo diz que o racismo institucional 'ainda é um conceito pouco familiar para muitas pessoas' e é 'menos conhecido'. O item generaliza essa informação para toda a população brasileira e a transforma em incapacidade de reconhecer o fenômeno, o que o texto não afirma.",
+   "conteudo_anterior": "Generalizar um dado do texto é um erro comum de interpretação. Dizer que um conceito é 'pouco familiar para muitas pessoas' é diferente de dizer que 'a população' não é capaz de reconhecê-lo: mudam o alcance (muitas pessoas versus toda a população) e a natureza (desconhecimento versus incapacidade). Compare o grau de abrangência e o sentido das expressões do item e do texto.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-7",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No último período do texto, a preposição “para” introduz uma oração que expressa finalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'é fundamental para promover a igualdade racial nos espaços de trabalho', a preposição 'para' introduz oração reduzida de infinitivo que indica o objetivo do reconhecimento e da abordagem do racismo institucional. É, portanto, oração de finalidade.",
+   "conteudo_anterior": "A preposição 'para' pode introduzir oração reduzida de infinitivo com valores diferentes: finalidade ('estudou para passar'), consequência ou causa. A oração de finalidade indica o objetivo ou propósito da ação da oração principal. Para identificar o valor, teste a substituição por 'a fim de' ou 'com o objetivo de'.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-8",
+   "topico": "Termos da oração",
+   "enunciado": "No quarto parágrafo, o sujeito da oração “É um problema complexo” (terceiro período) corresponde a “a discriminação racial” (segundo período).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'É um problema complexo que requer atenção', o sujeito é elíptico e retoma 'O racismo institucional', núcleo do sujeito do período anterior e tema de todo o texto. 'A discriminação racial' aparece no período anterior apenas como complemento de 'perpetuar', e não é o que se qualifica como problema complexo.",
+   "conteudo_anterior": "O sujeito de uma oração iniciada por verbo sem sujeito explícito (sujeito elíptico) é recuperado no contexto anterior, normalmente o tema ou o núcleo do sujeito da oração anterior. Em um texto sobre um fenômeno específico, o sujeito oculto costuma ser o termo que o texto vem tratando. Para identificá-lo, observe a concordância do verbo e o termo anterior que faria sentido como sujeito.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-9",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Estariam mantidos os sentidos e a correção gramatical do texto caso se substituísse o segmento “estão se tornando” (primeiro período do primeiro parágrafo) por vêm se tornando.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Estão se tornando' e 'vêm se tornando' expressam processo em curso; 'vir' + gerúndio acrescenta a nuance de progressão desde o passado até o presente, compatível com a ideia de denúncias cada vez mais visíveis. A concordância com 'as denúncias' se mantém, e os sentidos são preservados.",
+   "conteudo_anterior": "Os verbos auxiliares 'estar' e 'vir' + gerúndio formam locuções que indicam ação em andamento. 'Estar + gerúndio' indica processo em curso no momento; 'vir + gerúndio' indica ação que se desenvolve gradualmente desde o passado até o momento. A substituição preserva o sentido básico, mas é preciso conferir a flexão do verbo auxiliar e a concordância com o sujeito (a forma de plural de 'vir' no presente é 'vêm').",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-10",
+   "topico": "Pontuação",
+   "enunciado": "Estariam mantidas a correção gramatical e a coerência das ideias do texto caso os dois primeiros períodos do segundo parágrafo fossem unidos por meio da substituição do ponto empregado após “isoladas” pelo sinal de dois-pontos, feitos os devidos ajustes de letra inicial maiúscula e minúscula no período.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo período ('Ele está enraizado nas políticas, nos procedimentos e nas práticas das organizações') explica em que sentido o racismo institucional vai além de atitudes individuais e ações isoladas. Os dois-pontos introduzem justamente esclarecimento ou explicação, de modo que a união dos períodos mantém a correção e a coerência.",
+   "conteudo_anterior": "Os dois-pontos podem ligar dois períodos quando o segundo explica, esclarece ou exemplifica o primeiro, dispensando conectivo. Ao unir períodos, ajusta-se a maiúscula inicial. Para julgar, verifique a relação lógica entre os dois períodos: se o segundo é explicação do primeiro, os dois-pontos são adequados; se for adição, oposição ou consequência, não.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-11",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Mantendo-se as ideias e a correção gramatical do texto, o terceiro período do segundo parágrafo poderia ser reescrito da seguinte forma: Isso significa que o racismo institucional não se trata apenas de como as pessoas se comportam, mas, também, de como as estruturas e as normas podem proteger ou prejudicar grupos raciais específicos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'não se trata apenas de...', o verbo 'tratar' com 'se' (índice de indeterminação do sujeito) e preposição 'de' é impessoal e não aceita sujeito; inserir 'o racismo institucional' como sujeito torna a frase incorreta pela norma-padrão. Além disso, trocar 'favorecer' por 'proteger' altera o sentido original.",
+   "conteudo_anterior": "O verbo 'tratar-se' (de), com o pronome 'se' e a preposição 'de', é impessoal: não tem sujeito e fica na terceira pessoa do singular ('trata-se de algo'). Inserir sujeito na construção a torna agramatical pela norma-padrão. Na reescrita, é preciso também preservar o sentido, com atenção às trocas de palavras e à regência.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-12",
+   "topico": "Crase",
+   "enunciado": "Em “a minorias raciais” (segundo período do terceiro parágrafo), é facultativo o emprego do sinal indicativo de crase no vocábulo “a”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'pertencentes a minorias raciais', o 'a' no singular diante do plural 'minorias' indica que não há artigo, só preposição; logo, o acento grave é proibido nesse vocábulo. A crase só ocorreria com o artigo plural ('às minorias raciais'), o que já seria outra construção, e não acento facultativo no 'a'.",
+   "conteudo_anterior": "A crase é fusão da preposição 'a' com o artigo definido feminino 'a(s)'. Se o substantivo seguinte está no plural e o 'a' está no singular, não há artigo e, portanto, não há crase. Em casos de crase facultativa (como diante de pronomes possessivos e nomes próprios femininos), o uso do acento é opcional, mas isso não se aplica a substantivos no plural sem artigo.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-13",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A substituição do termo “limitando” (segundo período do terceiro parágrafo) pela expressão porque limita manteria a correção gramatical e a coerência das ideias do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Isso pode resultar em desigualdades sistêmicas que afetam grupos [...], limitando suas oportunidades', a oração reduzida de gerúndio pode ser desenvolvida como 'porque limita suas oportunidades', com o verbo no singular concordando com 'Isso'. A banca entendeu que a frase permanece correta e coerente, pois a limitação de oportunidades explica como o fenômeno gera desigualdades.",
+   "conteudo_anterior": "A oração reduzida de gerúndio pode ser desenvolvida em oração com conectivo, e o valor depende do contexto: modo, causa, consequência, tempo. Ao desenvolver, é preciso escolher o conectivo adequado ao valor, ajustar a flexão verbal e manter a concordância e a coerência. Para avaliar a troca, identifique a relação entre o gerúndio e a oração principal.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-CODEVASF_24-989_CODEVASF_CB1_01-14",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No texto, o sentido do verbo “perpetuar” (segundo período do quarto parágrafo) é o mesmo de potencializar.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Perpetuar' significa tornar perpétuo, fazer durar ou manter ao longo do tempo: as estruturas podem manter a discriminação racial. 'Potencializar' significa intensificar ou ampliar, ideia distinta, então os verbos não têm o mesmo sentido.",
+   "conteudo_anterior": "Perpetuar significa tornar perpétuo, fazer durar indefinidamente, manter. Potencializar significa aumentar a potência, intensificar, amplificar. São sentidos próximos em alguns contextos, mas distintos: um se refere à duração e o outro à intensidade. Para comparar sinônimos, examine o contexto em que o verbo foi usado e o que cada verbo acrescenta.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, a intensa migração de dados para ambientes em nuvem e a interconexão de dispositivos na Internet ofereceram destaque ao tema relativo à cibersegurança.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que a cibersegurança 'tem ganhado destaque por conta da intensa migração de dados para ambientes em nuvem e da interconexão praticamente global de dispositivos na Internet'. Dizer que esses dois fatores deram destaque ao tema é paráfrase fiel da relação de causa expressa por 'por conta de'.",
+   "conteudo_anterior": "Em questões de compreensão, verifique se a relação de causa e efeito indicada no item coincide com a do texto. Expressões como 'por conta de', 'em razão de' e 'devido a' marcam causa. A paráfrase em outras palavras é aceitável se mantiver os mesmos elementos e a mesma relação. Identifique no texto o motivo atribuído ao destaque do tema.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se do texto que a observância das medidas recomendadas de cibersegurança é suficiente para eliminar as possibilidades de ataques de agentes maliciosos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que não existe solução única para todas as falhas e compara o investimento em cibersegurança a um seguro de carro, feito 'para minimizar os danos de um eventual incidente'. Ou seja, admite que incidentes podem ocorrer mesmo com prevenção. Afirmar que as medidas são suficientes para eliminar as possibilidades de ataque absolutiza o que o texto diz.",
+   "conteudo_anterior": "Termos como 'suficiente' e 'eliminar' indicam resultado absoluto. Para julgar se o texto os sustenta, procure o que ele diz sobre o alcance das medidas de prevenção e da existência de soluções únicas, bem como a analogia que usa para explicar o propósito do investimento. Verifique se o texto trata a prevenção como garantia total ou como redução de danos.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo as informações contidas no texto, a LGPD apresenta diretrizes para a prevenção de vazamentos e a proteção de dados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo afirma que a LGPD desempenhou papel significativo 'ao estabelecer diretrizes para a prevenção de vazamentos e a proteção de dados'. O item reproduz fielmente essa informação.",
+   "conteudo_anterior": "A Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018) disciplina o tratamento de dados pessoais por pessoas naturais e jurídicas, de direito público ou privado, e prevê princípios, direitos dos titulares, deveres de segurança, comunicação de incidentes e sanções. Em questões de interpretação, verifique o que o texto atribui à lei, pois o item deve refletir o que o texto afirma e não o conteúdo geral da lei.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No último período do texto, estabelece-se uma comparação entre o investimento em cibersegurança e o seguro de um carro.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No último período, 'O investimento em cibersegurança deve ser entendido como um seguro de carro', o autor aproxima os dois elementos por meio de 'como' e explica o ponto comum: investir na prevenção para minimizar danos. Trata-se de uma comparação, como afirma o item.",
+   "conteudo_anterior": "A comparação é a figura em que se aproxima dois elementos por meio de conectivo comparativo, como 'como', 'tal qual' ou 'assim como', destacando o que têm em comum. Distingue-se da metáfora, que identifica um termo ao outro sem conectivo. Em análise de trechos, identifique os termos comparados, o conectivo e o ponto de semelhança.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-5",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O termo “proliferação” (terceiro período do primeiro parágrafo) é sinônimo da expressão grande quantidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Proliferação' designa o processo de multiplicar-se, de aumentar rapidamente em número; no texto, refere-se ao crescimento do número de dispositivos conectados, que 'aumentou consideravelmente a superfície de ataque'. 'Grande quantidade' indica um estado (muitos), e não o processo de multiplicação, por isso as expressões não são sinônimas.",
+   "conteudo_anterior": "'Proliferação' é o ato de multiplicar-se com rapidez, de aumentar em número, designando um processo; 'grande quantidade' designa um estado (muitos). Sinônimos devem poder substituir um ao outro no contexto, sem alterar o sentido. Compare a ideia de processo de aumento com a de quantidade já existente.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-6",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No trecho “desde eletrodomésticos até equipamentos industriais” (terceiro período do primeiro parágrafo), a expressão “desde... até...” exprime um tipo de gradação da complexidade dos dispositivos mencionados, em que os eletrodomésticos seriam os mais simples, e os equipamentos industriais, os mais complexos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A correlação 'desde... até' delimita os extremos de uma série e, no trecho, abrange dos eletrodomésticos, dispositivos domésticos e mais simples, aos equipamentos industriais, mais complexos. A banca entendeu que a expressão sugere essa gradação de complexidade entre os dispositivos conectados, como diz o item.",
+   "conteudo_anterior": "A estrutura 'desde... até...' indica o intervalo ou limites de uma série, podendo ou não sugerir gradação. Em enumerações entre extremos, os elementos citados marcam o alcance do conjunto. Para julgar, considere os exemplos citados e se há entre eles uma relação de escala (simples e complexo, pequeno e grande) que o contexto permita reconhecer.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-7",
+   "topico": "Crase",
+   "enunciado": "É facultativo o emprego do sinal indicativo de crase no vocábulo “a” presente no trecho “pode expor empresas a riscos substanciais” (segundo período do segundo parágrafo).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'expor empresas a riscos substanciais', o 'a' é apenas a preposição exigida por 'expor'. 'Riscos' é substantivo masculino plural, que não admite o artigo feminino 'a'; por isso, o acento grave é proibido, e não facultativo.",
+   "conteudo_anterior": "O verbo 'expor' é transitivo direto e indireto: exige a preposição 'a' ('expor alguém a algo'). A crase exige a fusão da preposição com artigo feminino, portanto só ocorre diante de palavra feminina que admita artigo. Para decidir, verifique o gênero e o número do substantivo seguinte. Substantivos masculinos não admitem crase, e nesses casos o acento grave não é facultativo, é proibido.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-8",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No segundo período do segundo parágrafo, a conjunção “pois” poderia ser substituída por então, sem prejuízo do sentido e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho, 'pois' introduz a explicação de por que a falta de consideração com a cibersegurança expõe as empresas a riscos (a falta de preparação pode permitir que brechas sejam exploradas). 'Então' tem valor conclusivo e inverteria a relação, apresentando como conclusão o que no texto é justificativa.",
+   "conteudo_anterior": "'Pois' pode ser conjunção explicativa (equivale a 'porque', liga uma oração que justifica a anterior) ou conclusiva (equivale a 'portanto', vem posposta ao verbo e entre vírgulas). 'Então', 'logo' e 'portanto' marcam conclusão. A troca de conectivos só preserva o sentido se a relação lógica for a mesma. Identifique se a oração com 'pois' justifica ou conclui.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-9",
+   "topico": "Pontuação",
+   "enunciado": "O emprego das aspas na expressão ‘bala de prata’ (primeiro período do terceiro parágrafo) indica que essa expressão consiste em um termo técnico.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Bala de prata' é expressão metafórica, de uso corrente, para uma solução mágica e única; o próprio texto a explica em seguida ('ou seja, uma solução única para todas as falhas'). As aspas destacam esse sentido figurado, e não um termo técnico da área de cibersegurança.",
+   "conteudo_anterior": "As aspas podem indicar citação, ironia, estrangeirismo, gíria, termo técnico ou expressão em sentido figurado. Em expressões metafóricas de uso corrente, como 'bala de prata', as aspas destacam que o sentido não é literal. Termo técnico é uma palavra com significado específico em uma área do saber. Analise o motivo do destaque no contexto e a explicação que o texto dá.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-10",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "O deslocamento da palavra “agora” (segundo período do último parágrafo) para o início do período, com o devido ajuste das letras iniciais maiúsculas e minúsculas, manteria o sentido e a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo período do último parágrafo é 'Empresas são agora obrigadas a adotar medidas proativas...'. O advérbio de tempo 'agora' pode ser deslocado para o início ('Agora empresas são obrigadas...'), sem alteração de sentido nem prejuízo à correção, já que continua modificando a mesma oração.",
+   "conteudo_anterior": "Advérbios, em especial os de tempo, têm posição relativamente livre na oração, e a mudança de posição pode alterar a ênfase, mas nem sempre o sentido. Em reescritas, verifique se a nova posição mantém a concordância e a correção e se não cria ambiguidade. Ao mover o termo para o início, ajuste maiúsculas e minúsculas e confira se é necessária vírgula.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que a expectativa de vida do brasileiro vem subindo a cada ano.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa apenas que a expectativa de vida subiu de 76,8 para 77 anos na comparação entre 2020 e 2021. Não traz série histórica que permita concluir que ela vem subindo a cada ano; o item generaliza um único dado.",
+   "conteudo_anterior": "Ao julgar afirmações sobre tendências, verifique se o texto traz uma série de dados ou apenas uma comparação pontual. Uma variação entre dois anos não permite, por si só, concluir que algo ocorre ano após ano. A expressão 'a cada ano' exige uma sequência de dados no texto. Procure no texto os números e os períodos de comparação apresentados.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-12",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, a informação a respeito da expectativa de vida no país é relevante, entre outros fatores, para o cálculo das aposentadorias.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O segundo parágrafo diz que a informação é usada em várias políticas públicas e, 'por exemplo, para determinar o fator previdenciário no cálculo das aposentadorias'. O item, com 'entre outros fatores', reproduz fielmente essa ideia.",
+   "conteudo_anterior": "A expectativa de vida ao nascer, divulgada pelo IBGE na Tábua Completa de Mortalidade, é usada em políticas públicas e no cálculo do fator previdenciário, que considera idade, tempo de contribuição e expectativa de sobrevida do segurado. Em interpretação, compare o que o item diz com a lista de usos da informação que o texto apresenta, observando se o alcance do item (por exemplo, 'entre outros fatores') é compatível.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-13",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo as informações do texto acerca da mencionada pesquisa do IBGE, a pandemia de covid-19 não impactou negativamente a expectativa de vida do brasileiro em 2020.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que as mortes decorrentes da pandemia não foram incluídas no levantamento e que a divulgação seguiu a metodologia anterior, 'sem o impacto da pandemia'. Isso significa que os números não medem esse impacto, e não que a pandemia deixou de afetar negativamente a expectativa de vida. O item tira uma conclusão que o texto não autoriza.",
+   "conteudo_anterior": "Em questões sobre pesquisas, distinga o que a pesquisa mediu do que aconteceu na realidade. Quando uma metodologia deixa de incluir determinado fator, os resultados não refletem o efeito desse fator, mas isso não significa que ele não exista. Confira o que o texto diz sobre os dados incluídos e excluídos no levantamento.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-14",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com as informações do texto, a Tábua Completa de Mortalidade referente ao ano de 2020 foi publicada com atraso em decorrência da pandemia de covid-19, deflagrada naquele ano.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto relata que, na divulgação dos números de 2020, as mortes por covid-19 não foram incluídas e só devem ser incorporadas em 2023. Em nenhum momento afirma que a Tábua de 2020 foi publicada com atraso; o item acrescenta uma informação ausente do texto.",
+   "conteudo_anterior": "Em questões de interpretação, a causa de um fato precisa estar indicada no texto. Informar que determinados dados não foram incluídos em uma divulgação e serão incorporados depois é diferente de afirmar que a publicação foi atrasada. Compare o que o item atribui como causa e consequência com o que o texto efetivamente diz sobre prazos, inclusões e datas.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-15",
+   "topico": "Pontuação",
+   "enunciado": "A supressão das vírgulas que isolam a expressão “publicados no Diário Oficial da União” (segundo período do primeiro parágrafo) manteria a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Os dados, publicados no Diário Oficial da União, mostram que...', a oração reduzida de particípio entre vírgulas é explicativa. Sem as vírgulas ('Os dados publicados no Diário Oficial da União mostram que...'), ela passa a restringir 'Os dados', o que altera a nuance de sentido, mas a frase continua gramaticalmente correta, que é o que o item afirma.",
+   "conteudo_anterior": "Oração reduzida de particípio entre vírgulas tem valor explicativo e acrescenta informação sobre o termo anterior; sem vírgulas, ela passa a restringir o termo. A supressão das vírgulas não torna o período incorreto, mas muda a relação sintática e semântica. Para avaliar, verifique se a frase continua gramatical e como o sentido do termo antecedente se altera.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-16",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A substituição da palavra “sobre” (primeiro período do segundo parágrafo) por sob não prejudicaria a correção gramatical nem a coerência do texto, mas alteraria o seu sentido original.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'As informações sobre a expectativa de vida', 'sobre' significa 'a respeito de'. 'Sob' indica posição inferior ou subordinação ('debaixo de'), e 'as informações sob a expectativa de vida' não faz sentido. A troca prejudicaria a coerência do texto, e não apenas alteraria o sentido.",
+   "conteudo_anterior": "'Sobre' é preposição que indica assunto ('a respeito de'), posição superior ou tema. 'Sob' indica posição inferior, subordinação ou condição ('debaixo de'). São parônimos, e a troca altera o sentido, podendo comprometer a coerência. Para analisar, teste a frase com cada preposição e veja se o resultado faz sentido.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-17",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "No terceiro período do segundo parágrafo, ambas as orações iniciadas pelo vocábulo “que” expressam circunstância de causa em relação à primeira oração do período — “Na divulgação (...) informou”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'o IBGE informou que as mortes [...] não foram incluídas no levantamento e que essas informações só devem ser incorporadas na divulgação de 2023', as duas orações introduzidas por 'que' são complementos do verbo 'informou' (informou o quê?). São subordinadas substantivas objetivas diretas, coordenadas entre si, e não adverbiais causais.",
+   "conteudo_anterior": "As orações subordinadas substantivas completam o sentido de um verbo, funcionando como objeto direto, sujeito, predicativo, entre outras funções; são introduzidas por conjunção integrante ('que' ou 'se'). As adverbiais, por sua vez, expressam circunstâncias (causa, tempo, finalidade etc.) e são introduzidas por conjunções adverbiais. Para classificar a oração iniciada por 'que', pergunte ao verbo da oração principal 'o quê?'.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-18",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "No primeiro período do último parágrafo, o vocábulo ‘bem’ intensifica o sentido do termo ‘provável’.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'É bem provável que...', 'bem' modifica o adjetivo 'provável' e equivale a 'muito'. É advérbio de intensidade, que reforça o grau de probabilidade, como afirma o item.",
+   "conteudo_anterior": "O advérbio de intensidade modifica verbo, adjetivo ou outro advérbio, indicando grau ('muito', 'bastante', 'bem', 'mais', 'menos'). Em linguagem informal, 'bem' pode funcionar com valor de 'muito' antes de adjetivos. Para classificar, identifique a palavra modificada e o efeito do termo sobre o seu sentido.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-19",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A substituição de ‘a gente vai ter’ (último período do texto) por será divulgada conferiria mais formalidade ao trecho do texto em questão.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'A gente vai ter' é construção típica da oralidade, com 'a gente' no lugar de 'nós' e o futuro perifrástico com 'ir'. 'Será divulgada' usa a voz passiva e o futuro do presente simples, próprios do registro formal. A substituição tornaria o trecho mais formal.",
+   "conteudo_anterior": "O registro formal da língua evita construções típicas da oralidade, como 'a gente' no lugar de 'nós' e o futuro perifrástico ('vai ter'), preferindo o futuro simples e estruturas como a voz passiva. Para comparar o grau de formalidade de duas formulações, observe a escolha vocabular, a conjugação e a estrutura sintática.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-20",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "Mantendo-se as ideias do texto, o trecho ‘para as unidades da Federação, são necessários os dados do Ministério da Saúde, que demoram um pouco mais’ (último parágrafo) poderia ser reescrito, de maneira gramaticalmente correta, da seguinte forma: É necessário, para as unidades da Federação, dados do Ministério da Saúde, que demoram um pouco mais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito de 'ser necessário' é 'dados do Ministério da Saúde', plural e especificado pelo adjunto, de modo que o verbo e o predicativo devem ir ao plural: 'são necessários [...] dados do Ministério da Saúde'. A forma invariável 'é necessário' só se admite quando o sujeito tem sentido genérico e indeterminado (como em 'é necessário paciência'). Além disso, a supressão do artigo 'os' altera a referência aos dados específicos do Ministério.",
+   "conteudo_anterior": "Quando o verbo 'ser' acompanha predicativo como 'necessário', a concordância depende da natureza do sujeito: com sujeito determinado por artigo ou outro determinante (os dados, estes dados), o verbo e o predicativo vão ao plural; o predicativo invariável aparece quando o sujeito é substantivo sem determinante. Para analisar, localize o sujeito e verifique se ele vem determinado.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, as pessoas costumam responsabilizar o destino, com mais frequência que a Deus ou a natureza, pelas consequências desastrosas de certos fenômenos naturais para a humanidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto apenas enumera os culpados buscados ('Deus, a cruel natureza ou o enigmático ente a que se denomina destino') e, depois, diz que 'destino' frequentemente encobre o que é obra humana. Não compara com que frequência as pessoas culpam cada um; o item cria uma hierarquia que o texto não estabelece.",
+   "conteudo_anterior": "Em questões de interpretação, compare a frequência ou a intensidade só quando o texto fizer isso expressamente. Uma enumeração de possíveis culpados indica o que as pessoas buscam atribuir, mas não define qual é o mais frequente. Verifique se o item introduz uma comparação inexistente no texto.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, atribui-se ao próprio ser humano as consequências de desastres decorrentes das forças da natureza.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que as forças da natureza são indiferentes, mas que 'são as estruturas sociais que determinam as consequências, o grau de sofrimento e quem morre mais', e que o 'destino' muitas vezes encobre 'o que é apenas obra humana'. Atribuir ao próprio ser humano as consequências dos desastres naturais é, portanto, fiel ao texto.",
+   "conteudo_anterior": "A tese do texto é o ponto de vista que o autor defende, e costuma ser desenvolvida em contraposição a uma ideia comum. Aqui, o autor distingue as forças da natureza, que são indiferentes à sociedade, dos efeitos que elas produzem, que dependem da organização social. Para julgar o item, identifique a quem o texto atribui a responsabilidade pelas consequências de um desastre.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O terceiro parágrafo do texto trata do momento inicial da pandemia do novo coronavírus no planeta, quando a população mundial estava mais imbuída da ideia de que o isolamento era necessário para conter o avanço da covid-19.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O terceiro parágrafo usa a pandemia para mostrar a desigualdade entre os que vivem no planeta: os que podem se isolar e os que não podem, os que já passavam fome antes. Não situa a discussão no momento inicial da pandemia nem afirma que a população estivesse mais convencida da necessidade do isolamento; o item acrescenta informações ausentes do texto.",
+   "conteudo_anterior": "A função de um parágrafo deve ser identificada pelo que ele efetivamente desenvolve. Quando o texto cita um evento como exemplo, não está necessariamente fazendo narrativa desse evento, nem situando-o em um período específico. Verifique o foco do parágrafo (a desigualdade, o isolamento, o início da pandemia) e se há marcas temporais.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O terceiro parágrafo do texto apresenta exemplos que confirmam a tese defendida no texto: com a pandemia de covid-19, os contrastes sociais eclodiram em todas as regiões do planeta.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A tese do texto é que as estruturas sociais, e não as forças da natureza, determinam as consequências dos desastres. Os exemplos do terceiro parágrafo mostram contrastes que já existiam ('os que já não comiam antes da pandemia') e que definem quem sofre mais com o vírus. O item inverte a relação ao dizer que a pandemia fez eclodir os contrastes sociais.",
+   "conteudo_anterior": "Em um texto dissertativo, exemplos servem para sustentar a tese do autor. Para saber se eles confirmam a tese como o item descreve, identifique primeiro a tese central e depois o que os exemplos mostram. Atente ao fato de que o item pode reformular a tese de modo diferente do texto, por exemplo atribuindo-lhe a ideia de surgimento ou de ampliação de contrastes.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-5",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "O sentido original do texto e sua correção gramatical seriam mantidos caso seus dois primeiros períodos passassem a compor um único período, da seguinte maneira: As forças da natureza são obviamente indiferentes a modos de produção, tempo e espaço, mas, são as estruturas sociais que determinam as consequências, o grau de sofrimento e quem morre mais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Unir os dois períodos com 'mas' é possível e manteria a relação de oposição, mas a proposta coloca vírgula depois da conjunção ('mas, são as estruturas sociais'). Não havendo termo intercalado, essa vírgula separa indevidamente o conectivo da oração que ele introduz, o que torna a reescrita incorreta.",
+   "conteudo_anterior": "Ao unir dois períodos em um, a conjunção adversativa 'mas' liga as orações, e a vírgula costuma vir antes dela. Não se separa por vírgula o conectivo da oração que ele inicia, salvo se houver termo intercalado entre vírgulas. Para avaliar a reescrita, verifique o sentido, a pontuação e a manutenção da concordância.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-6",
+   "topico": "Crase",
+   "enunciado": "A supressão do sinal indicativo de crase na expressão “à mão” (primeiro período do segundo parágrafo) alteraria o sentido do texto e prejudicaria sua coerência.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'buscar o culpado mais à mão no imaginário', 'à mão' é locução adverbial que significa 'ao alcance', 'mais acessível'. Sem o acento, 'a mão' passaria a ser lido como artigo e substantivo, e 'buscar o culpado mais a mão' perderia o sentido, prejudicando a coerência do texto.",
+   "conteudo_anterior": "A crase em locuções adverbiais femininas, como 'à mão', 'à toa', 'às vezes', marca que há preposição e artigo e pode ser decisiva para o sentido. 'À mão' significa 'ao alcance', 'acessível', e a sua ausência pode levar a uma leitura de 'a mão' como artigo e substantivo. Para analisar, teste a leitura da frase sem o acento.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-7",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Sem prejuízo do sentido original e da correção gramatical do texto, o segundo período do terceiro parágrafo (“Planeta... Unidas (2017)).” poderia ser reescrito da seguinte forma: Os habitantes de Manhattan, os da Avenue Foch, em Paris, os do Leblon, no Rio de Janeiro, ou os dos Jardins, em São Paulo, tanto quanto os 800 milhões de pessoas que, segundo dados da Organização das Nações Unidas (2017), passam fome no mundo, enquadram-se na designação dos termos planeta e humanidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O original diz que 'planeta' e 'humanidade' designam tanto os habitantes dos bairros ricos quanto os 800 milhões que passam fome. A reescrita transforma esses grupos em sujeito composto de 'enquadram-se na designação dos termos planeta e humanidade', com verbo corretamente no plural e a fonte dos dados deslocada para dentro da oração adjetiva. A ideia de que os dois termos abrangem ambos os grupos é mantida, e a frase está correta.",
+   "conteudo_anterior": "Na reescrita de períodos, é preciso conferir a manutenção do sentido (o que se afirma de quem ou do quê), a concordância com o novo sujeito e a regência dos verbos. Trocar a ordem dos termos e reestruturar a frase exige que cada elemento do original permaneça com a mesma função lógica. Compare as ideias do trecho original e da proposta uma a uma.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-8",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No trecho “Vivem 42 pessoas cuja riqueza é igual à de 3,7 bilhões dos mais pobres que lutam para sobreviver, para suprir necessidades básicas” (terceiro parágrafo), as orações introduzidas por “para” indicam as causas por que os 3,7 bilhões de pessoas que fazem parte do grupo dos mais pobres do mundo lutam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'lutam para sobreviver, para suprir necessidades básicas', as orações introduzidas por 'para' indicam o objetivo da luta dos mais pobres (lutam a fim de sobreviver). São orações reduzidas de infinitivo com valor de finalidade, e não de causa.",
+   "conteudo_anterior": "A preposição 'para', ligando verbos, introduz oração reduzida de infinitivo, geralmente de finalidade ('lutam para sobreviver' = lutam a fim de sobreviver). A oração causal explica o motivo e costuma ser introduzida por 'porque', 'pois', 'já que'. Para distinguir, pergunte se a oração expressa o objetivo da ação ou o motivo pelo qual ela ocorre.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-9",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No período “Vivem os que podem se isolar e os que moram em aglomerados miseráveis, em um cômodo apenas, para os quais as palavras ‘confinamento’, ‘isolamento’ ou ‘quarentena’ são piadas de mau gosto” (último parágrafo), “os quais” tem como referente “os que moram em aglomerados miseráveis, em um cômodo apenas”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'os que moram em aglomerados miseráveis, em um cômodo apenas, para os quais as palavras confinamento, isolamento ou quarentena são piadas de mau gosto', o relativo 'os quais' retoma quem mora nessas condições. Para essas pessoas, que não têm como se isolar, tais palavras soam como piada, o que confirma o referente indicado.",
+   "conteudo_anterior": "O pronome relativo 'o qual' (e flexões 'a qual', 'os quais', 'as quais') retoma um termo antecedente, concordando com ele em gênero e número, e pode ser usado depois de preposição. Para encontrar o referente, localize o substantivo anterior que faça sentido na oração relativa e concorde com o pronome. Em 'para os quais', o artigo plural masculino sinaliza o antecedente plural.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-10",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No último período do texto, caso a palavra “desprovidas” fosse empregada no masculino — desprovidos —, em concordância com o termo “4,5 bilhões”, a correção gramatical e o sentido do texto seriam mantidos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em '4,5 bilhões de pessoas [...], desprovidas das condições mínimas de higiene', o adjetivo concorda com 'pessoas', mas a norma também admite a concordância com o núcleo numérico 'bilhões', substantivo masculino. Com 'desprovidos', a frase continua correta e o sentido não muda, pois o termo se refere ao mesmo grupo.",
+   "conteudo_anterior": "Na concordância nominal com expressões numéricas e partitivas (como '4,5 bilhões de pessoas'), o adjetivo pode concordar com o substantivo ao qual se refere (pessoas) ou com o núcleo numérico (bilhões), conforme a ênfase. A norma-padrão admite as duas concordâncias em construções desse tipo, quando há complemento introduzido por 'de'. Para julgar, identifique os termos candidatos à concordância.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-11",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "O texto poderia ser classificado corretamente como descritivo ou narrativo, não sendo possível afirmar qual desses tipos textuais nele predomina.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Embora o texto tenha passagens descritivas (o sol, o banco, a praça), predomina a narração: há personagem (Espinosa), sequência de ações no pretérito perfeito ('atravessou', 'procurou', 'deixou') e progressão no tempo, inclusive de seus pensamentos. É possível, portanto, afirmar que o tipo predominante é o narrativo.",
+   "conteudo_anterior": "Os tipos textuais se identificam pelos traços predominantes: a narração apresenta personagens, ações em sequência temporal e verbos no pretérito; a descrição caracteriza seres, lugares e objetos, sem progressão temporal necessária. Um mesmo texto pode combinar tipos, mas costuma ter um predominante. Para classificar, observe se há sequência de ações e transcurso de tempo.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-12",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o segundo parágrafo do texto, a praça Mauá era vista com desconfiança.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'No começo era visto com desconfiança, mas aos poucos eles foram se acostumando a sua presença', quem era visto com desconfiança era Espinosa, sujeito elíptico, pelos mendigos ('eles'). O texto não diz que a praça Mauá era vista com desconfiança; diz apenas que poucos a considerariam adequada à reflexão.",
+   "conteudo_anterior": "Em questões de leitura, identifique quem é o sujeito de cada verbo, inclusive quando está oculto (elíptico). A leitura correta depende da concordância e do contexto anterior: o termo recuperado pode ser uma pessoa, e não um lugar. Pergunte 'quem?' ao verbo 'era visto' para saber o sujeito.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-13",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "No período “Formara, havia tempos, a ideia de que momentos de solidão eram propícios à reflexão” (terceiro parágrafo), o trecho “Formara, havia tempos” poderia ser substituído por Formou, há tempos, sem prejuízo dos sentidos originais e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na narrativa no pretérito, 'Formara, havia tempos' situa a formação da ideia antes do momento narrado (a tarde na praça), e 'havia' acompanha esse passado de referência. 'Formou, há tempos' toma o presente como referência e apaga a anterioridade em relação aos fatos narrados, alterando a relação temporal do texto.",
+   "conteudo_anterior": "O pretérito mais-que-perfeito do indicativo (formara) indica ação anterior a outra no passado, enquanto o pretérito perfeito (formou) indica ação concluída em relação ao presente da narração. Em narrativas, a escolha dos tempos marca as relações de anterioridade. Para comparar a substituição, observe o ponto de referência de cada tempo e como 'havia' e 'há' se relacionam com ele.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-14",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No segundo período do terceiro parágrafo, o termo “propícios” é sinônimo de favoráveis.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'momentos de solidão eram propícios à reflexão', 'propícios' significa favoráveis, adequados, oportunos. A substituição por 'favoráveis' mantém o sentido.",
+   "conteudo_anterior": "Sinônimos são palavras de sentido semelhante que podem substituir-se no contexto. 'Propício' significa favorável, oportuno, adequado, usado com regência de preposição 'a' ('propício à reflexão'). Para analisar a substituição, teste a troca no contexto e verifique se o sentido e a regência se mantêm.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-15",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Seria mantida a correção gramatical e os sentidos originais do texto caso, no trecho ‘Aqui ninguém mais podia ser admitido, pois esta entrada estava destinada só a você’, a conjunção 'pois' fosse substituída por posto que.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho, 'pois' introduz a explicação de por que ninguém mais podia ser admitido. Na norma-padrão, 'posto que' é locução concessiva, equivalente a 'embora', e pede subjuntivo; a troca alteraria a relação de sentido e exigiria outra forma verbal.",
+   "conteudo_anterior": "'Pois' pode ser conjunção explicativa ('porque') ou conclusiva ('portanto'). 'Posto que' é locução conjuntiva concessiva na norma-padrão (equivale a 'embora', 'ainda que') e pede subjuntivo, embora seja usada por alguns autores com valor causal. Para avaliar a substituição, identifique a relação lógica entre as orações e se o conectivo novo expressa a mesma relação, com a flexão verbal adequada.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-16",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "O texto apresenta características do gênero parábola, pois constitui uma narrativa alegórica que transmite uma mensagem indireta.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O trecho de Kafka ('Diante da lei') é uma narrativa curta, com personagens genéricos (o homem do campo, o porteiro) e elementos simbólicos (a porta da lei), que transmite indiretamente uma reflexão sobre o acesso à lei. Essas são características da parábola.",
+   "conteudo_anterior": "A parábola é um gênero narrativo curto e alegórico: usa personagens e situações genéricas, quase sempre simbólicas, para transmitir de forma indireta uma lição moral ou reflexão. Seu sentido não está na história literal, mas naquilo que os elementos simbólicos representam. Kafka tem textos curtos desse tipo, como \"Diante da lei\".",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-17",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A forma verbal “está”, empregada no primeiro período do texto, poderia ser substituída por se posta, sem prejuízo dos sentidos e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Diante da lei está um porteiro', 'estar' indica a posição do porteiro. 'Postar-se' significa colocar-se ou ficar parado em um lugar, de modo que 'Diante da lei se posta um porteiro' mantém o sentido e a correção, com a próclise favorecida pelo adjunto adverbial anteposto.",
+   "conteudo_anterior": "\"Estar\" é verbo de ligação ou de estado, mas também pode indicar a posição de alguém num lugar. \"Postar-se\" significa colocar-se, ficar em determinado ponto, e é pronominal. Em substituições verbais, avalie o sentido e também a colocação do pronome átono, que na norma-padrão é atraído por advérbios e termos antepostos ao verbo.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-18",
+   "topico": "Colocação pronominal",
+   "enunciado": "Seria mantida a correção gramatical do texto caso, no trecho “que se havia equipado para a viagem”, o pronome “se” fosse deslocado para depois do particípio, escrevendo-se equipado-se.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na locução 'havia equipado', o pronome átono não pode ficar depois do particípio: 'equipado-se' é forma inaceitável na norma-padrão. Além disso, o pronome relativo 'que' é palavra atrativa e exige a próclise, como no original 'que se havia equipado'.",
+   "conteudo_anterior": "Na norma-padrão, o pronome átono não pode ficar depois de particípio: em locuções verbais com particípio, o pronome vai antes do auxiliar (próclise) ou depois dele (ênclise ao auxiliar, se não houver fator de atração), nunca ligado ao particípio. Palavras atrativas, como pronomes relativos, advérbios e conjunções subordinativas, exigem a próclise.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-19",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Em ‘Se o atrai tanto, tente entrar apesar da minha proibição’, a expressão ‘apesar da’ está empregada com o mesmo sentido de não obstante a.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'tente entrar apesar da minha proibição', 'apesar de' introduz uma concessão: a proibição existe, mas não impede a tentativa. 'Não obstante' tem o mesmo valor concessivo ('tente entrar não obstante a minha proibição'), por isso as expressões têm o mesmo sentido.",
+   "conteudo_anterior": "\"Apesar de\" e \"não obstante\" são expressões que introduzem uma ideia de concessão: indicam um fato que seria um obstáculo, mas que não impede o que se afirma na oração principal. Locuções como \"embora\", \"mesmo que\" e \"conquanto\" pertencem ao mesmo campo semântico. Para comparar expressões, identifique primeiro a relação de sentido que cada uma estabelece.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-20",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A locução “Uma vez que”, que inicia o período “Uma vez que a porta da lei continua como sempre aberta, e o porteiro se põe de lado, o homem se inclina para o interior através da porta”, foi empregada no sentido de conformidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Uma vez que a porta da lei continua como sempre aberta, e o porteiro se põe de lado, o homem se inclina para o interior', a locução introduz o motivo de o homem se inclinar: a porta aberta e o porteiro afastado. Com o verbo no indicativo, 'uma vez que' tem valor causal (= já que); conformidade seria expressa por 'conforme', 'segundo', 'como'.",
+   "conteudo_anterior": "\"Uma vez que\" é locução conjuntiva que, com verbo no indicativo, introduz causa, equivalendo a \"já que\", \"visto que\" e \"porque\". Com verbo no subjuntivo, pode ter valor condicional. Já a ideia de conformidade é expressa por conjunções como \"conforme\", \"consoante\", \"segundo\" e \"como\", que indicam que algo se dá de acordo com outra coisa.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-21",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O termo “lugar-comum”, no primeiro período do texto, foi utilizado pelo autor para veicular a ideia de que O processo pode ser compreendido como um tipo de fonte geral de onde é possível tirar argumentos e provas para determinadas questões do século vinte.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No primeiro período, o autor diz que a antevisão, em O processo, do inferno burocrático e dos regimes totalitários 'já é um lugar-comum', isto é, uma ideia amplamente repetida e aceita pela crítica. O item atribui à expressão o sentido retórico de fonte de argumentos e provas (os 'lugares' da retórica clássica), que não é o empregado no texto.",
+   "conteudo_anterior": "\"Lugar-comum\" designa, no uso corrente, uma ideia banal, repetida e aceita por todos, um clichê. Na retórica clássica, porém, \"lugares\" (topoi) eram fontes gerais de argumentos. O sentido de uma expressão com mais de um significado deve ser definido pelo contexto em que o autor a emprega.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-22",
+   "topico": "Pontuação",
+   "enunciado": "Em ‘Acolhe-te quando vens e te deixa ir quando partes’, a conjunção ‘e’ poderia ser substituída por ponto e vírgula, sem prejuízo do sentido original e da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Com ponto e vírgula no lugar de 'e', a segunda oração começaria pelo pronome átono: 'Acolhe-te quando vens; te deixa ir quando partes'. Na norma-padrão, não se inicia oração com pronome oblíquo átono depois de pausa, o que exigiria a ênclise ('deixa-te ir'). Mantida a forma do texto, a correção gramatical ficaria prejudicada.",
+   "conteudo_anterior": "Em período composto por coordenação, o ponto e vírgula separa orações de maior extensão e pode substituir a conjunção, mas isso altera a posição do que vem depois. Na norma-padrão, o pronome oblíquo átono não deve iniciar oração nem aparecer logo após pausa marcada por pontuação; nesses casos usa-se a ênclise. Toda substituição de pontuação exige checar sentido e colocação pronominal.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-23",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O cerne da reflexão do autor é a proximidade entre o que escreveu Kafka nas obras mencionadas no texto e os fatos que se sucederam na realidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Todo o texto gira em torno da relação entre a ficção de Kafka e os acontecimentos posteriores: a antevisão da burocracia e dos regimes totalitários, 'A colônia penal' que 'transformou-se em realidade', a 'realização concreta de suas premonições' e a pergunta sobre se a profecia teria contribuído para se realizar. Essa proximidade é, de fato, o cerne da reflexão.",
+   "conteudo_anterior": "Em questões de interpretação, o cerne ou a ideia central é aquilo em torno do que o texto inteiro se organiza, e não um detalhe isolado. Identifica-se observando o tema que reaparece nos parágrafos, os exemplos mobilizados e a pergunta ou tese que o autor desenvolve. Cada item deve ser confrontado com o que o texto efetivamente afirma.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-24",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O autor do texto explicita a ideia de que Kafka conseguiu, por meio de suas obras, antever o autoritarismo, o antissemitismo e o imperialismo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto fala da antevisão da burocracia moderna, da tortura anônima e dos regimes totalitários, e menciona o extermínio dos judeus da Europa Central, mas não trata de imperialismo nem explicita a tríade apresentada no item. A afirmação acrescenta ideias ausentes do texto.",
+   "conteudo_anterior": "Nas questões de interpretação, só se pode atribuir ao autor aquilo que o texto afirma de forma explícita (ideia explicitada) ou que decorre logicamente dele (inferência). Acrescentar ideias, reunir temas que o texto não associa ou ampliar o alcance do que foi dito extrapola o texto. Por isso é preciso conferir, ponto a ponto, o que realmente aparece escrito.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-25",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O autor sugere que o trecho 'A justiça nada quer de ti. Acolhe-te quando vens e te deixa ir quando partes', de Kafka, pode ser compreendido como um tipo de definição da vida humana marcada por uma culpa que precede o próprio nascimento dos sujeitos inseridos na lógica da religião cristã.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O autor diz que a fala do sacerdote 'está muito próxima de ser uma definição da vida humana, da liberdade de ser culpado, que é a liberdade concedida ao homem expulso do Paraíso'. A referência à expulsão do Paraíso alude ao pecado original da tradição cristã, culpa que antecede o nascimento de cada pessoa, o que autoriza a leitura do item.",
+   "conteudo_anterior": "Compreender um trecho do texto exige conectar a passagem ao contexto e ao pensamento do autor. Quando o autor comenta uma frase de outra obra, sua interpretação aparece nas expressões que ele mesmo usa para qualificá-la, e é nelas que se apoia a leitura. Referências bíblicas como a expulsão do Paraíso remetem, na tradição cristã, à ideia de pecado original.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-26",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "No quinto período do texto, a locução verbal “teriam contribuído” poderia ser substituída por contribuiriam, sem prejuízo da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No quinto período ('Haveria algum sentido em pensar que [...] as previsões [...] teriam contribuído para que de fato ocorressem?'), o futuro do pretérito simples 'contribuiriam' também expressa hipótese e se articula corretamente com 'ocorressem'. A forma composta marca a anterioridade da contribuição, nuance que se atenua, mas o item avalia apenas a correção gramatical, que se mantém.",
+   "conteudo_anterior": "O futuro do pretérito exprime fato hipotético ou posterior a um momento passado. Tem forma simples (\"contribuiriam\") e composta (\"teriam contribuído\"), e a composta marca ação concluída em relação a outro momento. A troca entre elas pode alterar nuances, mas é preciso verificar se mantém a correlação com os demais tempos e modos da frase, como o subjuntivo da oração subordinada.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-27",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "Conforme as regras oficiais de grafia, “Coexistem” poderia ser grafado alternativamente como Co-existem.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo Acordo Ortográfico de 1990, o prefixo 'co-' em geral se aglutina ao segundo elemento, mesmo quando este começa por 'o' (cooperar, coordenar) ou por 'h', que cai (coerdeiro). Assim, a única grafia correta é 'coexistem', sem hífen.",
+   "conteudo_anterior": "Pelo Acordo Ortográfico de 1990, o prefixo \"co-\" em regra se junta ao segundo elemento sem hífen, mesmo quando este começa por \"o\" (cooperar, coordenar) ou por \"h\", que se elide (coabitar). Hífen é usado com certos prefixos diante de determinadas letras: por exemplo, \"ex-\", \"vice-\" e \"pós-\" mantêm hífen. É preciso conhecer a regra de cada prefixo.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-28",
+   "topico": "Pontuação",
+   "enunciado": "No trecho “Como diz o sacerdote, em triste zombaria (seria mesmo zombaria?)”, os parênteses, que poderiam ser substituídos por travessões, foram empregados para isolar uma digressão feita pelo autor do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Como diz o sacerdote, em triste zombaria (seria mesmo zombaria?)', os parênteses isolam uma breve interrogação em que o autor põe em dúvida a própria qualificação 'zombaria'. Trata-se de um comentário ligado diretamente ao termo anterior, e não de uma digressão, isto é, de um desvio do assunto; por isso a banca considerou o item errado.",
+   "conteudo_anterior": "Os parênteses isolam informações acessórias, comentários, explicações ou dúvidas inseridas no período, e podem ser trocados por travessões ou vírgulas conforme o caso. Digressão é um desvio do assunto principal, um comentário que se afasta do tema. Já uma observação ligada diretamente a um termo anterior é um comentário pontual, não uma digressão.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que seu autor concorda com a ideia de que a cidade do Rio de Janeiro, à época, assemelhava-se a um vasto paiol.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Depois de mencionar quem chama o Rio de 'cidade das explosões', o autor confirma a ideia com 'Na verdade, não há semana em que os jornais não registrem uma'. Em seguida, expõe a imagem do Rio como 'um vasto paiol' e passa a discutir as explosões como problema real, o que permite inferir que concorda com essa caracterização.",
+   "conteudo_anterior": "Inferir é concluir algo que o texto não diz literalmente, mas que decorre do que ele diz. Para identificar a posição do autor, observe como ele introduz, retoma ou qualifica uma ideia alheia, por exemplo ao citá-la, confirmá-la com dados ou desenvolvê-la depois. Imagens figuradas, como metáforas, devem ser lidas no sentido que o contexto lhes dá.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conforme o texto, o governo vendia a particulares todo o excedente de explosivos não utilizados.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que, segundo os jornais, o governo vende, 'quando avariada, grande quantidade dessas pólvoras'. Trata-se de pólvora danificada e de grande quantidade, não de todo o excedente de explosivos não utilizados; o item generaliza e troca o critério da venda.",
+   "conteudo_anterior": "Em interpretação de texto, o item deve corresponder ao que está escrito: quantidade, condição, generalização e alcance fazem diferença. Trocar uma informação específica por uma geral (por exemplo, \"toda a quantidade\" no lugar de \"parte dela sob certa condição\") muda o sentido. Convém voltar ao trecho e conferir condições, restrições e sujeitos da ação.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conclui-se do texto que as autoridades do estado do Rio de Janeiro eximiam-se de investigar as causas das explosões que ocorriam no estado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O autor diz que convinha averiguar as causas das explosões e que 'até hoje não têm as autoridades chegado a resultados positivos'. Isso indica que a apuração não produziu resultados, e não que as autoridades se recusassem a investigar. O item tira uma conclusão mais forte do que o texto autoriza.",
+   "conteudo_anterior": "Uma conclusão válida deve decorrer logicamente do texto, sem exagerar o que foi dito. Há diferença entre afirmar que uma apuração não chegou a resultados e afirmar que ela não foi feita ou que alguém se recusou a fazê-la. Em questões de interpretação, convém verificar se o item mantém a intensidade e o alcance da afirmação original.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-4",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Feitas as devidas alterações nas letras maiúsculas e minúsculas e retirada a vírgula após “Na verdade” (R.2), esta expressão poderia ser deslocada para o final do período, logo após “rural”, sem prejuízo para a correção gramatical e para os sentidos do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No início do período, 'Na verdade' funciona como elemento coesivo que confirma a afirmação anterior (a de que o Rio é a cidade das explosões) e incide sobre todo o período. Deslocada para depois de 'rural', a expressão passaria a parecer uma correção do local ('na parte rural, na verdade'), o que altera o sentido do texto.",
+   "conteudo_anterior": "Expressões como \"na verdade\" são elementos de coesão que podem confirmar, corrigir ou contrapor algo, e seu efeito depende da posição na frase. No início do período, costumam incidir sobre toda a afirmação; deslocadas para dentro do período, podem passar a modificar apenas um termo vizinho. Na reescrita, é preciso conferir se a mudança de posição preserva a correção e o sentido.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-5",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "O trecho “se são acidentais ou propositais” (R.11) exprime uma condição sobre a ideia expressa na oração anterior.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'convinha que se averiguassem bem as causas das explosões, se são acidentais ou propositais', o 'se' introduz uma interrogativa indireta que especifica o que deveria ser averiguado (se as causas são acidentais ou propositais). É conjunção integrante, e não condicional; o trecho não expressa condição.",
+   "conteudo_anterior": "A palavra \"se\" tem usos distintos. Como conjunção condicional, introduz uma condição (\"se chover, não saio\"). Como conjunção integrante, introduz oração subordinada substantiva, inclusive interrogativa indireta (\"não sei se ele virá\"), e pode ser substituída por \"se ou não\". Para diferenciar, observe a função da oração: se ela completa o sentido de um verbo ou termo, ou se apenas condiciona outra.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-6",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A inserção de caso fossem imediatamente antes do termo “submetidas” (R.15) explicitaria o sentido condicional do trecho “submetidas a dadas condições” (R. 15 e 16) sem que houvesse prejuízo para a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A oração reduzida 'submetidas a dadas condições' tem de fato valor condicional, mas a forma proposta não respeita a correlação verbal: 'caso fossem submetidas' (pretérito imperfeito do subjuntivo) não combina com o presente 'explodem'. O correto seria 'caso sejam submetidas', por isso a inserção prejudicaria a correção do texto.",
+   "conteudo_anterior": "A conjunção \"caso\" introduz oração condicional e, em regra, exige verbo no subjuntivo. A correlação de tempos e modos precisa ser respeitada: o presente do indicativo na oração principal combina com o presente do subjuntivo (\"caso sejam\"), e o imperfeito do subjuntivo combina com o futuro do pretérito (\"se fossem, explodiriam\"). Orações reduzidas de particípio podem ter valor condicional.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-7",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical do texto seria mantida, se o período “Noticiam os jornais que o governo vende, quando avariada, grande quantidade dessas pólvoras” (R. 20 e 21) fosse reescrito como Uma grande quantidade dessas pólvoras é vendida pelo governo, quando avariadas — noticia-se nos jornais, embora a ênfase nas informações desse período fosse alterada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A reescrita passa a oração para a voz passiva analítica ('Uma grande quantidade dessas pólvoras é vendida pelo governo'), com 'avariadas' concordando com 'pólvoras', e desloca a fonte da notícia para o fim ('noticia-se nos jornais'). A frase está correta, mas o foco deixa de ser a notícia dos jornais e passa a ser a venda das pólvoras, como reconhece o item.",
+   "conteudo_anterior": "Na reescrita de frases, a mudança da voz ativa para a passiva analítica é feita com o verbo \"ser\" mais o particípio, que concorda com o sujeito paciente, e o agente da passiva vem com \"por\". Essa mudança altera o foco informacional, pois o termo que passa a sujeito ganha destaque. É preciso verificar concordância, regência e pontuação da versão reescrita.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-8",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical do penúltimo parágrafo do texto seria preservada, embora seu sentido fosse alterado, caso o advérbio “não” (R.23) fosse deslocado para imediatamente após “governo” (R.22).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No original, 'o primeiro cuidado do governo devia ser não entregar a particulares tão perigosas pólvoras', a negação incide sobre 'entregar': o cuidado é deixar de entregá-las. Com 'o primeiro cuidado do governo não devia ser entregar...', a frase continua correta, mas passa a negar que entregar seja o primeiro cuidado, o que muda o sentido.",
+   "conteudo_anterior": "A posição do advérbio de negação \"não\" na frase pode alterar o termo sobre o qual a negação incide: negar o verbo principal é diferente de negar uma oração subordinada ou um predicativo. Muitas vezes a frase permanece gramatical, mas o sentido muda. Na reescrita, analise primeiro o que a negação nega no original e o que passa a negar no novo texto.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-9",
+   "topico": "Termos da oração",
+   "enunciado": "O sujeito elíptico da forma verbal “anda” (R.28) retoma a expressão “um negociante ganancioso” (R. 26 e 27).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'creio que não é, porquanto anda sempre zangado com os farmacêuticos', quem anda zangado é o governo, sujeito de 'não é assim um negociante ganancioso'. 'Um negociante ganancioso' é predicativo do sujeito, aquilo que o autor nega que o governo seja, e não o referente do sujeito de 'anda'.",
+   "conteudo_anterior": "O sujeito elíptico (oculto) é identificado pelo contexto e pela concordância do verbo. É preciso distinguir sujeito de predicativo do sujeito: o predicativo atribui característica ou qualidade ao sujeito de um verbo de ligação e não é, por isso, o termo a que outro verbo se refere. Para achar o referente de um sujeito elíptico, retome a oração anterior e veja quem pratica a ação.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-10",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o texto, realizava-se a delimitação de foco, medida de prevenção à reprodução do Aedes aegypti, no caso de serem identificados os pontos estratégicos de ocorrência do mosquito em São José do Rio Preto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, os pontos estratégicos eram visitados de forma sistemática e periódica, e a delimitação de foco era feita 'quando do encontro de sítios positivos', isto é, quando se constatava a presença do mosquito. O item condiciona a delimitação à identificação dos pontos estratégicos e ainda a qualifica como medida de prevenção à reprodução, o que o texto não diz.",
+   "conteudo_anterior": "Em questões sobre o texto, deve-se respeitar a relação lógica entre as informações: o que é condição para uma ação, o que é consequência e o que é finalidade. Trocar uma medida realizada \"quando houver X\" por uma medida realizada \"se houver Y\" altera o sentido, assim como mudar a finalidade da medida. Releia o trecho e confira o encadeamento descrito.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De 1991 a 2015, houve um aumento progressivo de casos de dengue no município de São José do Rio Preto, devido à resistência do mosquito Aedes aegypti às medidas implantadas para seu controle.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto descreve as incidências após 1991 como de 'comportamento cíclico' (com picos em 2010 e 2015), e não como aumento progressivo contínuo. Além disso, relaciona esse fenômeno sobretudo 'à circulação dos múltiplos sorotipos do vírus', e não à resistência do mosquito às medidas de controle.",
+   "conteudo_anterior": "Para relacionar dados a causas em interpretação de texto, observe o que o texto afirma sobre o comportamento da série (crescente, decrescente, cíclico) e sobre o fator ao qual ele é atribuído. Aumento progressivo e comportamento cíclico são conceitos diferentes, e uma relação de causa só pode ser atribuída ao autor se o texto a estabelece.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-12",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical do texto seria preservada caso a preposição que inicia o trecho “em área de clima tropical” (R. 3 e 4) fosse eliminada.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'localizada na região noroeste do estado de São Paulo, em área de clima tropical', a preposição introduz um adjunto adverbial de lugar. Eliminada, 'área de clima tropical' passa a funcionar como aposto explicativo da região, e a frase continua gramaticalmente correta.",
+   "conteudo_anterior": "Preposições introduzem adjuntos adverbiais, complementos e adjuntos adnominais. Ao suprimir a preposição, o termo pode passar a ter outra função sintática, como aposto, que é uma expressão que explica ou especifica um termo anterior e vem separada por vírgula. A reescrita é correta se a nova estrutura continuar gramatical, ainda que a função do termo mude.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-13",
+   "topico": "Pontuação",
+   "enunciado": "A inserção de uma vírgula imediatamente após o vocábulo “Logo” (R.18) alteraria os sentidos do texto, apesar de manter sua correção gramatical.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Logo após a detecção de focos positivos', 'logo' é advérbio de tempo que intensifica 'após' (imediatamente depois). Com vírgula ('Logo, após a detecção...'), 'logo' passa a ser conjunção conclusiva, apresentando o período como conclusão do anterior. A frase continua correta, mas o sentido muda.",
+   "conteudo_anterior": "\"Logo\" é advérbio de tempo quando significa \"imediatamente\" ou \"em seguida\" e pode modificar outro termo (\"logo após\"). Também é conjunção coordenativa conclusiva (\"portanto\"), caso em que costuma aparecer separada por vírgula. A vírgula, portanto, pode mudar a classe da palavra e o sentido, ainda que mantenha a correção gramatical.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-14",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A expressão “com a introdução dos demais sorotipos” (R. 26 e 27) exprime ideia de causa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Posteriormente, com a introdução dos demais sorotipos, as incidências [...] apresentaram comportamento cíclico', a expressão indica o fator que provocou esse comportamento. O último parágrafo confirma a leitura ao relacionar o fenômeno 'à circulação dos múltiplos sorotipos do vírus'; a expressão tem, portanto, valor de causa.",
+   "conteudo_anterior": "Expressões iniciadas por \"com\" podem ter valores diversos: companhia, instrumento, modo, causa, concessão. Quando o termo introduzido indica o fator que provoca um fenômeno descrito na oração principal, tem valor de causa. O contexto do parágrafo e de todo o texto ajuda a identificar a relação estabelecida.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB1__PAG_3-15",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Os vocábulos “mosquito” (R.18) e “patógeno” (R.39) têm o mesmo referente no texto: “Aedes aegypti” (R. 6 e 11).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Mosquito' retoma o Aedes aegypti, que é o vetor da doença. 'Patógeno' designa o agente causador, o vírus da dengue, como mostra o trecho 'o desenvolvimento do vetor e de sua relação com o patógeno', que distingue os dois. Os vocábulos não têm o mesmo referente.",
+   "conteudo_anterior": "Coesão referencial é a retomada de termos já mencionados por meio de pronomes, sinônimos ou expressões equivalentes. Para saber se dois vocábulos têm o mesmo referente, é preciso observar o que cada um designa no texto. Em textos de saúde, é comum distinguir vetor (organismo que transmite a doença) e patógeno (agente que a causa), que não se confundem.",
+   "texto": "t8"
+  }
+ ]
+}

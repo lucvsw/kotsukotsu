@@ -1,0 +1,868 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "Ouvir é um sentido e uma das ações humanas mais básicas e elementares na comunicação. Essa ação é bastante relevante quando se trata de responsividade e prestação de contas no âmbito da gestão pública. Na discussão sobre o modelo ideal de ouvidoria pública, a transparência, a autonomia e a promoção da participação e do controle social são centrais. Assim, para que as ouvidorias públicas cumpram seu papel no fortalecimento da democracia participativa e no aperfeiçoamento da gestão pública, é fundamental que os ouvidores exerçam suas atribuições com autonomia e independência.\n\nO desenvolvimento das estruturas burocráticas do Estado gerou a necessidade de proteção de direitos dos cidadãos contra usos e abusos do poder público. A inexistência de controle efetivo e de penalidades aplicáveis aos serviços públicos enfraquece os ideais democráticos, limitando a influência dos cidadãos no funcionamento e na fiscalização das instituições do Estado e os expondo aos riscos potenciais da burocracia. Portanto, a autonomia das ouvidorias públicas está relacionada ao provimento de estruturas que possibilitem a prestação de contas à sociedade, com o objetivo de expor os erros governamentais e ativar o funcionamento das agências horizontais. Dessa forma, a ouvidoria tem o papel não de se contrapor ao órgão ou à entidade na defesa do cidadão, mas de garantir que a demanda da cidadania seja considerada e tratada, à luz das garantias constitucionais e legais, atuando no sentido de recomendar adequações necessárias ao efetivo funcionamento da administração pública.\n\nMichelle Vieira Fernandez et alii. Ouvidoria como instrumento de participação, controle e avaliação de políticas públicas de saúde no Brasil. Physis:\n\nRevista de Saúde Coletiva, n.º 31, 2021 (com adaptações).",
+  "t1": "Texto CG1A1 Observando os mineiros trabalharem, você percebe, por um breve instante, como são diferentes os universos habitados por diferentes pessoas. Os subterrâneos onde se escava o carvão são uma espécie de mundo à parte, e é fácil viver toda uma vida sem jamais ouvir falar dele. É provável que a maioria das pessoas até prefira não ouvir falar dele. E, contudo, esse mundo é a contraparte indispensável do nosso mundo da superfície. Praticamente tudo que fazemos, desde tomar um sorvete até atravessar o Atlântico, desde assar um filão de pão até escrever um romance, envolve usar carvão, direta ou indiretamente. Para todas as artes da paz, o carvão é necessário; e, se a guerra irrompe, é ainda mais necessário. Em épocas de revolução, o mineiro precisa continuar trabalhando, do contrário a revolução tem que parar, pois o carvão é essencial tanto para a revolta como para a reação. Seja lá o que for que aconteça na superfície, as pás e picaretas têm que continuar escavando sem trégua — ou fazendo uma pausa de algumas semanas, no máximo. Porém, de modo geral, não temos consciência disso; todos sabemos que “precisamos de carvão”, mas raramente, ou nunca, nos lembramos de tudo o que está envolvido no processo para se obter carvão.\n\nAqui estou eu escrevendo, sentado diante da minha confortável lareira a carvão. De quinze em quinze dias, a carroça de carvão para na porta e uns homens de blusão de couro trazem o carvão para dentro de casa em sacos robustos, cheirando a piche, e o despejam no depósito de carvão embaixo da escada. É só muito raramente, quando faço um esforço mental bem definido, que estabeleço a conexão entre esse carvão e o penoso trabalho realizado lá longe, nas minas. É apenas “carvão”, algo que eu preciso ter, uma coisa escura que chega misteriosamente, vinda de nenhum lugar em especial, como o maná, só que devemos pagar por ele.\n\nSeria fácil atravessar de carro todo o norte da Inglaterra sem lembrar, nem uma só vez, que, dezenas de metros abaixo da estrada, os mineiros estão atacando o carvão com suas picaretas. E, contudo, são eles que estão fazendo seu carro andar. O mundo deles lá embaixo, iluminado por suas lâmpadas, é tão necessário para o mundo da superfície, da luz do dia, como a raiz é necessária para a flor.\n\nGeorge Orwell. O caminho para Wigan Pier. Trad. Isa Mara Lando.\n\nSão Paulo: Companhia das Letras, 2010 (com adaptações). Em relação às ideias do texto CG1A1, julgue os itens que se seguem.",
+  "t2": "Texto CG4A1 Globalmente, as mulheres representam de 8% a 17% da força de trabalho na mineração. O Brasil está na ponta positiva do espectro, com representação média feminina de 17% — ainda que os números sejam mais baixos que os do setor industrial brasileiro em geral, em que esse percentual fica em torno de 25%. Na alta liderança, as mulheres representam 20% dos cargos de chefia e 21% dos conselhos administrativos na mineração.\n\nDe acordo com uma pesquisa global da McKinsey, além de colocar em prática valores de igualdade e equidade, a diversidade melhora o desempenho operacional. Equipes diversas são mais produtivas, aderindo 11% mais ao cronograma de produção; têm práticas mais seguras, com uma frequência de acidentes 67% menor; e são mais criativas e resilientes.\n\nSignatária dos Princípios de Empoderamento da Mulher da ONU, uma mineradora global criou, em 2018, um programa de trainee 100% feminino e, no ano seguinte, realizou seu primeiro processo seletivo exclusivo para mulheres engenheiras, analistas e gestoras. A medida tem impulsionado o índice de participação feminina da empresa, que passou de 13% para 22% entre 2019 e 2022.\n\nHá, ainda, um obstáculo anterior, como aponta uma gerente de governança do setor: “A mineração tem muitos cargos em ciências exatas, mas não encontramos muitas universitárias nesses cursos”.\n\nDe fato, se, por um lado, as brasileiras têm maior grau de escolaridade do que os homens, por outro, elas são minoria nos cursos de STEM (ciências, tecnologia, engenharias e matemática): 10% das universitárias e 28% de homens universitários estão matriculados em graduações nessas áreas.\n\nA fim de vencer esse obstáculo, mineradoras globais passaram a oferecer, em parceria com universidades, bolsas de estudos para mulheres nas áreas de engenharia e ciências exatas.\n\nInternet: <braziljournal.com> (com adaptações). Julgue os itens que se seguem, referentes às ideias do texto CG4A1.",
+  "t3": "A palavra carreta começou a ser empregada para definir o que até então era chamado de carroça; é possível pensar que fora definido o termo carreteiro para designar quem conduzia as carretas.\n\nAs primeiras carretas foram utilizadas para várias finalidades. Em um primeiro momento, auxiliaram no processo de colonização, mas também ajudaram em situações de guerra, quando estavam carregadas de materiais bélicos e demais apetrechos militares. Serviram de apoio ainda para comerciantes, mascates, conhecidos também como vivandeiros, que transportavam os mais variados tipos de mercadorias, desde produtos alimentícios até produtos mais simples, como pentes e espelhos. Dessa maneira, surgia o carreteiro e, junto a ele, as representações que iriam compor a identidade desses profissionais.\n\nDanilo Leite Moreira. Uma breve abordagem histórica do desenvolvimento do rodoviarismo e do transporte rodoviário de cargas no Brasil.\n\nIn: Faces da História, v. 10, n.º 1, jan.-jun./2023, p. 157 (com adaptações). Em relação às ideias e a aspectos gramaticais do texto apresentado, julgue os itens que se seguem.",
+  "t4": "Há muitas especulações sobre qual meio de transporte teria sido “inventado” primeiro, desde o início da evolução humana, antes mesmo do surgimento da escrita. Referentemente a esse período, o fato é que muito pouco pode ser comprovado, o que nos deixa com algumas hipóteses e poucas certezas. É provável que o ser humano tenha pensado em formas de solucionar problemas como transportar sua caça ou transpor obstáculos, mas afirmar com exatidão que isso se transformou em algum meio de transporte da forma como conhecemos hoje é bem mais complicado. Sabemos que o homem pré-histórico se deslocava em função do clima e da oferta de alimentos. Os pés humanos foram os primeiros responsáveis por esses deslocamentos. A melhor solução para o transporte a partir dessa época surgiu com a domesticação de animais selvagens. O homem pode ter notado a facilidade de lidar com determinadas espécies animais a ponto de utilizar sua força para transportar seus pertences.\n\nOswaldo Dias dos Santos Junior. Transportes turísticos. Curitiba, InterSaberes, 2014, p. 20 (com adaptações). Julgue os itens subsequentes, em relação aos sentidos e aspectos linguísticos do texto precedente.",
+  "t5": "A iniciativa Mãe Servidora, inserida no contexto do programa Pró-Equidade de Gênero, reflete um esforço significativo da ANTT para promover o equilíbrio entre a vida profissional e familiar de suas colaboradoras. Essa ação é direcionada especialmente para mães servidoras, no regime de trabalho presencial, com filhos menores de sete anos de idade, oferecendo a elas a oportunidade de reduzir a jornada de trabalho semanal em quatro horas em um dia específico. O objetivo principal é fortalecer a interação entre mãe e filho durante os anos cruciais de formação da criança, beneficiando-se tanto o bem-estar da servidora quanto o da família como um todo.\n\nEm caso de dúvidas, fale com a Coordenação de Projetos Especiais de Gestão de Pessoas (COPEP), pelo email <copep@antt.gov.br>.\n\nANTT. Revista Via Sustentável.\n\nDestaques 2023, s/d, p. 35 (com adaptações). A respeito de aspectos linguísticos desse texto, julgue os itens a seguir.",
+  "t6": "Texto CB1A1-I A emergência de uma grande variedade de plataformas digitais, desde o final da década de 1990, provocou uma mudança econômica radical e uma reorganização de mercados e arranjos de trabalho. A economia de plataforma não está apenas mudando a forma como o trabalho é realizado e remunerado. Os mercados de trabalho também estão se transformando drasticamente, levando a uma situação em que o “emprego padrão” é cada vez mais suplementado ou substituído por trabalho temporário “fora do padrão”, mediado por plataformas. Em um contexto de crescente instabilidade macroeconômica, de desregulamentação das relações de trabalho — em função do impacto disruptivo de tecnologias digitais na intermediação dessas relações —, verifica-se a emergência de novas formas de emprego “fora do padrão”, que reforçam diversos tipos de “flexibilidade” — temporal, espacial, gerencial e funcional, entre outras. Grande parte dessas novas formas de emprego está vinculada à mediação de plataformas digitais, que conectam ofertantes e demandantes de trabalho.\n\nAs plataformas digitais facilitam a articulação entre ofertantes e demandantes de trabalho que, de outra forma, poderiam ter dificuldades para interagir entre si, tornando a realização de transações mais eficiente do que seria possível em relacionamentos bilaterais entre as partes, fornecendo infraestrutura e regras para sua realização. No âmbito dessas plataformas, a correspondência (matching) entre ofertantes e demandantes de trabalho pode ser feita de forma eficaz, por exemplo, por meio de algoritmos que diminuem a quantidade de tempo utilizado para encontrar trabalhadores adequados para tarefas específicas, além de oferecer a base para o controle e gerenciamento dessas tarefas.\n\nNo entanto, a força de trabalho torna-se mais vulnerável, pois as leis trabalhistas ainda se baseiam em um antigo sistema “binário”, segundo o qual quem é empregado recebe direitos — por exemplo, aviso de demissão ou férias pagas —, mas para quem é contratado o acesso a esses direitos tende a ser restringido. Assim, se o modelo de plataformas de trabalho com a interveniência de uma gestão algorítmica oferece vantagens no que se refere à flexibilidade sobre formas convencionais de organização e gestão do trabalho, esse mesmo modelo suscita questões relevantes como a distribuição desigual de oportunidades, benefícios e riscos entre os agentes envolvidos, bem como os possíveis custos sociais advindos de uma eventual precarização das relações de trabalho.\n\nHerbert P. S. de Oliveira e Jorge N. de P. Britto. Gerenciamento e disciplina algorítmica:\n\numa análise focalizada em plataformas de emprego de elevada qualificação.\n\nEconomia e Sociedade, Campinas, v. 32, n.º 3 (79), 2023 (com adaptações). Acerca dos sentidos veiculados no texto CB1A1-I, julgue os itens a seguir.",
+  "t7": "Texto CB1A2-I A Conferência Geral da Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO), em sua 41.ª sessão, reconhece os impactos profundos e dinâmicos, positivos e negativos da inteligência artificial (IA) nas sociedades, no meio ambiente, nos ecossistemas e nas vidas humanas, inclusive na mente humana, em parte devido às novas formas como seu uso influencia o pensamento, a interação e a tomada de decisões e afeta a educação, as ciências humanas, sociais e naturais, a cultura, a comunicação e a informação.\n\nA Conferência considera que as tecnologias de IA podem ser de grande utilidade para a humanidade e podem beneficiar todos os países, mas também suscitam questões éticas fundamentais, por exemplo, em relação às distorções que podem incorporar e exacerbar, o que resultaria potencialmente em discriminação, desigualdade, exclusão digital, exclusão em geral e ameaça à diversidade cultural, social e biológica, além de divisões sociais ou econômicas. Suscitam, ainda, questões relativas à necessidade de transparência e compreensibilidade do funcionamento dos algoritmos e dos dados com que eles foram alimentados, além de seu potencial impacto sobre, entre outros aspectos, a dignidade humana; os direitos humanos e as liberdades fundamentais; a igualdade de gênero; a democracia; os processos sociais, econômicos, políticos e culturais; as práticas científicas e de engenharia; o bem-estar dos animais; o meio ambiente e os ecossistemas.\n\nA Conferência reconhece, ainda, que as tecnologias de IA podem aprofundar as divisões e as desigualdades existentes no mundo, dentro dos países e entre eles, e que a justiça, a confiança e a equidade devem ser defendidas para que nenhum país e nenhum indivíduo sejam deixados para trás, seja em razão do acesso justo às tecnologias de IA e de seus benefícios, seja em razão de medidas de proteção contra suas implicações negativas. Reconhecem-se as diferentes circunstâncias de diferentes países e respeita-se o desejo de algumas pessoas de não participar de todos os desenvolvimentos tecnológicos.\n\nCom base nas considerações acima, entre outras, a UNESCO aprova a presente Recomendação sobre a Ética da Inteligência Artificial.\n\nUNESCO. Recomendação sobre a Ética da Inteligência Artificial (com adaptações). A respeito das ideias veiculadas no texto CB1A2-I, julgue os itens que se seguem.",
+  "t8": "O Brasil tem a maior rede hidrográfica e a maior reserva de água doce do planeta. Se levarmos em conta a quantidade de água de territórios estrangeiros que ingressa no país pelas bacias amazônica, do Uruguai e do Paraguai, a vazão média de nossos rios é da ordem de 267 mil metros cúbicos por segundo, ou seja, pouco mais de 100 piscinas olímpicas por segundo. É um volume muito grande de água, que tem um papel de grande importância na vida das pessoas.\n\nNo entanto, o país mantém com seus rios uma relação ambígua: as cidades os abraçam para crescer e se desenvolver, criando importante laço para o desenvolvimento urbano e agrícola, mas também os destroem, ao torná-los o principal meio de escoamento de esgoto. Os rios sofrem com a poluição, o assoreamento, o desvio de seus cursos e a destruição das matas ciliares; a beleza da paisagem fica obstruída por mau cheiro, mudança de coloração da água, incapacidade de uso original de seus recursos.\n\nOs cursos d’água possuem múltiplos usos: consumo humano, aproveitamento industrial, irrigação, criação animal, pesca, aquicultura e piscicultura, turismo, recreação, geração de energia, lazer, transporte. A arquiteta e paisagista Maria Cecília Barbieri Gorski, autora do livro Rios e cidades: ruptura e reconciliação, afirma que, em algumas regiões do Brasil, rios e córregos estiveram — e ainda estão — associados ao cotidiano de populações ribeirinhas, fornecendo água para as habitações e para a ativação de engenhocas como monjolo e roda d’água. O leito fluvial também é usado para o deslocamento de pessoas e mercadorias, para lavagem de roupas, para atividades extrativistas como a pesca e para a mineração de areia, argila e ouro.\n\nGercinair Silvério Gandara, historiadora e professora da Universidade Estadual de Goiás (UEG), analisa as cidades brasileiras de um ponto de vista da beira, ou seja, da perspectiva do rio, do mar, do ribeirão, das estradas, da rodovia, da ferrovia. E, se muitas de nossas cidades são de beira, várias cresceram à custa de seus rios. Por exemplo, em todas as capitais brasileiras, incluindo Brasília, rios tiveram papel importante no desenvolvimento urbano, ainda que muitas vezes eles estejam poluídos, canalizados ou com suas características físicas alteradas. Cidades ribeirinhas de médio e pequeno porte, como Penedo, em Alagoas, Piracicaba, em São Paulo, e Blumenau, em Santa Catarina, têm nos seus rios um fator de vitalidade e atração turística.\n\nGercinair considera os rios um espaço social em constante transformação. Segundo ela, muitas cidades que nascem voltadas para os rios acabam virando-lhes as costas: “isto resulta das próprias dinâmicas históricas das cidades no cruzamento dos caminhos fluviais e terrestres; assim, as cidades-rios são chaves para a leitura do mundo e do ambiente”.\n\nInternet: <cienciaecultura.bvs.br> (com adaptações)."
+ },
+ "questoes": [
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conforme as ideias expressas no último período do primeiro parágrafo do texto CB1A1-I, o exercício das atribuições dos ouvidores com autonomia e independência é",
+   "alternativas": {
+    "A": "um propósito para que as ouvidorias cumpram seu papel.",
+    "B": "um motivo pelo qual as ouvidorias cumprem seu papel.",
+    "C": "uma consequência de as ouvidorias cumprirem seu papel.",
+    "D": "um requisito para que as ouvidorias cumpram seu papel.",
+    "E": "um entrave para que as ouvidorias cumpram seu papel."
+   },
+   "gabarito": "D",
+   "explicacao": "O período diz que, para que as ouvidorias cumpram seu papel, é fundamental que os ouvidores atuem com autonomia e independência. Ou seja, essa atuação é condição necessária (requisito) para o cumprimento do papel. Não é finalidade (A), causa já verificada (B) nem consequência (C), e o texto a trata como algo positivo, não como entrave (E).",
+   "conteudo_anterior": "Em interpretação de texto, relações como finalidade, causa, condição, consequência ou conclusão têm sentidos distintos. Dizer que algo é condição necessária ou requisito significa que sem aquilo o resultado esperado não se realiza, o que é diferente de ser objetivo buscado, causa já ocorrida ou consequência. Para responder, identifique no período a estrutura sintática (por exemplo, 'para que', 'é fundamental que') e qual elemento depende do outro.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-2",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No segundo período do segundo parágrafo do texto CB1A1-I, o vocábulo “os”, em “os expondo”, remete a",
+   "alternativas": {
+    "A": "“controle” e “penalidades”.",
+    "B": "“funcionamento” e “fiscalização”.",
+    "C": "“serviços públicos”.",
+    "D": "“ideais democráticos”.",
+    "E": "“cidadãos”."
+   },
+   "gabarito": "E",
+   "explicacao": "No trecho, a falta de controle limita 'a influência dos cidadãos' no funcionamento das instituições 'e os expondo aos riscos' da burocracia. Quem fica exposto aos riscos são os cidadãos, retomados pelo pronome 'os'. 'Serviços públicos' e 'ideais democráticos', embora masculinos plurais, não fazem sentido como expostos aos riscos da burocracia nesse período.",
+   "conteudo_anterior": "O pronome oblíquo átono 'o(s)/a(s)' retoma um termo já mencionado e funciona como objeto direto. Em construções com gerúndio, como 'os expondo', o pronome se liga ao verbo e o sujeito do gerúndio é o mesmo da oração principal. Para identificar o referente, localize o termo anterior que concorda em gênero e número com o pronome e que faça sentido como objeto do verbo (expor a algo).",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-3",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No segundo período do primeiro parágrafo do texto CB1A1-I, o substantivo “responsividade”, criado a partir do adjetivo responsivo, veicula a ideia de capacidade de",
+   "alternativas": {
+    "A": "reagir.",
+    "B": "repreender.",
+    "C": "ser competitivo.",
+    "D": "ser competente.",
+    "E": "ser responsável."
+   },
+   "gabarito": "A",
+   "explicacao": "'Responsivo' é o que responde ou reage a algo; 'responsividade' é a capacidade de reagir ou responder às demandas, no caso dos cidadãos. A distratora mais tentadora é 'ser responsável' (E), que se liga a responsabilidade, palavra de outra família de sentido.",
+   "conteudo_anterior": "Na formação de palavras por derivação sufixal, o sufixo '-dade' forma substantivos abstratos a partir de adjetivos e indica qualidade ou capacidade. 'Responsivo' vem de 'responder' e se refere ao que reage ou responde a algo, enquanto 'responsável' e 'responsabilidade' pertencem a outra família de sentido, ligada a responder por atos. Para esse tipo de questão, relacione o substantivo ao adjetivo de origem e ao sentido que ele tem no contexto.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-4",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "Cada uma das opções a seguir apresenta um trecho do segundo parágrafo do texto CB1A1-I seguido de uma proposta de reescrita. Assinale a opção em que a proposta apresentada preserva a correção gramatical e o sentido do texto original.",
+   "alternativas": {
+    "A": "“aos serviços públicos” (segundo período): para os serviços públicos",
+    "B": "“ao efetivo funcionamento” (último período): junto ao efetivo funcionamento",
+    "C": "“ao provimento” (terceiro período): com o provimento",
+    "D": "“aos riscos” (segundo período): nos riscos",
+    "E": "“no funcionamento” (segundo período): ao funcionamento"
+   },
+   "gabarito": "C",
+   "explicacao": "'Relacionada ao provimento' pode ser reescrito como 'relacionada com o provimento', pois o adjetivo admite as duas preposições sem mudança de sentido. Nas demais, a troca prejudica a regência ou o sentido: 'expondo nos riscos' e 'influência ao funcionamento' ferem a regência, 'aplicáveis para os serviços' altera a relação, e 'junto ao efetivo funcionamento' muda o sentido de 'necessárias ao'.",
+   "conteudo_anterior": "Na reescrita de trechos, é preciso preservar a correção gramatical e o sentido original. A regência verbal e nominal define qual preposição o termo exige: alguns adjetivos admitem mais de uma preposição sem mudar o sentido (como 'relacionado a' e 'relacionado com'), enquanto verbos como 'expor' e substantivos como 'influência' exigem preposições específicas. Trocar uma preposição ou o complemento pode ainda alterar o significado do trecho.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com as ideias expressas no segundo parágrafo do texto CB1A1-I, a atuação “no sentido de recomendar adequações necessárias ao efetivo funcionamento da administração pública” é uma atribuição",
+   "alternativas": {
+    "A": "das agências horizontais.",
+    "B": "do cidadão.",
+    "C": "da cidadania.",
+    "D": "da ouvidoria.",
+    "E": "das garantias constitucionais e legais."
+   },
+   "gabarito": "D",
+   "explicacao": "O último período afirma que 'a ouvidoria tem o papel [...] de garantir que a demanda da cidadania seja considerada [...], atuando no sentido de recomendar adequações'. O sujeito da forma 'atuando' é a ouvidoria. As agências horizontais, o cidadão e a cidadania aparecem no texto, mas não como agentes dessa recomendação.",
+   "conteudo_anterior": "Em questões de interpretação, a pergunta sobre a quem se atribui determinada ação exige localizar o sujeito da forma verbal em questão, especialmente quando se trata de gerúndio, cujo sujeito normalmente coincide com o da oração principal. Identifique no período quem 'tem o papel' de fazer algo e qual ação decorre desse papel. Evite basear a resposta em ideias gerais do texto: a resposta deve vir da estrutura e do conteúdo do trecho indicado.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Em relação às ideias do texto CB1A1-I, julgue os itens a seguir. I As ouvidorias públicas são instâncias de defesa e proteção dos cidadãos. II A necessidade de proteção dos direitos do cidadão contra o poder público motivou o desenvolvimento das estruturas administrativas do Estado. III A autonomia das ouvidorias públicas se vincula à garantia de controle, pela sociedade, dos serviços públicos prestados. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Nenhum item está certo.",
+    "B": "Apenas o item II está certo.",
+    "C": "Apenas o item III está certo.",
+    "D": "Apenas os itens I e II estão certos.",
+    "E": "Apenas os itens I e III estão certos."
+   },
+   "gabarito": "C",
+   "explicacao": "I está errado: o texto diz expressamente que a ouvidoria não tem o papel de se contrapor ao órgão na defesa do cidadão, mas de garantir que a demanda seja tratada. II inverte a causalidade: foi o desenvolvimento das estruturas burocráticas que gerou a necessidade de proteção dos direitos, e não o contrário. III está certo: a autonomia das ouvidorias se liga à prestação de contas e ao controle pela sociedade.",
+   "conteudo_anterior": "Em itens do tipo certo/errado sobre um texto, cada afirmação deve ser confrontada com o que o texto diz expressamente ou permite inferir. É comum que o item inverta relações de causa e consequência ou atribua ao texto uma ideia que ele não apresenta, como definir o papel de uma instituição de forma diferente da que foi descrita. Por isso, localize no texto o trecho correspondente a cada item e compare a relação lógica estabelecida, e não só as palavras usadas.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-7",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Mantendo-se as relações coesivas estabelecidas no segundo parágrafo do texto CB1A1-I, a expressão “Dessa forma” (último período) poderia ser corretamente substituída por",
+   "alternativas": {
+    "A": "Sobretudo.",
+    "B": "Logo.",
+    "C": "Entretanto.",
+    "D": "Além disso.",
+    "E": "Pois."
+   },
+   "gabarito": "B",
+   "explicacao": "'Dessa forma' introduz uma conclusão do que foi dito antes, valor equivalente ao de 'logo'. 'Sobretudo' é de realce, 'entretanto' é adversativo, 'além disso' é aditivo e 'pois' (anteposto) é explicativo, então todos alteram a relação coesiva.",
+   "conteudo_anterior": "Conectivos estabelecem relações lógicas entre orações: 'logo', 'portanto' e 'assim' marcam conclusão; 'entretanto' e 'porém' marcam oposição; 'além disso' marca adição; 'sobretudo' marca realce; 'pois', antes do verbo, marca explicação, e depois do verbo pode indicar conclusão. A expressão 'dessa forma' pode ter valor de modo ou de conclusão, dependendo do contexto. Para substituí-la, identifique a relação que ela estabelece com o que foi dito antes.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto contrapõe duas dimensões distintas: a subterrânea, caracterizada pelo trabalho árduo dos mineiros em meio à completa escuridão, e a da superfície, exposta à luz do dia.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto contrapõe o mundo subterrâneo e o da superfície, mas não afirma que o trabalho ocorre em completa escuridão; ao contrário, diz que o mundo de baixo é 'iluminado por suas lâmpadas'. A absolutização ('completa') torna o item errado.",
+   "conteudo_anterior": "Em itens de interpretação de texto, avalie se o que o item afirma está de acordo com o que o texto diz ou permite inferir. Termos absolutos e intensificadores, como 'completa', 'sempre' e 'exclusivamente', só estão corretos quando o texto os sustenta. Ao comparar, localize no texto a descrição de cada elemento mencionado (por exemplo, como o texto caracteriza cada um dos mundos contrapostos) e confira se a caracterização atribuída pelo item coincide com ela.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que, em geral, as pessoas que não trabalham nas minas estão alienadas, de modo presumivelmente deliberado, do trabalho dos mineiros.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O autor diz que é fácil viver sem ouvir falar do mundo das minas e que 'a maioria das pessoas até prefira não ouvir falar dele', além de raramente nos lembrarmos do processo de obtenção do carvão. Daí se infere uma alienação em geral, presumivelmente deliberada (preferência por não saber).",
+   "conteudo_anterior": "Inferência é uma conclusão que decorre logicamente do que o texto afirma, sem que ele a diga de forma explícita. Para julgá-la, reúna os trechos que tratam do assunto e verifique se o conjunto autoriza a conclusão proposta, sem acrescentar informação externa. Também é preciso observar se o item generaliza demais ('em geral', 'a maioria') ou atribui intenção ('deliberado') e se o texto dá base para isso.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, o carvão é imprescindível porque as atividades humanas, em sua quase totalidade, dependem do uso desse material, sejam elas banais ou importantes, pacíficas ou perigosas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que praticamente tudo que fazemos, de tomar um sorvete a atravessar o Atlântico, envolve carvão, e que ele é necessário na paz e ainda mais na guerra. A paráfrase ('quase totalidade', 'banais ou importantes, pacíficas ou perigosas') é fiel.",
+   "conteudo_anterior": "Em questões de compreensão, o item costuma parafrasear uma ideia do texto com outras palavras, e é preciso conferir se a paráfrase mantém a abrangência e o sentido do original. Expressões como 'quase totalidade', 'banais ou importantes' e 'pacíficas ou perigosas' devem ser comparadas ao que o texto enumera de fato. Localize o trecho sobre a importância do carvão e confira alcance e exemplos.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-4",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No último período do texto, o termo “como” exprime noção de causa, ao introduzir uma oração que indica a razão pela qual o mundo subterrâneo é tão necessário ao mundo da superfície.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'é tão necessário para o mundo da superfície [...] como a raiz é necessária para a flor', o 'como' se correlaciona com 'tão' e estabelece comparação, não causa. O item troca o valor comparativo pelo causal.",
+   "conteudo_anterior": "A palavra 'como' pode exprimir comparação ('tão... como'), causa (equivalente a 'porque', normalmente no início do período), conformidade ('como dizem') ou modo. Quando aparece em correlação com 'tão', 'tanto' ou 'mais', forma estrutura comparativa. A oração causal geralmente antecede a principal quando introduzida por 'como', e a comparativa estabelece uma semelhança entre dois elementos.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-5",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No texto, o vocábulo “irrompe” (sexto período do primeiro parágrafo) está empregado com o mesmo sentido de desponta.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'se a guerra irrompe', 'irromper' significa surgir subitamente, começar de forma repentina, sentido compatível com 'desponta' (surge, começa a aparecer).",
+   "conteudo_anterior": "O verbo 'irromper' significa surgir de repente, manifestar-se com violência ou ímpeto, e por isso é usado para guerras, crises e erupções. 'Despontar' significa começar a aparecer, surgir, nascer, usado para astros, ideias e talentos. Na análise de sentido de palavras no texto, importa o significado no contexto em que a palavra está inserida e se a troca preserva a ideia da frase.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-6",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "No oitavo período do primeiro parágrafo, o emprego do subjuntivo em “aconteça”, que expressa uma hipótese, decorre do uso de “for”, também flexionado no subjuntivo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Seja lá o que for que aconteça', o subjuntivo de 'aconteça' decorre do caráter indefinido e concessivo da construção (qualquer coisa que aconteça), não de uma exigência gerada pelo uso de 'for'. A justificativa causal do item é falsa.",
+   "conteudo_anterior": "O subjuntivo é o modo da hipótese, da incerteza e do desejo, e seu emprego pode ser exigido por conjunções (como 'se', 'caso', 'embora'), por locuções indefinidas ou por construções do tipo 'seja o que for que aconteça', com sentido de indeterminação. Nem toda forma subjuntiva dentro de um período é regida por outra forma subjuntiva vizinha. Para analisar, identifique o que motiva a escolha do modo em cada verbo.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-7",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No último período do primeiro parágrafo, a flexão da forma verbal “sabemos” na primeira pessoa do plural expressa um tipo de concordância ideológica, em que essa forma verbal concorda com um elemento implícito, no qual se inclui o próprio autor do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'todos sabemos', o verbo vai à primeira pessoa do plural, concordando com a ideia de 'nós' (todos nós), que inclui o autor, e não com a forma gramatical 'todos' (terceira pessoa). É a silepse de pessoa, um tipo de concordância ideológica.",
+   "conteudo_anterior": "Concordância ideológica (ou silepse) ocorre quando o verbo ou outro termo concorda com a ideia e não com a forma gramatical. A silepse de pessoa acontece, por exemplo, quando o sujeito é de terceira pessoa do plural ('todos', 'os brasileiros') e o verbo vai à primeira, porque o falante se inclui no grupo ('todos sabemos', 'os brasileiros somos'). Já a silepse de número e a de gênero seguem raciocínio parecido, com concordância pelo sentido.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-8",
+   "topico": "Crase",
+   "enunciado": "No segmento “cheirando a piche” (segundo período do segundo parágrafo), o emprego do sinal indicativo de crase no vocábulo “a” é opcional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'cheirando a piche', 'a' é só preposição, pois 'piche' é substantivo masculino e não admite artigo feminino. A crase é proibida, não opcional.",
+   "conteudo_anterior": "A crase é a fusão da preposição 'a' com o artigo feminino 'a(s)' ou com pronomes demonstrativos iniciados por 'a'. Só ocorre diante de palavras femininas que admitam artigo; é proibida diante de palavras masculinas, de verbos e de pronomes que não aceitam artigo. Além disso, em locuções e expressões como 'cheirar a', 'estar a'... o 'a' pode ser só preposição. Para decidir, verifique o gênero do substantivo seguinte e se o termo regente exige preposição.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-9",
+   "topico": "Pontuação",
+   "enunciado": "No trecho “É apenas ‘carvão’, algo que eu preciso ter, uma coisa escura que chega misteriosamente, vinda de nenhum lugar em especial” (último período do segundo parágrafo), as vírgulas empregadas separam elementos que exercem a mesma função sintática.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Algo que eu preciso ter' e 'uma coisa escura que chega misteriosamente' são apostos de 'carvão', mas 'vinda de nenhum lugar em especial' é oração reduzida de particípio com valor adjetivo, que caracteriza 'coisa escura'. Como as vírgulas não separam apenas termos de mesma função, o item está errado.",
+   "conteudo_anterior": "Vírgulas têm funções diferentes: separar elementos de mesma função sintática em enumeração, isolar apostos e isolar orações reduzidas ou adjuntos deslocados. Aposto é termo que explica ou especifica outro substantivo; orações reduzidas de particípio, gerúndio ou infinitivo podem funcionar como adjuntos ou como adjetivos. Para analisar a pontuação, identifique a função sintática de cada segmento entre vírgulas e se elas coincidem.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG1_01-10",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Feitos os devidos ajustes de iniciais maiúsculas e minúsculas, a correção gramatical e a coerência do terceiro período do segundo parágrafo seriam preservadas caso se suprimissem os vocábulos “É” e “que”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'É só muito raramente, quando faço um esforço mental bem definido, que estabeleço a conexão', 'é... que' é expressão de realce (expletiva). Suprimida, resta 'Só muito raramente, quando faço um esforço mental bem definido, estabeleço a conexão', frase correta e coerente.",
+   "conteudo_anterior": "A expressão de realce 'é... que' (ou 'é... quem', 'foi... que') enfatiza um termo da oração e pode ser retirada sem alterar a estrutura gramatical da frase, pois funciona como elemento expletivo. Ao suprimi-la, a frase deve manter o sentido, a concordância e a regência original, com os ajustes de maiúscula e minúscula. Para testar, retire a expressão e verifique se o que sobra continua gramatical e com o mesmo sentido.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Nas equipes de trabalho, a diversidade pode ser considerada um fator de alavancagem do desempenho operacional, segundo a pesquisa citada no texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto atribui à pesquisa da McKinsey a afirmação de que a diversidade 'melhora o desempenho operacional', e cita dados de equipes diversas (mais produtivas, mais seguras, mais criativas). Dizer que a diversidade é um fator de alavancagem desse desempenho é paráfrase fiel.",
+   "conteudo_anterior": "Nas questões de interpretação, a fidelidade ao texto é o critério: o item pode reformular a ideia com outras palavras, mas não deve acrescentar nem alterar a relação entre as informações. Quando o texto cita uma pesquisa, é preciso identificar o que ela afirma e a quem o dado se refere. Verifique se a relação causal ou de contribuição que o item apresenta aparece no texto.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que o Brasil é o país onde a representação feminina na mineração é a maior entre os países que realizam essa atividade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que, globalmente, as mulheres são de 8% a 17% da força de trabalho na mineração e que o Brasil, com 17%, está 'na ponta positiva do espectro'. Isso o situa no extremo superior da faixa, mas não autoriza concluir que seja o país com a maior representação, pois outros países podem ter índice igual. O item absolutiza a informação.",
+   "conteudo_anterior": "Ao interpretar dados e comparações em um texto, distinga o que o texto diz de forma expressa do que seria uma extrapolação. Afirmar que um país ocupa certa posição em uma faixa não equivale automaticamente a dizer que ele tem o maior valor entre todos. Superlativos e comparações entre países só se sustentam se o texto os afirmar ou permitir deduzi-los.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, apenas 10% das mulheres brasileiras estão matriculadas em cursos de graduação nas áreas de STEM.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que 10% das universitárias estão matriculadas em graduações de STEM. O item amplia o universo para 'as mulheres brasileiras' em geral, o que distorce o dado, já que o percentual se refere apenas às mulheres que cursam universidade.",
+   "conteudo_anterior": "Percentuais só têm sentido em relação à base a que se referem. Um mesmo número pode se referir a todas as mulheres, às universitárias ou às estudantes de determinada área, e trocar essa base altera completamente o dado. Ao julgar um item que cita um percentual, localize no texto qual é o universo de referência e compare com o que o item apresenta.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-4",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No último parágrafo, a substituição da expressão “A fim de” por Com vistas a manteria a correção gramatical e os sentidos do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'A fim de' e 'com vistas a' são locuções prepositivas de finalidade e ambas regem infinitivo sem outra preposição: 'Com vistas a vencer esse obstáculo, mineradoras...'. A troca mantém a correção e o sentido de finalidade.",
+   "conteudo_anterior": "'A fim de' e 'com vistas a' são locuções prepositivas que introduzem finalidade, e ambas se constroem com infinitivo ('a fim de vencer', 'com vistas a vencer'). Em substituições de conectivos, a troca preserva a correção se mantiver a regência (a mesma preposição final, no caso) e o sentido. 'Com vistas a' exige a preposição 'a' ao final, sem artigo em contexto de infinitivo.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-5",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A correção e os sentidos originais do texto seriam mantidos caso o segundo período do primeiro parágrafo fosse iniciado da seguinte forma: Portanto, o Brasil (...).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O segundo período apenas acrescenta a posição do Brasil dentro da faixa global de 8% a 17%; não é conclusão lógica do período anterior. Iniciá-lo com 'Portanto' criaria uma relação conclusiva que não existe no texto, alterando seus sentidos.",
+   "conteudo_anterior": "Conectivos conclusivos, como 'portanto', 'logo' e 'assim', marcam que a ideia que introduzem decorre do que foi dito antes. Já a adição, a ilustração ou a especificação são relações diferentes. Para testar a troca de um conectivo, verifique se o período novo é consequência lógica do anterior ou apenas acrescenta uma informação, pois a troca altera o sentido do texto se a relação não for conclusiva.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-6",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A substituição de “ainda” (primeiro período do quarto parágrafo) por porém preservaria a correção gramatical do texto sem prejudicar a coerência de suas ideias, apesar de os referidos termos terem sentidos distintos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Há, ainda, um obstáculo anterior', 'ainda' acrescenta mais um elemento ao quadro. Com 'Há, porém, um obstáculo anterior', o obstáculo passa a ser contraposto ao avanço relatado no parágrafo anterior (a participação feminina que subiu de 13% para 22%), leitura também coerente. A frase segue correta, e o item reconhece que os sentidos dos conectivos diferem.",
+   "conteudo_anterior": "O advérbio 'ainda' pode indicar continuidade, adição ('há, ainda, outro obstáculo') ou concessão em certos contextos. 'Porém' é conjunção adversativa, que contrapõe ideias, mas pode vir intercalado no meio da oração, entre vírgulas. A substituição preserva a correção se a posição e a pontuação permitirem o uso do novo termo e se a coerência do texto for mantida, mesmo que mude o valor lógico entre as ideias.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-7",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "A coerência do texto e a correção gramatical seriam mantidas caso a locução verbal “tem impulsionado” (segundo período do terceiro parágrafo) fosse substituída por impulsionou.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Tem impulsionado' (pretérito perfeito composto) indica ação que se repete ou se prolonga até o presente; 'impulsionou' apresenta o fato como concluído. Como o próprio período delimita o efeito ('passou de 13% para 22% entre 2019 e 2022'), a forma simples é coerente e gramaticalmente correta, embora mude a nuance aspectual.",
+   "conteudo_anterior": "O pretérito perfeito composto do indicativo ('tem impulsionado') indica ação iniciada no passado que se repete ou continua até o presente, enquanto o pretérito perfeito simples ('impulsionou') indica ação concluída. A troca é possível quando o contexto, como as datas ou o período delimitado, é compatível com as duas formas. Para julgar, observe as marcas de tempo no período e a ideia de continuidade ou conclusão.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANM_24-038_ANM_CG4_01-8",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Pelo emprego da palavra “resilientes” (final do segundo parágrafo), entende-se que equipes diversas têm a capacidade de se recuperar facilmente ou de se adaptar às mudanças.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Resiliente' designa quem tem capacidade de se recuperar de adversidades ou de se adaptar a mudanças. Aplicado às equipes diversas, o termo indica exatamente essa capacidade, como afirma o item.",
+   "conteudo_anterior": "Resiliência é a capacidade de um indivíduo, grupo ou sistema de se recuperar de choques e adversidades ou de se adaptar a mudanças, retomando seu funcionamento. O termo vem da física, em que designa a propriedade de um material de voltar à forma original, e passou ao uso em psicologia, administração e economia. Para o item, compare o sentido do adjetivo com o contexto em que é aplicado às equipes.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-1",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "No segundo período do segundo parágrafo, identificam-se três orações; a segunda delas exprime ideia de acréscimo, e a terceira, circunstância de tempo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O período tem três orações: 'auxiliaram no processo de colonização'; 'mas também ajudaram em situações de guerra', em que 'mas também' tem valor aditivo (acréscimo, não oposição); e 'quando estavam carregadas de materiais bélicos', adverbial temporal. A descrição do item está correta.",
+   "conteudo_anterior": "Um período composto tem tantas orações quanto verbos ou locuções verbais. As orações coordenadas aditivas ligam-se por 'e', 'nem', 'não só... mas também'; as adversativas, por 'mas', 'porém', 'todavia'. 'Mas também', depois de 'não só', tem valor de adição. Orações adverbiais temporais são introduzidas por conjunções como 'quando', 'enquanto', 'assim que'. Para classificar, conte os verbos e identifique o conectivo que introduz cada oração.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, uma multiplicidade de funções estava associada às primeiras carretas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que 'as primeiras carretas foram utilizadas para várias finalidades' e enumera colonização, guerra e comércio. Falar em multiplicidade de funções associadas às primeiras carretas é paráfrase fiel.",
+   "conteudo_anterior": "Compreensão de texto exige identificar as informações explícitas e verificar se o item as reformula com fidelidade. Expressões como 'multiplicidade de funções' podem ser paráfrase de 'várias finalidades' se o texto mencionar mais de um uso. Localize o trecho sobre os usos das primeiras carretas e confira se o item mantém o sentido e a abrangência do que está escrito.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que a palavra “carroça” caiu em desuso após a criação da palavra “carreta”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz apenas que 'carreta' começou a ser empregada para definir o que até então se chamava 'carroça'. Não afirma nem permite inferir que 'carroça' tenha caído em desuso; o item extrapola o que foi dito.",
+   "conteudo_anterior": "Inferência em interpretação de texto é uma conclusão que decorre necessariamente do que o texto diz. Quando o texto informa que um termo passou a ser usado para designar algo, isso não permite concluir automaticamente o destino de outro termo antes usado para a mesma coisa (se continuou em uso, se desapareceu ou se é sinônimo). Para julgar, separe o que o texto afirma do que o item acrescenta como consequência.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O primeiro parágrafo constitui-se da apresentação inicial de um fato seguido de uma hipótese.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O primeiro parágrafo afirma um fato (a palavra 'carreta' passou a designar o que se chamava 'carroça') e, depois do ponto e vírgula, levanta uma hipótese, marcada por 'é possível pensar que', sobre a origem do termo 'carreteiro'. A descrição do item corresponde a essa organização.",
+   "conteudo_anterior": "A estrutura de um parágrafo pode ser analisada pela função de cada parte: apresentação de um fato (afirmação sobre algo comprovado), hipótese (suposição, marcada por expressões como 'é possível pensar que', 'talvez', 'provavelmente'), exemplificação, conclusão etc. Para classificar, observe a ordem em que as ideias aparecem e os marcadores de modalização que indicam certeza ou possibilidade.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conforme exposto no texto, a identidade dos carreteiros é construída a partir de representações plurais que têm relação direta com as várias atividades deles e com os diversos tipos de carretas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz apenas que, com o carreteiro, surgiram 'as representações que iriam compor a identidade desses profissionais'. Não relaciona essas representações aos diversos tipos de carretas nem as detalha; o item acrescenta informações que o texto não traz.",
+   "conteudo_anterior": "Em questões de compreensão, convém comparar o nível de detalhe do item com o do texto. Quando o texto apenas menciona que determinadas representações passaram a compor uma identidade profissional, o item não pode atribuir a elas relações com fatores que o texto não cita. Verifique se cada relação estabelecida pelo item (representações plurais, atividades, tipos) aparece no texto.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-6",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No último período do texto, a expressão “determinadas espécies animais” e os pronomes possessivos “sua” e “seus” fazem parte da mesma cadeia referencial.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'utilizar sua força para transportar seus pertences', 'sua força' é a força das 'determinadas espécies animais', mas 'seus pertences' são os pertences do 'homem'. Como 'seus' retoma outro referente, os três termos não formam uma mesma cadeia referencial.",
+   "conteudo_anterior": "Cadeia referencial é o conjunto de expressões de um texto que se referem à mesma entidade (por substituição, pronomes, sinônimos, elipses). Pronomes possessivos como 'seu(s)' e 'sua(s)' retomam o possuidor, que pode variar dentro de um mesmo período. Para saber se os termos pertencem à mesma cadeia, identifique, para cada pronome, a quem pertence o que se menciona.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-7",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, na Pré-História, os deslocamentos dos seres humanos eram mais eficientes quando efetuados com os próprios pés do que quando realizados por intermédio de animais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que os pés foram os primeiros responsáveis pelos deslocamentos, mas que 'a melhor solução para o transporte a partir dessa época surgiu com a domesticação de animais'. O item inverte a comparação ao dizer que os deslocamentos a pé eram mais eficientes.",
+   "conteudo_anterior": "Em questões de comparação, o item deve manter a relação que o texto estabelece entre as duas alternativas (mais eficiente, menos eficiente, equivalente). Quando o texto fala de uma solução apresentada como melhor a partir de certa época, convém verificar quais meios são comparados e qual deles recebe a avaliação positiva. Troque a ordem dos termos e verifique se a ideia permanece.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-8",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se do texto que as poucas hipóteses referentes aos fatos ocorridos desde o início da evolução humana são consequência da profusão de especulações sobre esse período.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, o fato de 'muito pouco pode[r] ser comprovado' é o que 'nos deixa com algumas hipóteses e poucas certezas'. A causa é a falta de comprovação, não a profusão de especulações; além disso, o texto fala em poucas certezas, não em poucas hipóteses.",
+   "conteudo_anterior": "Relações de causa e consequência precisam ser identificadas pelos conectivos e pela estrutura do período: o que comprova ou não comprova, o que gera dúvidas ou certezas. Em uma afirmação como 'como pouco pode ser comprovado, restam poucas certezas', a causa e o efeito são definidos pela estrutura do período. Para julgar, reconstrua a relação lógica do texto e compare com a do item, atentando também aos termos usados (hipóteses, certezas, especulações).",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, o autor considera a possibilidade de os seres humanos terem se preocupado com questões de transporte de caça ou de transposição de obstáculos, mas demonstra dificuldades em afirmar categoricamente que algum meio de transporte tenha se originado dessa preocupação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O autor diz ser provável que o ser humano tenha pensado em formas de transportar a caça ou transpor obstáculos, mas que afirmar com exatidão que isso se transformou em meio de transporte 'é bem mais complicado'. O item reproduz fielmente essa ressalva.",
+   "conteudo_anterior": "Para julgar se um item reproduz a posição do autor, verifique o grau de certeza expresso: o texto pode considerar algo provável e, ao mesmo tempo, indicar dificuldade em afirmar categoricamente outra coisa. Marcadores como 'é provável', 'talvez', 'é bem mais complicado' revelam a modalização. Compare o que o item diz com essas gradações e com as ideias exatas apresentadas.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-10",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No início do texto, a substituição da forma verbal “Há” por Existe manteria os sentidos do texto, seu grau de formalidade e sua correção gramatical.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Haver' no sentido de existir é impessoal e fica no singular: 'Há muitas especulações'. 'Existir' é pessoal e concorda com o sujeito 'muitas especulações', exigindo 'Existem'. Com 'Existe', a frase fica incorreta.",
+   "conteudo_anterior": "O verbo 'haver' no sentido de 'existir' é impessoal: não tem sujeito e fica na terceira pessoa do singular ('há problemas'). Já 'existir' é pessoal e concorda com o sujeito ('existem problemas'). Ao substituir um verbo por outro, é preciso verificar a concordância e se a substituição mantém a correção e o nível de formalidade do texto.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-11",
+   "topico": "Colocação pronominal",
+   "enunciado": "No primeiro período do terceiro parágrafo, a próclise pronominal em “se deslocava” justifica-se pelo caráter desenvolvido da oração subordinada em que tal trecho se insere.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Sabemos que o homem pré-histórico se deslocava', o pronome está numa oração subordinada substantiva desenvolvida, introduzida pela conjunção integrante 'que'. Nas orações subordinadas desenvolvidas, a próclise é a colocação exigida pela norma, o que justifica o emprego.",
+   "conteudo_anterior": "Na colocação pronominal, a próclise (pronome antes do verbo) é obrigatória em alguns casos: com palavras negativas, advérbios sem pausa, pronomes relativos e indefinidos, conjunções subordinativas (inclusive a integrante 'que') e frases optativas. A ênclise é a regra quando o verbo inicia a oração, e a mesóclise ocorre com futuro do presente e do pretérito em início de oração. Identifique o tipo de oração e o termo atrativo.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-12",
+   "topico": "Termos da oração",
+   "enunciado": "Os termos preposicionados “a esse período” (segundo período do primeiro parágrafo) e “de alimentos” (primeiro período do terceiro parágrafo) desempenham a mesma função sintática nas orações em que ocorrem.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'A esse período' completa o sentido do advérbio 'referentemente' (refere-se a algo), e 'de alimentos' completa o substantivo abstrato 'oferta', com valor de paciente (ofertam-se alimentos). Ambos são complementos nominais.",
+   "conteudo_anterior": "Complemento nominal completa o sentido de um substantivo, adjetivo ou advérbio de significação transitiva, ligado por preposição, e recebe a ação ou o processo expresso por esse nome (como em 'oferta de alimentos'). O adjunto adnominal, por sua vez, caracteriza o substantivo sem ser alvo da ação. Para classificar um termo preposicionado, identifique o nome ao qual ele se liga e se é o paciente da ideia de ação ou só uma característica.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-13",
+   "topico": "Crase",
+   "enunciado": "Estaria mantida a correção gramatical do segundo período do primeiro parágrafo caso o segmento “para mães servidoras” fosse reescrito como à mães servidoras, visto que o termo “mães” está especificado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'à mães servidoras', o 'a' no singular diante de substantivo no plural mostra que não há artigo, só preposição; logo, não pode haver crase. As formas corretas seriam 'a mães servidoras' ou, com artigo, 'às mães servidoras'. A justificativa de que 'mães' está especificado não sustenta o acento.",
+   "conteudo_anterior": "A crase resulta da fusão da preposição 'a' com o artigo definido feminino 'a(s)'. Para haver crase, o termo regente deve pedir a preposição 'a' e o termo regido deve admitir o artigo feminino. Não há crase diante de palavras masculinas, verbos ou quando o 'a' está no singular e o substantivo seguinte está no plural, sem artigo. Para testar, substitua por um termo masculino: se aparecer 'ao', há crase.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-14",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "O último parágrafo do texto caracteriza-se como injuntivo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo ('Em caso de dúvidas, fale com a Coordenação...') usa o imperativo para orientar a conduta do leitor, traço do tipo textual injuntivo.",
+   "conteudo_anterior": "Os tipos textuais são narrativo, descritivo, dissertativo-expositivo, dissertativo-argumentativo e injuntivo. O texto injuntivo (ou instrucional) orienta e direciona a conduta do leitor, usa verbos no imperativo ou no infinitivo e aparece em receitas, manuais e avisos. Para classificar um trecho, observe a intenção do autor (informar, convencer, narrar ou instruir) e os marcadores linguísticos.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANTT_23-951_ANTT_CB1_01-15",
+   "topico": "Pontuação",
+   "enunciado": "Não haveria prejuízo da correção gramatical do texto caso se suprimissem as vírgulas que delimitam o trecho “inserida no contexto do programa Pró-Equidade de Gênero” (primeiro período do primeiro parágrafo), embora tal supressão alterasse as relações sintáticas no período.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Entre vírgulas, 'inserida no contexto do programa Pró-Equidade de Gênero' é termo explicativo que acrescenta informação sobre 'A iniciativa Mãe Servidora'. Sem as vírgulas, a frase continua correta, mas o termo passa a se ligar diretamente ao núcleo como adjunto restritivo, o que altera as relações sintáticas, como afirma o item.",
+   "conteudo_anterior": "Vírgulas isolam termos explicativos, apostos e adjuntos intercalados, que acrescentam informação acessória. Quando o termo é restritivo, não há vírgulas, porque ele delimita o sentido do antecedente. Retirar vírgulas de um termo explicativo geralmente mantém a correção gramatical, mas muda a relação sintática e o sentido: o termo passa de explicação para especificação. Ao analisar, veja se a retirada deixa a frase gramatical e como ela altera a relação entre os termos.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conclui-se da leitura do último parágrafo que, segundo as leis trabalhistas, empregado e contratado são categorias distintas de trabalhadores.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último parágrafo afirma que as leis trabalhistas se baseiam num sistema 'binário', em que quem é empregado recebe direitos e, para quem é contratado, o acesso a esses direitos tende a ser restringido. Conclui-se, portanto, que essas leis tratam empregado e contratado como categorias distintas.",
+   "conteudo_anterior": "Em questões de inferência, identifique como o texto trata um conceito e quais são as relações apresentadas, como classificações, oposições (empregado versus contratado) e consequências. Um sistema descrito como 'binário' pressupõe duas categorias separadas com tratamento jurídico diferente. A conclusão deve decorrer logicamente do que o parágrafo afirma e não de conhecimento externo.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conclui-se da leitura do texto que o modelo de plataformas digitais de trabalho, por sua variada flexibilidade, oferece aos trabalhadores mais vantagens que desvantagens.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto reconhece vantagens do modelo de plataformas quanto à flexibilidade, mas destaca a vulnerabilidade da força de trabalho, a distribuição desigual de oportunidades e riscos e os possíveis custos sociais da precarização. Em nenhum momento conclui que as vantagens superam as desvantagens para os trabalhadores; o item extrapola o texto.",
+   "conteudo_anterior": "Ao julgar uma conclusão sobre um texto, verifique se ela corresponde ao balanço que o próprio texto faz. Um texto pode reconhecer vantagens de um modelo e ainda apontar riscos e custos, sem afirmar que um lado prevalece sobre o outro. Comparações como 'mais vantagens que desvantagens' só são sustentadas se o texto fizer tal balanço.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-3",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No quarto período do primeiro parágrafo, o trecho isolado entre travessões expressa a causa da desregulamentação das relações de trabalho.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O trecho entre travessões, 'em função do impacto disruptivo de tecnologias digitais na intermediação dessas relações', usa a locução 'em função de' com valor causal: explica por que houve desregulamentação das relações de trabalho. O item está correto.",
+   "conteudo_anterior": "O travessão duplo isola um trecho intercalado, que pode ter função explicativa, causal, temporal, entre outras. Locuções como 'em função de', 'por causa de' e 'devido a' introduzem causa, enquanto 'apesar de' introduz concessão e 'a fim de', finalidade. Para classificar, identifique o conectivo do trecho e a relação que ele estabelece com a oração principal.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No segundo parágrafo, incentiva-se o uso das plataformas digitais na articulação entre ofertantes e demandantes de trabalho, a partir da valorização de sua eficácia e das facilidades dele decorrentes.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O segundo parágrafo descreve como as plataformas facilitam a articulação entre ofertantes e demandantes e tornam as transações mais eficientes, mas não incentiva seu uso. O texto é analítico e, logo em seguida, aponta a vulnerabilidade dos trabalhadores e os custos sociais do modelo, o que desmente a ideia de defesa ou estímulo.",
+   "conteudo_anterior": "A função de um parágrafo pode ser descritiva, explicativa, argumentativa ou injuntiva, e é preciso distinguir descrever um fenômeno de incentivá-lo. Textos analíticos expõem características e consequências de um modelo sem recomendar sua adoção. Para julgar, procure no parágrafo verbos e expressões que revelem recomendação, valorização ou apenas constatação.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-5",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No terceiro período do primeiro parágrafo, o emprego do vocábulo “ou” entre os vocábulos “suplementado” e “substituído” indica que são sinônimos no texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'suplementado ou substituído', o 'ou' apresenta duas possibilidades diferentes: o emprego padrão é complementado (suplementado) ou trocado (substituído) por trabalho temporário. Suplementar e substituir não são sinônimos, e o 'ou' marca alternância entre eles.",
+   "conteudo_anterior": "A conjunção 'ou' pode ter valor de alternância (uma possibilidade ou outra), de exclusão ou de equivalência (retificação ou explicação, como em 'o professor, ou mestre'). Para saber se dois termos ligados por 'ou' são sinônimos, compare os significados dos dois: se designam ações ou conceitos distintos, o 'ou' liga possibilidades diferentes. Verifique ainda o contexto do período.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-6",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No primeiro período do terceiro parágrafo, a oração introduzida pelo vocábulo “pois” consiste em uma explicação para o que se afirma na oração imediatamente antecedente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'a força de trabalho torna-se mais vulnerável, pois as leis trabalhistas ainda se baseiam em um antigo sistema binário', a oração com 'pois' justifica a afirmação anterior, explicando por que os trabalhadores ficam mais vulneráveis. O item está correto.",
+   "conteudo_anterior": "A conjunção 'pois' pode ser explicativa (equivale a 'porque', vem depois de uma oração e é separada por vírgula) ou conclusiva (equivale a 'portanto', vem depois do verbo, entre vírgulas, na oração posterior). As orações explicativas justificam a afirmação anterior, e as conclusivas apresentam consequência. Para classificar, observe a posição do 'pois' e teste a substituição por 'porque' ou por 'portanto'.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-7",
+   "topico": "Pontuação",
+   "enunciado": "A correção gramatical do quarto período do primeiro parágrafo seria preservada caso se suprimisse a vírgula empregada logo após o travessão que segue o vocábulo “relações”, pois o emprego dos travessões no período dispensa a necessidade da vírgula.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A vírgula depois do segundo travessão fecha o longo adjunto adverbial anteposto 'Em um contexto de crescente instabilidade [...] de desregulamentação das relações de trabalho', separando-o de 'verifica-se'. Os travessões isolam apenas o trecho intercalado e não cumprem essa função, por isso a vírgula não pode ser suprimida pelo motivo alegado.",
+   "conteudo_anterior": "Os travessões duplos isolam elementos intercalados, mas a pontuação que a estrutura da frase pede continua necessária. Quando um adjunto adverbial longo vem deslocado para o início do período, costuma ser separado do restante por vírgula, que marca o fim do adjunto. Para analisar, identifique onde começa e termina cada termo deslocado ou intercalado e quais sinais delimitam cada um.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-8",
+   "topico": "Termos da oração",
+   "enunciado": "O termo “drasticamente” (terceiro período do primeiro parágrafo) exerce, na oração em que se insere, a mesma função sintática que o termo “mais” (primeiro período do segundo parágrafo).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Drasticamente', em 'estão se transformando drasticamente', é adjunto adverbial de modo do verbo. 'Mais', em 'tornando a realização de transações mais eficiente', intensifica o adjetivo 'eficiente' e é adjunto adverbial de intensidade. Ambos são adjuntos adverbiais.",
+   "conteudo_anterior": "Adjunto adverbial é o termo que indica uma circunstância (modo, intensidade, tempo, lugar etc.) e pode modificar verbo, adjetivo ou outro advérbio. 'Mais' é advérbio de intensidade quando modifica adjetivo ou advérbio, e 'drasticamente' é advérbio de modo quando modifica o verbo. Para comparar a função de dois termos, identifique a palavra que cada um modifica e a circunstância que expressa.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-9",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "No último período do primeiro parágrafo, a oração “que conectam ofertantes e demandantes de trabalho” restringe o sentido do segmento “plataformas digitais”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'vinculada à mediação de plataformas digitais, que conectam ofertantes e demandantes de trabalho', a oração adjetiva vem isolada por vírgula e atribui uma característica às plataformas digitais em geral, sem delimitar um subconjunto delas. É explicativa, não restritiva.",
+   "conteudo_anterior": "A oração subordinada adjetiva pode ser restritiva (sem vírgula, delimita ou especifica o antecedente, só alguns do conjunto) ou explicativa (entre vírgulas, acrescenta uma característica a todo o conjunto designado). Para classificar, observe a pontuação e veja se a retirada da oração mudaria a identificação do antecedente. Se mudar, é restritiva; se apenas retirar um comentário, é explicativa.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-10",
+   "topico": "Crase",
+   "enunciado": "Estaria mantida a correção gramatical do texto caso fosse empregado o acento indicativo de crase no vocábulo “a” em “a distribuição desigual de oportunidades” (último período do texto), visto que seu emprego é facultativo nesse caso.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'suscita questões relevantes como a distribuição desigual de oportunidades', 'como' tem valor de exemplificação e nada exige preposição 'a'; o 'a' é apenas artigo. Sem preposição não há crase, então o acento grave é proibido, não facultativo.",
+   "conteudo_anterior": "Para haver crase é preciso ter a preposição 'a' (exigida por um termo regente) e o artigo feminino 'a'. Em construções com 'como' em sentido de exemplificação, não há regência de preposição 'a', então o 'a' que segue é apenas artigo, e a crase não ocorre. Para julgar, procure o termo que exige a preposição e verifique se há de fato preposição e artigo juntos. A crase facultativa existe em casos específicos, como antes de pronomes possessivos femininos e nomes próprios femininos.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-11",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No primeiro período do segundo parágrafo, a forma verbal “poderiam” está flexionada na terceira pessoa do plural porque concorda com os termos “ofertantes” e “demandantes”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'ofertantes e demandantes de trabalho que, de outra forma, poderiam ter dificuldades para interagir entre si', o sujeito de 'poderiam' é o relativo 'que', cujo antecedente é 'ofertantes e demandantes'. Por isso o verbo vai à terceira pessoa do plural, como afirma o item.",
+   "conteudo_anterior": "O verbo concorda com o sujeito em número e pessoa. Quando o sujeito é um pronome relativo ('que'), a concordância se faz com o antecedente do pronome: o verbo flexiona de acordo com o termo retomado. Para analisar, identifique o sujeito da forma verbal, seu antecedente e o número deste último.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-12",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No primeiro período do terceiro parágrafo, o segmento “o qual” retoma, por coesão, “um antigo sistema ‘binário’”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'um antigo sistema binário, segundo o qual quem é empregado recebe direitos', o relativo 'o qual' retoma 'um antigo sistema binário': é segundo esse sistema que empregados têm direitos e contratados têm acesso restrito. O item está correto.",
+   "conteudo_anterior": "O pronome relativo 'o qual' (e flexões) retoma um termo antecedente e pode ser usado em lugar de 'que', principalmente depois de preposição ('segundo o qual'). Em geral, retoma o substantivo mais próximo que faça sentido, concordando em gênero e número. Para saber o que ele retoma, substitua o pronome por cada candidato possível e veja qual produz sentido na oração.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-13",
+   "topico": "Colocação pronominal",
+   "enunciado": "Estaria mantida a correção gramatical do quarto período do primeiro parágrafo caso a partícula “se”, em “verifica-se”, fosse deslocada para a posição proclítica — se verifica.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A forma 'verifica-se' vem logo depois da vírgula que encerra o adjunto adverbial anteposto. Pela norma-padrão adotada pela banca, não se inicia oração com pronome átono após pausa, sem palavra atrativa; por isso a próclise 'se verifica' prejudicaria a correção.",
+   "conteudo_anterior": "Na colocação pronominal pela norma-padrão, a próclise é obrigatória diante de palavras atrativas (negação, advérbios sem pausa, pronomes relativos e indefinidos, conjunções subordinativas). Fora esses casos, a ênclise é a regra, e não se inicia oração com pronome átono. Quando um adjunto adverbial deslocado vem seguido de vírgula, o pronome não é atraído pelo adjunto, porque há pausa. Para analisar, identifique se existe algum termo atrativo imediatamente antes do verbo e se há pausa.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-14",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conclui-se da leitura do texto que a Conferência Geral da UNESCO mostra-se favorável à defesa da justiça, da confiança e da equidade como forma de evitar o aprofundamento das divisões e das desigualdades existentes no mundo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Conferência reconhece que a IA pode aprofundar as divisões e desigualdades existentes e, no mesmo período, que a justiça, a confiança e a equidade devem ser defendidas para que nenhum país ou indivíduo seja deixado para trás. Daí se conclui que ela defende esses valores como forma de evitar esse aprofundamento.",
+   "conteudo_anterior": "Em questões de interpretação de textos institucionais, a conclusão deve ser coerente com as posições que o texto atribui a quem fala. Em um documento que reconhece riscos de uma tecnologia e declara valores como justiça, confiança e equidade, convém ver a relação entre a preocupação e o posicionamento adotado. Localize o trecho em que o texto trata das divisões e desigualdades e o que se afirma sobre a defesa desses valores.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-15",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que a Conferência Geral da UNESCO considera inevitáveis os impactos profundos, dinâmicos, positivos e negativos das tecnologias de IA.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que a Conferência reconhece os impactos profundos e dinâmicos, positivos e negativos, da IA, mas não afirma que sejam inevitáveis. Ao contrário, defende medidas de proteção contra as implicações negativas, o que pressupõe que podem ser evitadas ou mitigadas.",
+   "conteudo_anterior": "Inferir é concluir com base em pistas do texto, e não acrescentar ideias. Modalizadores e adjetivos como 'inevitável' trazem uma ideia de necessidade que precisa ter respaldo no texto. Um documento que reconhece impactos positivos e negativos e prevê medidas de proteção pode ou não tratá-los como inevitáveis; avalie o que as medidas propostas pressupõem sobre a possibilidade de evitar efeitos.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-16",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se da leitura do segundo período do segundo parágrafo que, entre os aspectos impactados pelas tecnologias de IA, destacam-se como principais “a dignidade humana; os direitos humanos e as liberdades fundamentais (...) e os ecossistemas”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A lista é introduzida por 'entre outros aspectos', o que indica enumeração exemplificativa, sem hierarquia entre os itens. O texto não destaca a dignidade humana, os direitos humanos ou os ecossistemas como os principais aspectos impactados.",
+   "conteudo_anterior": "Em uma enumeração, expressões como 'entre outros', 'por exemplo' e 'como' indicam que os itens são exemplos e não um rol exaustivo ou hierarquizado. Dizer que alguns itens se destacam como principais exige que o texto lhes confira essa posição de relevância. Para julgar, leia a introdução da lista e verifique se há marcas de hierarquia.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-17",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Cada parágrafo do texto é estruturado com base na ideia de que o uso das tecnologias de IA tem consequências contraditórias.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A ideia de efeitos positivos e negativos aparece no início do texto, mas não estrutura todos os parágrafos: o terceiro trata da defesa da justiça e da equidade e do respeito a diferentes circunstâncias, e o último apenas anuncia a aprovação da Recomendação. O 'cada parágrafo' torna o item errado.",
+   "conteudo_anterior": "A estrutura de um texto em parágrafos costuma ter funções distintas: contextualização, desenvolvimento de ideias, posicionamento, conclusão ou ato (como a aprovação de um documento). Afirmar que todos os parágrafos se estruturam com base em uma mesma ideia exige que cada um deles a desenvolva. Verifique a função de cada parágrafo do texto antes de julgar o item.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-18",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical do texto e a coerência de suas ideias seriam mantidas caso o segundo período do terceiro parágrafo fosse reescrito da seguinte forma: A Conferência reconhece as variadas circunstâncias de diferentes países; ademais, respeita o desejo que algumas pessoas têm de não participar de todos os desenvolvimentos tecnológicos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O original usa a passiva sintética ('Reconhecem-se as diferentes circunstâncias [...] e respeita-se o desejo'), cujo agente implícito é a própria Conferência. A reescrita explicita esse agente na voz ativa, troca 'e' por '; ademais,' (mesma relação aditiva) e desdobra 'o desejo de algumas pessoas' em 'o desejo que algumas pessoas têm'. A frase fica correta e coerente.",
+   "conteudo_anterior": "Na reescrita de frases, a voz passiva sintética ('reconhecem-se as circunstâncias') pode ser convertida para a voz ativa com agente expresso, mantendo o sentido. É preciso conferir a concordância, a correção da pontuação, a equivalência dos conectivos (como 'e' e 'ademais', ambos aditivos) e se a troca preserva a coerência com o resto do texto. Para testar, transforme a nova frase de volta para a forma original.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-19",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A substituição da expressão “deixados para trás” (primeiro período do terceiro parágrafo) pelo vocábulo negligenciados não prejudicaria a correção gramatical nem a coerência das ideias do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'para que nenhum país e nenhum indivíduo sejam deixados para trás', a expressão significa ser preterido ou desconsiderado no acesso aos benefícios da IA. 'Para que nenhum país e nenhum indivíduo sejam negligenciados' mantém a estrutura passiva, a concordância e um sentido compatível.",
+   "conteudo_anterior": "Expressões figuradas como 'ser deixado para trás' podem ser substituídas por palavras de sentido equivalente se o significado no contexto for preservado. 'Negligenciar' significa tratar com descuido, deixar de dar a atenção devida. Na substituição, é preciso verificar também a regência e a concordância, em especial quando o verbo está na voz passiva.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-20",
+   "topico": "Pontuação",
+   "enunciado": "A correção do texto seria mantida caso, no segundo período do segundo parágrafo, o sinal de ponto e vírgula, em todas as suas ocorrências, fosse substituído por vírgula.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No período, o ponto e vírgula separa os elementos de uma enumeração ('a dignidade humana; os direitos humanos e as liberdades fundamentais; a igualdade de gênero; [...]'). Trocá-lo por vírgula mantém a correção gramatical, ainda que possa reduzir a clareza, já que alguns itens contêm vírgulas internas.",
+   "conteudo_anterior": "O ponto e vírgula separa itens de uma enumeração, sobretudo quando eles são longos ou já contêm vírgulas. Quando os itens não contêm vírgulas internas, a troca do ponto e vírgula pela vírgula mantém a correção gramatical, embora possa afetar a clareza. Para decidir, observe se os segmentos separados têm vírgulas internas, o que pode gerar ambiguidade.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-21",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No primeiro período do segundo parágrafo, a expressão “mas também” caracteriza-se como elemento de conexão entre orações no qual a conjunção “mas” expressa sentido aditivo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'podem ser de grande utilidade [...] e podem beneficiar todos os países, mas também suscitam questões éticas fundamentais', não há 'não só' para formar a correlação aditiva. O 'mas' opõe os benefícios aos problemas éticos e tem valor adversativo; o acréscimo fica por conta de 'também'.",
+   "conteudo_anterior": "A expressão 'mas também' costuma formar a correlação aditiva 'não só... mas também', em que 'mas' tem valor aditivo. Fora dessa correlação, a conjunção 'mas' é adversativa e opõe ideias, e 'também' reforça a adição. Para classificar, verifique se existe 'não só', 'não apenas' ou expressão equivalente na primeira parte do período e como as duas ideias se relacionam.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-22",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No trecho “em relação às distorções que podem incorporar e exacerbar” (primeiro período do segundo parágrafo), a forma verbal “podem” está flexionada na terceira pessoa do plural porque concorda com o termo “distorções”, que é o referente do sujeito das orações presentes no segmento “que podem incorporar e exacerbar”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'distorções que podem incorporar e exacerbar', o relativo 'que' (= distorções) é o objeto direto de 'incorporar' e 'exacerbar'. O sujeito de 'podem' é elíptico e retoma 'as tecnologias de IA', que é com quem o verbo concorda. O item atribui a concordância ao termo errado.",
+   "conteudo_anterior": "O verbo concorda com o sujeito, que pode ser um pronome relativo. Em 'distorções que podem incorporar', o 'que' pode ser sujeito ou objeto de cada verbo, e é preciso analisar a função do pronome em cada oração. Quando o verbo auxiliar e o principal têm sujeitos distintos de seus complementos, a concordância é do auxiliar com seu sujeito. Identifique o sujeito de cada forma verbal.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-23",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "A correção gramatical e o sentido do texto seriam mantidos caso a forma verbal “resultaria”, no trecho “o que resultaria potencialmente em discriminação” (primeiro período do segundo parágrafo), fosse substituída por acarretaria.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Resultar' rege a preposição 'em' ('resultaria em discriminação'), mas 'acarretar' é transitivo direto: 'acarretaria discriminação'. Fazer só a troca do verbo produziria 'acarretaria potencialmente em discriminação', regência condenada pela norma-padrão.",
+   "conteudo_anterior": "A regência verbal define as preposições exigidas pelo verbo. 'Resultar' no sentido de ter como consequência pede 'em' ('resultar em'), e 'acarretar' é transitivo direto (acarretar algo). Ao trocar o verbo, mudam também a regência e a estrutura da frase, o que pode demandar outros ajustes. Verifique se, após a troca, a preposição 'em' continua exigida.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-24",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Estariam preservados o sentido original e a correção gramatical do primeiro período do terceiro parágrafo caso se deslocasse o termo “ainda”, com as vírgulas que o isolam, para imediatamente depois da forma verbal “podem”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'A Conferência reconhece, ainda, que...', 'ainda' indica que esse é mais um reconhecimento da Conferência. Deslocado para 'as tecnologias de IA podem, ainda, aprofundar as divisões', passaria a incidir sobre o que a IA pode fazer (além de outros efeitos), o que altera o sentido original.",
+   "conteudo_anterior": "'Ainda', entre vírgulas, pode funcionar como marcador discursivo de adição e se refere ao ato de dizer ou reconhecer algo, ou modificar um verbo específico. A posição do termo na frase determina o que ele modifica e, portanto, o sentido. Ao deslocar o termo, verifique se continua a relação com a mesma parte do período ou se o foco do sentido mudou.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-BCB_24-959_BCB_CB1_01-25",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, são apresentados argumentos que justificam a aprovação da Recomendação sobre a Ética da Inteligência Artificial na 41.ª sessão da Conferência Geral da UNESCO.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto enumera as considerações da Conferência sobre impactos, riscos e valores ligados à IA e conclui: 'Com base nas considerações acima, entre outras, a UNESCO aprova a presente Recomendação'. Os parágrafos anteriores funcionam, portanto, como argumentos que justificam a aprovação.",
+   "conteudo_anterior": "Em um documento institucional, a estrutura costuma ser: considerações (justificativas), declarações e ato de aprovação. Argumentos são razões apresentadas para justificar uma tese ou decisão, e conectivos conclusivos como 'com base nas considerações' indicam que os trechos anteriores fundamentam o que vem depois. Para julgar, verifique como os parágrafos se relacionam com a decisão ao final.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "É correto inferir das ideias do texto CG1A7-I que",
+   "alternativas": {
+    "A": "os rios brasileiros são os maiores responsáveis pelo desenvolvimento urbano e agrícola do país.",
+    "B": "a importância da água para uma população depende do volume de água disponível na região onde essa população habita.",
+    "C": "a relação ambígua da população brasileira com seus rios decorre do notório volume de água disponível no país.",
+    "D": "a contaminação dos rios brasileiros é inevitável, dada a necessidade de escoamento de esgoto nos cursos d’água.",
+    "E": "os rios brasileiros merecem melhor tratamento, dada a importância da rede hidrográfica para a vida das pessoas."
+   },
+   "gabarito": "E",
+   "explicacao": "O texto destaca o papel de grande importância da água na vida das pessoas e critica a destruição dos rios (esgoto, poluição, assoreamento), o que permite inferir que eles merecem melhor tratamento (E). A alternativa A exagera ('os maiores responsáveis'), C cria uma relação causal que o texto não estabelece, D afirma uma inevitabilidade que não está no texto e B não tem apoio nele.",
+   "conteudo_anterior": "Em questões de inferência sobre um texto, a alternativa deve decorrer das ideias do texto sem exagero, sem críticas que o texto não faz e sem generalizações. Observe como o texto avalia o tema central (no caso, a relação entre rios, água e cidades) e quais atores são responsabilizados. Evite escolher afirmações com quantificadores absolutos ('os maiores responsáveis', 'todos') sem respaldo textual.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se do texto CG1A7-I que, de acordo com a estudiosa Gercinair Silvério Gandara,",
+   "alternativas": {
+    "A": "a alteração das características físicas de um rio não interfere em seu potencial de gerar renda.",
+    "B": "a relação das cidades com os rios próximos a elas se transfigura com o tempo.",
+    "C": "as cidades brasileiras se desenvolvem graças a rios e estradas.",
+    "D": "o desenvolvimento urbano das capitais brasileiras só foi possível por sua proximidade de rios.",
+    "E": "as capitais dos estados brasileiros foram escolhidas em função de sua proximidade de rios ou mares."
+   },
+   "gabarito": "B",
+   "explicacao": "Gercinair considera os rios 'um espaço social em constante transformação' e observa que muitas cidades que nascem voltadas para os rios 'acabam virando-lhes as costas'; logo, a relação das cidades com seus rios se transfigura com o tempo (B). As alternativas C, D e E generalizam ou criam relações de causa que o texto não estabelece (D, com 'só foi possível', é a mais tentadora), e A contradiz a ideia de degradação dos rios.",
+   "conteudo_anterior": "Quando a questão atribui uma ideia a um estudioso citado no texto, a resposta deve refletir o que essa pessoa afirma, e não ideias do autor do texto ou conhecimento externo. Atente às expressões entre aspas e às paráfrases do pensamento da autora: a posição dela sobre o espaço social dos rios e sobre a relação histórica das cidades com eles.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-3",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Sem prejuízo da correção gramatical e da coerência do texto CG1A7-I, a forma verbal “levarmos” (segundo período do primeiro parágrafo) poderia ser substituída por",
+   "alternativas": {
+    "A": "levado.",
+    "B": "levar.",
+    "C": "levássemos.",
+    "D": "levamos.",
+    "E": "levassem."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'Se levarmos em conta [...], a vazão média [...] é', o futuro do subjuntivo pode ser trocado pelo presente do indicativo ('Se levamos em conta'), que mantém a correlação com o presente 'é' e o sujeito 'nós'. 'Levássemos' exigiria o futuro do pretérito na oração principal ('seria'); 'levassem' muda a pessoa e o tempo; 'levado' e 'levar' não se encaixam na construção.",
+   "conteudo_anterior": "Na troca de formas verbais, é preciso manter a correlação de tempos e modos do período. O futuro do subjuntivo ('levarmos') aparece em orações condicionais com 'se' e corresponde a uma situação possível, com a oração principal no presente ou no futuro do indicativo. O pretérito imperfeito do subjuntivo exige o futuro do pretérito na principal. Para avaliar, observe o tempo da oração principal e o sujeito.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-4",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No primeiro período do segundo parágrafo do texto CG1A7-I, a palavra “ambígua” foi empregada como sinônimo de",
+   "alternativas": {
+    "A": "equivocada.",
+    "B": "enganosa.",
+    "C": "dúbia.",
+    "D": "desleal.",
+    "E": "instável."
+   },
+   "gabarito": "C",
+   "explicacao": "A relação é 'ambígua' porque tem duas faces opostas: as cidades abraçam os rios para crescer, mas também os destroem com o esgoto. 'Dúbia' expressa essa duplicidade. 'Equivocada', 'enganosa' e 'desleal' trazem juízos que o texto não faz, e 'instável' indica oscilação, não duplicidade.",
+   "conteudo_anterior": "Ambíguo significa que admite mais de um sentido ou possui duas faces, o que se aproxima de 'dúbio', 'duplo' e 'incerto'. Distinga de adjetivos que trazem juízo de valor, como 'enganoso' ou 'desleal', e de 'instável', que se refere a mudança. Para escolher o sinônimo, identifique no texto quais são as duas facetas da relação descrita.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-5",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No início do segundo parágrafo do texto CG1A7-I, a expressão “No entanto” introduz uma ideia de",
+   "alternativas": {
+    "A": "adição.",
+    "B": "concessão.",
+    "C": "oposição.",
+    "D": "conclusão.",
+    "E": "explicação."
+   },
+   "gabarito": "C",
+   "explicacao": "'No entanto' é locução conjuntiva adversativa: opõe a ideia anterior (o grande volume de água, importante para a vida das pessoas) à relação ambígua que o país mantém com seus rios. A distratora mais tentadora é 'concessão' (B), mas concessão é expressa por conectivos subordinativos como 'embora' e 'ainda que'.",
+   "conteudo_anterior": "'No entanto', 'porém', 'contudo', 'todavia' e 'entretanto' são conjunções ou locuções adversativas e marcam oposição entre ideias. Já a concessão é expressa por conjunções subordinativas como 'embora', 'apesar de que' e 'ainda que'. Para classificar, verifique a relação entre o que vem antes e o que vem depois do conectivo e se o conectivo pertence ao grupo adversativo ou concessivo.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-6",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Seria mantida a coerência do texto CG1A7-I caso se empregasse, logo após o ponto e vírgula no segundo período do segundo parágrafo, a expressão",
+   "alternativas": {
+    "A": "com isso, seguida de vírgula.",
+    "B": "a despeito disso, seguida de vírgula.",
+    "C": "por outro lado, seguida de vírgula.",
+    "D": "entretanto.",
+    "E": "mas também."
+   },
+   "gabarito": "A",
+   "explicacao": "A segunda parte do período (a beleza da paisagem fica obstruída por mau cheiro e mudança de coloração da água) é consequência da primeira (poluição, assoreamento, destruição das matas ciliares). 'Com isso' explicita essa relação. 'A despeito disso' é concessivo, e 'por outro lado', 'entretanto' e 'mas também' indicam contraste ou adição, o que não combina com o trecho.",
+   "conteudo_anterior": "Locuções conjuntivas e adverbiais estabelecem relações lógicas: 'com isso', 'assim', 'por isso' marcam consequência; 'a despeito disso', 'apesar disso' marcam concessão; 'além disso', adição; 'por exemplo', exemplificação. Depois de um ponto e vírgula, o conectivo deve expressar a relação entre as duas partes do período. Analise se a segunda parte decorre da primeira, se a contraria ou se apenas acrescenta algo.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-7",
+   "topico": "Pontuação",
+   "enunciado": "No primeiro período do terceiro parágrafo do texto CG1A7-I, os dois-pontos foram empregados para introduzir",
+   "alternativas": {
+    "A": "as maneiras como as populações ribeirinhas utilizam os cursos d’água.",
+    "B": "a listagem de todos os possíveis usos dos cursos d’água.",
+    "C": "uma gradação dos usos dos cursos d’água conforme a sua frequência.",
+    "D": "exemplos dos múltiplos usos dos cursos d’água.",
+    "E": "a explicação do vocábulo “usos”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'Os cursos d'água possuem múltiplos usos: consumo humano, aproveitamento industrial, irrigação...', os dois-pontos introduzem exemplos desses múltiplos usos (D). A alternativa B absolutiza ('todos os possíveis usos'), C supõe uma gradação que não existe, e A restringe os usos às populações ribeirinhas, assunto de outro trecho.",
+   "conteudo_anterior": "Os dois-pontos introduzem enumeração, citação, explicação ou esclarecimento. Quando antecedidos por uma oração que menciona 'múltiplos usos' ou 'vários elementos' e seguidos de lista, introduzem exemplos ou especificação do que foi dito. Para identificar o valor, observe a relação entre o que antecede e o que segue os dois-pontos, e se a lista é exaustiva ou exemplificativa.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-8",
+   "topico": "Pontuação",
+   "enunciado": "A correção gramatical do segundo período do terceiro parágrafo do texto CG1A7-I seria mantida caso I os travessões fossem substituídos por parênteses. II fosse empregada uma vírgula logo após “engenhocas”. III fosse eliminada a vírgula após “Gorski”. Assinale a opção correta.",
+   "alternativas": {
+    "A": "Apenas o item II está certo.",
+    "B": "Apenas o item III está certo.",
+    "C": "Apenas os itens I e II estão certos.",
+    "D": "Apenas os itens I e III estão certos.",
+    "E": "Todos os itens estão certos."
+   },
+   "gabarito": "C",
+   "explicacao": "I está certo: o trecho intercalado 'e ainda estão' pode vir entre parênteses em vez de travessões. II está certo: 'engenhocas, como monjolo e roda d'água' é construção correta, com a exemplificação passando a explicativa. III está errado: a vírgula depois de 'Gorski' abre o aposto 'autora do livro [...]'; sem ela, a vírgula que fecha o aposto ficaria separando o sujeito do verbo 'afirma'.",
+   "conteudo_anterior": "Travessões e parênteses podem isolar termos intercalados, e a escolha muda apenas o destaque dado ao trecho. Vírgulas isolam apostos e exemplificações ou explicações, e é possível acrescentar ou retirar vírgulas conforme a função sintática do termo. A vírgula depois de um nome próprio intercalado ou de adjunto deslocado pode ser necessária para encerrar o trecho isolado. Analise cada proposta separadamente, considerando a função do trecho.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-9",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Mantendo-se a coerência e a correção gramatical do texto CG1A7-I, a expressão “à custa de” (segundo período do quarto parágrafo) poderia ser substituída por",
+   "alternativas": {
+    "A": "em torno de.",
+    "B": "por intermédio de.",
+    "C": "em prol de.",
+    "D": "devido os.",
+    "E": "por consequência de."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'várias cresceram à custa de seus rios', a locução indica o meio ou recurso de que as cidades se valeram para crescer (servindo-se dos rios, às expensas deles); 'por intermédio de' preserva essa ideia de meio. 'Em prol de' indica benefício, 'em torno de' indica localização, 'por consequência de' indica causa, e 'devido os' é incorreto (o certo seria 'devido aos').",
+   "conteudo_anterior": "A locução 'à custa de' significa 'às expensas de', 'por meio de' ou 'servindo-se de' (e pode ter valor de custeio ou sacrifício). Para substituí-la, procure a expressão cujo sentido seja equivalente e cuja regência e estrutura sejam compatíveis com o resto do período. Locuções como 'em prol de', 'em torno de' e 'em virtude de' têm sentidos próprios e distintos.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-10",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Cada uma das próximas opções apresenta uma proposta de reescrita para o seguinte trecho do último parágrafo do texto CG1A7-I: “acabam virando-lhes as costas”. Assinale a opção em que a proposta de reescrita apresentada mantém a correção gramatical e o sentido do texto.",
+   "alternativas": {
+    "A": "acabam inviabilizando seu uso",
+    "B": "acabam sem eles",
+    "C": "acabam ignorando-lhes",
+    "D": "acabam dando as costas à eles",
+    "E": "acabam descuidando deles"
+   },
+   "gabarito": "E",
+   "explicacao": "'Virar-lhes as costas' significa, em sentido figurado, abandonar ou desprezar os rios; 'acabam descuidando deles' mantém esse sentido e a regência correta ('descuidar de'). C erra a regência ('ignorar' é transitivo direto: 'ignorando-os'), D usa crase antes de pronome pessoal masculino ('à eles'), e A e B alteram o sentido.",
+   "conteudo_anterior": "A expressão 'virar as costas' é figurada e significa abandonar, desprezar ou deixar de dar atenção a algo. Na reescrita, é preciso manter o sentido e a correção gramatical, incluindo a regência verbal (por exemplo, 'descuidar de', 'ignorar' como transitivo direto, 'desprezar' como transitivo direto), o uso dos pronomes e da crase. Analise cada proposta quanto ao sentido e quanto à regência.",
+   "texto": "t8"
+  }
+ ]
+}

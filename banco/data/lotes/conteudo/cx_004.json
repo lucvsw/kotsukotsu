@@ -1,0 +1,798 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "Texto CB1A1-I Com o avanço científico e tecnológico ocorrido na Europa durante o Renascimento, os inventores começaram a demandar reconhecimento oficial de suas criações, a fim de impedir a imitação de seus inventos. Assim, em 1421, foi concedida ao inventor Filippo Brunelleschi, em Veneza, a primeira patente, com prazo de três anos, pela invenção de um modelo de embarcação para transportar mármore. Nesse contexto de criação de um sistema de concessão de privilégios como forma de proteção de um invento, em 1474, foi promulgado na República de Veneza o Estatuto de Veneza, garantindo ao inventor a exploração comercial do seu invento pela concessão do privilégio da invenção pelo prazo de dez anos.\n\nNo começo do século XVII, em 1623, a Inglaterra promulgou o Estatuto dos Monopólios, que consistiu na primeira base legal para concessão de patentes no país para uma invenção efetivamente nova. O estatuto contribuiu para a promulgação da Lei de Patentes de 1624, que, por sua vez, instituiu o sistema de patentes britânico. Em 1790, os Estados Unidos da América promulgaram a sua primeira lei de patentes, intitulada Patent Act, na qual era autorizada a concessão de direitos exclusivos aos inventores sobre as suas obras, estabelecendo um prazo de quatorze anos de duração. Nessa mesma conjuntura, em 1791, a França promulgou sua primeira lei de patentes, denominada Décret d’Allarde, considerada uma das principais leis publicadas durante a Revolução Francesa.\n\nNo Brasil, o príncipe regente Dom João VI promulgou o Alvará de 28 de abril de 1809, tornando o país um dos primeiros no mundo a reconhecer a proteção dos direitos do inventor, atrás apenas da República de Veneza (1474), da Inglaterra (1623), dos Estados Unidos da América (1790) e da França (1791).\n\nFlávia Romano Villa Verde et al. As invenções no Brasil contadas a partir de documentos históricos de patentes. Rio de Janeiro: Instituto Nacional da Propriedade Industrial (Brasil) – INPI, Diretoria de Patentes, Programas de Computador e Topografia de Circuitos Integrados – DIRPA, Coordenação Geral de Estudos, Projetos e Disseminação da Informação Tecnológica – CEPIT e Divisão de Documentação Patentária – DIDOC, 2023, p. 20-21 (com adaptações). Em relação às ideias do texto CB1A1-I, julgue os itens seguintes.",
+  "t1": "Texto CB1A1-II O conceito de civilização não pode ser precisamente definido, não apenas por ser um processo evolucionário, mas também por ter se manifestado de formas muito diferentes através dos tempos. Entre as civilizações antigas, havia múltiplas diferenças nas crenças religiosas, nos costumes sociais, nas formas de governo e na criação artística. Contudo, uma faceta de fundamental importância para todas elas era a tecnologia, que, em sentido mais amplo, pode significar a aplicação do conhecimento para finalidades práticas.\n\nHoje, a tecnologia é, na prática, sinônimo de ciência aplicada, mas as tecnologias básicas — tais como agricultura, construção, cerâmica, tecidos — foram originalmente empíricas e transmitidas de uma geração para outra, enquanto a ciência, no sentido de pesquisa sistemática das leis do universo, é um fenômeno relativamente recente. A tecnologia foi fundamental, já que proporcionava os recursos necessários para sociedades organizadas, e essas sociedades tornaram possíveis não apenas a divisão do trabalho — por exemplo, entre trabalhadores da terra, oleiros, marinheiros e similares —, como também um ambiente no qual puderam florescer as artes em geral, não necessárias à vida no dia a dia. A maioria dessas artes dependia de alguma espécie de suporte tecnológico: o escultor requeria ferramentas, o escritor necessitava de tinta e de papiro (ou papel, mais tarde), o dramaturgo precisava de teatros especialmente construídos.\n\nTrevor I. Williams. História das invenções: do machado de pedra às tecnologias da informação. Tradução de Cristina Antunes. Atualização e revisão de William E. Schaaf, Jr.\n\ne Arianne E. Burnette. Belo Horizonte: Gutenberg, 2009, p. 12-13 (com adaptações). Julgue os itens seguintes com base nas ideias do texto CB1A1-II.",
+  "t2": "Texto CB1A1-III Toda língua satisfaz à necessidade humana de comunicação. Embora muitas pessoas do mundo de hoje sejam tentadas a gastar mais tempo em mídias sociais do que talvez deveriam, é o impulso das trocas linguísticas que as está levando a essa situação. Não importa o quão ocupadas algumas pessoas estejam, é difícil não participarem de alguma conversa na tela à sua frente, para opinar sobre assuntos dos quais elas sabem pouco e se importam menos ainda. Seja por meio de conversas informais, da absorção de informações vindas da televisão, da discussão de jogos ou da leitura/escrita de romances, falar e escrever conecta os humanos, de modo ainda mais íntimo, em uma comunidade. Daniel Everett. Linguagem: a história da maior invenção da humanidade. Tradução de Mauricio Resende.\n\nSão Paulo: Editora Contexto, Belo Horizonte: Gutenberg, 2019, p. 12-13 (com adaptações). Julgue os itens a seguir, relativos a aspectos linguísticos do texto CB1A1-III.",
+  "t3": "Após as experiências históricas do século passado, na psicanálise, no estruturalismo lévi-straussiano, na semiologia e no pós-estruturalismo, não há mais plausibilidade para se pensar em um humano típico do século XIX. Um ser volitivo e racional, plenamente consciente de suas necessidades materiais e que age movido por suas decisões voluntariosas com a finalidade de atender a essas necessidades. Tudo muito coerente, porém ficcional. A pessoa que pensamos desde o final do século XX é bem diversa. Muito mais ambígua e inconsistente em seu agir no mundo, um agir reativo ao seu meio em confronto com suas vivências culturais. Atende a necessidades materiais e a “necessidades” simbólicas, isto é, a desejos. Pensamos a pessoa como um animal simbólico e desejante, uma estrutura movida por algo bem mais complexo do que aquela simples e plena consciência racional. Movimenta-se por algo que vai além de suas necessidades biológicas. O desejo abarca a necessidade.\n\nCada pessoa é uma entidade eminentemente simbólica, deseja por meio do simbólico. Movimenta-se por seus desejos, fala seus desejos, deseja mediante a expressão simbólica. Fala por significações desejantes. Trata-se de um ente constituído na e pela linguagem, enlaçado socialmente pela linguagem. Não uma linguagem como mera transmissão de ideias que já estariam na consciência individual. Não uma linguagem como um simples produto da mente racional e intencional que estaria meramente expressando e comunicando pensamentos que a antecedem, mas linguagem como produção, como processo de produção de ideias desejantes. Uma linguagem considerada como laço societário. Como aquilo que une um humano a outro, que os faz humanos e, assim, os torna pessoas simbólico-desejantes. São sujeitos sujeitados à linguagem. Cada pessoa fala seus desejos e se torna sujeito desses desejos que a sujeitam.\n\nCarlos Alvarez Maia. História, ciência e linguagem: o dilema do relativismo-realismo.\n\nRio de Janeiro: Mauad Editora, 2015, p. 11. Em relação às ideias e a aspectos linguísticos e textuais do texto precedente, julgue os seguintes itens.",
+  "t4": "1888 9 de janeiro Ora bem, faz hoje um ano que voltei definitivamente da Europa. O que me lembrou esta data foi, estando a beber café, o pregão de um vendedor de vassouras e espanadores: “Vai vassouras! vai espanadores!”. Costumo ouvi-lo outras manhãs, mas desta vez trouxe-me à memória o dia do desembarque, quando cheguei aposentado à minha terra, ao meu Catete, à minha língua. Era o mesmo que ouvi há um ano, em 1887, e talvez fosse a mesma boca. Durante os meus trinta e tantos anos de diplomacia algumas vezes vim ao Brasil, com licença. O mais do tempo vivi fora, em várias partes, e não foi pouco. Cuidei que não acabaria de me habituar novamente a esta outra vida de cá. Pois acabei. Certamente ainda me lembram coisas e pessoas de longe, diversões, paisagens, costumes, mas não morro de saudades por nada. Aqui estou, aqui vivo, aqui morrerei.\n\nMachado de Assis. Memorial de Aires. In: Aluizio Leite, Ana Lima Cecília, Heloisa Jahn, Rodrigo Lacerda (org.). Machado de Assis: obra completa em quatro volumes, v. 1. São Paulo: Nova Aguilar, 2015, p.1.197. Julgue os itens seguintes, com base no texto precedente.",
+  "t5": "(Cannes – 31 – maio – 1952)\n\nEm abril de 1952 embrenhei-me numa aventura singular: fui a Moscou e a outros lugares medonhos situados além da cortina de ferro exposta com vigor pela civilização cristã e ocidental. Nunca imaginei que tal coisa pudesse acontecer a um homem sedentário, resignado ao ônibus e ao bonde quando o movimento era indispensável. Absurda semelhante viagem — e quando me trataram dela, quase me zanguei. Faltavam-me recursos para realizá-la; a experiência me afirmava que não me deixariam sair do Brasil; e, para falar com franqueza, não me sentia disposto a mexer-me, abandonar a toca onde vivo. Recusei, pois, o convite, divagação insensata, julguei. Tudo aquilo era impossível. Mas uma série de acasos transformou a impossibilidade em dificuldade; esta se aplainou sem que eu tivesse feito o mínimo esforço, e achei-me em condições de percorrer terras estranhas, as malas arrumadas, os papéis em ordem, com todos os selos e carimbos. Depois de andar por cima de vários estados do meu país, tinha-me resolvido a não entrar em aviões: a morte horrível de um amigo levara-me a odiar esses aparelhos assassinos. Meses atrás, para ir a um congresso em Porto Alegre, rolara nove dias em automóvel. Tenho horror às casas desconhecidas. E falo pessimamente duas línguas estrangeiras. Estava decidido a não viajar; e, em consequência da firme decisão, encontrei-me um dia metido na encrenca voadora, o cinto amarrado, os cigarros inúteis, em obediência ao letreiro exigente aceso à porta da cabina.\n\nGraciliano Ramos. Viagem (Checoslováquia — URSS).\n\nRio de Janeiro: José Olympio, 2022, p. 9-10 (com adaptações). A respeito do texto precedente e de seus aspectos linguísticos e literários, julgue os itens a seguir.",
+  "t6": "No Itamaraty, em dependência do Serviço de Informações, opera autônoma e praticamente sem cessar o telex, espécie de bem-mandada máquina, que tiquetaqueia recebendo notícias diretas radiotelegráficas. Naquela tarde de 22 de novembro de 1963, passando por ali meu amigo o Ministro Portella, perguntou-lhe um subalterno de olhos espantados: que queria dizer “shot” em inglês? A tremenda coisa, no instante, anunciava-se já completa, ainda quente, frases e palavras golpeadas na longa tira de papel que ia adiante desenrolando-se. “Presidente Kennedy...” Susto e consternação confundiam depressa a cidade, os países, todo-o-mundo lívido. Antes que tudo, o assombro. Era uma das vezes em que, enorme, o que devia não ser possível sucede, o desproporcionado. Lembro-me que me volveram à mente outras sortes e mortes. E — por que então — a de Gandhi. Tende-se a supor que esses seres extraordinários, em fino evoluídos, almas altas, estariam além do alcanço de grosseiros desfechos. Quando, ao que parece, são, virtualmente, os que de preferência os chamam; talvez por fato de polarização, o positivo provocando sempre o negativo. De exformes zonas inferiores, onde se atrasa o Mal, medonhantes braços estariam armando a atingir o luminoso. Apenas os detêm permanentes defesas de ordem sutil; mas que, se só um momento cessam de prevalecer, permitem o inominável. Para nós a Providência é incompreendida computadora.\n\nJoão Guimarães Rosa. Os abismos e os astros. In: Ave, palavra.\n\nRio de Janeiro: Nova Fronteira, 2009, p. 69-70. Com base no texto precedente, julgue os itens subsequentes.",
+  "t7": "Há oito anos Antonio Candido nos deixou — ou pareceu deixar. No entanto, há ausências que pesam como presenças. Sua crítica continua agindo. Candido não saiu: se transformou em método, em escuta, em atenção. Em compromisso com o que ainda falta realizar. Na sua escrita não havia medo do Brasil. Havia enfrentamento. O país das desigualdades, das injunções coloniais, da dor transformada em paisagem — esse país era objeto de estudo, mas também de lamento e de luta. A crítica não era neutralidade, era trincheira. E a literatura, longe de ser luxo, era direito: o direito de experimentar o mundo para além do necessário. O direito ao supérfluo que nos humaniza. Contudo, sua grandeza não vinha só daquilo que dizia, mas de como dizia. Candido via a literatura como um fenômeno enraizado nas condições concretas da vida, mas dotado de autonomia relativa e complexidade formal. Nenhum arroubo de vaidade, nenhuma fome de autoridade. Só o ensaio, como forma tateante de pensar. Uma crítica que girava em torno do objeto, que o rodeava até que ele se revelasse por suas fissuras. Nada de fórmulas prontas, nenhuma teoria imposta como camisa de força. Apenas a disposição de escutar os textos como quem escuta um povo. Sua dialética não era ostentação, mas prática silenciosa. Estava no gesto de alternar os polos — local e universal, ordem e desordem, cultura e barbarização — não para conciliá-los, mas para mostrar que é da fricção que nasce a forma. Pensar dialeticamente, para ele, era recusar as falsas harmonias. Era compreender que os contrários não se anulam: se atravessam, se transformam, se disputam. Sua crítica era uma coreografia do conflito — um modo de pensar o Brasil sem amputar suas tensões constitutivas. Uma dialética de baixa voz, mas de alta potência. Candido não nos deu respostas. Nos deu um modo de perguntar. E é esse modo — lúcido, sereno, apaixonado — que nos falta. Não como ausência melancólica, mas como horizonte possível.\n\nGabriel Teles. Antonio Candido: oito anos de uma ausência presente.\n\nIn: Le Monde Diplomatique Brasil, ed. 216, maio/2025. Julgue os itens seguintes, com base no texto precedente.",
+  "t8": "Ao reconhecer aos povos indígenas o direito às terras que habitam, a Constituição Federal de 1988 favoreceu processos de demarcação de territórios, que continuam a ser feitos até hoje. Em todas as regiões do Brasil, as reivindicações geraram uma profusão de relatórios, laudos e pareceres, produzidos por grupos técnicos, que realizam os estudos etno-históricos, antropológicos, ambientais e cartográficos exigidos pela legislação. Em cada uma dessas iniciativas, consta um elemento em comum: os mapas. Há representações oficiais, feitas no período colonial, no Império e na República. Há desenhos feitos à mão pelos moradores ou produzidos com a ajuda de sistemas de navegação por satélite, como o GPS, e aplicativos. Por conseguinte, a cartografia vem ganhando importância na área da antropologia, em contextos como a formação de professores indígenas, a demarcação e a gestão ambiental de suas terras, a produção de laudos para a regularização fundiária.\n\nNas demarcações, tem sido fundamental a cartografia histórica, sobretudo para a análise de mapas produzidos na segunda metade do século XVIII, após a assinatura do Tratado de Madrid, que delimitou os territórios pertencentes a Portugal e Espanha na América do Sul, em 1750, afirma a historiadora Íris Kantor. \"Nesse período, os mapas foram confeccionados por expedições militares e científicas que visavam urbanizar os indígenas, além de terem facilitado a construção de fortalezas, a instalação de registros fiscais e o reconhecimento das vias de comunicação terrestres e fluviais. Hoje, a disponibilização da cartografia digital em alta resolução e a catalogação dos espécimes cartográficos permitem fazer um uso 'contracolonial' desses suportes de informação geográfica bidimensionais\", afirma. Além disso, o uso dos mapas históricos exige conhecimentos variados. Eles são classificados segundo critérios como o suporte material, a linguagem gráfica e o público destinatário. Na elaboração dos laudos técnicos, a presença ou ausência de topônimos nos mapas possibilita a reconstituição das sucessivas formas de ocupação de uma área geográfica, considerando-se ainda as famílias de mapas da região. Esse método requer o conhecimento da história das línguas indígenas e suas interações com as línguas dos colonizadores.\n\nDiego Viana. <b>Quando o mapa é o território.</b>\n\n<i>In</i>: <b>Pesquisa FAPESP</b>, maio 2023, ano 24, n. 327, p. 74-79 (com adaptações).\n\nEm relação às ideias e a aspectos linguísticos e textuais do texto precedente, julgue os itens seguintes.",
+  "t9": "Carta LXV\n\nAo padre provincial do Brasil 1654\n\nCom esta frota partimos pelo rio Tocantins, aproveitando-nos da enchente da maré, que só até aqui nos acompanhou, prometendo-nos muita felicidade na jornada. (...) À meia noite fizemos <i>pabóca</i>, que é a frase com que cá se chama o partir, corrompendo a palavra da terra, e nos dias seguintes passamos às praias da viração. Parecerá que se chamam assim por correr nelas vento fresco; mas a razão por que os portugueses lhe deram este nome é a que direi a V. Rev.ma. Nos meses de outubro e novembro, saem do mar e do rio do Pará grande quantidade de tartarugas, que vêm criar nos areais de algumas ilhas que pelo meio deste Tocantins estão lançadas. (...) A estas mesmas praias vem, no seu tempo, quase todo o Pará a fazer a pesca das tartarugas. (...) A carne é como a de carneiro, e se fazem dela os mesmos guisados, que mais parecem de carne que de pescado. Os ovos são como os de galinha na cor, e quase no sabor, a casca, mais branca, e de figura diferente, porque são redondos (...); e o modo como se faz esta pesca requer mais notícia que indústria, pela muita cautela e pouca resistência das tartarugas. Quando vêm a desembarcar nestas praias, trazem diante duas, como sentinelas, que vêm a espiar com muita pausa; logo depois destas, com bom espaço vêm oito ou dez, como descobridores do campo, e depois delas, em maior distância, vem todo o exército das tartarugas, que consta de muito milhares. Se as primeiras e as segundas sentem algum rumor, voltam para trás, e todas se somem num momento: por isso os que vêm à pesca se escondem todos atrás dos matos e esperam de emboscada com grande quietação e silêncio. Saem, pois, as duas primeiras espias, passeiam de alto a baixo toda a praia, e como estas acham o campo livre, saem também as da vanguarda, e fazem muito devagar a mesma vigia e, como dão a campanha por segura, entram à água e voltam, e depois dela sai toda a multidão do exército com os escudos às costas, e começam a cobrir as praias e correr em grande tropel para o mais alto delas. Aplica-se cada uma a fazer sua cova, e, quando já não saem mais e estão entretidas umas no trabalho, outras já na dor daquela ocupação, rebentam então os pescadores da emboscada, tomam a parte da praia e, remetendo as tartarugas, não fazem mais que ir virando e deixando, porque em estando viradas de costas não se podem mais bulir, e por isso estas praias e estas tartarugas se chamam de viração (...).\n\nAntônio Vieira. <b>Cartas</b>. V. 1, São Paulo: Globo, p. 277-279.\n\nA respeito do texto precedente e de seus aspectos linguísticos e literários, julgue os itens a seguir.",
+  "t10": "Ainda antes do dia de São José, o prefeito inaugurou a escola, que teve a construção — com telhas de cerâmica que nenhuma casa de trabalhador poderia ter — concluída no verão. O prédio recebeu o nome de Antônio Peixoto, pai dos Peixoto. Homem que, diziam, foi proprietário da fazenda, mas nunca havia posto os pés ali. Todos os moradores estiveram presentes à inauguração: as mulheres de lenço na cabeça; os homens de chapéu e enxada na mão; as crianças rindo da novidade, um pequeno prédio de três salas, e sem o tal banheiro que ninguém tinha mesmo. Da família Peixoto se fez presente também a irmã mais velha, que nunca havia visto por ali. (...) Quando retiraram o papel que cobria a placa com o nome de seu pai falecido, ela quase caiu, num choro convulsivo que fez com que seus irmãos a amparassem para que não desabasse de vez no chão. Nenhuma palavra de agradecimento a meu pai, que, na noite em que celebrava o jerê de santa Bárbara, havia pedido, quase ordenado, o cumprimento da promessa de construção da escola feita à santa no passado. Mas ele estava lá, em pé, um dos primeiros da audiência, segurando a mão de Domingas, e ao lado de minha mãe, com o rosto satisfeito. Pouco importava, poderia ver em seu semblante a luta que havia travado com as forças da encantada santa Bárbara para que tivéssemos um destino diferente do seu, para que não fôssemos analfabetos. Meu pai não sabia nem mesmo assinar o nome, e fez o que estava ao seu alcance para trazer uma escola para a fazenda, para que aprendêssemos letra e matemática.\n\nItamar Vieira Júnior. Torto arado. São Paulo: Todavia, 2018, p. 95-96. Julgue os itens que se seguem, em relação ao texto precedente."
+ },
+ "questoes": [
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que a Europa foi o berço das primeiras invenções científicas e tecnológicas, as quais demandaram reconhecimento e proteção para impedir sua apropriação e imitação.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz apenas que, com o avanço científico e tecnológico na Europa durante o Renascimento, os inventores passaram a demandar reconhecimento oficial de suas criações. Não afirma nem permite concluir que a Europa tenha sido o berço das primeiras invenções científicas e tecnológicas. O item extrapola o texto, por isso está errado.",
+   "conteudo_anterior": "Em interpretação de texto, não se podem tomar como afirmados fatos que o texto apenas sugere ou pressupõe. A questão exige distinguir o que o texto diz (por exemplo, que, no Renascimento, os inventores passaram a demandar reconhecimento) de ideias externas, como atribuir o pioneirismo das invenções a certa região.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-12",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, meio século depois de ter sido concedida, em Veneza, a primeira patente, foi promulgado o Estatuto de Veneza, que conferiu ao inventor o direito de explorar comercialmente a sua invenção por meio da concessão do privilégio dessa invenção por dez anos.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "A primeira patente foi concedida em 1421 e o Estatuto de Veneza foi promulgado em 1474, que garantiu ao inventor a exploração comercial do invento pela concessão do privilégio por dez anos. O conteúdo do item reproduz o texto, mas o intervalo real é de 53 anos, e a expressão 'meio século' é aproximada, o que pode ter gerado divergência e motivado a anulação.",
+   "conteudo_anterior": "As patentes são direitos de exclusividade concedidos pelo Estado a inventores por prazo determinado. A literatura costuma indicar que as primeiras concessões ocorreram na Itália renascentista e que o Estatuto Veneziano de 1474 é considerado a primeira lei de patentes. Em interpretação, é preciso conferir datas, intervalos e prazos mencionados no texto, incluindo a conta entre eles.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-13",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conforme as informações do texto, a lei de patentes britânica, promulgada em 1624, instituiu o sistema de patentes inglês em substituição ao Estatuto dos Monopólios de 1623, que, até então, constituía a base legal de concessão de patentes na Inglaterra.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que o Estatuto dos Monopólios, de 1623, foi a primeira base legal para patentes na Inglaterra e 'contribuiu para a promulgação da Lei de Patentes de 1624', que instituiu o sistema britânico. Em nenhum momento diz que a lei de 1624 substituiu o estatuto; a relação descrita é de contribuição, não de substituição. Item errado.",
+   "conteudo_anterior": "Em textos históricos, é preciso distinguir a relação entre fatos que o texto estabelece (sucessão cronológica, influência, substituição) de relações que o leitor supõe. Dizer que uma norma contribuiu para a criação de outra é diferente de dizer que a substituiu. Confira os verbos usados para relacionar as normas.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-14",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Da leitura do texto conclui-se que a promulgação do Alvará de 28 de abril de 1809 colocou o Brasil em sintonia com um movimento de reconhecimento da proteção dos direitos dos inventores.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto narra uma sequência de países que passaram a proteger os direitos dos inventores (Veneza, Inglaterra, EUA, França) e afirma que o Alvará de 1809 tornou o Brasil 'um dos primeiros no mundo' a reconhecer essa proteção, atrás apenas desses países. Logo, é legítimo concluir que o alvará pôs o Brasil em sintonia com esse movimento. Item certo.",
+   "conteudo_anterior": "Em interpretação, uma conclusão sobre pioneirismo ou posição de um país numa sequência histórica depende da ordem em que o texto apresenta os fatos e dos marcadores usados (\"atrás apenas de\", \"um dos primeiros\"). Identifique quais países ou normas são citados e o que o texto afirma sobre o lugar do Brasil nessa sequência.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-15",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se da leitura do texto que os Estados Unidos da América e a França promulgaram suas respectivas leis de patentes na mesma época e com o mesmo teor, tendo garantido aos inventores a exclusividade na exploração comercial de suas criações por um período de quatorze anos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que o Patent Act dos EUA (1790) autorizava direitos exclusivos aos inventores por quatorze anos e que a França promulgou sua lei em 1791, 'nessa mesma conjuntura'. Nada é dito sobre o teor da lei francesa nem sobre seu prazo, de modo que afirmar que ambas tinham o mesmo conteúdo e o mesmo prazo extrapola o texto. Item errado.",
+   "conteudo_anterior": "Em interpretação de texto, é importante conferir cada informação do item (datas, países, prazos, conteúdo das leis) com o que o texto efetivamente afirma. Quando o texto trata de duas normas em contextos semelhantes, atribuir a ambas as mesmas características só é possível se isso aparecer no texto. Comparações exigem apoio textual.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-16",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "O predomínio do emprego do pretérito perfeito do indicativo no texto justifica-se pela apresentação de uma série de eventos que ocorreram e se concluíram antes do processo de produção do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto é um relato histórico de fatos datados (1421, 1474, 1623, 1790, 1809), expressos sobretudo no pretérito perfeito: 'foi concedida', 'foi promulgado', 'promulgou', 'contribuiu', 'instituiu'. Esse tempo indica ações pontuais, iniciadas e concluídas antes do momento da enunciação, o que justifica seu predomínio. Item certo.",
+   "conteudo_anterior": "O pretérito perfeito do indicativo expressa fato passado concluído, enquanto o pretérito imperfeito expressa fato passado em desenvolvimento, habitual ou sem marca de conclusão. Textos de narração histórica costumam usar o perfeito para expor sequência de eventos datados. Para justificar o uso de um tempo verbal, observe o tipo de fato que o texto relata.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-17",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "A inserção da preposição por após o verbo “demandar” (primeiro período do texto) seria gramaticalmente correta, sem prejuízo dos sentidos originais, dada a regência variável desse verbo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'os inventores começaram a demandar reconhecimento oficial', o verbo 'demandar' tem o sentido de exigir, requerer, e é transitivo direto segundo a norma-padrão. A construção 'demandar por', embora frequente no uso coloquial, não é abonada pela norma, e o verbo não tem a regência variável alegada no item. Item errado.",
+   "conteudo_anterior": "Na norma-padrão, o verbo \"demandar\", no sentido de exigir ou requerer, é transitivo direto (\"demandar reconhecimento\"). A regência de alguns verbos varia conforme o sentido, e o uso de preposição que não faz parte da regência abonada pela gramática normativa é desvio, ainda que corrente na fala. Em questões de regência, identifique o sentido do verbo no contexto.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-18",
+   "topico": "Termos da oração",
+   "enunciado": "No segundo período do primeiro parágrafo, o segmento “a primeira patente” funciona como complemento direto da locução verbal “foi concedida”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'foi concedida ao inventor Filippo Brunelleschi [...] a primeira patente', a locução 'foi concedida' está na voz passiva analítica. Nessa construção, 'a primeira patente' é o sujeito paciente (posposto), com o qual o particípio concorda no feminino singular. Locução na voz passiva não tem complemento direto; o termo 'ao inventor' é o objeto indireto. Item errado.",
+   "conteudo_anterior": "Na voz passiva analítica (\"ser\" + particípio), o termo que sofre a ação é o sujeito paciente, e o particípio concorda com ele em gênero e número. O sujeito pode vir depois do verbo (sujeito posposto). Complemento direto é termo que completa verbo transitivo direto na voz ativa. Para classificar um termo, identifique a voz verbal e a concordância.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-19",
+   "topico": "Pontuação",
+   "enunciado": "Haveria prejuízo à correção gramatical do texto caso fosse inserida vírgula imediatamente após a expressão “República de Veneza” (terceiro período do primeiro parágrafo).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No trecho 'foi promulgado na República de Veneza o Estatuto de Veneza', 'o Estatuto de Veneza' é o sujeito posposto da locução 'foi promulgado'. Uma vírgula logo após 'República de Veneza' isolaria o sujeito do restante da oração, separando sujeito e verbo, o que a norma não admite. Item certo.",
+   "conteudo_anterior": "Não se separa por vírgula o sujeito do verbo, mesmo quando o sujeito está posposto. Em \"foi promulgado na República de Veneza o Estatuto de Veneza\", o sujeito está depois do verbo e do adjunto adverbial. Para analisar a pontuação, identifique sujeito, verbo e adjuntos e verifique se a vírgula separaria termos que não admitem separação.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-20",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Sem prejuízo da correção gramatical ou do sentido original do texto, o terceiro parágrafo poderia ser reescrito da seguinte forma: No Brasil, promulgou-se o Alvará de 28 de abril de 1809 por Dom João VI, o príncipe regente, tornando o Brasil um dos primeiros países do mundo a reconhecer a proteção dos direitos do inventor, seguido apenas pela República de Veneza (1474), pela Inglaterra (1623), pelos Estados Unidos da América (1790) e pela França (1791).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No original, o Brasil está 'atrás apenas' de Veneza, Inglaterra, EUA e França, ou seja, esses países reconheceram a proteção antes dele. Na reescrita, o Brasil aparece 'seguido apenas' por esses países, o que inverte a cronologia e sugere que eles vieram depois. A alteração prejudica o sentido original. Item errado.",
+   "conteudo_anterior": "Em reescritas, expressões como \"atrás apenas de\" e \"seguido apenas por\" indicam posições opostas numa ordem cronológica ou hierárquica: a primeira indica que outros vieram antes; a segunda, que outros vieram depois. Também é preciso verificar voz verbal, agente da passiva e coerência da sequência de datas e países.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-21",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No terceiro período do segundo parágrafo, a forma verbal “promulgaram” poderia ser substituída por promulgou, sem prejuízo da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito 'os Estados Unidos da América' é um nome próprio de forma plural precedido de artigo plural. Nesse caso, a norma exige verbo no plural ('promulgaram'); o singular só seria possível sem artigo ('Estados Unidos promulgou'). A substituição por 'promulgou' prejudicaria a correção. Item errado.",
+   "conteudo_anterior": "Nomes próprios no plural, como \"Estados Unidos\", têm concordância que depende do artigo: com artigo plural (\"os Estados Unidos\"), o verbo vai para o plural; sem artigo, o verbo pode ficar no singular. Em substituições de formas verbais, verifique sempre o núcleo do sujeito e sua flexão. Nomes de países no plural seguem essa regra.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-22",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o expresso no texto, a despeito das diferenças entre as sociedades antigas, a tecnologia era um elemento importante para todas elas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que havia múltiplas diferenças entre as civilizações antigas e, com 'Contudo', acrescenta que 'uma faceta de fundamental importância para todas elas era a tecnologia'. A paráfrase 'a despeito das diferenças [...] a tecnologia era um elemento importante para todas elas' reproduz fielmente essa ideia. Item certo.",
+   "conteudo_anterior": "Em interpretação, expressões como \"a despeito de\", \"apesar de\" e \"contudo\" indicam contraste ou concessão: reconhecem diferenças, mas afirmam algo que se mantém. Para checar uma paráfrase, identifique a ideia comum que o texto atribui aos elementos comparados e confira se a reformulação mantém essa relação.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-23",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, destacam-se duas concepções diferentes de tecnologia: a tecnologia como ciência empírica e oral (que floresceu nas civilizações antigas) e a tecnologia como ciência aplicada (que floresceu nas civilizações modernas).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto contrapõe a tecnologia atual, sinônimo de ciência aplicada, às tecnologias básicas, que 'foram originalmente empíricas e transmitidas de uma geração para outra', ressaltando que a ciência é um fenômeno relativamente recente. Assim, as tecnologias antigas não são apresentadas como 'ciência empírica e oral', e o texto não menciona oralidade nem divide as concepções entre civilizações antigas e modernas. Item errado.",
+   "conteudo_anterior": "Em interpretação, ao comparar duas concepções de um conceito, é preciso verificar quais concepções o texto realmente contrapõe e a quais épocas as associa. O texto pode opor a tecnologia atual (ligada à ciência aplicada) a tecnologias anteriores de base empírica. Confira como cada tipo é descrito e em que época o texto o situa.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-24",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conforme expresso no texto, não é possível apresentar de modo uno e preciso o conceito de civilização porque tal concepção é, por natureza, evolucionária, e também porque sofre influência de questões religiosas, sociais, políticas e artísticas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o texto, o conceito de civilização não pode ser definido com precisão porque é um processo evolucionário e porque se manifestou de formas muito diferentes através dos tempos. As diferenças religiosas, sociais, políticas e artísticas são citadas como exemplos dessas variações entre civilizações antigas, não como influências que impediriam a definição. O item troca a segunda causa. Item errado.",
+   "conteudo_anterior": "Em interpretação, atente para os motivos que o texto apresenta para um fenômeno e para a diferença entre razões e exemplos. Quando o autor dá exemplos de uma diversidade, isso é diferente de apresentá-los como causa de determinado fato. Identifique no texto o que é razão e o que é ilustração.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-25",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto, graças à tecnologia, as sociedades organizadas criaram as condições para que as artes em geral pudessem se desenvolver.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que a tecnologia 'proporcionava os recursos necessários para sociedades organizadas' e que essas sociedades tornaram possível 'um ambiente no qual puderam florescer as artes em geral'. A cadeia causal do item (graças à tecnologia, as sociedades organizadas criaram condições para o desenvolvimento das artes) corresponde ao texto. Item certo.",
+   "conteudo_anterior": "Em interpretação, cadeias de causa e consequência precisam ser reconstruídas a partir do texto: A permite B, e B possibilita C. O verbo \"proporcionar\", o verbo \"tornar possível\" e expressões de ambiente favorável indicam relações de condição. Confira se a cadeia do item corresponde à que o texto estabelece.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-26",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Nas orações em que ocorrem, os vocábulos “precisamente” (primeiro período do texto) e “especialmente” (último período do texto) significam, respectivamente, de modo preciso e de modo especial, podendo ser deslocados para após o termo que modificam, sem prejuízo gramatical ou interpretativo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Precisamente' significa 'de modo preciso' e pode ser deslocado ('não pode ser definido precisamente'). Já em 'teatros especialmente construídos', 'especialmente' tem o sentido de 'especificamente, para esse fim', e não 'de modo especial' (com capricho ou distinção). Como a equivalência proposta falha para um dos advérbios, o item está errado.",
+   "conteudo_anterior": "Advérbios em \"-mente\" nem sempre têm o mesmo sentido em todos os contextos, e sua mobilidade na frase depende do que modificam. \"Especialmente\" pode significar \"de modo especial\" ou \"especificamente, para determinado fim\". Em questões, observe o sentido no contexto e se o deslocamento do advérbio mantém a relação sintática e semântica.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-27",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No primeiro período do texto, o conectivo “mas também” confere sentido aditivo à oração que introduz, de modo que são complementares entre si as informações veiculadas no trecho “não apenas por ser um processo evolucionário, mas também por ter se manifestado de formas muito diferentes através dos tempos”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A estrutura correlativa 'não apenas... mas também' tem valor aditivo: soma duas razões que se complementam para explicar por que o conceito de civilização não pode ser definido com precisão (ser um processo evolucionário e ter se manifestado de formas diferentes). Não há oposição entre as informações, apesar do 'mas'. Item certo.",
+   "conteudo_anterior": "A estrutura correlativa \"não apenas... mas também\" tem valor aditivo: soma duas informações, geralmente em gradação, e ambas são tomadas como válidas. Outras correlativas são \"tanto... quanto\" e \"não só... como também\". Para classificar o conectivo, identifique a relação entre as orações que ele liga.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-28",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No segundo período do primeiro parágrafo, a substituição de “havia” por existia manteria os sentidos do texto, mas prejudicaria a sua correção gramatical.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'havia múltiplas diferenças', o verbo 'haver' no sentido de existir é impessoal e fica no singular, sendo 'múltiplas diferenças' seu objeto direto. Já 'existir' é pessoal e concorda com o sujeito, de modo que a forma correta seria 'existiam múltiplas diferenças'. Com 'existia', mantém-se o sentido, mas a concordância fica incorreta. Item certo.",
+   "conteudo_anterior": "\"Haver\" no sentido de existir é impessoal (não tem sujeito) e fica na terceira pessoa do singular; \"existir\" é verbo pessoal e concorda com o sujeito. Por isso, ao trocar \"haver\" por \"existir\", é preciso adequar a concordância. Substituições verbais devem considerar sentido e flexão.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-29",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No segundo parágrafo, a flexão de plural no termo “possíveis” (segundo período) justifica-se por sua concordância com “essas sociedades”, que é o sujeito da oração.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'essas sociedades tornaram possíveis não apenas a divisão do trabalho [...] como também um ambiente', o adjetivo 'possíveis' é predicativo do objeto direto composto 'a divisão do trabalho' e 'um ambiente'. O plural decorre da concordância com esse objeto composto, e não com o sujeito 'essas sociedades'. Item errado.",
+   "conteudo_anterior": "O adjetivo concorda em gênero e número com o termo a que se refere. Adjetivos predicativos do objeto concordam com o objeto, que pode ser composto. Para analisar a concordância, identifique a função do termo no período (sujeito, objeto, adjunto) e a que substantivo o adjetivo se liga.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-30",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No segundo parágrafo, a oração introduzida por “já que” (segundo período) denota a razão que justifica a afirmação contida na oração imediatamente anterior.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'A tecnologia foi fundamental, já que proporcionava os recursos necessários para sociedades organizadas', a locução 'já que' introduz a causa ou razão que justifica a afirmação anterior, de que a tecnologia foi fundamental. Equivale a 'porque' ou 'visto que'. Item certo.",
+   "conteudo_anterior": "\"Já que\" é locução conjuntiva subordinativa causal, equivalente a \"visto que\", \"uma vez que\" e \"porque\". Introduz a razão ou o motivo do que se afirma na oração principal. Para classificar um conectivo, identifique a relação lógica que ele estabelece entre as orações (causa, consequência, condição, concessão, finalidade).",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-31",
+   "topico": "Coesão e coerência",
+   "enunciado": "Após a forma verbal “deveriam” (segundo período), está elíptico o verbo tentar.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho 'sejam tentadas a gastar mais tempo em mídias sociais do que talvez deveriam', a comparação recai sobre o tempo gasto: as pessoas gastam mais tempo do que deveriam gastar. O verbo elíptico após 'deveriam' é, portanto, 'gastar', e não 'tentar', que nem aparece no texto nessa forma. Item errado.",
+   "conteudo_anterior": "A elipse é a omissão de um termo que pode ser recuperado pelo contexto. Em comparações com \"do que\", costuma-se omitir o verbo da segunda parte quando é o mesmo da primeira ou está implícito. Para descobrir o verbo elíptico, reconstitua a oração completa e veja qual verbo faz sentido com o complemento da comparação.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-32",
+   "topico": "Colocação pronominal",
+   "enunciado": "No trecho “é o impulso das trocas linguísticas que as está levando a essa situação” (segundo período), seria gramaticalmente correta a colocação da forma pronominal “as” em ênclise à forma de gerúndio “levando” — levando-as.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na locução verbal 'está levando', o pronome átono pode ficar antes do auxiliar ('que as está levando') ou depois do verbo principal no gerúndio ('que está levando-as'). A presença do pronome relativo 'que' atrai o pronome para junto do auxiliar, mas a gramática tradicional admite a ênclise ao gerúndio na locução, pois o pronome se liga ao verbo principal. Item certo.",
+   "conteudo_anterior": "Em locuções verbais com verbo no gerúndio ou infinitivo, o pronome oblíquo átono pode, em geral, ficar antes do auxiliar, depois do auxiliar (ênclise ao auxiliar) ou depois do verbo principal, desde que não haja fator de próclise. Palavras atrativas, como o pronome relativo \"que\", exigem a próclise ao auxiliar, mas a ênclise ao verbo principal no gerúndio ou no infinitivo é admitida por muitos gramáticos.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-33",
+   "topico": "Crase",
+   "enunciado": "No segmento “a essa situação” (segundo período), poderia ser corretamente inserido o acento indicativo de crase no vocábulo “a”, em razão da presença do pronome “essa”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'levando a essa situação', o 'a' é apenas preposição exigida por 'levar'. Os pronomes demonstrativos 'essa', 'esse', 'esta' e 'este' não admitem artigo, de modo que não há fusão de preposição com artigo e o acento grave é proibido. A crase com demonstrativos só ocorre com 'aquele(s)', 'aquela(s)' e 'aquilo'. Item errado.",
+   "conteudo_anterior": "A crase é a fusão da preposição \"a\" com o artigo definido feminino. Em regra, não ocorre diante de pronomes demonstrativos como \"este\", \"esse\", \"essa\" e \"aquele\" pois eles não admitem artigo, nem diante de verbos e de palavras masculinas. Já diante de \"aquele(s)\", \"aquela(s)\" e \"aquilo\" pode haver crase, porque a preposição se funde com o \"a\" inicial desses pronomes.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-34",
+   "topico": "Termos da oração",
+   "enunciado": "Os termos preposicionados “à necessidade” (primeiro período), “na tela” (terceiro período) e “de romances” (quarto período) desempenham diferentes funções sintáticas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'À necessidade' é objeto indireto de 'satisfaz' (satisfazer a algo). 'Na tela' indica a localização da conversa, funcionando como adjunto (adverbial de lugar ou adnominal de 'conversa'). 'De romances' é complemento nominal de 'leitura/escrita', pois indica o alvo da ação expressa pelos substantivos. As três funções são diferentes. Item certo.",
+   "conteudo_anterior": "Termos preposicionados podem ter funções sintáticas variadas: objeto indireto (complemento verbal), complemento nominal (completa o sentido de nome), adjunto adnominal (caracteriza substantivo) e adjunto adverbial (indica circunstância). Para classificar, identifique o termo ao qual a expressão se liga e se ela completa o sentido desse termo ou apenas o caracteriza ou situa.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-INPI_23-930_INPI_CB1_01-35",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "As orações “o quão ocupadas algumas pessoas estejam” e “não participarem de alguma conversa na tela à sua frente”, no terceiro período, são ambas orações que exercem a função de sujeito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Não importa o quão ocupadas algumas pessoas estejam', a oração 'o quão ocupadas algumas pessoas estejam' é o sujeito de 'importa' (o que não importa?). Em 'é difícil não participarem de alguma conversa', a oração reduzida de infinitivo 'não participarem...' é o sujeito da expressão 'é difícil'. Ambas são subordinadas substantivas subjetivas. Item certo.",
+   "conteudo_anterior": "Orações subordinadas substantivas subjetivas exercem a função de sujeito de outra oração, e podem ser reduzidas de infinitivo. Para identificar a função de uma oração substantiva, pergunte \"o que?\" ao verbo da oração principal. Verbos como \"importar\", \"convir\" e expressões como \"é difícil\" costumam ter oração como sujeito.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-8",
+   "topico": "Termos da oração",
+   "enunciado": "No antepenúltimo período do segundo parágrafo, “humanos” e “pessoas simbólico-desejantes” exercem, nas orações em que se inserem, a mesma função sintática.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O antepenúltimo período do segundo parágrafo é 'Como aquilo que une um humano a outro, que os faz humanos e, assim, os torna pessoas simbólico-desejantes'. Nas orações 'que os faz humanos' e 'os torna pessoas simbólico-desejantes', o pronome 'os' é objeto direto e os termos 'humanos' e 'pessoas simbólico-desejantes' atribuem-lhe uma qualidade, funcionando ambos como predicativo do objeto. Item certo.",
+   "conteudo_anterior": "Em orações como \"o torna pessoas\", o pronome oblíquo átono \"o/os\" é objeto direto, e o termo seguinte funciona como predicativo do objeto, ao atribuir característica ao objeto direto. Para comparar funções sintáticas de termos em orações diferentes, identifique o verbo de cada oração, o tipo de complemento e a relação entre os termos.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-9",
+   "topico": "Termos da oração",
+   "enunciado": "No segundo parágrafo, está elíptico o sujeito das orações “Fala por significações desejantes” e “Trata-se de um ente constituído na e pela linguagem”, sendo o sujeito de referência de ambas o termo “Cada pessoa”, que introduz o parágrafo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Fala por significações desejantes', o sujeito é de fato elíptico e retoma 'Cada pessoa'. Já 'Trata-se de um ente constituído na e pela linguagem' é construção impessoal: o verbo transitivo indireto 'tratar' com o 'se' índice de indeterminação não tem sujeito expresso nem elíptico, e por isso fica sempre no singular. O item erra ao atribuir sujeito elíptico às duas orações.",
+   "conteudo_anterior": "O sujeito elíptico é recuperado pelo contexto e pela concordância do verbo. Já a construção com verbo transitivo indireto e o pronome \"se\" (índice de indeterminação do sujeito), como \"trata-se de\", é impessoal, e o verbo fica na terceira pessoa do singular. Para analisar o sujeito de cada oração, identifique o verbo, sua regência e o papel do \"se\".",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-10",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se do texto que a imagem associada ao ser humano do século XIX é essencialmente diversa da imagem associada ao ser humano desde o final do século XX, período em que ele deixa de preocupar-se com o mundo material ao seu redor.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto opõe o humano típico do século XIX, racional e consciente de suas necessidades materiais, à pessoa pensada desde o final do século XX, ambígua e movida por desejos. Mas afirma que essa pessoa 'Atende a necessidades materiais e a necessidades simbólicas' e que 'O desejo abarca a necessidade'. Logo, ela não deixa de se preocupar com o mundo material, e o item está errado.",
+   "conteudo_anterior": "Em interpretação de texto, comparações entre concepções (de ser humano, de pessoa, de sociedade) exigem identificar o que o texto afirma em cada polo e o que se mantém entre eles. Contrastes podem ser parciais: uma concepção pode acrescentar elementos à outra sem negar tudo o que ela afirmava. Confira o que o texto diz sobre necessidades materiais e simbólicas.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-11",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Em suas ocorrências no sexto período do segundo parágrafo, o vocábulo “que” classifica-se como pronome relativo e funciona, assim como o vocábulo “a”, em “a antecedem”, como elemento de coesão referencial.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No sexto período do segundo parágrafo, os dois 'que' ('que estaria meramente expressando' e 'que a antecedem') são pronomes relativos: retomam, respectivamente, o termo anterior ('mente racional e intencional' ou 'produto') e 'pensamentos', introduzindo orações adjetivas. O 'a' em 'a antecedem' é pronome oblíquo átono que retoma 'linguagem' (ou 'mente'). Todos funcionam como elementos de coesão referencial. Item certo.",
+   "conteudo_anterior": "\"Que\" pode ser pronome relativo (retoma um antecedente e exerce função sintática na oração subordinada), conjunção integrante ou conjunção em comparações. O pronome relativo é elemento de coesão referencial, pois remete a um termo anterior; o pronome oblíquo \"a\" também retoma um termo mencionado. Para classificar, tente substituir \"que\" por \"o qual\" e veja se há um antecedente.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-12",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, a linguagem é tratada como elemento com função mais abrangente que a de mera transmissão de ideias ou de expressão e comunicação de pensamentos, pois está envolvida na própria construção de desejos e pensamentos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto nega que a linguagem seja 'mera transmissão de ideias' ou 'simples produto da mente' que expressa pensamentos anteriores a ela, e a define como 'produção, como processo de produção de ideias desejantes' e como laço societário. Atribui-lhe, portanto, função mais abrangente, ligada à própria construção de desejos e pensamentos. Item certo.",
+   "conteudo_anterior": "Em interpretação, pergunte qual a concepção de linguagem defendida pelo texto e em contraste com que visão tradicional ela é apresentada. A linguagem pode ser vista como mero instrumento de comunicação de ideias prontas ou como atividade que participa da constituição do pensamento e do desejo. Compare esses sentidos com o item.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-13",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No último período do texto, o autor enfatiza a capacidade que tem o ser humano de expressar o objeto de seu desejo e destaca como esse seu desejo o aprisiona.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "O último período, 'Cada pessoa fala seus desejos e se torna sujeito desses desejos que a sujeitam', joga com o duplo sentido de 'sujeito' (agente e submetido). Pode-se ler que o autor destaca a expressão dos desejos e a sujeição da pessoa a eles, mas a ideia de 'expressar o objeto de seu desejo' e de 'aprisionamento' é formulação discutível, o que pode explicar a anulação.",
+   "conteudo_anterior": "\"Sujeito\" é palavra com mais de um sentido: pode indicar o agente, o protagonista, ou aquele que está sujeito, submetido a algo. Jogos de palavras desse tipo permitem leituras diferentes do mesmo trecho. Em interpretação, é preciso identificar o que o texto afirma e se uma leitura específica do item decorre do texto ou apenas é uma entre outras possíveis.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-14",
+   "topico": "Coesão e coerência",
+   "enunciado": "No quinto e sexto períodos do segundo parágrafo, a repetição do trecho “Não uma linguagem como” é recurso usado para reforçar que a linguagem de um ente “enlaçado socialmente pela linguagem” (quarto período do segundo parágrafo) é diferente da linguagem do homem “que age movido por suas decisões voluntariosas com a finalidade de atender a essas necessidades”, mencionado no segundo período do primeiro parágrafo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A repetição de 'Não uma linguagem como' nos quinto e sexto períodos nega, com ênfase, a concepção de linguagem como mera transmissão de ideias da consciência ou produto da mente racional e intencional. Essa concepção corresponde ao humano do século XIX, 'volitivo e racional', que age movido por decisões voluntariosas, descrito no primeiro parágrafo. Assim, o recurso reforça a diferença entre essa visão e a linguagem do ente 'enlaçado socialmente pela linguagem'. Item certo.",
+   "conteudo_anterior": "A repetição de um segmento no início de períodos consecutivos (anáfora retórica) é recurso de ênfase e de coesão, que destaca um ponto defendido pelo autor. Para analisar o efeito, identifique o que o segmento repetido nega ou afirma e a que concepções ou grupos o texto se refere em outros trechos.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-15",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "A expressão “a mesma boca” (quarto período) desfaz a ambiguidade quanto ao referente do pronome átono em “Costumo ouvi-lo outras manhãs” (terceiro período) e da expressão “o mesmo” em “o mesmo que ouvi há um ano” (quarto período) — que pode ser interpretado como “o pregão” ou “um vendedor de vassouras e espanadores” (ambos no segundo período).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Costumo ouvi-lo' e 'Era o mesmo que ouvi há um ano', tanto o pronome 'lo' quanto 'o mesmo' poderiam retomar 'o pregão' ou 'um vendedor'. Ao acrescentar 'e talvez fosse a mesma boca', o narrador refere-se separadamente ao vendedor (a 'boca'), o que mostra que 'o mesmo' e, por extensão, 'lo' retomam o pregão. A expressão desfaz, assim, a ambiguidade. Item certo.",
+   "conteudo_anterior": "Para identificar o referente de pronomes e expressões como \"o mesmo\", é preciso verificar a concordância e os termos que podem ser retomados. A ambiguidade ocorre quando um pronome pode se referir a mais de um termo. Expressões como \"a mesma boca\" podem especificar um dos referentes e, assim, eliminar ou manter a dúvida. Analise a quais termos cada expressão remete.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-16",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "As entradas indicativas de datas, o foco narrativo na primeira pessoa do singular e a ausência de termos figurativos são evidências de que os fatos narrados resultam de memórias factuais, o que caracteriza o texto como não ficcional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O trecho é do romance 'Memorial de Aires', de Machado de Assis, escrito na forma de diário do conselheiro Aires, personagem fictício. Datas e narração em primeira pessoa são marcas do gênero diário, adotado como forma literária, e não provam que se trate de memória factual. Além disso, há termos figurados, como 'a mesma boca' (metonímia do vendedor) e 'não morro de saudades'. Item errado.",
+   "conteudo_anterior": "Nos romances em forma de diário, datas e narração em primeira pessoa são recursos de gênero, e a ficcionalidade depende do autor e do personagem, não só da forma. Para classificar um texto como ficcional ou não, vale considerar quem é o narrador, o projeto literário da obra e o uso de linguagem figurada, como metáforas e metonímias.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-17",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O “vendedor de vassouras e espanadores” (segundo período) é personagem que compõe o campo semântico estabelecido pelo narrador em “minha terra (...) meu Catete (...) minha língua” (terceiro período).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O pregão do vendedor de vassouras e espanadores, ouvido no dia do desembarque e novamente agora, traz ao narrador a memória da volta 'à minha terra, ao meu Catete, à minha língua'. O vendedor é figura típica do cotidiano local e integra, assim, o conjunto de elementos que representam o pertencimento do narrador à sua terra. Item certo.",
+   "conteudo_anterior": "Campo semântico é o conjunto de palavras e elementos ligados a um mesmo tema ou ideia no texto. Para saber se um elemento pertence ao campo construído pelo narrador, é preciso ver a que ele remete na memória e no sentimento descritos, como pertencimento, volta à terra e identidade.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-18",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Pelas relações de sentido estabelecidas no texto, percebe-se uma noção de oposição entre os períodos no seguinte trecho: “Cuidei que não acabaria de me habituar novamente a esta outra vida de cá. Pois acabei.” (sétimo e oitavo períodos).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No primeiro período, o narrador diz que supunha ('Cuidei') que não conseguiria se habituar novamente à vida no Brasil; no segundo, 'Pois acabei' afirma o contrário do que esperava. Há oposição entre a expectativa e o fato, e o 'pois' tem aqui valor enfático, próximo de 'no entanto' ou 'mas'. Item certo.",
+   "conteudo_anterior": "Conectivos e expressões como 'pois', 'mas' e 'no entanto' podem ter valores diferentes conforme o contexto: 'pois' pode ser explicativo ou conclusivo, e também enfático ou adversativo. A oposição de sentido surge quando o segundo enunciado contraria a expectativa criada pelo primeiro.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-19",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o narrador, a língua por ele falada é elemento acolhedor que reforça seus laços com a “outra vida de cá”, da qual não morria de saudades enquanto exercia a diplomacia em terras “de longe”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O narrador diz que ainda se lembra de 'coisas e pessoas de longe' (do exterior), 'mas não morro de saudades por nada', referindo-se ao presente, já de volta ao Brasil. O texto não afirma que, durante a carreira diplomática, ele não tinha saudades da vida no Brasil; o item inverte o objeto e o momento da falta de saudade. Item errado.",
+   "conteudo_anterior": "Na interpretação de texto, a resposta deve se apoiar no que o texto afirma, observando a quem se refere cada declaração, em que tempo (passado ou presente) e sobre qual objeto. Atribuir ao narrador sentimento ou momento diferente do expresso é extrapolar o texto.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-20",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A relação entre Europa e Brasil apresentada no texto pela experiência diplomática do narrador distancia-se da dialética formativa da literatura e do povo brasileiro: cosmopolitismo e localismo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O narrador, diplomata aposentado que viveu 'trinta e tantos anos' fora, volta 'à minha terra, ao meu Catete, à minha língua' e conclui 'Aqui estou, aqui vivo, aqui morrerei'. O trecho encena justamente a tensão entre a experiência cosmopolita (Europa) e o enraizamento local (Brasil), a dialética apontada pela crítica (Antonio Candido) como formadora da literatura brasileira. Por isso o texto se aproxima dessa dialética, e não se distancia dela: o item está errado.",
+   "conteudo_anterior": "A formação da literatura e do povo brasileiro é lida pela crítica (Antonio Candido) como uma dialética entre o local e o universal, isto é, entre o localismo e o cosmopolitismo. Em interpretação de texto, convém verificar se a experiência narrada, como viver no exterior e voltar à terra natal, dialoga com essa tensão.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-21",
+   "topico": "Coesão e coerência",
+   "enunciado": "Na sequência narrativa “Aqui estou, aqui vivo, aqui morrerei” (último período), identifica-se uma progressão temática referenciada espacialmente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A repetição anafórica de 'aqui' fixa um mesmo referente espacial (o Brasil, o Catete), enquanto os verbos avançam em sequência ('estou', 'vivo', 'morrerei'), do presente ao fim da vida. Há, portanto, progressão temática apoiada numa referência espacial constante, como afirma o item.",
+   "conteudo_anterior": "Progressão temática é o modo como o texto avança de informação em informação, mantendo um tema e acrescentando dados novos. A repetição de um termo (anáfora) pode fixar um referente, como um lugar, enquanto os verbos ou predicados fazem o texto avançar, por exemplo em sequência temporal.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-22",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Ao contar sua experiência passada, o autor do texto julga ter sido “insensata” sua recusa ao convite de viajar, por sua viagem ter-se provado agradável e auspiciosa, como se entende da leitura do segundo período do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Recusei, pois, o convite, divagação insensata, julguei', o que o narrador julgou insensato, na época, foi o próprio convite (a ideia da viagem), e não a sua recusa. O texto também não diz que a viagem se provou agradável e auspiciosa, e o trecho não está no segundo período (está no quinto). O item distorce o texto e está errado.",
+   "conteudo_anterior": "Em interpretação de texto é preciso identificar o objeto de cada julgamento do narrador (o que ele qualifica de 'insensato') e localizar o trecho no período correto. Qualificar o convite, a recusa ou a viagem são coisas distintas, e o texto só autoriza o que diz ou implica.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-23",
+   "topico": "Coesão e coerência",
+   "enunciado": "No último período do texto, o emprego da expressão “em consequência” evidencia falta de coerência interna, que torna contraditório o enunciado e prejudica o sentido a ser comunicado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Estava decidido a não viajar; e, em consequência da firme decisão, encontrei-me um dia metido na encrenca voadora', a relação de consequência inesperada é intencional: produz ironia e humor, coerentes com o relato de que 'uma série de acasos' venceu a resistência do narrador. Não há falha de coerência que prejudique o sentido; o item está errado.",
+   "conteudo_anterior": "Coerência é a relação lógica de sentido que faz o texto ser compreensível. Expressões de causa e consequência podem ser usadas com intenção estilística, como na ironia e no humor, em que se aponta uma consequência contrária à esperada, sem que isso necessariamente comprometa o sentido.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-24",
+   "topico": "Crase",
+   "enunciado": "Não haveria prejuízo da correção gramatical nem da coerência das ideias do texto se o narrador, no antepenúltimo período, tivesse optado por afirmar Tenho horror a casas desconhecidas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Horror' rege a preposição 'a'. Em 'às casas desconhecidas' há preposição e artigo; em 'a casas desconhecidas' o artigo é omitido e o 'a' é só preposição, o que é correto diante de substantivo plural tomado em sentido genérico. O sentido de aversão a casas desconhecidas em geral se mantém, por isso não há prejuízo da correção nem da coerência.",
+   "conteudo_anterior": "O substantivo 'horror' é regido pela preposição 'a' (horror a algo). Crase é a fusão da preposição 'a' com o artigo feminino 'a(s)'; diante de substantivo plural em sentido genérico, o artigo pode ser dispensado, e então só resta a preposição, sem crase. Retirar o artigo altera o grau de determinação do termo, mas não a regência.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-25",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Em “fui a Moscou e a outros lugares medonhos” (primeiro período), a dimensão semântica do adjetivo “medonhos” alcança, no texto, um sentido específico: o de causar medo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Medonhos' qualifica os lugares 'situados além da cortina de ferro exposta com vigor pela civilização cristã e ocidental': são lugares apresentados como assustadores, que causam medo, segundo a visão que a propaganda ocidental difundia. O narrador usa o adjetivo com ironia, mas o sentido mobilizado é mesmo o de causar medo, como afirma o item.",
+   "conteudo_anterior": "Adjetivos podem ter sentido diferente conforme o contexto. 'Medonho' significa, em sentido básico, que causa medo ou pavor, e o autor pode empregá-lo com ironia, retomando o ponto de vista de outrem. Para interpretar, observe a qualificação que o texto faz do substantivo.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-26",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Na oração “e quando me trataram dela” (terceiro período), o verbo tratar é empregado como transitivo indireto, no sentido denotativo de debelar (indisposição, fobia).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'quando me trataram dela', 'dela' retoma 'semelhante viagem': o verbo, transitivo indireto com a preposição 'de', significa falar sobre, propor a viagem ao narrador. Não tem o sentido de debelar uma indisposição ou fobia, que seria tratar alguém ou algo no sentido médico. O item está errado.",
+   "conteudo_anterior": "O verbo 'tratar' tem vários sentidos e regências: pode ser transitivo direto (tratar alguém, cuidar de doença) ou transitivo indireto com 'de' (tratar de um assunto, falar sobre algo). Para saber o sentido, é preciso identificar o complemento e o pronome que o retoma, como 'dela' retomando um termo anterior. Sentido denotativo é o literal, de dicionário.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-27",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No sétimo período, há uma progressão gradual de acontecimentos que culminaram na “aventura singular” vivida pelo narrador e que é objeto de seu texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O sétimo período ('Mas uma série de acasos transformou a impossibilidade em dificuldade; esta se aplainou [...] e achei-me em condições de percorrer terras estranhas [...]') encadeia etapas sucessivas que vão da impossibilidade à viagem pronta. É uma progressão gradual que leva à 'aventura singular' anunciada no primeiro período, como diz o item.",
+   "conteudo_anterior": "Progressão gradual é o encadeamento de etapas sucessivas, em que cada fato prepara o seguinte até um desfecho. Em interpretação de texto, observe os verbos e as expressões de transição que ligam os acontecimentos em sequência.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-28",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "A inexistência de figuras de linguagem no texto evidencia tanto o caráter referencial da linguagem nele empregada, que o caracteriza como texto informativo, quanto a concisão da linguagem.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto tem várias figuras de linguagem: metáforas como 'cortina de ferro', 'a toca onde vivo', 'encrenca voadora' e 'aparelhos assassinos' (os aviões), além da ironia em 'lugares medonhos' e 'civilização cristã e ocidental'. Trata-se de relato literário de viagem, em primeira pessoa e com subjetividade marcada, e não de texto informativo de linguagem referencial. O item está errado.",
+   "conteudo_anterior": "Figuras de linguagem, como metáfora, ironia, metonímia e neologismo, são recursos de sentido figurado comuns em textos literários. Já o texto informativo privilegia a linguagem referencial, objetiva, com função de transmitir dados. Identificar o gênero exige observar o vocabulário, a subjetividade do narrador e os recursos expressivos.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-29",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No terceiro período, “A tremenda coisa” se refere à grande velocidade e força dos golpes dados na geração das frases e palavras pelo telex.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'A tremenda coisa' designa o fato terrível que a máquina estava transmitindo, o assassinato do presidente Kennedy, antecipado pela pergunta sobre o sentido de 'shot' e completado em 'Presidente Kennedy...'. A 'longa tira de papel' com 'palavras golpeadas' é apenas o meio pelo qual a notícia chega. O item, que atribui a expressão à velocidade e à força dos golpes do telex, está errado.",
+   "conteudo_anterior": "Coesão referencial é o uso de expressões que retomam ou antecipam elementos do texto, como pronomes, sinônimos e expressões nominais ('a tremenda coisa'). Para saber o referente, volte ao contexto anterior e posterior e veja a que fato ou ser a expressão remete.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-30",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "A mistura entre elementos figurativos (metáforas e neologismos) e elementos informativos (datas e fatos passados) indica que o texto constitui uma crônica literária do ofício do narrador no Itamaraty.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto parte de um fato real e datado (a notícia da morte de Kennedy chegando ao Itamaraty em 22 de novembro de 1963) e o elabora com metáforas e neologismos ('bem-mandada máquina', 'medonhantes', 'exformes', 'incompreendida computadora'). Essa combinação de registro de um acontecimento do cotidiano do narrador com linguagem literária caracteriza a crônica literária, como afirma o item.",
+   "conteudo_anterior": "Crônica literária é um gênero que parte de um fato do cotidiano, muitas vezes real e datado, e o elabora com linguagem expressiva e subjetiva. Pode combinar elementos informativos, como datas e fatos, com recursos figurativos, como metáforas e neologismos.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-31",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A contraposição estabelecida no texto entre “espécie de bem-mandada máquina”, no primeiro período, e “a Providência é incompreendida computadora”, no último período, revela uma contradição em torno da autonomia dos seres humanos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No início, o telex é uma máquina 'bem-mandada' que, no entanto, opera 'autônoma'; no fim, a Providência é 'incompreendida computadora', isto é, os destinos humanos seriam processados por uma instância que o homem não controla nem compreende. A contraposição das duas imagens põe em tensão a ideia de controle e de autonomia, e o gabarito considera correto que ela revela uma contradição em torno da autonomia humana.",
+   "conteudo_anterior": "Antítese é a aproximação de ideias opostas, e a contraposição de imagens num texto pode revelar tensões de sentido, como controle versus autonomia. Em interpretação, vale comparar as metáforas usadas no início e no fim e ver o que elas sugerem sobre a relação entre seres humanos e as forças que os governam.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-32",
+   "topico": "Pontuação",
+   "enunciado": "As reticências em “Presidente Kennedy...” indicam que a mensagem recebida pelo telex não foi comunicada com a clareza necessária e, por essa razão, confundia os destinatários.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que a notícia 'anunciava-se já completa': não houve mensagem obscura. As reticências em 'Presidente Kennedy...' interrompem a citação e deixam em suspenso o fato terrível, que o leitor já deduz de 'shot'. O verbo 'confundiam' tem como sujeito 'Susto e consternação' e indica a perturbação causada pela notícia, não falta de clareza. O item está errado.",
+   "conteudo_anterior": "As reticências indicam interrupção do pensamento, suspensão da fala, hesitação ou sentido deixado em aberto, e também podem sugerir que o leitor completa o que não foi dito. Em interpretação, o efeito delas depende do contexto, e nem sempre sinalizam falta de clareza da mensagem.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-33",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No trecho “Tende-se a supor que esses seres extraordinários, em fino evoluídos, almas altas, estariam além do alcanço de grosseiros desfechos. Quando, ao que parece, são, virtualmente, os que de preferência os chamam; talvez por fato de polarização, o positivo provocando sempre o negativo. De exformes zonas inferiores, onde se atrasa o Mal, medonhantes braços estariam armando a atingir o luminoso”, identifica-se um alinhamento semântico entre “esses seres extraordinários”, “almas altas”, “os” — em “os que de preferência” —, “o positivo” e “o luminoso”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Esses seres extraordinários' e o aposto 'almas altas' designam pessoas como Kennedy e Gandhi; 'os' em 'os que de preferência os chamam' é pronome demonstrativo (aqueles) que retoma esses seres; 'o positivo', na polarização, são eles, contra o negativo dos desfechos; e 'o luminoso' é o que os 'medonhantes braços' querem atingir. Todos se alinham semanticamente, como diz o item.",
+   "conteudo_anterior": "Os pronomes demonstrativos ('o', 'os', 'esse') podem retomar termos anteriores, e o aposto explica ou especifica um termo. Para resolver referências, localize o antecedente de cada pronome, expressão e substantivo, considerando concordância e sentido do período.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-34",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Em “confundiam depressa a cidade, os países, todo-o-mundo lívido”, no período “Susto e consternação confundiam depressa a cidade, os países, todo-o-mundo lívido. Antes que tudo, o assombro”, há uma construção estilística baseada em metonímia, o que se evidencia pelo fato de que quem sofre a ação expressa pelo verbo confundir são os seres humanos que vivem nos locais mencionados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Quem fica confuso e lívido não são 'a cidade' e 'os países' como lugares, mas as pessoas que neles vivem. Usar o lugar para designar seus habitantes é metonímia (continente pelo conteúdo), o que confirma a análise do item.",
+   "conteudo_anterior": "Metonímia é a figura em que um termo substitui outro por relação de proximidade, como o lugar pelos habitantes, o continente pelo conteúdo, ou o autor pela obra. Verifique quem pratica ou sofre a ação do verbo para ver se o termo é usado em sentido literal ou substituindo outro.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-35",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "A forma pronominal empregada em “os chamam”, no período “Quando, ao que parece, são, virtualmente, os que de preferência os chamam; talvez por fato de polarização, o positivo provocando sempre o negativo”, se refere a pessoas como Kennedy e Gandhi, que, segundo o narrador, estão sujeitas a “grosseiros desfechos”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'os que de preferência os chamam', o primeiro 'os' (demonstrativo) retoma os seres extraordinários, como Kennedy e Gandhi, que são o sujeito de 'chamam'. O pronome oblíquo em 'os chamam' é o complemento: retoma 'grosseiros desfechos', o que esses seres atraem. O item troca os referentes e está errado.",
+   "conteudo_anterior": "Na coesão referencial, é importante distinguir a função sintática de cada termo: o pronome oblíquo átono ('o', 'os') atua como complemento do verbo, e o demonstrativo ('os que...') pode funcionar como sujeito da oração. Cada pronome retoma um antecedente específico do texto, e a troca dos referentes altera o sentido.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-36",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "Embora o texto não seja literário, sua estrutura textual, construída com períodos curtos e imagens contundentes, evidencia a intenção do autor em explorar a sensibilidade estética.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto é um artigo de opinião e homenagem publicado em periódico, portanto não literário. Ainda assim, usa frases curtas e fragmentadas ('Havia enfrentamento.', 'Nos deu um modo de perguntar.') e imagens fortes ('trincheira', 'coreografia do conflito', 'camisa de força'), o que revela a intenção de mobilizar a sensibilidade estética do leitor. O item está correto.",
+   "conteudo_anterior": "Texto literário é o que tem a linguagem como fim estético, enquanto o texto opinativo e de homenagem em periódico tem, em geral, finalidade argumentativa. Mesmo assim, textos não literários podem explorar recursos expressivos, como períodos curtos e imagens fortes, para mobilizar o leitor.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-37",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Ao definir a crítica de Antonio Candido como “enfrentamento”, “trincheira” e “coreografia do conflito”, o autor evidencia o caráter engajado e sociológico desse trabalho crítico, em função da opção de Candido por dar centralidade ao conteúdo em detrimento da forma literária.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que Candido via a literatura 'enraizada nas condições concretas da vida, mas dotada de autonomia relativa e complexidade formal', que sua grandeza vinha também de 'como dizia' e que 'é da fricção que nasce a forma'. Logo, o autor não atribui a Candido a opção pelo conteúdo em detrimento da forma. A parte final do item contradiz o texto.",
+   "conteudo_anterior": "Em interpretação de texto é preciso distinguir o que o autor afirma sobre o objeto analisado do que o item lhe atribui. A crítica engajada ou sociológica pode, conforme a teoria de Antonio Candido, articular as condições sociais e a forma literária, sem opor conteúdo e forma. Confira o que o texto diz sobre a relação entre ambos.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-38",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No segundo período, a forma verbal “pesam” é empregada no sentido denotativo, em coerência com o argumento desenvolvido em torno de um fato concreto: a morte de Antonio Candido, a quem o autor do texto presta uma homenagem.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'há ausências que pesam como presenças', 'pesar' não indica peso físico: significa ter importância, fazer-se sentir. É emprego conotativo, reforçado pela comparação com 'presenças' e pela ideia de que a crítica de Candido 'continua agindo'. O item, ao falar em sentido denotativo, está errado.",
+   "conteudo_anterior": "Sentido denotativo é o literal, objetivo, de dicionário; sentido conotativo é o figurado, ampliado pelo contexto. O verbo 'pesar' pode indicar peso físico ou, em sentido figurado, importância e influência. Para classificar, observe o contexto e as comparações no período.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-39",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Em “Só o ensaio, como forma tateante de pensar” (décimo quinto período), o autor expõe um dos limites do trabalho crítico de Antonio Candido, que, ao submeter a perspectiva crítica ao objeto de análise, impossibilitava a adoção de uma fundamentação teórica coerente, o que o impedia de dar respostas a seu leitor.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O autor elogia o ensaio como forma de pensar sem 'fórmulas prontas' nem 'teoria imposta como camisa de força', que gira em torno do objeto até revelá-lo. Quando diz que Candido 'não nos deu respostas', completa com 'Nos deu um modo de perguntar', também em tom de elogio. O item inverte a avaliação do texto ao tratar isso como limitação e incoerência teórica.",
+   "conteudo_anterior": "O ensaio é um gênero de escrita reflexiva e aberta, que circula em torno do objeto sem aplicar fórmulas prontas ou teorias impostas. Em interpretação de texto é preciso verificar se o autor apresenta uma característica como crítica ou como elogio, pelo tom e pelos termos usados.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-40",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O conjunto de antíteses ao longo do texto produz a coesão e a coerência interna que reforçam o argumento central do autor, expressando o conceito de dialética por ele atribuído ao trabalho crítico de Antonio Candido: “Uma dialética de baixa voz, mas de alta potência” (vigésimo quarto período).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto se constrói por pares opostos: ausência e presença, local e universal, ordem e desordem, 'baixa voz' e 'alta potência', 'não nos deu respostas' e 'nos deu um modo de perguntar'. Essas antíteses dão unidade ao texto e reproduzem na forma a ideia central de que, para Candido, os contrários 'se atravessam, se transformam, se disputam'. O item está correto.",
+   "conteudo_anterior": "Antítese é a oposição de ideias em termos contrários, e dialética é o movimento em que os contrários se confrontam e se transformam. Um conjunto de antíteses pode dar unidade ao texto, pois reforça o argumento central na própria forma, contribuindo para a coesão e a coerência.",
+   "texto": "t7"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto trata da relevância da cartografia histórica na demarcação de terras indígenas, atividade que requer a atuação profissional multidisciplinar na análise de aspectos como o suporte material, a linguagem gráfica, o público destinatário, os usos linguísticos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto mostra a importância da cartografia, sobretudo a histórica, nas demarcações de terras indígenas, feitas por grupos técnicos com estudos etno-históricos, antropológicos, ambientais e cartográficos. Diz ainda que o uso dos mapas históricos 'exige conhecimentos variados', classificados por critérios como o suporte material, a linguagem gráfica e o público destinatário, e que o método requer o conhecimento da história das línguas indígenas. O item resume corretamente o texto.",
+   "conteudo_anterior": "Em interpretação de texto, o tema central é identificado pelo conjunto das ideias do autor e pelas relações que ele estabelece entre elas. Textos sobre cartografia histórica e demarcação de terras costumam tratar do uso de mapas antigos como fontes e dos diversos conhecimentos técnicos e científicos que sua análise envolve.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se da leitura do texto que o Tratado de Madrid definiu as fronteiras da ocupação territorial da América do Sul, o que fomentou a produção dos mapas que seriam usados para subsidiar a independência dos países colonizados por Portugal e Espanha.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que o Tratado de Madrid (1750) delimitou os territórios de Portugal e Espanha e que os mapas do período foram feitos por expedições que visavam urbanizar os indígenas e facilitaram fortalezas, registros fiscais e o reconhecimento de vias de comunicação. Em nenhum momento afirma que esses mapas subsidiaram a independência dos países colonizados. O item extrapola o texto e está errado.",
+   "conteudo_anterior": "O Tratado de Madrid (1750) redefiniu os limites das possessões de Portugal e Espanha na América do Sul, substituindo a linha de Tordesilhas pelo princípio do uso (uti possidetis). Em interpretação de texto, só se pode atribuir ao texto o que ele afirma, sem acrescentar relações causais, como a independência das colônias, que não constem dele.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-3",
+   "topico": "Coesão e coerência",
+   "enunciado": "A repetição do predicado com o verbo haver, no quarto e no quinto período do primeiro parágrafo, estabelece, na estrutura textual, um paralelismo sintático que põe em relevo a oposição de sentido entre as expressões nominais que compõem cada um dos predicados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O quarto e o quinto períodos começam com a mesma estrutura ('Há representações oficiais, feitas no período colonial, no Império e na República.' / 'Há desenhos feitos à mão pelos moradores ou produzidos com a ajuda de sistemas de navegação por satélite [...]'). O paralelismo destaca o contraste entre os mapas oficiais, produzidos pelo Estado, e os desenhos feitos pelos próprios moradores. O item está correto.",
+   "conteudo_anterior": "Paralelismo sintático é a repetição de uma mesma estrutura gramatical em partes sucessivas do texto, o que gera ritmo e coesão e pode pôr em evidência contrastes ou semelhanças entre os termos. O verbo 'haver' no sentido de existir é impessoal e costuma iniciar enumerações paralelas. Avalie a relação de sentido entre os termos que completam cada predicado.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-4",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "O vocábulo \"etno-históricos\" pode ser corretamente grafado, de acordo com as regras ortográficas vigentes, sem o hífen, desde que seja eliminada a letra h, assim como ocorre com a palavra coabitar.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo Acordo Ortográfico de 1990, prefixos e falsos prefixos como 'etno-' seguidos de palavra iniciada por 'h' pedem hífen: 'etno-histórico', como 'pré-história' e 'anti-higiênico'. A junção com perda do 'h' é exceção restrita a poucos prefixos, como 'co-' ('coabitar', 'coerdeiro'), e não se estende a 'etno-'. Por isso a forma sem hífen e sem 'h' não é correta, e o item está errado.",
+   "conteudo_anterior": "Pelo Acordo Ortográfico de 1990, usa-se hífen quando o prefixo termina em vogal e o segundo elemento começa com 'h' (anti-higiênico, pré-história); prefixos e falsos prefixos como 'etno-' seguem essa regra. Há poucas exceções em que o 'h' cai e o prefixo se une sem hífen, como em 'coabitar' (co- + habitar), por tradição de uso.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-5",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A abordagem 'contracolonial', mencionada pela historiadora Íris Kantor, corresponde à utilização dos documentos cartográficos históricos com fins antagônicos aos definidos em sua elaboração original.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Segundo a historiadora, os mapas do século XVIII foram feitos por expedições que 'visavam urbanizar os indígenas' e serviram à construção de fortalezas e à instalação de registros fiscais, ou seja, a fins coloniais. Hoje, digitalizados e catalogados, esses mesmos mapas servem para demarcar terras indígenas, uso oposto ao original. É esse o sentido de 'contracolonial', e o item está correto.",
+   "conteudo_anterior": "Contracolonial, em sentido amplo, refere-se a práticas e leituras que se opõem à lógica da colonização ou revertem os usos de instrumentos coloniais. Documentos produzidos a serviço da dominação, como mapas, podem ser relidos com outros objetivos. Para interpretar, compare a finalidade original do documento com o uso atual descrito no texto.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-6",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Mantêm-se a correção gramatical e a coerência das ideias do texto caso o comentário da historiadora no segundo período do segundo parágrafo seja assim reestruturado: A confecção dos mapas foi realizada nesse período, por expedições militares e científicas constituídas afim de urbanizar os indígenas, além de que auxiliaram na construção de fortalezas, na instalação de registros fiscais e no reconhecimento das vias de comunicação terrestres e fluviais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A locução de finalidade é 'a fim de', separada; 'afim' é adjetivo (semelhante, próximo), o que torna a reescrita incorreta. Além disso, 'além de que auxiliaram' passa a ter como sujeito as expedições, enquanto no original quem facilitou as construções e o reconhecimento das vias foram os mapas ('além de terem facilitado'). Há erro gramatical e mudança de sentido, por isso o item está errado.",
+   "conteudo_anterior": "'A fim de' é locução prepositiva de finalidade e se escreve separada, enquanto 'afim' é adjetivo que significa semelhante, próximo. Em reescrita de frases, também se deve conferir se a mudança de estrutura preserva o sujeito de cada verbo e a relação de sentido entre as orações, pois a troca do sujeito altera a coerência.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-7",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O autor do texto emprega o vocábulo \"topônimos\" (sexto período do segundo parágrafo) para designar a representação do relevo das regiões nos mapas bidimensionais.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Topônimos são nomes próprios de lugares (rios, serras, aldeias, povoados). O texto diz que a presença ou ausência desses nomes nos mapas permite reconstituir as sucessivas formas de ocupação de uma área e que o método exige conhecer a história das línguas indígenas, o que confirma que se trata de nomes. A representação do relevo não é o sentido da palavra, e o item está errado.",
+   "conteudo_anterior": "Topônimo é o nome próprio de lugar (cidades, rios, serras, povoados), e seu estudo é a toponímia. Não deve ser confundido com termos da representação cartográfica, como relevo, escala ou legenda. Em interpretação de texto, o significado de um termo técnico deve ser deduzido também do contexto em que aparece.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-8",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "A concordância verbal na primeira oração do penúltimo período do texto se justifica pelo fato de o sujeito estar estruturado por coordenação alternativa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No penúltimo período, o sujeito de 'possibilita' é 'a presença ou ausência de topônimos nos mapas', com dois núcleos ligados por 'ou'. Como os termos são antônimos e se excluem (ou há presença, ou há ausência), o verbo concorda no singular. A justificativa do item, a coordenação alternativa, está correta.",
+   "conteudo_anterior": "Quando o sujeito composto vem ligado por 'ou', o verbo concorda no singular se a conjunção indicar exclusão ou alternativa entre os termos, ou no plural se houver ideia de soma ou os termos se aplicarem a todos. A coordenação alternativa é a que liga elementos por 'ou', indicando alternância ou escolha entre eles.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se da leitura do texto que os estudos linguísticos dão suporte à reconstituição das sucessivas formas de ocupação de uma área geográfica, por meio da análise da relação entre as línguas faladas pelos povos envolvidos nos contatos linguísticos e a estrutura morfológica dos vocábulos presentes nas famílias de mapas históricos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz que a presença ou ausência de topônimos nas famílias de mapas permite reconstituir as sucessivas formas de ocupação de uma área e que esse método 'requer o conhecimento da história das línguas indígenas e suas interações com as línguas dos colonizadores'. Daí se infere que o estudo linguístico dos nomes de lugar, considerando as línguas em contato, dá suporte a essa reconstituição, como afirma o item.",
+   "conteudo_anterior": "Inferir é concluir algo que o texto sugere sem declarar. Estudos linguísticos, como a toponímia e a história das línguas em contato, ajudam a reconstituir formas de ocupação de um território, porque os nomes de lugar guardam marcas dos povos que os criaram. Verifique se a conclusão decorre do que o texto diz sobre o método.",
+   "texto": "t8"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-10",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No trecho \"Nos meses de outubro e novembro, saem do mar e do rio do Pará grande quantidade de tartarugas, que vêm criar nos areais de algumas ilhas que pelo meio deste Tocantins estão lançadas\", é facultada a flexão do verbo da primeira oração na terceira pessoa do singular, em concordância com o núcleo do sujeito posposto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O sujeito posposto de 'saem' é 'grande quantidade de tartarugas', cujo núcleo é 'quantidade'. Com expressões partitivas ou coletivas seguidas de especificador no plural, o verbo pode concordar com o núcleo, no singular ('sai'), ou com o especificador, no plural ('saem'). A flexão no singular é, portanto, facultativa, como afirma o item.",
+   "conteudo_anterior": "Quando o sujeito é uma expressão partitiva ou coletiva seguida de especificador no plural (como 'grande quantidade de', 'maioria de', 'parte de'), a gramática normativa admite concordância com o núcleo, no singular, ou com o termo plural. Considera-se também que o sujeito posposto ao verbo pode influenciar essa escolha.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-11",
+   "topico": "Termos da oração",
+   "enunciado": "No trecho \"A carne é como a de carneiro, e se fazem dela os mesmos guisados, que mais parecem de carne que de pescado\", o segmento \"de carneiro\" vincula-se sintaticamente ao termo elíptico \"carne\" como adjunto adnominal, enquanto os segmentos \"de carne\" e \"de pescado\" vinculam-se sintaticamente ao termo \"guisados\" como predicativos do sujeito.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Item anulado pela banca. Em 'a [carne] de carneiro', 'de carneiro' é adjunto adnominal do substantivo elíptico 'carne'. Em 'que mais parecem de carne que de pescado', 'parecer' é verbo de ligação e 'de carne' e 'de pescado' funcionam como predicativos do sujeito, que é o pronome relativo 'que' (retomando 'guisados'), e não o próprio termo 'guisados'. Essa imprecisão na descrição pode ter motivado a anulação.",
+   "conteudo_anterior": "Adjunto adnominal é o termo preposicionado que modifica um substantivo, inclusive elíptico (a carne de carneiro). Predicativo do sujeito é o termo que atribui característica ao sujeito por meio de verbo de ligação, como parecer. Distinguir a função exige identificar o verbo, seu tipo e o termo a que cada segmento se liga.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-12",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Ao descrever a captura de tartarugas para consumo alimentar, na região do Pará, o autor recorre à linguagem metafórica pelo uso da expressão \"toda a multidão do exército com os escudos às costas\", para se referir aos artefatos usados pelos pescadores na emboscada.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A expressão é de fato metafórica, mas se refere às tartarugas: Vieira descreve sua chegada como a de um exército (sentinelas, vanguarda, 'todo o exército das tartarugas'), e os 'escudos às costas' são os cascos. Os pescadores ficam escondidos em 'emboscada' e não são o referente da expressão. O item erra o referente da metáfora.",
+   "conteudo_anterior": "Metáfora é a comparação implícita entre elementos, sem conectivo, e para interpretá-la é preciso identificar o referente, ou seja, a que ser ou coisa a expressão realmente se refere no texto. O exército de escudos, por exemplo, tem de ser compreendido a partir da descrição que o autor faz da cena, por quem aparece e o que faz.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-13",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "O texto pertence ao gênero epistolar, em que se sobressai a função conativa da linguagem, evidenciada pela interpelação do interlocutor por meio de expressão honorífica, bem como pelo uso de referenciação locativa orientada deiticamente pela relação com o interlocutor.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto é uma carta (gênero epistolar) dirigida ao padre provincial, a quem o autor se dirige com o tratamento honorífico 'V. Rev.ma' ('a razão [...] é a que direi a V. Rev.ma'), marca da função conativa, centrada no destinatário. Os locativos 'cá', 'aqui' e 'deste Tocantins' são dêiticos que situam o remetente em relação ao interlocutor distante. O item está correto.",
+   "conteudo_anterior": "O gênero epistolar compreende cartas e se caracteriza por remetente, destinatário e referências situadas no espaço e no tempo. A função conativa (apelativa) é centrada no receptor e aparece em vocativos, pronomes e formas de tratamento. Dêiticos locativos, como 'aqui' e 'cá', se orientam pelo ponto em que o autor está em relação ao interlocutor.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-14",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A missiva em questão cumpre a dupla função de reportar os acontecimentos referentes à expedição em que se engaja o autor e de denunciar a destruição do meio ambiente causada pelas práticas adotadas pelos habitantes do território — indígenas e colonizadores — na captura de tartarugas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A carta relata a viagem pelo Tocantins e explica, com curiosidade e certa admiração, por que as praias se chamam 'da viração', descrevendo a chegada das tartarugas e o modo de pescá-las. Não há denúncia de destruição ambiental nem crítica às práticas de indígenas e colonizadores. O item atribui ao texto uma finalidade que ele não tem e está errado.",
+   "conteudo_anterior": "Uma carta pode ter funções variadas, como relatar fatos, descrever, explicar e persuadir. Para identificar a finalidade, observe o que o autor realmente faz no trecho: se informa, se explica ou se critica. Só se pode dizer que há denúncia ou crítica quando o texto as expressar, por tom e escolhas de vocabulário.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-15",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "No período \"Parecerá que se chamam assim por correr nelas vento fresco; mas a razão por que os portugueses lhe deram este nome é a que direi a V. Rev.ma.\", a preposição \"por\" introduz oração subordinada adverbial causal nas duas ocorrências.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'por correr nelas vento fresco', 'por' introduz oração reduzida de infinitivo com valor causal. Já em 'a razão por que os portugueses lhe deram este nome', 'por que' equivale a 'pela qual': a preposição acompanha o pronome relativo 'que', e a oração é subordinada adjetiva restritiva de 'razão'. Como só a primeira ocorrência introduz oração causal, o item está errado.",
+   "conteudo_anterior": "A preposição 'por' pode introduzir oração reduzida de infinitivo com valor causal (por correr vento fresco). Já em 'razão por que', a preposição integra o pronome relativo 'por que' (= pelo/pela qual), e a oração que o segue é subordinada adjetiva. Oração subordinada adverbial causal exprime a causa do fato da oração principal.",
+   "texto": "t9"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-16",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A referência, no primeiro período do texto, ao uso de telhas de cerâmica na construção da escola evidencia a valorização, por parte dos proprietários da terra, da instituição educacional como meio de superação do analfabetismo no meio rural.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A observação de que as telhas de cerâmica eram algo 'que nenhuma casa de trabalhador poderia ter' sublinha o contraste social entre a escola e as moradias dos trabalhadores. O texto atribui a conquista da escola à insistência do pai da narradora no cumprimento da promessa feita à santa, e a homenagem ao proprietário que 'nunca havia posto os pés ali' reforça o distanciamento dos donos da terra. Não se infere, portanto, valorização da educação por parte deles.",
+   "conteudo_anterior": "Em interpretação, detalhes descritivos, como o material de uma construção, podem servir a contrastes sociais ou a caracterização de ambientes, e não necessariamente a um juízo de valor sobre a instituição. Convém identificar o que o próprio texto afirma como causa de cada acontecimento e a quem atribui os méritos.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-17",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "No texto, o foco narrativo na primeira pessoa, identificado tanto na flexão verbal quanto no sistema pronominal, evidencia a ênfase na função emotiva da linguagem, sendo o ponto de vista de um personagem interno à narrativa recurso argumentativo que confere veracidade aos acontecimentos narrados.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O foco narrativo é de fato em primeira pessoa ('meu pai', 'minha mãe', 'tivéssemos'), com narradora-personagem. Mas o trecho é predominantemente narrativo e descritivo, e o uso da primeira pessoa não basta para caracterizar ênfase na função emotiva. Em texto literário, o ponto de vista de personagem é recurso de construção narrativa, parcial e subjetivo, e não recurso argumentativo que confira veracidade aos fatos. Por isso o item está errado.",
+   "conteudo_anterior": "Foco narrativo em primeira pessoa é o do narrador-personagem, marcado por flexões verbais e pronomes. A função emotiva da linguagem centra-se no emissor e em suas emoções e opiniões, mas a primeira pessoa não basta por si para caracterizá-la, e em textos literários o ponto de vista interno é recurso narrativo, que nem sempre serve como argumento de veracidade.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-18",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No sexto período, os pronomes de terceira pessoa \"seu\", \"ela\", \"seus\" e \"a\", em \"a amparassem\", assim como a flexão de pessoa e número da forma verbal \"desabasse\", são elementos coesivos que se vinculam referencialmente à personagem referida, no período anterior, como \"irmã mais velha\".",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No sexto período, 'seu pai falecido' é o pai da irmã mais velha (Antônio Peixoto), 'ela' é quem quase caiu, 'seus irmãos' são os irmãos dela, 'a' em 'a amparassem' é ela, e 'desabasse', na 3ª pessoa do singular, tem como sujeito elíptico a mesma personagem. Todos esses elementos retomam a 'irmã mais velha' citada no período anterior, como diz o item.",
+   "conteudo_anterior": "Elementos coesivos são palavras que retomam ou antecipam termos do texto: pronomes (seu, ela, a), sujeitos elípticos e flexões verbais de pessoa e número. Para verificar a referência, localize o antecedente e confira se a concordância de pessoa e número coincide com ele. O pronome 'a' é oblíquo e funciona como objeto direto.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-19",
+   "topico": "Pontuação",
+   "enunciado": "No quarto período, são separados por ponto e vírgula os itens da enumeração que se referem aos moradores presentes à inauguração ― a saber, as mulheres, os homens e as crianças, e seus respectivos epítetos, tomados como um conjunto ― enquanto os itens que descrevem a escola são separados pela conjunção \"e\" e por vírgula, o que indica a ausência de continuidade de sentido entre os termos coordenados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Depois dos dois-pontos, o ponto e vírgula separa os blocos da enumeração dos moradores ('as mulheres de lenço na cabeça; os homens de chapéu e enxada na mão; as crianças rindo da novidade'), cada um com sua caracterização. Os termos sobre a escola ('um pequeno prédio de três salas, e sem o tal banheiro que ninguém tinha mesmo') são ligados por vírgula e 'e'; a vírgula antes do 'e' marca que o segundo termo não continua simplesmente o primeiro, mas acrescenta uma observação de outra natureza, irônica. O gabarito considera correta essa descrição.",
+   "conteudo_anterior": "Na enumeração, a vírgula separa itens simples, e o ponto e vírgula separa blocos mais extensos ou já internamente pontuados. Os dois-pontos introduzem enumeração, explicação ou citação. A conjunção 'e' liga o último termo de uma série e dispensa a vírgula, em geral. Observe o que cada trecho enumera.",
+   "texto": "t10"
+  },
+  {
+   "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-20",
+   "topico": "Termos da oração",
+   "enunciado": "No sétimo período, os termos \"da promessa\", \"de construção\" e \"da escola\" são complementos nominais dos nomes \"cumprimento\", \"promessa\" e \"construção\", respectivamente, na estrutura \"o cumprimento da promessa de construção da escola\".",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os três nomes são derivados de verbos transitivos e os termos preposicionados indicam o alvo da ação: cumprir a promessa ('cumprimento da promessa'), prometer a construção ('promessa de construção') e construir a escola ('construção da escola'). Como têm valor passivo (são o que é cumprido, prometido e construído), funcionam como complementos nominais, e não como adjuntos adnominais. O item está correto.",
+   "conteudo_anterior": "Complemento nominal é o termo preposicionado que completa o sentido de um substantivo, adjetivo ou advérbio, indicando o alvo ou o paciente da ação, e normalmente se liga a nomes derivados de verbos transitivos. Já o adjunto adnominal modifica ou especifica o substantivo sem receber ação, sendo em geral agente ou posse.",
+   "texto": "t10"
+  }
+ ]
+}

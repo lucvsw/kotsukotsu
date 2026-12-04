@@ -1,0 +1,444 @@
+{
+ "lote": "fmt_026",
+ "grupos": [
+  {
+   "grupo": "g364",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Não classificada",
+   "contexto_extraido": "A respeito da análise de riscos que envolvem as escolhas a serem feitas pelos agentes econômicos, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-94",
+     "numero": 94,
+     "formato": "CE",
+     "enunciado_extraido": "O gráfico seguinte relaciona o retorno (R) ao nível de risco (ơ) e representa o comportamento de um investidor propenso ao risco.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-94-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g365",
+   "caderno": "9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Julgue os itens a seguir, referentes a assinaturas digitais, segurança em nuvens e ataques a redes de computadores.",
+   "questoes": [
+    {
+     "id": "CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-150",
+     "numero": 150,
+     "formato": "CE",
+     "enunciado_extraido": "Em ataques de ARP spoofing, o atacante depende de técnicas de IP spoofing para alterar o mapeamento entre endereços MAC e IP na tabela ARP da vítima.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-150-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCU_25_AUFC-9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172-150-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g366",
+   "caderno": "CAMARA14_004_07.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "A respeito da organização do Estado e dos poderes, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_CD_14_AT-CAMARA14_004_07-213",
+     "numero": 213,
+     "formato": "CE",
+     "enunciado_extraido": "Cidadão que tenha sido aprovado em concurso público para certo cargo público, ainda que não haja previsão no edital do concurso, poderá ser nomeado para quadro diverso daquele para o qual foi aprovado, se o novo cargo tiver a mesma nomenclatura, atribuições iguais e idêntica remuneração daquele previsto no referido edital, haja vista já ter sido atendido, nessa situação, o requisito constitucional de aprovação prévia em concurso público.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_CD_14_AT-CAMARA14_004_07-213-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_CD_14_AT-CAMARA14_004_07-213-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g367",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-52",
+     "numero": 52,
+     "formato": "ME",
+     "enunciado_extraido": "varanda 2 m 6 m 8 m A figura acima ilustra a planta baixa de um pequeno apartamento, que possui uma varanda em forma de semicírculo, em que o preço de custo do metro quadrado varia entre R$ 500,00 e R$ 550,00. Nesse caso, o preço de custo desse apartamento é",
+     "alternativas_extraidas": {
+      "A": "inferior a R$ 23 mil.",
+      "B": "superior a R$ 23 mil e inferior a R$ 29 mil.",
+      "C": "superior a R$ 29 mil e inferior a R$ 33 mil.",
+      "D": "superior a R$ 33 mil e inferior a R$ 38 mil.",
+      "E": "superior a R$ 38 mil."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-52-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g368",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-53",
+     "numero": 53,
+     "formato": "ME",
+     "enunciado_extraido": "Um dos projetos financiados pela FINEP, por meio do programa Habitare, propõe uma casa popular com cisterna para captação de água de chuva. O formato considerado adequado para essa cisterna, conforme apresentado na figura abaixo, é uma composição de uma parte central na forma de um paralelepípedo retângulo e duas laterais, que são partes de cilindros circulares retos. Internet: <habitare.infohab.org.br> (com adaptações). 2 m 1,50 m 1 m Se a cisterna tiver as dimensões apresentadas na figura, em que cada área das bases das partes cilíndricas seja igual a 0,80 m2, então a sua capacidade será",
+     "alternativas_extraidas": {
+      "A": "inferior a 3,50 m3.",
+      "B": "superior a 3,50 m3 e inferior a 4 m3.",
+      "C": "superior a 4 m3 e inferior a 4,50 m3.",
+      "D": "superior a 4,50 m3 e inferior a 5 m3.",
+      "E": "superior a 5 m3."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-53-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g369",
+   "caderno": "MS13_006_13.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "fator trabalho preço do produto total produto receita (quantidade de produto (quantidade) marginal total trabalhadores)\n\n100 0 0 – 0 100 1 100 100 10.000 100 2 300 200 30.000 100 3 700 400 70.000 100 4 2.000 1.300 200.000 100 5 3.000 1.000 300.000 100 6 3.900 900 390.000 100 7 4.700 800 470.000 100 8 5.400 700 540.000 100 9 6.000 600 600.000 100 10 6.500 500 650.000 100 11 6.750 250 675.000 100 12 6.900 150 690.000 100 13 7.000 100 700.000 100 14 7.000 0 700.000 100 15 6.750 !250 675.000 Considerando a tabela acima, que apresenta as relações de produção de uma empresa que tem unicamente o fator de produção trabalho, e que o preço de mercado do produto seja igual a 100 unidades monetárias, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-55",
+     "numero": 55,
+     "formato": "CE",
+     "enunciado_extraido": "Para maximizar o lucro, a empresa deverá contratar 13 trabalhadores, atingindo seu ponto de receita total máxima.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-55-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-56",
+     "numero": 56,
+     "formato": "CE",
+     "enunciado_extraido": "Caso o mercado de trabalho seja do tipo concorrencial e o salário real seja igual a 35.000 unidades monetárias, serão empregados 12 trabalhadores.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-56-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-56-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-57",
+     "numero": 57,
+     "formato": "CE",
+     "enunciado_extraido": "Caso os trabalhadores formem um sindicato que consiga que o salário nominal da categoria passe para 55.000 unidades monetárias, a empresa deverá contratar 9 trabalhadores para maximizar o lucro.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-57-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-57-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-58",
+     "numero": 58,
+     "formato": "CE",
+     "enunciado_extraido": "A função de produção da empresa apresenta retornos constantes à escala.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-58-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_006_13-58-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g370",
+   "caderno": "MS13_CBNS_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "No que diz respeito à evolução das políticas de saúde no Brasil e à criação do SUS, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-22",
+     "numero": 22,
+     "formato": "CE",
+     "enunciado_extraido": "O SUS pode ser entendido como um esquema composto por um núcleo comum ético-filosófico, que concentra os princípios doutrinários, e uma forma de organização e operacionalização, que são os princípios organizativos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-22-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-22-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g371",
+   "caderno": "MS13_CBNS_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "A figura acima mostra uma janela do navegador Internet Explorer 10. Em relação a esse navegador, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-39",
+     "numero": 39,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se clicar o botão , será aberta uma nova guia do navegador, na qual poderá ser exibida outra página da Web sem que a página atual seja fechada.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-39-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-40",
+     "numero": 40,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se clicar , será mostrada a página que estava sendo exibida antes da página atual.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-40-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-40-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g372",
+   "caderno": "SAEBSEI12_001_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Considerando os dados do Censo 2010 do IBGE relativos ao estado da Bahia, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-84",
+     "numero": 84,
+     "formato": "CE",
+     "enunciado_extraido": "Os dados apresentados no gráfico seguinte indicam a necessidade de uma política habitacional que atenda a cerca de 300 mil famílias com mais de 5 pessoas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-84-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-85",
+     "numero": 85,
+     "formato": "CE",
+     "enunciado_extraido": "A partir dos dados apresentados no gráfico abaixo conclui-se que, na proposição de uma política pública de fertilidade, deve ser considerado o grau de instrução das mulheres.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-85-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-85-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-86",
+     "numero": 86,
+     "formato": "CE",
+     "enunciado_extraido": "O gráfico apresentado abaixo — pirâmide etária do estado da Bahia — indica que a população do estado da Bahia é relativamente jovem.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-86-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-86-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g373",
+   "caderno": "SAEBSEI12_CBNS1_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Acerca do Microsoft Office 2010, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-26",
+     "numero": 26,
+     "formato": "CE",
+     "enunciado_extraido": "A referência cruzada pode ser utilizada em um documento do Microsoft Word para se fazer referência dinâmica, por exemplo, a uma figura. Para esse tipo de referenciação, normalmente, é criado um hyperlink que remete ao objeto, que, no caso em questão, será a figura.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-26-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-26-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g374",
+   "caderno": "SUFRAMA14_008_15.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "alimento tecido economia A 3 4 economia B 2 3 A tabela acima apresenta os coeficientes técnicos de horas de trabalho da mão de obra na produção de uma unidade de alimento e de uma unidade de tecido em duas economias, identificadas como A e B. A partir dessas informações, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-51",
+     "numero": 51,
+     "formato": "CE",
+     "enunciado_extraido": "A economia A tem menos custo de oportunidade na produção de tecidos que a economia B.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-51-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-52",
+     "numero": 52,
+     "formato": "CE",
+     "enunciado_extraido": "Na economia B, o custo de oportunidade na produção de alimentos é menor que o da economia A.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-52-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-52-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-53",
+     "numero": 53,
+     "formato": "CE",
+     "enunciado_extraido": "Na comparação entre as duas economias, verifica-se que a economia B tem vantagem comparativa na produção de tecidos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-53-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-53-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-54",
+     "numero": 54,
+     "formato": "CE",
+     "enunciado_extraido": "Na comparação entre as duas economias, verifica-se que a economia B possui vantagem absoluta na produção de tecidos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-54-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-54-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-55",
+     "numero": 55,
+     "formato": "CE",
+     "enunciado_extraido": "A economia B apresenta vantagem relativa na produção de alimentos e tecidos, em comparação com a economia A.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-55-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-55-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g375",
+   "caderno": "TCERO13_CBNS01_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Considerando a figura acima, que mostra uma janela do Internet Explorer (IE), julgue os itens subsequentes, a respeito de conceitos de Internet.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-23",
+     "numero": 23,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se clicar o botão , o histórico de navegação do IE, que contém uma lista de páginas da Web visitadas anteriormente, será excluído.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-23-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-24",
+     "numero": 24,
+     "formato": "CE",
+     "enunciado_extraido": "Vírus, worms e cavalos de troia são softwares mal-intencionados, frequentemente denominados malwares. Para se evitar os riscos associados a esse tipo de software, é suficiente clicar o botão .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-24-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-24-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g376",
+   "caderno": "173TCUAUFC_CG1_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Julgue os itens a seguir com base nas características do raciocínio analítico e na estrutura da argumentação.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-21",
+     "numero": 21,
+     "formato": "CE",
+     "enunciado_extraido": "A superstição segundo a qual passar debaixo de escada traz azar ilustra uma relação equivocada entre uma causa e um efeito.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-21-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g377",
+   "caderno": "173TCUAUFC_CG1_01.pdf",
+   "materia": "Não classificada",
+   "contexto_extraido": "Acerca de bancos de dados relacionais, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-86",
+     "numero": 86,
+     "formato": "CE",
+     "enunciado_extraido": "Chave primária é um campo, ou um conjunto de campos, que abriga valores que individualizam cada registro. Esse campo não pode repetir-se em uma mesma tabela.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-86-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1115 @@
+{
+ "instrucoes": "Para cada questão, escreva `conteudo`: a matéria que a pessoa precisa saber para responder, mostrada num botão\nANTES da resposta. De 2 a 5 frases, no nível que a questão cobra (nem aula completa, nem só um rótulo): o conceito,\na regra ou o método, com o dispositivo legal quando houver. NÃO revele o gabarito nem julgue o item ou as\nalternativas: quem lê ainda vai responder. Use a `explicacao` (que já confere o gabarito) como base, sem copiá-la.\nSe houver `atualizada`, a questão é desatualizada e a `explicacao` descreve a regra ANTIGA: explique a regra vigente, com base em `observacao` e `atualizada.explicacao`. Fórmulas em LaTeX entre \\( e \\) (em destaque, entre \\[ e \\]); \"$\" não delimita fórmula, porque o app lê R$ como moeda.\nGrave ct_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "questoes": [
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-6",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Identificar o processo de formação ou o valor de um afixo em palavras dadas",
+   "enunciado": "No texto 1 há um grupo de vocábulos com sentido negativo produzido pela presença do prefixo IM/IN/I; a opção em que esse prefixo apresenta esse sentido nos dois vocábulos é:",
+   "alternativas": {
+    "A": "inadiáveis / internação;",
+    "B": "infratores / instituições;",
+    "C": "impropriedade / indistintamente;",
+    "D": "inexistentes / implicar;",
+    "E": "iniciativas / inimputabilidade."
+   },
+   "gabarito": "C",
+   "explicacao": "Em 'impropriedade' (não propriedade, inadequação) e 'indistintamente' (sem distinção), o prefixo tem valor negativo. Em 'internação', 'infratores', 'instituições', 'implicar' e 'iniciativas', o 'in-/im-' não nega nada (faz parte do radical ou indica movimento para dentro); por isso cada uma das outras opções tem ao menos uma palavra sem sentido negativo."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-7",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Identificar a afirmação correta sobre o emprego da pontuação em trechos do texto",
+   "enunciado": "No texto 1, há duas oportunidades em que o autor empregou dois pontos(:):\n\n1 – “...as mesmas mazelas dos presídios para adultos: superpopulação, maus-tratos, desprezo por ações de educação...”;\n\n2 – “...para uma conclusão que dele se dissocia: seria contraproducente enviar jovens delinquentes...”.\n\nSobre essas duas ocorrências desses sinais de pontuação, a afirmação correta é:",
+   "alternativas": {
+    "A": "as duas ocorrências precedem enumerações;",
+    "B": "as duas ocorrências introduzem exemplificações;",
+    "C": "as duas ocorrências mostram explicações;",
+    "D": "só a primeira ocorrência introduz uma explicação;",
+    "E": "só a segunda ocorrência prepara uma explicitação."
+   },
+   "gabarito": "E",
+   "explicacao": "Na ocorrência 1, os dois-pontos introduzem uma enumeração das mazelas (superpopulação, maus-tratos etc.). Na ocorrência 2, introduzem a explicitação da 'conclusão que dele se dissocia', isto é, dizem qual é essa conclusão. Só a segunda prepara uma explicitação, e só a primeira é enumeração."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-8",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Identificar o substantivo ou o adjetivo correspondente a uma palavra (nominalização, derivação) mantendo o sentido",
+   "enunciado": "A substituição do termo destacado por um adjetivo é INADEQUADA em:",
+   "alternativas": {
+    "A": "“internação <u>de menores</u>” / internação juvenil;",
+    "B": "“peças <u>de ficção</u>” / peças fictícias;",
+    "C": "“mundo <u>da criminalidade</u>” / mundo criminal;",
+    "D": "“adequação <u>da legislação</u>” / adequação legislativa;",
+    "E": "“condições <u>dos presídios</u>” / condições presidiárias."
+   },
+   "gabarito": "A",
+   "explicacao": "'Internação de menores' se refere a menores de idade, categoria jurídica do ECA (abaixo de 18 anos); 'juvenil' diz respeito à juventude em geral, faixa mais ampla, por isso a troca altera o sentido. Nas demais, o adjetivo corresponde à locução: 'peças fictícias' mantém a ideia de algo que não existe de fato, e 'criminal', 'legislativa' e 'presidiárias' equivalem a 'da criminalidade', 'da legislação' e 'dos presídios'."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-9",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de uma palavra no contexto",
+   "enunciado": "“Nas unidades de internação de menores infratores reproduzem- se as <u>mesmas</u> mazelas dos presídios para adultos”; a frase abaixo em que se repete o mesmo sentido do vocábulo sublinhado é:",
+   "alternativas": {
+    "A": "Os menores têm mesmo que pagar por seus crimes.",
+    "B": "Os crimes são punidos pela mesma lei de antigamente.",
+    "C": "É mesmo verdade que as leis irão mudar?",
+    "D": "Os dois presídios têm as mesmas condições.",
+    "E": "As celas são abertas pela mesma chave."
+   },
+   "gabarito": "D",
+   "explicacao": "No texto, 'as mesmas mazelas dos presídios' compara duas realidades diferentes que têm problemas iguais; é o sentido de D, em que dois presídios distintos têm condições iguais. Em B e E, 'mesma' indica que se trata de uma única coisa (a própria lei de antes, uma única chave), e em A e C 'mesmo' é advérbio com sentido de 'realmente'."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-10",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar o exemplo que ilustra adequadamente um conceito ou problema mencionado no texto",
+   "enunciado": "O texto entre aspas que exemplifica adequadamente o problema dos presídios destacados no primeiro parágrafo do texto 1 é:",
+   "alternativas": {
+    "A": "Superpopulação – “Os presos são divididos em vários grupos e cada grupo só tem direito a banho de sol de quinze minutos”.",
+    "B": "Maus-tratos - “Os presos são obrigados a permanecer em fila durante a revista diária e, só após o toque da sirene, podem ir para as celas”.",
+    "C": "Desprezo por ações de educação – “Os prisioneiros fazem as refeições em conjunto e nem sempre as normas de polidez à mesa são seguidas\".",
+    "D": "Conservação e higiene são peças de ficção – “Ao serem libertados, os prisioneiros sofrem preconceitos quando se apresentam para empregos”.",
+    "E": "Leniência com iniciativas que visem à correição – “Os presos que se rebelam por algum motivo são levados para as solitárias, onde ficam às vezes por vários dias”."
+   },
+   "gabarito": "A",
+   "explicacao": "Dividir os presos em vários grupos com só quinze minutos de banho de sol para cada um é consequência do excesso de presos, ou seja, exemplifica a superpopulação. Nas demais, o exemplo não corresponde ao problema: a fila na revista não é maus-tratos, regras de etiqueta à mesa não são ações de educação, o preconceito após a soltura nada tem com higiene, e mandar rebelados para a solitária é o oposto de leniência."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-11",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a função de um trecho na organização e na progressão do texto",
+   "enunciado": "Ao citar o levantamento feito pelo Conselho Nacional do Ministério Público, o autor do texto 1 tem a finalidade argumentativa de:",
+   "alternativas": {
+    "A": "demonstrar a atualidade das informações prestadas;",
+    "B": "indicar a seriedade do tema tratado;",
+    "C": "valorizar a precisão da informação dada;",
+    "D": "mostrar a polêmica motivada pelo tema;",
+    "E": "criticar a incúria das autoridades."
+   },
+   "gabarito": "C",
+   "explicacao": "Ao citar o levantamento do Conselho Nacional do Ministério Público, com números concretos (17 estados, 39%, 70% das unidades), o autor dá precisão e credibilidade às informações que sustentam sua comparação. A citação não serve para marcar atualidade, polêmica ou crítica direta às autoridades."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-12",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar a relação lógica (requisito, causa, consequência, finalidade) entre ideias de um período do texto",
+   "enunciado": "O segmento do texto 1 em que está <u>ausente</u> uma estrutura de base comparativa é:",
+   "alternativas": {
+    "A": "“Assim como os presídios, os centros não regeneram”;",
+    "B": "“As condições dos presídios (bem como dos centros de internação) e a violência de jovens delinquentes...”;",
+    "C": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios para adultos”;",
+    "D": "“...legislação penal a uma realidade em que a violência juvenil se impõe cada vez mais como ameaça à segurança da sociedade”;",
+    "E": "“...se o sistema penitenciário tem problemas, a rede de proteção ao menos consagrada no ECA também os tem”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em D, o trecho apenas caracteriza a realidade em que a violência juvenil se impõe como ameaça; 'cada vez mais' indica intensificação progressiva, não comparação entre dois termos. Nas demais há comparação explícita: 'Assim como' (A), 'bem como' (B), 'as mesmas mazelas' (C) e 'também os tem' (E)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-13",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Identificar a proposta de reescrita que preserva a correção gramatical e o sentido do texto",
+   "enunciado": "“Assim como os presídios, os centros não regeneram”; a forma de reescrever-se esse período do texto 1 que mostra uma possibilidade de mudança de sentido é:",
+   "alternativas": {
+    "A": "os centros não regeneram, assim como os presídios;",
+    "B": "os centros, assim como os presídios, não regeneram;",
+    "C": "os presídios, tais quais os centros, não regeneram;",
+    "D": "os centros não regeneram tanto quanto os presídios;",
+    "E": "tanto os presídios quanto os centros não regeneram."
+   },
+   "gabarito": "D",
+   "explicacao": "'Os centros não regeneram tanto quanto os presídios' pode ser lida como 'os centros regeneram menos que os presídios', o que dá a entender que os presídios regeneram; o original diz que nenhum dos dois regenera. As demais apenas deslocam termos ou trocam o conectivo comparativo ('tais quais', 'tanto... quanto') sem alterar a ideia de que ambos não regeneram."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-14",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a ideia central ou o tema do texto",
+   "enunciado": "A seção de jornal de onde foi retirado o texto denomina-se Opinião; no caso do texto 1, a opinião que é estruturalmente a mais importante é a de que:",
+   "alternativas": {
+    "A": "não se pode aceitar o argumento, contrário à redução da maioridade penal, de que a situação carcerária impede essa redução;",
+    "B": "é urgente em todo o país a melhora do sistema penitenciário e a rede de instituições do ECA;",
+    "C": "nas unidades de internação ocorre um aprendizado do crime pelos que são réus primários;",
+    "D": "o ECA é um estatuto superado, pois desconhece os próprios problemas, protegendo os menores de forma paternalista e esquizofrênica;",
+    "E": "é inadiável a obtenção de soluções apropriadas para a violência de jovens delinquentes, que só pode ser obtida pela redução da maioridade penal."
+   },
+   "gabarito": "A",
+   "explicacao": "Todo o texto se organiza para refutar o raciocínio de que as más condições dos presídios desaconselham a redução da maioridade penal, como já anuncia o título. As opções B e C são ideias secundárias, D exagera ('estatuto superado') e E acrescenta um 'só' que o texto não afirma ('sem prejuízo de melhorar o sistema penitenciário')."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-15",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Identificar o efeito de sentido do emprego da voz passiva ou de forma nominal do verbo (infinitivo, gerúndio) no texto",
+   "enunciado": "Em algumas passagens do texto 1 o autor emprega construções com voz passiva, o que traz a vantagem de omitir-se o agente da ação; a frase abaixo que NÃO exemplifica essa estratégia, por não estar na voz passiva, é:",
+   "alternativas": {
+    "A": "“...graças a uma legislação paternalista, estão a salvo de serem punidos pelas ações que praticam”;",
+    "B": "“...em 70% delas, não se separam os adolescentes pelo porte físico, porta aberta para a violência sexual”;",
+    "C": "“Nas unidades de internação de menores infratores reproduzem-se as mesmas mazelas dos presídios...”;",
+    "D": "“A realidade mostra que as ações para melhorar as condições de detentos e internos são indistintamente inexistentes”;",
+    "E": "“Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária...”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em D, 'são indistintamente inexistentes' é verbo de ligação seguido de predicativo; não há ação sofrida pelo sujeito, logo não há voz passiva. As demais estão na passiva: analítica em 'serem punidos' (A) e 'ser tratada' (E), e sintética com 'se' em 'não se separam os adolescentes' (B) e 'reproduzem-se as mesmas mazelas' (C)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-16",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a função de um trecho na organização e na progressão do texto",
+   "enunciado": "“...que seria contraproducente enviar jovens delinquentes, supostamente ainda sem formação criminal consolidada, a presídios onde, <u>ali sim</u>, estariam expostos ao assédio das facções”.\n\nNesse segmento do texto 1, a forma sublinhada indica:",
+   "alternativas": {
+    "A": "uma reafirmação de algo dito anteriormente;",
+    "B": "uma retificação de erro cometido pelo autor;",
+    "C": "uma observação enfática sobre um ponto argumentativo;",
+    "D": "uma oposição a outra opinião contrária;",
+    "E": "uma ironia sobre declarações do ECA."
+   },
+   "gabarito": "C",
+   "explicacao": "'Ali sim' dá ênfase à ideia de que é nos presídios, e não nos centros de internação, que os jovens estariam expostos às facções; é um realce dentro da exposição do argumento adversário. Não retoma algo dito antes, não corrige erro do autor nem marca ironia."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-17",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de uma expressão nominal ou termo anafórico no texto",
+   "enunciado": "“Esta é uma questão que precisa ser tratada no âmbito de uma reforma geral da política penitenciária, <u>aí</u> incluída a melhoria das condições socioeducativas para os menores de idade”.\n\nA afirmação correta sobre o termo “aí” é:",
+   "alternativas": {
+    "A": "indica o local da reforma geral onde deve ser incluída a melhoria pretendida;",
+    "B": "refere-se ao termo “reforma geral da política penitenciária”, de forma a retomá-lo na frase seguinte;",
+    "C": "é um termo anafórico, substituindo o termo “questão”, citado anteriormente no mesmo segmento;",
+    "D": "funciona como um conectivo de forma coloquial, correspondendo à conjunção aditiva E;",
+    "E": "mostra uma indicação de tempo, referindo-se ao momento da produção da reforma geral."
+   },
+   "gabarito": "B",
+   "explicacao": "'Aí incluída a melhoria...' equivale a 'nela incluída', ou seja, o advérbio 'aí' retoma 'reforma geral da política penitenciária', na qual se inclui a melhoria das unidades socioeducativas. Não retoma 'questão' (C), não tem valor de tempo (E) nem de conjunção aditiva (D), e não indica lugar físico (A)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-18",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar conectivo que pode substituir outro mantendo a relação de sentido",
+   "enunciado": "A passagem do texto 1 em que o termo sublinhado tem uma forma equivalente corretamente indicada é:",
+   "alternativas": {
+    "A": "“Nunca, <u>no entanto</u>, como argumento para combater a adequação da legislação...” / no entretanto;",
+    "B": "“<u>Assim como</u> os presídios, os centros não regeneram”. / Desse modo;",
+    "C": "“...reproduzem-se as mesmas mazelas dos presídios <u>para</u> adultos:...” / em relação a;",
+    "D": "“...superpopulação, maus-tratos, desprezo <u>por</u> ações de educação, ...” / em função de;",
+    "E": "“Muitos são, <u>de fato</u>, e também a exemplo das carceragens para adultos...” / na verdade."
+   },
+   "gabarito": "E",
+   "explicacao": "'De fato' e 'na verdade' têm o mesmo valor de confirmação ou reforço. 'Assim como' é comparativo, e 'desse modo' é conclusivo (B); 'para adultos' indica destinação, não 'em relação a' (C); 'desprezo por' indica o objeto do desprezo, não 'em função de' (D); e 'no entretanto' é forma condenada pela norma culta, não equivalente de 'no entanto' (A)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-19",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre o propósito ou a postura do autor em trecho do texto",
+   "enunciado": "Diante do leitor, a voz do autor do texto 1 é:",
+   "alternativas": {
+    "A": "autoritária, pois mostra suas opiniões como certezas;",
+    "B": "politicamente aliciadora, pois tenta convencer por meio de falácias argumentativas;",
+    "C": "intimidadora, pois desconsidera intelectualmente os que participam de sua opinião;",
+    "D": "sedutora, pois tenta manipular argumentos para que os leitores possam ficar convencidos;",
+    "E": "pouco efetiva, pois o texto carece de conclusão que indique solução para o problema levantado."
+   },
+   "gabarito": "A",
+   "explicacao": "O autor apresenta suas posições como verdades indiscutíveis: 'Falso.', 'consagra [...] uma hipocrisia', 'o correto é assegurar a redução', 'as duas são necessárias e imprescindíveis'. Isso caracteriza uma voz autoritária. O texto não usa falácias para aliciar (B), não intimida quem concorda com ele (C) e tem conclusão clara (E)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-20",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de uma palavra no contexto",
+   "enunciado": "O autor do texto fala do paternalismo e da <u>esquizofrenia</u> do ECA; no texto 1, o termo sublinhado se refere a(à):",
+   "alternativas": {
+    "A": "distúrbios mentais graves;",
+    "B": "dissociação das funções psíquicas;",
+    "C": "perda de contato com a realidade;",
+    "D": "problemas de afetividade;",
+    "E": "hipocondria e regressão."
+   },
+   "gabarito": "C",
+   "explicacao": "'Esquizofrenia' está em sentido figurado: o autor critica o ECA por tratar como pessoas a proteger jovens que cometem crimes graves 'cientes do que estão fazendo', isto é, por estar desligado da realidade da violência juvenil. As demais opções descrevem sentidos clínicos da palavra que não se aplicam a uma lei."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-21",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Identificar a substituição correta de oração reduzida por oração desenvolvida, preservando a correção e o sentido",
+   "enunciado": "“...seria contraproducente enviar jovens delinquentes a presídios”; se desenvolvermos a oração reduzida desse segmento do texto 1, a forma adequada seria:",
+   "alternativas": {
+    "A": "que se enviasse jovens delinquentes a presídios;",
+    "B": "que se enviem jovens delinquentes a presídios;",
+    "C": "que se enviassem jovens delinquentes a presídios;",
+    "D": "que enviemos jovens delinquentes a presídios;",
+    "E": "que se envie jovens delinquentes a presídios."
+   },
+   "gabarito": "C",
+   "explicacao": "Com 'seria' (futuro do pretérito) na principal, a subordinada vai para o pretérito imperfeito do subjuntivo: 'que se enviassem'. Na passiva sintética, o verbo concorda com o sujeito paciente plural 'jovens delinquentes', por isso 'enviassem', e não 'enviasse' (A). B e E usam o presente do subjuntivo, que não se correlaciona com 'seria', e D muda o sujeito para 'nós'."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-22",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação adequada ou inadequada sobre a estruturação e a significação dos elementos de um texto",
+   "enunciado": "“Preservar o paternalismo e a esquizofrenia do ECA equivale a ficar paralisado diante de um falso impasse”.\n\nA afirmativa correta sobre um dos componentes desse segmento do texto 1 é:",
+   "alternativas": {
+    "A": "o adjetivo “falso” indica uma opinião do autor;",
+    "B": "a conjunção E está unindo dois termos sinônimos;",
+    "C": "a forma verbal “equivale” deveria ser substituída por “equivalem”;",
+    "D": "o adjetivo “paralisado” está no masculino porque concorda com “autor”;",
+    "E": "a forma “do”, antes de ECA, deveria perder o artigo, já que uma sigla não tem gênero."
+   },
+   "gabarito": "A",
+   "explicacao": "Chamar o impasse de 'falso' é um julgamento do autor, uma marca de opinião. 'Paternalismo' e 'esquizofrenia' não são sinônimos (B); 'equivale' fica no singular porque o sujeito é a oração infinitiva 'Preservar...' (C); 'paralisado' não concorda com 'autor', que nem aparece na frase (D); e siglas admitem artigo, que segue o gênero do termo por extenso, como em 'o Estatuto' (E)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-23",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Identificar a classificação morfológica ou o valor de uma palavra em trecho do texto",
+   "enunciado": "Nos pares abaixo, o adjetivo que NÃO pode ser classificado entre os adjetivos de relação é:",
+   "alternativas": {
+    "A": "maioridade penal;",
+    "B": "violência sexual;",
+    "C": "reforma geral;",
+    "D": "más condições;",
+    "E": "sistema penitenciário."
+   },
+   "gabarito": "D",
+   "explicacao": "Adjetivos de relação equivalem a uma locução 'de + substantivo' e não aceitam grau nem anteposição: 'penal' (da pena), 'sexual' (do sexo), 'penitenciário' (da penitenciária). 'Más', em 'más condições', é qualificativo: exprime avaliação, vem anteposto e admite grau ('péssimas condições')."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-24",
+   "materia_topico": "Língua Portuguesa > Coesão e coerência",
+   "molde": "Identificar o recurso de estruturação textual (enumeração, paralelismo, citação, pleonasmo) corretamente exemplificado com trecho do texto",
+   "enunciado": "O segmento do texto 1 em que a conjunção E une termos que, no contexto, podem ser vistos como redundantes é:",
+   "alternativas": {
+    "A": "“conservação e higiene são peças de ficção”;",
+    "B": "“melhorar as condições de detentos e internos”;",
+    "C": "“o sistema penitenciário e a rede de instituições do ECA”;",
+    "D": "“Preservar o paternalismo e a esquizofrenia”;",
+    "E": "“Estatuto da Criança e do Adolescente”."
+   },
+   "gabarito": "A",
+   "explicacao": "No contexto, 'conservação e higiene' das unidades remetem a uma mesma ideia, a de estado de limpeza e manutenção, por isso podem ser vistos como redundantes. Nas demais, os termos unidos por 'e' designam realidades distintas: adultos presos e menores internados (B), dois sistemas (C), duas críticas diferentes ao ECA (D) e duas faixas etárias (E)."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-27",
+   "materia_topico": "Administração Pública e Gestão > Gestão por resultados e indicadores",
+   "molde": "Classificar indicadores de desempenho (insumo, processo, produto, resultado, impacto) em exemplos dados",
+   "enunciado": "Na análise de custo-efetividade de um projeto é necessário levar em consideração aspectos econômicos e financeiros, principalmente para a construção de indicadores de desempenho que podem ser de insumo, de processo, de produto e de impacto.\n\nNesse sentido, pode ser considerado um indicador de impacto aquele no qual, em um projeto de:",
+   "alternativas": {
+    "A": "formação profissional, avalia a variação na renda dos participantes após o curso em relação ao custo da capacitação;",
+    "B": "arte-educação, indica a relação entre o número de oficinas realizadas pelo número de inscritos;",
+    "C": "saúde materna, mede a relação entre o número de gestantes atendidas e o número de gestantes da região;",
+    "D": "nutrição, aponta a disponibilidade de alimentos por pessoa atendida;",
+    "E": "segurança, considera a quantidade de projetos de unidades prisionais aprovados."
+   },
+   "gabarito": "A",
+   "explicacao": "Indicadores de impacto medem as mudanças efetivas provocadas pelo projeto na vida dos beneficiários; a variação da renda dos participantes após o curso, confrontada com o custo da capacitação, mede esse efeito final em base de custo-efetividade. Oficinas por inscrito (B) e disponibilidade de alimentos por pessoa (D) medem processo ou produto, gestantes atendidas sobre gestantes da região (C) mede cobertura, e número de projetos aprovados (E) é indicador de processo."
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-63",
+   "materia_topico": "Direito Penal e Processual > Crimes contra a administração pública",
+   "molde": "Identificar o crime contra a administração pública praticado por funcionário em situação hipotética",
+   "enunciado": "Gabriel, funcionário público que atua junto à Receita Federal instalada no aeroporto internacional de São Paulo, com função de controle dos produtos que ingressam no país, possui um acordo com a sociedade empresária em que trabalha seu filho no sentido de que não obstará a entrada de mercadorias estrangeiras proibidas em território nacional. No dia 02 de junho de 2015, colocou o acordo em prática, permitindo a entrada de animais silvestres comprados pela sociedade sem a devida autorização. Nesse caso, é correto afirmar que Gabriel praticou o crime de:",
+   "alternativas": {
+    "A": "contrabando, em concurso de agentes;",
+    "B": "facilitação de contrabando ou descaminho;",
+    "C": "descaminho, em concurso de agentes;",
+    "D": "descaminho, em tese, mas deve ser reconhecido o princípio da insignificância;",
+    "E": "prevaricação."
+   },
+   "gabarito": "B",
+   "explicacao": "Gabriel é funcionário público com o dever funcional de controlar a entrada de mercadorias e, violando esse dever, facilitou a entrada de mercadoria proibida (animais silvestres sem autorização). O Código Penal tipifica essa conduta de forma autônoma como facilitação de contrabando ou descaminho (art. 318), exceção à teoria monista: ele não responde como coautor do contrabando (A). Não é descaminho, que envolve mercadoria permitida com tributo iludido (C, D), nem prevaricação (E), que é afastada pelo tipo especial."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a função de um trecho na organização e na progressão do texto",
+   "enunciado": "A primeira frase do texto 1, no desenvolvimento desse texto, desempenha o seguinte papel:",
+   "alternativas": {
+    "A": "aborda o tema de “erros memoráveis”, que são enumerados nos períodos seguintes;",
+    "B": "introduz um assunto, que é subdividido no restante do texto;",
+    "C": "mostra a causa de algo cujas consequências são indicadas a seguir;",
+    "D": "denuncia a história como uma sequência de erros cometidos por razões explicitadas a seguir;",
+    "E": "faz uma afirmação que é comprovada pelas exemplificações seguintes."
+   },
+   "gabarito": "B",
+   "explicacao": "A primeira frase apresenta o assunto ('erros memoráveis'), que os períodos seguintes dividem em dois grupos: erros de pessoas bem-intencionadas e erros de indivíduos movidos por ganância e poder. Não há enumeração de erros específicos (A), nem relação de causa e consequência (C), nem exemplos que comprovem a afirmação (E)."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a função de um trecho na organização e na progressão do texto",
+   "enunciado": "As palavras “tragédias” e “catástrofes” foram empregadas no texto 1 para:",
+   "alternativas": {
+    "A": "repetir a mesma ideia contida em “erros memoráveis”;",
+    "B": "construir a coesão textual entre os períodos;",
+    "C": "dimensionar a gravidade dos erros cometidos;",
+    "D": "intensificar a razão humana que conduz a erros;",
+    "E": "mostrar a visão parcial de um dos lados dos fatos históricos."
+   },
+   "gabarito": "C",
+   "explicacao": "'Tragédias' e 'catástrofes' indicam a grandeza das consequências dos erros, ou seja, dimensionam sua gravidade. Não repetem 'erros memoráveis' (A), pois designam os resultados dos erros, e não se referem às razões humanas que levaram a eles (D)."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-3",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Identificar a frase que apresenta paralelismo sintático (repetição de uma mesma construção)",
+   "enunciado": "Os dois últimos períodos do texto 1 mostram um paralelismo semântico ou sintático, que só NÃO se realiza no seguinte par de termos:",
+   "alternativas": {
+    "A": "muitos / outros;",
+    "B": "foram cometidos / gerados;",
+    "C": "pessoas bem-intencionadas / indivíduos motivados por ganância e poder;",
+    "D": "tomaram decisões equivocadas / provocaram catástrofes;",
+    "E": "grandes tragédias / catástrofes igualmente terríveis."
+   },
+   "gabarito": "D",
+   "explicacao": "Os dois períodos correspondem termo a termo: 'Muitos'/'Outros', 'foram cometidos'/'gerados', 'pessoas bem-intencionadas'/'indivíduos motivados por ganância e poder', 'tomaram decisões equivocadas'/'resultaram de escolhas egoístas' e 'grandes tragédias'/'catástrofes igualmente terríveis'. 'Tomaram decisões equivocadas' corresponde a 'escolhas egoístas', e não a 'provocaram catástrofes', que corresponde a 'acabaram sendo responsáveis por grandes tragédias'."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar, entre trechos do texto, o que apresenta ou não marcas de subjetividade ou opinião do autor (modalizadores)",
+   "enunciado": "O texto 1 mostra seguidamente a participação do enunciador no assunto veiculado; o segmento em que essa participação está exemplificada de forma <u>inadequada</u> é:",
+   "alternativas": {
+    "A": "seleção de adjetivos subjetivos: “grandes tragédias”;",
+    "B": "dúvida tendenciosa: “motivados por ganância e poder”;",
+    "C": "opinião particular: “pessoas bem-intencionadas”;",
+    "D": "parcialidade no julgamento: “catástrofes terríveis”;",
+    "E": "análise pessoal: “escolhas egoístas”."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'motivados por ganância e poder' o enunciador faz uma afirmação categórica sobre as motivações dos indivíduos; não há nenhuma marca de dúvida, então classificá-la como 'dúvida tendenciosa' é inadequado. As demais classificações são aceitáveis: 'grandes', 'bem-intencionadas', 'terríveis' e 'egoístas' revelam avaliação pessoal do autor."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-5",
+   "materia_topico": "Língua Portuguesa > Ortografia e acentuação",
+   "molde": "Julgar o emprego do hífen em palavra formada por prefixação segundo o Acordo Ortográfico",
+   "enunciado": "No texto 1, a palavra “bem-intencionada” aparece grafada com hífen; o Novo Acordo Ortográfico diz que “Nas palavras em que o primeiro elemento é bem-, a regra geral é o emprego do hífen, não importando se o segundo elemento começa por vogal ou consoante”. Sobre esse caso, a afirmação correta é:",
+   "alternativas": {
+    "A": "a palavra foi mal grafada, pois deve ser escrita sem hífen;",
+    "B": "a palavra foi bem grafada já que se trata da junção de um advérbio de modo + adjetivo;",
+    "C": "a palavra foi bem grafada, pois se trata de um adjetivo composto com um elemento de valor prefixal;",
+    "D": "a palavra foi mal grafada, visto que não se trata de um vocábulo, mas de dois;",
+    "E": "a palavra foi bem grafada, pois houve mudanças nesse emprego, com as novas regras."
+   },
+   "gabarito": "C",
+   "explicacao": "Pela regra citada no enunciado, o elemento 'bem-' funciona como elemento de valor prefixal e, em regra, exige hífen diante de vogal ou consoante; assim, 'bem-intencionada' é um adjetivo composto corretamente grafado. Não houve mudança dessa regra com o Novo Acordo (E), e a palavra não deve ser escrita sem hífen nem separada (A, D)."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação fiel ao texto entre as alternativas",
+   "enunciado": "O erro histórico aludido nesse texto 2 inclui um conjunto de defeitos humanos; aquele que está caracterizado de forma imperfeita, por NÃO fazer parte do texto, é:",
+   "alternativas": {
+    "A": "a imprudência do hóspede, que sequestrou a mulher de Menelau;",
+    "B": "o espírito de vingança de Menelau, que arrastou os reinos gregos para a Guerra de Troia;",
+    "C": "a irresponsabilidade de alguns heróis, que deixaram suas famílias ao desamparo;",
+    "D": "a raiva e a inveja do marido traído, que provocou o conflito entre gregos e troianos;",
+    "E": "a beleza de Helena, que seduziu o hóspede do marido."
+   },
+   "gabarito": "E",
+   "explicacao": "O texto aponta a imprudência do hóspede que levou a esposa do anfitrião, a raiva e a inveja de Menelau e o espírito de vingança que arrastou os reinos à guerra, deixando famílias no desamparo. A beleza de Helena não é mencionada nem é um defeito humano; por isso E não faz parte do texto."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-7",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação adequada ou inadequada sobre a estruturação e a significação dos elementos de um texto",
+   "enunciado": "“A saga do rapto de Helena e a subsequente Guerra de Troia continuam sendo um dos melhores exemplos dos perigos da luxúria.”\n\nSobre os componentes desse segmento do texto 2, a afirmação correta é:",
+   "alternativas": {
+    "A": "os termos “de Helena” e “de Troia” desempenham a mesma função sintática;",
+    "B": "a saga do rapto de Helena e a Guerra de Troia são acontecimentos sucessivos, sendo o segundo causa do primeiro;",
+    "C": "o verbo “continuar” é um verbo de ligação, expressando mudança de estado;",
+    "D": "a Guerra de Troia, segundo o texto, é o exemplo mais importante dos problemas trazidos pela luxúria;",
+    "E": "na expressão “perigos da luxúria”, o termo “da luxúria” representa a causa dos “perigos” aludidos."
+   },
+   "gabarito": "E",
+   "explicacao": "Em 'perigos da luxúria', a luxúria é a origem dos perigos, isto é, a causa deles. 'De Helena' é complemento nominal (Helena é quem sofre o rapto) e 'de Troia' é adjunto adnominal, logo não têm a mesma função (A). O rapto veio antes e causou a guerra, não o contrário (B); 'continuar' é verbo de ligação de permanência, não de mudança de estado (C); e o texto diz 'um dos melhores exemplos', não 'o mais importante' (D)."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-8",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "No texto 2, os elementos sublinhados se referem a termos anteriores; a correspondência identificada corretamente é:",
+   "alternativas": {
+    "A": "consigo / um hóspede;",
+    "B": "esse erro / a imprudência de Helena;",
+    "C": "seu / do hóspede;",
+    "D": "os / os erros;",
+    "E": "que / muitos deles."
+   },
+   "gabarito": "A",
+   "explicacao": "'Consigo' é reflexivo e retoma o sujeito de 'levar', que é 'um hóspede'. As demais correspondências estão erradas: 'esse erro' retoma o ato do hóspede de levar a esposa do anfitrião (não uma imprudência de Helena), 'seu' se refere a Menelau, 'os' retoma 'reinos' ('os [reinos] dos vizinhos') e 'que' retoma 'a maioria'."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-9",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a ideia atribuída a um autor ou personagem citado no texto",
+   "enunciado": "No texto 3, Heródoto relativizou o ocorrido, por meio da seguinte estratégia:",
+   "alternativas": {
+    "A": "retirando importância de uma declaração de guerra;",
+    "B": "mostrando os raptos como acontecimentos aceitáveis;",
+    "C": "indicando a colaboração de Helena no próprio rapto;",
+    "D": "revelando a licitude do ato de raptar mulheres;",
+    "E": "demonstrando que a vingança não é fruto do bom-senso."
+   },
+   "gabarito": "C",
+   "explicacao": "O texto relativiza o rapto ao afirmar que 'sem o próprio consentimento delas decerto não teriam as mulheres sido raptadas', isto é, sugere que Helena colaborou com o próprio rapto. O texto não diz que raptar é lícito (D: 'conquanto lícito não seja raptar mulheres'), nem que os raptos são aceitáveis (B)."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-10",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar marcas de variação linguística (histórica, regional, social ou de registro) em texto ou frase dada",
+   "enunciado": "No texto 3 há uma série de marcas que indicam antiguidade; entre elas, a que formalmente mostra uma variação antiga é:",
+   "alternativas": {
+    "A": "a referência a fatos antigos da história grega;",
+    "B": "a utilização constante da forma simples do mais-que-perfeito;",
+    "C": "uso de termos raros como “conquanto”;",
+    "D": "a repetida inversão de ordem sintática;",
+    "E": "o emprego da voz passiva."
+   },
+   "gabarito": "C",
+   "explicacao": "A conjunção concessiva 'conquanto', hoje rara e própria de registro antigo ou muito formal, é uma marca formal (linguística) de variação antiga. A referência a fatos antigos (A) é de conteúdo, não de forma; o mais-que-perfeito simples aparece só uma vez ('houvera'), não de forma constante (B); e a voz passiva (E) não é marca de antiguidade."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-11",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Identificar forma verbal que pode substituir outra mantendo a correção e a coerência",
+   "enunciado": "A forma verbal “houvera”, no texto 3, corresponde à forma simples do mais-que-perfeito do indicativo do verbo haver;\n\nas formas compostas equivalentes a essa forma simples são:",
+   "alternativas": {
+    "A": "era havido / tinha havido;",
+    "B": "tinha havido / havia havido;",
+    "C": "havia havido / seja havido;",
+    "D": "seja havido / tinha sido havido;",
+    "E": "tinha sido havido / era havido."
+   },
+   "gabarito": "B",
+   "explicacao": "O mais-que-perfeito composto do indicativo se forma com o auxiliar 'ter' ou 'haver' no pretérito imperfeito mais o particípio: 'tinha havido' e 'havia havido' equivalem a 'houvera'. 'Era havido' e 'tinha sido havido' são construções passivas, e 'seja havido' está no subjuntivo."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-12",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar conectivo que pode substituir outro mantendo a relação de sentido",
+   "enunciado": "“conquanto lícito não seja raptar mulheres”; a forma dessa frase que modifica o seu sentido original é:",
+   "alternativas": {
+    "A": "ainda que lícito não seja raptar mulheres;",
+    "B": "apesar de lícito não ser raptar mulheres;",
+    "C": "mesmo que lícito não seja raptar mulheres;",
+    "D": "malgrado lícito não seja raptar mulheres;",
+    "E": "se lícito não é raptar mulheres."
+   },
+   "gabarito": "E",
+   "explicacao": "'Conquanto' é concessivo, equivalente a 'ainda que', 'apesar de', 'mesmo que' e 'malgrado', usados de A a D. Em E, 'se lícito não é' introduz uma condição (ou uma causa admitida), não uma concessão, e isso altera o sentido original."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-13",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Identificar a substituição correta de oração reduzida por oração desenvolvida, preservando a correção e o sentido",
+   "enunciado": "“julgando-se ofendidos em sua honra”; essa frase do texto 3 poderia estar corretamente expressa numa oração desenvolvida por:",
+   "alternativas": {
+    "A": "após se julgarem ofendidos em sua honra;",
+    "B": "quando se julgaram ofendidos em sua honra;",
+    "C": "caso se tenham julgado ofendidos em sua honra;",
+    "D": "dado que se julgaram ofendidos em sua honra;",
+    "E": "por se julgarem ofendidos em sua honra."
+   },
+   "gabarito": "D",
+   "explicacao": "Os gregos fizeram guerra porque se julgaram ofendidos: a oração de gerúndio tem valor causal, e 'dado que se julgaram ofendidos' é sua forma desenvolvida, com conjunção e verbo flexionado. Em E ('por se julgarem') o valor é causal, mas a oração continua reduzida (de infinitivo); A e B dão valor temporal e C dá valor condicional."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-14",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a relação lógica (requisito, causa, consequência, finalidade) entre ideias de um período do texto",
+   "enunciado": "Esse texto 4 fala de um outro erro histórico, cometido por Aníbal, general de Cartago, que pretendeu chegar a Roma atravessando os Alpes durante o inverno.\n\nEntre as razões abaixo, aquela que NÃO deve ser vista como causa dos problemas enfrentados pelo exército de Aníbal é:",
+   "alternativas": {
+    "A": "a estreiteza do caminho nas montanhas;",
+    "B": "a não identificação do traçado dos caminhos;",
+    "C": "a grande altura por que passavam as tropas;",
+    "D": "a existência comum de avalanches;",
+    "E": "o nervosismo e o desespero dos soldados."
+   },
+   "gabarito": "E",
+   "explicacao": "O nervosismo e o desespero dos soldados ('perderam a calma e quase caíram em desespero') são consequência das dificuldades da travessia, e não sua causa. O caminho estreito, a neve que escondia a trilha, o precipício e as avalanches é que causaram os problemas."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-15",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de uma palavra no contexto",
+   "enunciado": "“pois àquela altura já se haviam acostumado a tais infortúnios”; O termo “àquela altura” se refere:",
+   "alternativas": {
+    "A": "ao momento por que passavam;",
+    "B": "à altitude das montanhas;",
+    "C": "à dimensão dos caminhos;",
+    "D": "ao modo por que atravessavam os caminhos;",
+    "E": "à consequência dos fatos anteriores."
+   },
+   "gabarito": "A",
+   "explicacao": "'Àquela altura' é locução adverbial de tempo: naquele momento da travessia, os soldados já estavam acostumados aos infortúnios. A armadilha é ler 'altura' como altitude das montanhas (B), sentido que não cabe na frase."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-16",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar o valor semântico de um conectivo no texto",
+   "enunciado": "“<u>tanto</u> os homens <u>quanto</u> os animais”; “todos os que saíam da trilha <u>ou</u> tropeçavam em algo”. Nesses dois segmentos do texto 4, os conectores tanto/quanto e ou indicam, respectivamente:",
+   "alternativas": {
+    "A": "comparação e alternância;",
+    "B": "semelhança e alternância;",
+    "C": "adição e adição;",
+    "D": "comparação e adição;",
+    "E": "adição e alternância."
+   },
+   "gabarito": "C",
+   "explicacao": "'Tanto os homens quanto os animais' é correlação aditiva (os homens e também os animais). Para a banca, o 'ou' de 'todos os que saíam da trilha ou tropeçavam em algo' também soma: não exclui uma das possibilidades, abrange os dois grupos (os que saíam e os que tropeçavam), ou seja, é um 'ou' inclusivo com valor de adição."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-17",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Identificar as ocorrências de preposição exigidas pela regência verbal ou nominal em trecho do texto",
+   "enunciado": "“A(1) esses perigos eles resistiam, pois àquela(2) altura já se haviam acostumado a(3) tais infortúnios, mas, por fim, chegaram a(4) um lugar onde o caminho era estreito demais para os elefantes e até para os animais de carga.”\n\nNesse segmento do texto 4 há quatro ocorrências numeradas da preposição A; dessas quatro ocorrências, as exigidas pela regência verbal são:",
+   "alternativas": {
+    "A": "1-2-3;",
+    "B": "2-3-4;",
+    "C": "1-2-4;",
+    "D": "1-3-4;",
+    "E": "1-2-3-4."
+   },
+   "gabarito": "D",
+   "explicacao": "São exigidas pela regência verbal: (1) 'resistir a' esses perigos, (3) 'acostumar-se a' tais infortúnios e (4) 'chegar a' um lugar. Em (2), 'àquela altura' é locução adverbial de tempo; a preposição não é pedida por nenhum verbo."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-18",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se o deslocamento de um termo no período preserva a correção e o sentido original",
+   "enunciado": "“Uma avalanche anterior já havia arrastado cerca de trezentos metros da encosta, ao passo que outra, mais recente, agravara ainda mais a situação. A essa altura, os soldados mais uma vez perderam a calma e quase caíram em desespero.”\n\nA troca de posição de termos desse segmento que <u>altera</u> o sentido original é:",
+   "alternativas": {
+    "A": "uma avalanche anterior / uma anterior avalanche;",
+    "B": "já havia arrastado cerca de trezentos metros da encosta / havia arrastado da encosta cerca de trezentos metros;",
+    "C": "agravara ainda mais a situação / agravara mais ainda a situação;",
+    "D": "os soldados mais uma vez / os soldados uma vez mais;",
+    "E": "quase caíram em desespero / caíram quase em desespero."
+   },
+   "gabarito": "E",
+   "explicacao": "'Quase caíram em desespero' significa que os soldados não chegaram a se desesperar; 'caíram quase em desespero' afirma que caíram num estado próximo do desespero. O deslocamento de 'quase' muda o termo que ele modifica e, com isso, o sentido. Nas demais trocas o sentido se mantém."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-19",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Identificar formas verbais que marcam sequência cronológica, simultaneidade ou anterioridade em trecho narrativo",
+   "enunciado": "Duas formas verbais sucessivas do texto 4 que mostram sucessão cronológica de ações são:",
+   "alternativas": {
+    "A": "sabiam / estavam pisando;",
+    "B": "saíam / tropeçavam;",
+    "C": "perdiam / despencavam;",
+    "D": "resistiam / haviam acostumado;",
+    "E": "chegaram / era."
+   },
+   "gabarito": "C",
+   "explicacao": "Em 'perdiam o equilíbrio e despencavam no precipício', primeiro se perde o equilíbrio e depois se cai: há sucessão cronológica. 'Saíam'/'tropeçavam' são alternativas, 'sabiam'/'estavam pisando' são simultâneas, 'resistiam'/'haviam acostumado' marca anterioridade da segunda ação, e 'era' descreve um estado, não uma ação."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-20",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar a frase em que o pronome relativo está empregado corretamente (onde, cujo, o qual)",
+   "enunciado": "“chegaram a um lugar <u>onde</u> o caminho era estreito”; nesse segmento do texto 4 ocorre o emprego correto do vocábulo sublinhado. A frase abaixo em que o emprego do mesmo vocábulo também mostra correção é:",
+   "alternativas": {
+    "A": "Os soldados sentiram desespero pelo momento <u>onde</u> todos estavam.",
+    "B": "Em função do mau tempo por <u>onde</u> passavam, decidiram mudar o caminho.",
+    "C": "No final da tarde, <u>onde</u> as nuvens se escondiam, tudo era mais perigoso.",
+    "D": "Na viagem, <u>onde</u> tudo era desconhecido, as surpresas preocupavam.",
+    "E": "No meio da noite, <u>onde</u> o medo aumenta, o comandante tranquilizava a todos."
+   },
+   "gabarito": "B",
+   "explicacao": "'Onde' deve retomar termo com sentido de lugar. Em B, 'o mau tempo por onde passavam' indica a região de mau tempo atravessada pelos soldados, leitura espacial aceita pela banca. Em A, C e E o antecedente é temporal ('momento', 'final da tarde', 'meio da noite') e o correto seria 'em que'; em D, 'viagem' é um evento, e não um lugar."
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-67",
+   "materia_topico": "AFO e Orçamento Público > Lei de Responsabilidade Fiscal",
+   "molde": "Identificar regra do Manual de Demonstrativos Fiscais sobre elaboração, prazo e abrangência do RREO ou do RGF",
+   "enunciado": "De acordo com o Manual de Demonstrativos Fiscais (MDF), o Relatório de Gestão Fiscal (RGF) tem o objetivo de dar transparência à gestão fiscal do titular do Poder/órgão realizada no período, principalmente por meio da verificação do cumprimento de limites. O MDF orienta que o RGF:",
+   "alternativas": {
+    "A": "deve ser elaborado e divulgado até 30 dias do encerramento de cada bimestre;",
+    "B": "abrangerá, em cada período, todos os poderes, de forma consolidada;",
+    "C": "contemplará as empresas estatais independentes;",
+    "D": "será apresentado em audiência pública ao final do exercício financeiro;",
+    "E": "tem preenchimento facultativo pela Defensoria Pública Estadual."
+   },
+   "gabarito": "E",
+   "explicacao": "Segundo o gabarito oficial, o MDF prevê que a Defensoria Pública pode preencher o RGF de forma facultativa, já que a LRF não lhe atribui limite próprio de despesa com pessoal. As demais estão erradas: o RGF é quadrimestral (ou semestral, por opção dos municípios pequenos) e o bimestre é do RREO (A); é emitido por Poder e órgão, não consolidado em cada período (B); abrange só as estatais dependentes (C); e a audiência pública da LRF serve para avaliar metas fiscais a cada quadrimestre, não para apresentar o RGF no fim do exercício (D)."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-1",
+   "materia_topico": "Língua Portuguesa > Coesão e coerência",
+   "molde": "Identificar a estratégia de retomada (pronome, sinônimo, nominalização, sigla, repetição) usada para evitar a repetição de termos",
+   "enunciado": "Leia o seguinte fragmento textual:\n\n<u>Tomás</u> chega de madrugada ao pé da rocha. Ele respira profundamente e prepara meticulosamente seu material. O alpinista inveterado não gosta de companhia, e seus parentes constantemente o reprovam por partir sozinho. Mas o jovem esportista ignora esses temores. Ele quer exercer a sua paixão o mais perto possível da natureza, sem testemunhas. Uma vez equipado e seguro, o alpinista começa a subida em paz. A rocha parece receber o corajoso intruso de bom grado. Não se escuta nenhum ruído exceto a respiração regular do jovem.\n\nO nome sublinhado é retomado várias vezes no texto. Assinale a retomada que mostra um significado mais geral.",
+   "alternativas": {
+    "A": "o alpinista inveterado.",
+    "B": "o jovem esportista.",
+    "C": "o alpinista.",
+    "D": "jovem.",
+    "E": "corajoso intruso."
+   },
+   "gabarito": "D",
+   "explicacao": "'Jovem', sozinho, é a retomada de sentido mais amplo: indica apenas a faixa etária e caberia a qualquer pessoa jovem. As demais especificam mais: 'alpinista' e 'esportista' indicam atividade, 'inveterado' e 'corajoso' acrescentam características, e 'intruso' traz um papel específico na cena."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-2",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar expressão que pode substituir outra do texto mantendo a correção e a coerência",
+   "enunciado": "Nas frases abaixo há termos repetidos, que estão sublinhados e esses termos foram substituídos por sinônimos.\n\nAssinale a frase em que a substituição ocorreu por um sinônimo de significado adequado.",
+   "alternativas": {
+    "A": "A <u>tranquilidade</u> da tarde convida ao passeio; essa <u>tranquilidade</u> permite a cada um colocar-se em marcha / quietude.",
+    "B": "É sempre uma <u>alegria</u> revê-lo; todos os membros de nossa família sentem essa <u>alegria</u> / convivência.",
+    "C": "A ausência de teu irmão me <u>preocupa</u>; mas o que me <u>preocupa</u> sobretudo é que ele tem as chaves do carro / perturba.",
+    "D": "Ficamos todos impressionados pela <u>rapidez</u> de sua corrida; sua <u>rapidez</u> humilhou os adversários / eficiência.",
+    "E": "O novo maestro dirigiu esta música com <u>energia</u>; todos os espectadores saudaram a <u>energia</u> dessa interpretação / gestualidade."
+   },
+   "gabarito": "A",
+   "explicacao": "'Quietude' é sinônimo adequado de 'tranquilidade' no contexto da tarde calma. Nas demais, a palavra proposta tem outro sentido: 'convivência' não é 'alegria', 'perturba' intensifica 'preocupa', 'eficiência' não é 'rapidez' e 'gestualidade' não é 'energia'."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-3",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Identificar formas verbais que marcam sequência cronológica, simultaneidade ou anterioridade em trecho narrativo",
+   "enunciado": "Todas as frases abaixo mostram ações futuras.\n\nAssinale a frase em que os termos sublinhados indicam, respectivamente, tempo anterior e tempo posterior.",
+   "alternativas": {
+    "A": "A partir do momento em que você <u>tiver compreendido</u> o exercício, tudo <u>irá</u> melhor.",
+    "B": "O regato certamente <u>transbordará</u> após <u>cair</u> a chuva desta noite.",
+    "C": "Nós <u>discutiremos</u> todos esses resultados eleitorais quando a situação <u>estiver</u> mais tranquila.",
+    "D": "Quando <u>passearmos</u> hoje à noite, <u>deveremos ter vestido</u> roupas mais quentes.",
+    "E": "José <u>poderá contar</u> esta semana o que ele <u>tiver conhecido</u> durante a viagem."
+   },
+   "gabarito": "A",
+   "explicacao": "Em A, 'tiver compreendido' (futuro composto do subjuntivo) indica ação futura concluída antes da outra, e 'irá' indica a ação posterior; a ordem é anterior e depois posterior, como pede o enunciado. Em B, C, D e E a ordem dos termos sublinhados é a inversa: primeiro vem a ação posterior ('transbordará', 'discutiremos', 'passearmos', 'poderá contar') e depois a anterior."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-4",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Julgar a identificação do foco narrativo ou da função da linguagem predominante no texto",
+   "enunciado": "Observe o narrador do seguinte texto narrativo:\n\nEu saí bruscamente, sem avisar a ninguém. Eu não levava nada. Estava vestido com um terno escuro e um sobretudo azul. Eu andava pela rua: as árvores, a calçada, alguns transeuntes. Ao desembocar na praça, percebi o ônibus. Acelerei o passo, atravessei correndo a rua e subi após alguns outros passageiros. O ônibus partiu. Eu me sentei ao fundo. Os vidros estavam cobertos de chuva. Duas pessoas estavam diante de mim, uma senhora, um homem que lia o jornal.\n\nSobre o narrador desse segmento, é correto afirmar que",
+   "alternativas": {
+    "A": "o texto mostra claramente a diferença entre o autor e o narrador do texto.",
+    "B": "o narrador é de ponto de vista interno, ou seja, os fatos e os personagens são vistos pelo olhar de um personagem.",
+    "C": "o ponto de vista interno está ligado ao fato de o narrador ser identificado como o autor do texto.",
+    "D": "o texto mostra um ponto de vista externo, ou seja, os fatos são narrados por um personagem que não participa da história.",
+    "E": "o texto exemplifica um narrador onisciente, ou seja, o narrador tem todas as informações sobre os fatos e os personagens."
+   },
+   "gabarito": "B",
+   "explicacao": "O narrador conta em primeira pessoa ('Eu saí', 'Eu me sentei') os fatos que vive, e tudo é visto pelo olhar desse personagem: ponto de vista interno. Não há como identificá-lo com o autor (A, C), ele participa da história (D) e não conhece pensamentos dos outros personagens, o que exclui a onisciência (E)."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-5",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Identificar a frase que exemplifica um tipo textual indicado ou uma de suas características",
+   "enunciado": "Entre as frases abaixo, assinale aquela que pertence ao modo descritivo de organização discursiva.",
+   "alternativas": {
+    "A": "As maritacas do ninho do telhado despertaram cedo e começaram a fazer barulho de imediato.",
+    "B": "Seus cantos incomodam por sua estridência e altura, mas fazem parte do cenário da casa.",
+    "C": "Após partirem, deixam um pouco de saudade, mas voltam religiosamente ao final do dia e voltam a repousar no ninho.",
+    "D": "Há anos que essas maritacas fazem seu ninho no meu telhado e, depois de algum tempo, abandonam tudo, mas deixam a certeza de que voltam.",
+    "E": "Daqui a algum tempo voltarei a ouvir os seus cantos, o bater de suas asas e os guinchos dos filhotes até que tudo recomece."
+   },
+   "gabarito": "B",
+   "explicacao": "B caracteriza os cantos das maritacas (estridência, altura, parte do cenário), sem relatar ações em sequência; é descrição. As demais narram ações encadeadas no tempo: despertar e fazer barulho (A), partir e voltar (C), fazer ninho e abandonar (D), voltar a ouvir até que tudo recomece (E)."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-6",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Identificar a afirmação correta sobre as características do tipo textual de um trecho dado",
+   "enunciado": "Observe o seguinte texto:\n\nOs tornados são de longe as tempestades mais violentas. São turbilhões de ar de uma tal força, que, em sua passagem, casas podem desmoronar como palitos de fósforo, e trens podem sair dos trilhos. Felizmente, os tornados (denominados ciclones por muitos) possuem um pequeno diâmetro.\n\nAssinale a afirmação <u><b>errada</b></u> sobre esse fragmento textual.",
+   "alternativas": {
+    "A": "Trata-se de um texto formulado por alguém que é possuidor de uma informação.",
+    "B": "A explicação entre parênteses mostra a preocupação com a clareza da instrução.",
+    "C": "Os exemplos citados sobre a violência dos tornados demonstram preocupação explicativa.",
+    "D": "A estrutura narrativa é mostrada pela sucessão cronológica das ações citadas como exemplos.",
+    "E": "Após o primeiro período, há justificativas para a afirmação inicial contida nesse período."
+   },
+   "gabarito": "D",
+   "explicacao": "O fragmento é expositivo: afirma que os tornados são as tempestades mais violentas e justifica isso com exemplos de seus efeitos. Os exemplos (casas que desmoronam, trens que saem dos trilhos) são possibilidades simultâneas, não ações em sucessão cronológica; por isso é errado falar em estrutura narrativa."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-7",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar, entre trechos do texto, o que apresenta ou não marcas de subjetividade ou opinião do autor (modalizadores)",
+   "enunciado": "As frases abaixo mostram elementos sublinhados. Assinale a frase que mostra um elemento que indica a participação do autor do texto na mensagem veiculada.",
+   "alternativas": {
+    "A": "A lei estabelece um prazo para o pagamento, de forma que ele seja <u>possível</u>.",
+    "B": "As coisas já estiveram melhores, mas creio que há uma <u>tendência</u> de mudança.",
+    "C": "Os <u>novos</u> veículos trazem controle automático de estabilidade nas curvas.",
+    "D": "Os juízes <u>garantiram</u> que as eleições transcorreram numa normalidade absoluta.",
+    "E": "A moto derrapou na calçada e chocou-se contra a vitrine da loja, mas <u>felizmente</u> ninguém ficou ferido."
+   },
+   "gabarito": null,
+   "explicacao": "Questão anulada. A resposta esperada seria E: 'felizmente' revela a avaliação do autor sobre o fato. O provável motivo da anulação é que a frase B também mostra participação explícita do autor ('creio que há uma tendência'), o que permite mais de uma resposta conforme a leitura do elemento destacado."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-8",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Identificar a proposta de reescrita que preserva a correção gramatical e o sentido do texto",
+   "enunciado": "Assinale a frase em que a modificação sugerida provoca mudança de sentido na frase original.",
+   "alternativas": {
+    "A": "Houve uma tremenda festa na chegada dos jogadores / Na chegada dos jogadores houve uma tremenda festa.",
+    "B": "Eles esperam chegar na hora certa / Eles esperam que cheguem a uma certa hora.",
+    "C": "Eles pensam que têm razão / Eles pensam ter razão.",
+    "D": "O diretor tomou a decisão de uma hora para outra / Repentinamente, o diretor tomou a decisão.",
+    "E": "Delicadamente, o veterinário deslocou o filhote para a gaiola / O veterinário deslocou o filhote para a gaiola, com delicadeza."
+   },
+   "gabarito": "B",
+   "explicacao": "Em B, 'Eles esperam chegar na hora certa' diz que eles mesmos querem chegar pontualmente; em 'esperam que cheguem a uma certa hora', o sujeito de 'cheguem' pode ser outras pessoas, e 'certa hora' passa a significar uma hora qualquer, não a hora exata. As demais são deslocamentos ou equivalências sem mudança de sentido."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-9",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Identificar o processo de formação ou o valor de um afixo em palavras dadas",
+   "enunciado": "Em cada opção a seguir há um conjunto de quatro palavras.\n\nAssinale a opção em que há uma palavra que <u><b>não</b></u> pertence à mesma família das demais.",
+   "alternativas": {
+    "A": "pão / padaria / panificador / padeiro.",
+    "B": "manual / manipulação / manter / mão.",
+    "C": "barbeiro / barba / barbicha / barbado.",
+    "D": "narigudo / nasal / narina / nariz.",
+    "E": "linha / linear / desalinhado / linho."
+   },
+   "gabarito": "E",
+   "explicacao": "Para a banca, 'linho' (planta e tecido) não pertence à família de 'linha', 'linear' e 'desalinhado', que se ligam à ideia de traço ou fileira. Nas demais opções todas as palavras partem do mesmo radical: pão (lat. panis), mão (lat. manus, inclusive 'manter' = manu tenere), barba e nariz (lat. naris/nasus)."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-10",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "Leia a frase abaixo:\n\nO pior que uma pessoa pode fazer em relação à verdade é conhecê- la e virar-lhe as costas.\n\nAssinale a afirmativa adequada em relação à sua estruturação ou significado.",
+   "alternativas": {
+    "A": "Os pronomes “la” e “lhe” se referem ao mesmo antecedente.",
+    "B": "O termo “uma pessoa” tem significado específico.",
+    "C": "Há um erro no emprego da crase em “à verdade”.",
+    "D": "Na frase deveria estar escrito “conhecer-lhe” e não “conhecê- la”.",
+    "E": "Em lugar de “virar-lhe” deveria estar escrito “virá-la”."
+   },
+   "gabarito": "A",
+   "explicacao": "'Conhecê-la' (conhecer a verdade) e 'virar-lhe as costas' (virar as costas à verdade) retomam o mesmo antecedente, 'a verdade'. 'Uma pessoa' tem sentido genérico (B), a crase em 'em relação à verdade' é obrigatória (C), 'conhecer' é transitivo direto e pede 'a' (D), e 'virar-lhe as costas' está correto, pois 'lhe' tem valor de possessivo/indireto (E)."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-32",
+   "materia_topico": "Direito Constitucional > Direitos e garantias fundamentais",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre direitos e deveres individuais e coletivos (art. 5º)",
+   "enunciado": "Acerca dos direitos e deveres individuais e coletivos, analise as afirmativas a seguir:\n\nI. É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal. II. Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente. III. É assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional.\n\nNesse cenário, considerando as disposições da Constituição Federal de 1988, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "explicacao": "As três afirmativas reproduzem o art. 5º da CF/88. I corresponde ao inciso XII: o sigilo das comunicações é inviolável, salvo, no caso das telefônicas, por ordem judicial, para investigação criminal ou instrução processual penal. II corresponde ao inciso XVI (reunião pacífica, sem armas, sem necessidade de autorização, exigido apenas prévio aviso) e III ao inciso XIV (acesso à informação, resguardado o sigilo da fonte quando necessário ao exercício profissional). Como todas estão corretas, a resposta é E."
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-37",
+   "materia_topico": "Direito Civil e Empresarial > Direito Processual Civil",
+   "molde": "Julgar regra do Código de Processo Civil sobre competência (foro do domicílio do réu e regras subsidiárias)",
+   "enunciado": "Vanessa pretende ingressar na esfera cível com uma ação fundada em direito pessoal em detrimento de Petrônio. Com esse intuito, Vanessa procurou o auxílio de um advogado, o qual lhe orientou sobre diversas temáticas jurídicas, inclusive no que se refere à competência para o processo e julgamento da ação que será proposta.\n\nDe acordo com a narrativa e considerando as disposições do Código de Processo Civil, analise as afirmativas a seguir:\n\nI. A ação fundada em direito pessoal será proposta, em regra, no foro de domicílio do réu. II. Sendo incerto ou desconhecido o domicílio do réu, ele poderá ser demandado onde for encontrado ou no foro de domicílio do autor. III. Quando o réu não tiver domicílio ou residência no Brasil, a ação será proposta no foro de domicílio do autor, e, se este também residir fora do Brasil, a ação deverá ser proposta no Distrito Federal.\n\nNesse cenário, considerando as disposições do Código de Processo Civil, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "explicacao": "I reproduz o caput do art. 46 do CPC: a ação fundada em direito pessoal (ou em direito real sobre móveis) é proposta, em regra, no foro do domicílio do réu. II reproduz o § 2º: sendo incerto ou desconhecido o domicílio do réu, ele pode ser demandado onde for encontrado ou no foro do domicílio do autor. III erra no final: pelo § 3º, se o autor também residir fora do Brasil, a ação será proposta em qualquer foro, e não obrigatoriamente no Distrito Federal. Logo, só I e II estão corretas (D)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a ideia central ou o tema do texto",
+   "enunciado": "O objetivo mais importante do texto 1, segundo o que se pode depreender de sua estrutura, é:",
+   "alternativas": {
+    "A": "demonstrar a capacidade tecnológica da juventude moderna;",
+    "B": "mostrar o valor da criatividade num mundo tecnológico;",
+    "C": "indicar um novo caminho para o desenvolvimento da Informática;",
+    "D": "criticar o aprisionamento intelectual causado pela tecnologia;",
+    "E": "comprovar que a sociedade americana se fundamenta na meritocracia."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto abre com a tese de que 'às vezes, uma simples ideia pode valer mais do que muita tecnologia', usa o Facebook como exemplo ('É o caso da maior rede social do mundo') e fecha dizendo que 'inovação e agilidade' transformaram um pequeno projeto em empresa bilionária. O objetivo é, portanto, mostrar o valor da criatividade num mundo tecnológico (B). A idade do criador é detalhe (A), e o texto não critica a tecnologia (D), não propõe rumos para a Informática (C) nem trata de meritocracia (E)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação adequada ou inadequada sobre a estruturação e a significação dos elementos de um texto",
+   "enunciado": "“Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta, em que são feitos altos investimentos”.\n\nO comentário adequado sobre os componentes desse período inicial do texto 1 é:",
+   "alternativas": {
+    "A": "a forma verbal “vimos” mostra que se trata de um texto produzido anteriormente e que está sendo, agora, reproduzido;",
+    "B": "a falta de informações sobre o Vale do Silício, que aparece sem aposto explicativo, mostra que o autor do texto o considera de amplo conhecimento público;",
+    "C": "os elementos identificadores que caracterizam o Vale do Silício se localizam no terreno da paisagem física;",
+    "D": "com exceção de “altos investimentos”, as características do Vale do Silício exemplificam aspectos positivos;",
+    "E": "as marcas econômicas caracterizadoras do Vale do Silício se opõem semanticamente ao termo “tecnopolo”."
+   },
+   "gabarito": "B",
+   "explicacao": "O Vale do Silício aparece sem aposto que diga o que ou onde é; o autor apenas o caracteriza como tecnopolo, o que mostra que o considera conhecido do leitor (B). 'Vimos' remete a algo já tratado na mesma obra, não a um texto reproduzido (A); as características citadas são econômicas, não de paisagem física (C); 'altos investimentos' também é traço positivo (D); e as marcas econômicas confirmam a ideia de tecnopolo, em vez de se oporem a ela (E)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a função de um trecho na organização e na progressão do texto",
+   "enunciado": "Em muitas passagens do texto 1, alguns termos são explicitados na progressão textual. Entre os termos sublinhados abaixo, aquele que NÃO recebe explicitação alguma é:",
+   "alternativas": {
+    "A": "“Vimos que o Vale do Silício é um tecnopolo <u>importante</u>, com indústria avançada, de ponta, em que são feitos altos investimentos”;",
+    "B": "“... ele e seus amigos tinham <u>muito</u> a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem”;",
+    "C": "“... o desenvolvimento do Facebook contou com a <u>colaboração</u> de mais colegas, entre eles o brasileiro Eduardo Saverin”;",
+    "D": "“...uma empresa extremamente <u>lucrativa</u>, com mais de 500 milhões de usuários, faturamento bilionário e um valor de 50 bilhões de dólares”;",
+    "E": "“... mas que <u>tudo</u> começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”."
+   },
+   "gabarito": "C",
+   "explicacao": "'Importante', 'muito', 'lucrativa' e 'tudo' são desenvolvidos pelo que vem depois: as características do tecnopolo ('com indústria avançada, de ponta...'), a enumeração após os dois-pontos, os números da empresa e o relato da brincadeira. Já 'colaboração' não é explicitada: o trecho seguinte apenas identifica quem colaborou ('entre eles o brasileiro Eduardo Saverin'), sem dizer em que consistiu a colaboração (C)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-4",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de uma palavra no contexto",
+   "enunciado": "O significado do termo destacado que está corretamente indicado é:",
+   "alternativas": {
+    "A": "<b>“</b>Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, <u>de ponta</u>...” / apontada como a melhor;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, <u>à revelia</u>...” / revelando partes do corpo;",
+    "C": "“a primeira versão do que se tornaria essa famosa <u>rede</u> <u>social</u>”/ empresa de Informática;",
+    "D": "“a <u>primeira versão</u> do que se tornaria essa famosa rede social”. / primeira etapa de uma produção;",
+    "E": "“<u>estimado</u> pelo Banco Sachs em janeiro de 2011” / avaliado."
+   },
+   "gabarito": "E",
+   "explicacao": "Em 'estimado pelo Banco Sachs', estimar significa avaliar, calcular um valor aproximado (E). 'De ponta' quer dizer avançada, de vanguarda, não 'apontada como a melhor' (A); 'à revelia' significa sem o conhecimento ou consentimento das garotas (B); rede social é uma plataforma de relacionamento, não uma empresa de Informática (C); e 'primeira versão' é a primeira forma, já pronta, do produto, não uma etapa da produção (D)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-5",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "“... ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem”.\n\nDa forma como está redigido, a expressão “de que gostavam” se refere a(ao):",
+   "alternativas": {
+    "A": "tudo o que antes foi referido;",
+    "B": "ato de estudar;",
+    "C": "todas as coisas que apreciavam;",
+    "D": "fotos aludidas anteriormente;",
+    "E": "lazer da época estudantil."
+   },
+   "gabarito": "B",
+   "explicacao": "Para significar 'aquilo de que gostavam', faltou o demonstrativo antes do relativo ('o de que gostavam' ou 'aquilo de que gostavam'). Da forma como está redigido, o relativo 'de que' não tem antecedente próprio e se prende ao termo imediatamente anterior, 'o que estudavam': a frase passa a dizer que eles gostavam do que estudavam, ou seja, a expressão se refere ao estudo (B). A leitura C corresponde à intenção provável do autor, mas não à redação, que é justamente o que a questão explora."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-6",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Identificar o efeito de sentido do emprego da voz passiva ou de forma nominal do verbo (infinitivo, gerúndio) no texto",
+   "enunciado": "Na frase “...em que são feitos altos investimentos”, a forma verbal na voz passiva permite a:",
+   "alternativas": {
+    "A": "omissão do agente da ação;",
+    "B": "falta de indicações temporais;",
+    "C": "localização dos fatos no presente;",
+    "D": "indicação clara do término da ação;",
+    "E": "informação sobre o local da ação."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'são feitos altos investimentos', o sujeito paciente ('altos investimentos') fica em destaque e o agente da passiva pode ser omitido, como de fato ocorre: o texto não diz quem investe (A). A indicação de tempo (presente habitual) e a de lugar ('em que', isto é, no Vale do Silício) não decorrem da voz passiva, e o presente não indica término da ação."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-7",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Identificar o par em que a mudança de posição do adjetivo em relação ao substantivo altera o sentido",
+   "enunciado": "O par de palavras do texto 1 em que a troca de posição entre substantivo e adjetivo gera possível mudança de sentido é:",
+   "alternativas": {
+    "A": "altos investimentos;",
+    "B": "indústria avançada;",
+    "C": "tecnopolo importante;",
+    "D": "simples ideia;",
+    "E": "famosa rede."
+   },
+   "gabarito": "D",
+   "explicacao": "Alguns adjetivos mudam de sentido conforme venham antes ou depois do substantivo: 'simples ideia' significa mera ideia, apenas uma ideia, enquanto 'ideia simples' é ideia descomplicada, sem sofisticação (D). Nos demais pares, a inversão ('investimentos altos', 'avançada indústria', 'importante tecnopolo', 'rede famosa') altera no máximo a ênfase ou o estilo, sem mudar o significado."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-8",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Identificar a função de um sinal de pontuação em trecho do texto",
+   "enunciado": "O texto 1 se utiliza de uma série de recursos gráficos na produção de seu sentido. A explicação <u>inadequada</u> para o recurso gráfico empregado é:",
+   "alternativas": {
+    "A": "Facebook em itálico / indicar um estrangeirismo;",
+    "B": "os parênteses em (2004) / acrescentar uma informação;",
+    "C": "os travessões no 2º parágrafo / destacar dado de impacto;",
+    "D": "barra inclinada em projeto/brincadeira / mostrar mudança de estado;",
+    "E": "emprego de iniciais maiúsculas em Facebook / marcar um nome próprio."
+   },
+   "gabarito": "D",
+   "explicacao": "A barra em 'projeto/brincadeira' marca a dupla designação possível do empreendimento, conforme as duas versões da história contadas antes (projeto sério ou simples brincadeira); não indica mudança de estado, por isso D é a explicação inadequada. As demais estão corretas: o itálico marca a palavra estrangeira, os parênteses acrescentam a data, os travessões destacam o dado surpreendente ('em duas semanas e com apenas 19 anos de idade') e a maiúscula marca o nome próprio."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-9",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Identificar a afirmação correta sobre o emprego da pontuação em trechos do texto",
+   "enunciado": "Observe as seguintes frases do texto 1: “ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem” e “tudo começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”.\n\nSobre o emprego dos dois pontos (:) nesses segmentos, é correto afirmar que:",
+   "alternativas": {
+    "A": "nos dois casos há explicitação de termos anteriores;",
+    "B": "nos dois casos, os dois pontos precedem uma enumeração;",
+    "C": "apenas no segundo caso há uma enumeração;",
+    "D": "apenas no primeiro caso há uma explicitação;",
+    "E": "nos dois casos essa pontuação poderia ser substituída por vírgulas."
+   },
+   "gabarito": "A",
+   "explicacao": "Nos dois trechos, os dois-pontos introduzem a explicitação de um termo anterior: no primeiro, a enumeração 'suas fotos, o que estudavam, de que gostavam...' especifica o 'muito' a compartilhar; no segundo, o relato 'Mark teria colocado as fotos...' explica em que consistiu a 'brincadeira' (A). Só o primeiro caso é enumeração, o que elimina B e C, e a troca por vírgulas prejudicaria a estrutura e a clareza nos dois casos (E)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-10",
+   "materia_topico": "Língua Portuguesa > Coesão e coerência",
+   "molde": "Identificar a frase coerente ou incoerente (contradição lógica interna) entre as alternativas",
+   "enunciado": "O segmento do terceiro parágrafo do texto 1 que mostra um problema de incoerência é:",
+   "alternativas": {
+    "A": "“Mas há quem diga que a história inicial não foi tão sublime...”;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia...”;",
+    "C": "“Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou com a colaboração de mais colegas”;",
+    "D": "“entre eles o brasileiro Eduardo Saverin, reconhecido como o co-fundador do site”;",
+    "E": "“mas que tudo começou como uma brincadeira”."
+   },
+   "gabarito": "D",
+   "explicacao": "O trecho D é incoerente com o que o antecede: o período apresenta como hipótese ('seria') que o Facebook contou com a mera 'colaboração' de colegas, mas em seguida diz que um desses colegas é 'reconhecido como o co-fundador do site', papel bem maior que o de colaborador e dado como fato reconhecido, não como boato. Os outros segmentos são coerentes: introduzem uma versão alternativa ('há quem diga') em tom hipotético ('teria colocado')."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-11",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "“Segundo o <u>seu</u> criador Mark Zuckerberg, em seu segundo ano da Universidade de Harvard (2004) <u>ele</u> e seus amigos tinham muito a compartilhar: suas fotos, <u>o que</u> estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem. Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria <u>essa</u> famosa rede social”.\n\nO termo sublinhado que NÃO apresenta antecedente no texto é:",
+   "alternativas": {
+    "A": "seu;",
+    "B": "ele;",
+    "C": "o;",
+    "D": "que;",
+    "E": "essa."
+   },
+   "gabarito": "C",
+   "explicacao": "'Seu' retoma o Facebook, citado no fim do parágrafo anterior; 'ele' retoma Mark Zuckerberg; 'que' é pronome relativo cujo antecedente é 'o'; 'essa' retoma a rede social já mencionada. Já 'o', em 'o que estudavam', é pronome demonstrativo equivalente a 'aquilo': não retoma nada do texto, apenas introduz um referente novo e serve de antecedente ao relativo (C)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-12",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Identificar a classificação morfológica ou o valor de uma palavra em trecho do texto",
+   "enunciado": "“... a primeira versão do que se tornaria essa famosa rede social”.\n\nA forma verbal “tornaria” foi empregada com o seguinte valor:",
+   "alternativas": {
+    "A": "marcar um fato futuro, mas próximo;",
+    "B": "transportarmo-nos a uma época passada e descrevermos o que seria ação futura;",
+    "C": "designar fatos passados concebidos como contínuos ou permanentes;",
+    "D": "indicar ações posteriores à época em que se fala;",
+    "E": "exprimir a incerteza sobre fatos passados."
+   },
+   "gabarito": "B",
+   "explicacao": "'Tornaria' está no futuro do pretérito, que indica um fato posterior a um momento do passado: o autor se situa em 2004, quando Mark elaborou a primeira versão, e descreve o que, naquela época, ainda era futuro (B). A e D descrevem valores do futuro do presente; C, o pretérito imperfeito; E, o valor de conjectura sobre o passado, que não ocorre aqui."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-13",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Identificar o valor semântico de um conectivo no texto",
+   "enunciado": "“De qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto/brincadeira”.\n\nA expressão “De qualquer forma” indica:",
+   "alternativas": {
+    "A": "resumo de elementos anteriores;",
+    "B": "retificação de erros cometidos;",
+    "C": "modificação de informações prestadas;",
+    "D": "tentativa de simplificação;",
+    "E": "desprezo de argumentos contrários."
+   },
+   "gabarito": "D",
+   "explicacao": "Depois de apresentar duas versões sobre a origem do Facebook, o autor usa 'De qualquer forma' para indicar que, seja qual for a versão verdadeira, o resultado é o mesmo, e passa ao essencial sem decidir a questão: é uma tentativa de simplificação (D). Não há resumo do que veio antes (A) nem correção ou alteração de informações (B, C). As versões anteriores não são argumentos contrários a uma tese, e quem marca o descarte das intrigas é 'intrigas à parte', não 'De qualquer forma' (E)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-14",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o emprego adequado de pronome demonstrativo (este, esse, aquele) quanto à pessoa do discurso ou à referência textual",
+   "enunciado": "Observe o seguinte segmento do texto 1: “Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria essa famosa rede social”. Sobre as duas formas do demonstrativo esse/essa/esses/ essas/isso empregadas, é correto afirmar que:",
+   "alternativas": {
+    "A": "referem-se a termos anteriores, com certo distanciamento de tempo;",
+    "B": "prendem-se a elementos mais próximos dentro do contexto;",
+    "C": "ligam-se a fatos que ainda vão ser esclarecidos na progressão textual;",
+    "D": "substituem termos anteriores, construindo coesão entre segmentos;",
+    "E": "indicam proximidade dos elementos referidos em relação ao leitor."
+   },
+   "gabarito": "D",
+   "explicacao": "'Isso' (em 'nisso') retoma o que foi dito antes, o fato de os amigos terem muito a compartilhar, e 'essa famosa rede social' retoma o Facebook, citado no primeiro parágrafo. Os dois demonstrativos são anafóricos: substituem termos anteriores e criam coesão entre os segmentos (D). Não indicam distância no tempo (A), nem algo que ainda será dito (C, catáfora), nem proximidade em relação ao leitor (E); e 'essa' retoma um termo distante, o que elimina B."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-15",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Identificar o trecho em que a vírgula é empregada pela mesma razão que em segmento dado",
+   "enunciado": "“Mas, às vezes, uma simples ideia pode valer mais do que muita tecnologia”.\n\nO emprego das vírgulas, nesse caso, se repete, pela mesma razão, em:",
+   "alternativas": {
+    "A": "<b>“</b>Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta,...”;",
+    "B": "“Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade...”;",
+    "C": "“... ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas...”;",
+    "D": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”;",
+    "E": "“faturamento bilionário e um valor de 50 bilhões de dólares, estimado pelo Banco Sachs em janeiro de 2011, maior do que o da Time Warner”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'Mas, às vezes, uma simples ideia...', as vírgulas isolam um adjunto adverbial ('às vezes') intercalado na oração. O mesmo ocorre em D, em que 'à revelia' é adjunto adverbial de modo intercalado entre 'na internet' e a oração final. Em A, as vírgulas separam termos que caracterizam 'indústria'; em B, isolam uma oração reduzida de gerúndio anteposta; em C, separam itens de uma enumeração; e em E, isolam uma oração reduzida de particípio de valor explicativo."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-16",
+   "materia_topico": "Língua Portuguesa > Classes de palavras e morfologia",
+   "molde": "Identificar o grau do adjetivo ou os recursos de intensificação (prefixo, repetição, expressão, comparação) em frases dadas",
+   "enunciado": "O segmento do texto 1 que NÃO expressa qualquer variação de grau de um adjetivo é:",
+   "alternativas": {
+    "A": "<b>“</b>transformaram esse pequeno projeto/brincadeira em uma empresa extremamente lucrativa”;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”;",
+    "C": "“Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou...”;",
+    "D": "“a história inicial não foi tão sublime, mas que tudo começou como uma brincadeira”;",
+    "E": "“uma simples ideia pode valer mais do que muita tecnologia”."
+   },
+   "gabarito": "E",
+   "explicacao": "Em E, 'simples' não está flexionado em grau, e 'mais', em 'valer mais do que muita tecnologia', modifica o verbo 'valer', não um adjetivo. Nas demais há grau do adjetivo: 'extremamente lucrativa' (superlativo absoluto analítico), 'a mais bonita' (superlativo relativo de superioridade), 'não menos importante' (comparativo de inferioridade negado) e 'tão sublime' (intensificação, em estrutura de comparativo de igualdade)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-17",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar, entre frases dadas, a que mantém relação de sentido com determinado termo ou tema",
+   "enunciado": "A frase abaixo que apresenta uma relação de sentido com o termo “tecnopolo”:",
+   "alternativas": {
+    "A": "A revolução tecnocientífica que marcou o século XX, em especial a segunda metade, trouxe consequências também na organização espacial das cidades.",
+    "B": "A concentração da produção bélica em locais afastados obedeceria a preocupações com a segurança.",
+    "C": "Nas últimas décadas tem ocorrido um fenômeno importante: algumas universidades investiram tempo e dinheiro no aprimoramento técnico de seus alunos.",
+    "D": "A pesquisa e os institutos de tecnologia passaram a ser centros de interesse para a dinâmica capitalista em busca de produção mais barata.",
+    "E": "Algumas novas cidades se desenvolvem com base numa solidariedade social até então desconhecida."
+   },
+   "gabarito": "A",
+   "explicacao": "'Tecnopolo' designa um polo, isto é, uma concentração espacial de atividades de alta tecnologia, como o Vale do Silício; o termo une tecnologia e organização do espaço. A frase A relaciona a revolução tecnocientífica à organização espacial das cidades, exatamente o campo de sentido do termo. As demais tratam de produção bélica, investimento de universidades em alunos, interesse capitalista por institutos de pesquisa ou solidariedade social, sem a ideia de polo tecnológico no espaço."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-18",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de expressões idiomáticas ou frases feitas",
+   "enunciado": "A expressão “intrigas à parte”, presente no último parágrafo do texto 1, informa que:",
+   "alternativas": {
+    "A": "o Facebook despertou inveja nos concorrentes;",
+    "B": "alguns fatos não foram citados no texto;",
+    "C": "o autor do texto demonstra desconhecimento do tema;",
+    "D": "o texto despreza temas pouco elegantes;",
+    "E": "alguns técnicos não apóiam o Facebook."
+   },
+   "gabarito": "D",
+   "explicacao": "'Intrigas à parte' significa 'deixando de lado as intrigas': o autor põe de lado os temas pouco nobres que acabou de relatar (a suposta brincadeira com fotos das garotas e a disputa sobre quem fundou o site) para tratar do sucesso da empresa (D). Esses fatos foram citados, o que elimina B, e o texto nada diz sobre concorrentes (A), técnicos (E) ou desconhecimento do autor (C)."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-19",
+   "materia_topico": "Língua Portuguesa > Tipologia e gêneros textuais",
+   "molde": "Identificar a tipologia textual predominante em trecho ou parágrafo do texto",
+   "enunciado": "A estruturação do texto 1 pode ser definida como:",
+   "alternativas": {
+    "A": "didática, pois se dedica à organização de conhecimentos;",
+    "B": "informativa, pois reúne fatos atuais;",
+    "C": "publicitária, pois faz propaganda clara de um produto;",
+    "D": "argumentativa, pois apresenta uma tese e argumentos;",
+    "E": "narrativa, pois mostra uma sequência cronológica de ações."
+   },
+   "gabarito": "D",
+   "explicacao": "O texto apresenta uma tese no primeiro parágrafo ('às vezes, uma simples ideia pode valer mais do que muita tecnologia') e a sustenta com o exemplo do Facebook, concluindo que 'inovação e agilidade' transformaram um pequeno projeto em empresa bilionária. Por isso sua estrutura é argumentativa (D). Há trechos narrativos e informativos, mas eles funcionam como argumento por exemplificação, e não há propaganda de produto."
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-20",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a quem o texto atribui determinada ação ou ideia",
+   "enunciado": "As vozes presentes no texto 1 só NÃO incluem a voz:",
+   "alternativas": {
+    "A": "do autor do texto;",
+    "B": "do criador do Facebook;",
+    "C": "de pessoas não nominalizadas;",
+    "D": "do brasileiro Eduardo Savarin;",
+    "E": "do Banco Goldman Sachs."
+   },
+   "gabarito": "D",
+   "explicacao": "O texto traz a voz do autor (A), a do criador do Facebook ('Segundo o seu criador Mark Zuckerberg') (B), a de pessoas não nomeadas ('há quem diga') (C) e a do banco que estimou o valor da empresa ('estimado pelo Banco Sachs') (E). Eduardo Saverin é apenas mencionado como colaborador e co-fundador; nenhuma informação ou opinião é atribuída a ele, então sua voz não aparece (D)."
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "lote": "fmt_016",
+ "grupos": [
+  {
+   "grupo": "g210",
+   "caderno": "81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "X 0 1 2 0 0,05 0,05 0,05 Y 1 0,05 0,60 0,05 2 0,05 0,05 0,05 Com base na tabela precedente, na qual é apresentada a distribuição de probabilidade conjunta das variáveis aleatórias discretas X e Y, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-111",
+     "numero": 111,
+     "formato": "CE",
+     "enunciado_extraido": "A variância de Y é igual a 0,30.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-111-0.png"
+     ]
+    },
+    {
+     "id": "CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-112",
+     "numero": 112,
+     "formato": "CE",
+     "enunciado_extraido": "As variáveis X e Y são dependentes, e a correlação entre ambas é igual a zero.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-112-0.png"
+     ]
+    },
+    {
+     "id": "CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-113",
+     "numero": 113,
+     "formato": "CE",
+     "enunciado_extraido": "( ) ( ) .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-113-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-113-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g211",
+   "caderno": "036_MCTIINSA_CB1_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Para avaliar a eficiência de um novo método de coleta de água da chuva no semiárido, um grupo de pesquisadores instalou sistemas de coleta em 4 regiões com diferentes níveis de degradação ambiental (neutra, leve, moderada e severa), totalizando 20 diferentes sistemas, 5 por região. A instalação dos sistemas de coleta foi feita de forma a reduzir a influência de fatores específicos de cada região, permitindo que as comparações entre os tratamentos (ou condições) fossem precisas e confiáveis. Durante alguns dias de monitoramento, esses 20 sistemas registraram os volumes de água coletados (em litros), conforme os dados da tabela a seguir. Os pesquisadores calcularam a média, o desvio padrão e o coeficiente de variação para cada região; em seguida, realizaram uma análise de variância (ANOVA) para identificar diferenças significativas entre os volumes coletados nas diferentes regiões.\n\nregião conforme o nível volumes de água de degradação (em L)\n\nambiental neutra 38, 40, 35, 39, 37 leve 30, 28, 35, 33, 29 moderada 25, 27, 22, 26, 24 severa 18, 20, 17, 19, 21 Considerando essa situação hipotética, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-45",
+     "numero": 45,
+     "formato": "CE",
+     "enunciado_extraido": "Além da ANOVA, a identificação das diferenças entre os volumes coletados nas quatro regiões poderia ser feita de forma apropriada mediante aplicação do teste de postos sinalizados de Wilcoxon.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-45-0.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-46",
+     "numero": 46,
+     "formato": "CE",
+     "enunciado_extraido": "O delineamento experimental retratado na situação hipotética pode ser caracterizado como medidas repetidas, havendo cinco observações para cada região.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-46-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-46-1.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-47",
+     "numero": 47,
+     "formato": "CE",
+     "enunciado_extraido": "A aplicação do teste F da ANOVA para comparação entre as médias dos volumes coletados nas quatro regiões exige que os dados atendam às condições de normalidade das distribuições dentro de cada grupo e de homogeneidade das variâncias entre os grupos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-47-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-47-1.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-48",
+     "numero": 48,
+     "formato": "CE",
+     "enunciado_extraido": "O experimento descrito pode ser caracterizado como delineamento de blocos casualizados, em que cada região representa um bloco.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-48-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_CB1_01-48-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g212",
+   "caderno": "690_SECONT_ES_CG1_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "evento contábil valor em R$ Empenho 900,00 Empenho 2.800,00 Empenho 4.900,00 Empenho 1.050,00 Empenho 10.500,00 Empenho 13.750,00 Empenho 2.500,00 Empenho 13.800,00 Empenho 35.900,00 Empenho 16.800,00 Empenho 28.500,00 Empenho 11.700,00 Empenho 12.500,00 Empenho 14.000,00 Empenho 13.580,00 Empenho 13.700,00 Empenho 37.200,00 Empenho 7.200,00 Empenho 13.900,00 Empenho 14.900,00 Empenho 14.800,00 Empenho 17.980,00 Empenho 15.700,00 Empenho 24.900,00 Empenho 17.900,00 Considerando os dados da tabela precedente, relativos aos empenhos do mês de março de 2022 de determinado órgão público, bem como os conceitos relacionados a noções de estatística, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-25",
+     "numero": 25,
+     "formato": "CE",
+     "enunciado_extraido": "Caso haja necessidade de validar os empenhos a partir da apuração de Q3 (terceiro quartil), os empenhos a serem verificados serão aqueles a partir de R$ 17.350,00.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-25-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-26",
+     "numero": 26,
+     "formato": "CE",
+     "enunciado_extraido": "O intervalo interquartil da população apresentada será de R$ 9.600,00.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-26-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-26-1.png"
+     ]
+    },
+    {
+     "id": "CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-27",
+     "numero": 27,
+     "formato": "CE",
+     "enunciado_extraido": "Considere-se a necessidade de análise trimestral pelo auditor e suponha-se que, no mês de janeiro, tenham ocorrido 50 empenhos e em fevereiro, 75. Nessa situação, caso a amostra estabelecida, considerado o nível de controle interno, corresponda a 36, o auditor, adotando o conceito de estratos, deverá selecionar 12 registros do mês de março.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-27-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SECONT_ES_22-690_SECONT_ES_CG1_01-27-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g213",
+   "caderno": "848_SEFIN_CE_ANALISTA_003_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "O gráfico a seguir mostra a evolução do consumo residencial mensal de energia elétrica (em megawatt-hora) na área de concessão de uma distribuidora, de janeiro de 2003 a agosto de 2019.\n\nAgência Nacional de Energia Elétrica (ANEEL). A respeito dessa série temporal, julgue o seguinte item.",
+   "questoes": [
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-118",
+     "numero": 118,
+     "formato": "CE",
+     "enunciado_extraido": "Apesar da tendência crescente, a série temporal pode ser considerada estacionária.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-118-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g214",
+   "caderno": "660_TCESC_004_01.PDF",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Em artigo publicado em 2004 no Journal of Political Economy, E. Miguel, S. Satyanath e E. Sergenti mostraram o efeito que o crescimento econômico pode ter na ocorrência de conflitos civis, com dados de 41 países africanos, no período de 1981 até 1999. Em certo estágio da pesquisa, para verificar a possibilidade de usar dados sobre precipitação pluviométrica como variável instrumental, foi feita uma regressão entre o crescimento de tais precipitações (variável explicativa) e uma variável resposta que representa um indicador para a ocorrência de conflito: quanto maior for esse indicador, maior a possibilidade de conflitos no ano t no país i. Os resultados do modelo ajustado pelo método de mínimos quadrados ordinários se encontram na tabela a seguir.\n\nvariável dependente conflito civil conflito civil variável explicativa (mínimo de 25 (mínimo de 1000 mortos) mortos) crescimento na –0,024 –0,062 precipitação em t (0,043) (0,030) crescimento na –0,122 –0,069 precipitação em t–1 (0,052) (0,032) efeitos fixos sim sim R2 0,71 0,70 observações 743 743 Internet: <https://doi.org/10.1086/421174> (com adaptações). Os números entre parênteses na tabela apresentada indicam o erro padrão da estimativa dos coeficientes respectivos. Considere os valores críticos tα da variável t de Student, com significância α para os graus de liberdades adequados aos dados apresentados, como sendo t10% = 1,65, t5% = 1,96 e t1% = 2,58. Considerando as informações precedentes, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-94",
+     "numero": 94,
+     "formato": "CE",
+     "enunciado_extraido": "Os resultados mostram que um aumento na precipitação pluviométrica no ano anterior resulta no aumento na ocorrência de conflito civil, nas duas regressões.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-94-0.png"
+     ]
+    },
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-95",
+     "numero": 95,
+     "formato": "CE",
+     "enunciado_extraido": "As variáveis explicativas usadas explicam em torno de 71% das variações na ocorrência de conflito civil com um mínimo de 25 mortos nos países pesquisados, no período analisado.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-95-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-95-1.png"
+     ]
+    },
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-96",
+     "numero": 96,
+     "formato": "CE",
+     "enunciado_extraido": "Os erros padrões abaixo de 0,05 mostram que o crescimento na precipitação no período t tem efeito significativo, com 95% de confiança, sobre a ocorrência de conflito civil com mínimo de 25 mortos na primeira regressão.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-96-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-96-1.png"
+     ]
+    },
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-97",
+     "numero": 97,
+     "formato": "CE",
+     "enunciado_extraido": "Os dados permitem concluir que há efeito significativo do crescimento da precipitação pluviométrica no período t–1 sobre o crescimento da precipitação pluviométrica no período t.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-97-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-97-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g215",
+   "caderno": "BACEN13_003_07.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Para avaliar a venda de títulos públicos no mercado financeiro, um analista selecionou uma amostra aleatória de 100 cotações de preços, anotou seus valores x1, x2, ..., x100 em R$ 1.000,00 e obteve as estatísticas e . Com base nessas informações, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-65",
+     "numero": 65,
+     "formato": "CE",
+     "enunciado_extraido": "A verificação da normalidade dos dados pode ser feita mediante um gráfico de barras. Como a altura de cada barra é determinada pela frequência relativa do intervalo de classe, identifica-se a normalidade dos dados caso esse gráfico apresente aspecto simétrico em torno da média, da moda e da mediana.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-65-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-65-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g216",
+   "caderno": "BACEN13_003_07.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "Com relação a econometria, método que emprega a matemática e a estatística para análise dos dados econômicos, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-72",
+     "numero": 72,
+     "formato": "CE",
+     "enunciado_extraido": "O relacionamento entre as taxas de juros de curto e de longo prazos ilustra como as variáveis se ajustam a qualquer discrepância do relacionamento de equilíbrio de longo prazo, exemplificando variáveis cointegradas cujas trajetórias temporais são influenciadas pela extensão do desvio do equilíbrio de longo prazo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-72-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_003_07-72-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g217",
+   "caderno": "CAMARA14_010_19.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "A tabela a seguir apresenta o resultado da estimação pelo método dos mínimos quadrados ordinários do modelo Ct = β0 + β1 Ct!1 + β2 Yt + gt em que Ct = consumo, Ct!1 = consumo defasado em um período, Yt = renda, gt = resíduo e β0, β1 e β2 são os coeficientes de regressão múltipla. Número de observações: 154 estimador valor estatística-t probabilidade β0 96,2 0,71 0,477 β1 0,23 2,84 0,005 β2 5,82 0,19 0,853 R-quadrado: 0,051 estatística F: 4,04 valor-p (estatística F): 0,02 Com base nessas informações, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_CD_14_AT-CAMARA14_010_19-114",
+     "numero": 114,
+     "formato": "CE",
+     "enunciado_extraido": "De acordo com a estatística do R-quadrado, 5,1% da variação total do consumo é explicada pelo modelo econométrico.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_CD_14_AT-CAMARA14_010_19-114-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_CD_14_AT-CAMARA14_010_19-115",
+     "numero": 115,
+     "formato": "CE",
+     "enunciado_extraido": "O estimador β1 é significativo a 1% de nível de significância.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_CD_14_AT-CAMARA14_010_19-115-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_CD_14_AT-CAMARA14_010_19-115-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g218",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-54",
+     "numero": 54,
+     "formato": "ME",
+     "enunciado_extraido": "Para a feira de tecnologia que aconteceu durante a 61.ª reunião anual da Sociedade Brasileira para o Progresso da Ciência, em Manaus, a FINEP montou uma oca onde alguns índios da região podiam mostrar aos visitantes um pouco de seus trabalhos e sua cultura. Internet: <www.finep.gov.br>. Considere que a oca tenha sido modelada geometricamente pela metade superior de uma esfera, conforme mostrado na figura abaixo. plano secante seção plana \" Supondo que a seção plana exibida na figura tivesse 36B m2, é correto afirmar que a área da cobertura e a capacidade volumétrica dessa oca mediam, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "72B m2 e 144B m3.",
+      "B": "72B m2 e 160B m3.",
+      "C": "84B m2 e 144B m3.",
+      "D": "84B m2 e 160B m3.",
+      "E": "144B m2 e 160B m3."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-54-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g219",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-55",
+     "numero": 55,
+     "formato": "ME",
+     "enunciado_extraido": "A evolução das quantidades de bolsas para estudos no exterior concedidas anualmente pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico, de 1980 a 2008, separadas em quatro modalidades, pode ser visualizada na figura a seguir. 2.000 1.800 1.600 número de bolsas 1.400 1.200 1.000 800 600 400 200 0 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 00 01 02 03 04 05 07 08 ano doutorado comum doutorado sanduíche pós-doutorado demais Internet: <www.cnpq.br> (com adaptações). Os dados dos gráficos permitem inferir que, em 2005, foram concedidas: para programas de doutorado comum, 200 bolsas; para pós-doutorado, 120; e para doutorado sanduíche, 100 bolsas. Então, nesse ano de 2005, considerando somente essas três modalidades, a probabilidade de, aleatoriamente, escolher-se um bolsista de programa",
+     "alternativas_extraidas": {
+      "A": "de doutorado comum é superior a 50%.",
+      "B": "de doutorado sanduíche é inferior a 20%.",
+      "C": "de pós-doutorado é superior a 30%.",
+      "D": "de pós-doutorado ou de doutorado sanduíche é superior a 50%.",
+      "E": "que não fosse de doutorado sanduíche é superior a 80%."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-55-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g220",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-56",
+     "numero": 56,
+     "formato": "ME",
+     "enunciado_extraido": "Com base nas informações apresentadas na tabela acima e considerando que a base é o mês 0, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "O índice simples de preços (ou relativo de preço) no mês 2 foi igual a 117.",
+      "B": "O índice simples de valor (ou relativo de valor) no mês 1 foi igual a 72.",
+      "C": "Se forem aplicadas as fórmulas de Laspeyres e de Paasche nessa situação, então os números-índices resultantes serão iguais, em ambos os casos, àqueles obtidos sem a aplicação dessas fórmulas.",
+      "D": "A média harmônica dos três preços de venda foi menor que 10.",
+      "E": "A razão entre a soma dos preços observados no trimestre e a quantidade total vendida nesse mesmo período é um índice agregado de preços."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-56-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g221",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Estatística e Econometria",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-57",
+     "numero": 57,
+     "formato": "ME",
+     "enunciado_extraido": "Ainda com relação aos dados da tabela, é correto afirmar que, no trimestre, a correlação linear entre o preço de venda e a quantidade de unidades vendidas é igual a",
+     "alternativas_extraidas": {
+      "A": "0.",
+      "B": "0,0625.",
+      "C": "0,25.",
+      "D": "0,5.",
+      "E": "1."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-57-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

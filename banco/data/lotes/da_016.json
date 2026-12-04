@@ -1,0 +1,418 @@
+{
+ "lote": "da_016",
+ "materia_esperada": "Direito Administrativo",
+ "textos": {
+  "T1": "No que se refere a ato administrativo, agente público e princípios da administração pública, julgue os próximos itens.",
+  "T2": "A respeito das pessoas naturais e jurídicas, dos fatos e negócios jurídicos e do disposto na Lei de Introdução às Normas do Direito Brasileiro, julgue os seguintes itens."
+ },
+ "questoes": [
+  {
+   "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-49",
+   "banca": "Cebraspe",
+   "orgao": "CESPE/UnB",
+   "ano": 2015,
+   "formato": "CE",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O princípio da eficiência, considerado um dos princípios inerentes à administração pública, não consta expressamente na CF.",
+   "alternativas": null,
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-50",
+   "banca": "Cebraspe",
+   "orgao": "CESPE/UnB",
+   "ano": 2015,
+   "formato": "CE",
+   "texto": "T2",
+   "comando": null,
+   "enunciado": "A definição do domicílio do servidor público depende de seu ânimo definitivo para estabelecer residência em determinado lugar.",
+   "alternativas": null,
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-22",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A ciência e a tecnologia estão modificando o universo do esporte nas últimas três décadas, otimizando o alto desempenho em diversas modalidades esportivas.\n\nAssinale a opção que identifica corretamente um desses avanços tecnológicos incorporados às práticas desportivas na última década.",
+   "alternativas": {
+    "A": "A adoção da posição de agachado na largada nas competições de atletismo para ganhar velocidade e o uso de tênis mais leves que diminuem o impacto.",
+    "B": "O uso de exoesqueleto eletrônico que permite maior desempenho ao atleta, como o do velocista sul‐africano Oskar Pistorius.",
+    "C": "A implementação, para a Copa do Mundo de 2014, do passaporte biológico, um perfil específico do atleta, com marcadores bioquímicos, como o nível de enzimas e de hormônios.",
+    "D": "A permissão da WADA (World Anti‐Doping Agency), em caráter experimental, do uso de terapias genéticas para melhorar a performance do atleta, como no caso do ciclista americano Lance Armstrong.",
+    "E": "A utilização dos supermaiôs de poliuretano, desde a Olimpíada de 2006, para diminuir o atrito com a água, permitindo uma flutuação extra."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-49",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O pregão representa a modalidade de licitação obrigatória para aquisição de bens e serviços comuns.\n\nNele, o critério de julgamento poderá ser o de",
+   "alternativas": {
+    "A": "menor preço ou maior desconto.",
+    "B": "melhor técnica ou conteúdo artístico.",
+    "C": "maior lance oferecido ou maior desconto.",
+    "D": "melhor conteúdo artístico ou menor preço.",
+    "E": "maior retorno econômico ou melhor técnica."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-56",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ao analisar determinado processo administrativo, Maria, servidora ocupante do cargo de técnica de gestão administrativa da Assembleia Legislativa do Estado do Maranhão, verificou que há nos respectivos autos uma decisão administrativa, que não apontou as razões de fato e de direito que lhe deram ensejo, sendo correto afirmar que tal situação importa em violação, especificamente, do princípio da Administração Pública designado de",
+   "alternativas": {
+    "A": "continuidade.",
+    "B": "motivação.",
+    "C": "isonomia.",
+    "D": "autotutela.",
+    "E": "eficiência."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-72",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No exercício de suas atribuições como analista da Assembleia Legislativa do Estado de Santa Catarina, Adamastor foi questionado quanto à existência de modalidade de extinção do contrato de concessão, com base na Lei nº 8.987/95, que apenas pode decorrer de pronunciamento jurisdicional, mediante o ajuizamento de uma ação intentada para tal finalidade.\n\nNesse contexto, considerando o disposto na norma em comento, Adamastor indicou corretamente a extinção da concessão por",
+   "alternativas": {
+    "A": "rescisão.",
+    "B": "encampação.",
+    "C": "caducidade.",
+    "D": "anulação.",
+    "E": "falecimento do titular, em caso de empresa individual."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-73",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As hipóteses de contração direta pela Administração costumam ser diferenciadas entre aquelas em que a competição é viável e aquelas em que ela é inviável, sendo correto afirmar, nesse último caso, à luz do disposto na Lei nº 14.133/2021, que se trata de",
+   "alternativas": {
+    "A": "licitação dispensável, que tem como exemplo o credenciamento.",
+    "B": "licitação inexigível, que tem como exemplo a contratação nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem.",
+    "C": "licitação dispensável, que tem como exemplo a contratação dos serviços técnicos especializados de natureza predominantemente intelectual, preenchidos os requisitos legais.",
+    "D": "licitação inexigível, que tem como exemplo a contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+    "E": "licitação dispensável, que tem como exemplo a contratação que tenha por objeto hortifrutigranjeiros, pães e outros gêneros perecíveis, no período necessário para a realização dos processos licitatórios correspondentes, hipótese em que a contratação será realizada diretamente com base no preço do dia."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-74",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Ômega está em vias de realizar uma licitação para promover a delegação de determinado serviço público por meio de concessão patrocinada, de modo que estão sendo analisadas as cláusulas que devem constar do respectivo contrato de parceria público privada, à luz da Lei nº 11.079/2004, tema em relação ao qual é correto afirmar que o respectivo instrumento deve prever que",
+   "alternativas": {
+    "A": "o prazo de vigência do contrato deve ser compatível com a amortização dos investimentos realizados, não inferior a 10 (dez) anos, nem superior a 25 (vinte e cinco) anos.",
+    "B": "a repartição de riscos entre as partes, que não pode abarcar, contudo, caso fortuito, força maior, fato do príncipe e álea econômica extraordinária.",
+    "C": "os fatos que caracterizem a inadimplência pecuniária do parceiro público, os modos e o prazo de regularização e, quando houver, a forma de acionamento da garantia.",
+    "D": "os ganhos efetivos do parceiro privado decorrentes da redução de risco de crédito dos financiamentos por ele realizados, que não podem ser compartilhados com a Administração Pública.",
+    "E": "a vedação à retenção de pagamentos pelo parceiro público, inclusive quanto ao valor necessário para reparar as irregularidades eventualmente detectadas quando da realização de vistoria dos bens reversíveis."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--31",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Após as devidas apurações, os agentes competentes do Estado da Paraíba tomaram conhecimento de que, no início do ano corrente, o agente público Asdrúbal, dolosamente, celebrou parceria com a associação Bemquerer, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie, conduta essa elencada na norma de regência como ato de improbidade administrativa que causa prejuízo ao erário, sendo que a conduta em questão não implicou perda patrimonial efetiva. Acerca da aludida situação hipotética, considerando o disposto na Lei nº 8.429/1992 e suas alterações, bem como a orientação do Supremo Tribunal Federal acerca do tema, é correto afirmar que:",
+   "alternativas": {
+    "A": "a celebração de acordo de não persecução civil pelo Estado da Paraíba é possível, mesmo após a prolação de sentença condenatória pelo ato de improbidade administrativa;",
+    "B": "a ausência de perda patrimonial efetiva afasta a responsabilização por improbidade administrativa;",
+    "C": "o Estado da Paraíba não tem legitimidade para ajuizar ação de improbidade administrativa que causou prejuízo ao respectivo erário;",
+    "D": "tanto Asdrubal quanto a associação Bemquerer respondem objetivamente pelo ato de improbidade administrativa que causa prejuízo ao erário;",
+    "E": "apenas Asdrúbal pode responder pelo ato de improbidade administrativa em questão, na medida em que somente os agentes públicos podem praticar ato de improbidade."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--32",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ao compulsar a Lei nº 14.129/2021, que dispõe sobre princípios, regras e instrumentos para o Governo Digital e para o aumento da eficiência pública, Marieva deparou-se com uma definição que, para os fins da mencionada lei, corresponde à “disponibilização de dados pela administração pública independentemente de solicitações”. Trata-se do conceito de:",
+   "alternativas": {
+    "A": "transparência ativa;",
+    "B": "transparência passiva;",
+    "C": "transparência reativa;",
+    "D": "transparência transversal;",
+    "E": "universalização da transparência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--33",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Vílnea, após aprovação em concurso público, alcançou a estabilidade no cargo de auditora de contas públicas da Controladoria Geral do Estado da Paraíba. Há algum tempo, ela sofreu um grave acidente de carro. Após árduo tratamento, período em que ficou afastada, mas não houve a sua aposentadoria, Vílnea conseguiu se recuperar. A inspeção médica realizada por junta médica oficial ressaltou a sua aptidão para o trabalho, mas apontou algumas restrições em suas capacidades físicas e mentais. Diante dessa situação hipotética, considerando o disposto na Lei Complementar nº 58/2003 (Regime Jurídico dos Servidores Públicos Civis do Estado da Paraíba) e que não houve alteração na respectiva carreira no período em que a servidora ficou afastada, é correto afirmar que o provimento cabível na situação de Vílnea é:",
+   "alternativas": {
+    "A": "a recondução ao cargo de origem, mas encontrando-se provido tal cargo, ela deverá ser aproveitada em outro cargo, com escolaridade e remunerações equivalentes ou posta em disponibilidade;",
+    "B": "a readaptação em cargo de atribuições afins, respeitados a habilitação exigida, o nível de escolaridade e a equivalência de vencimentos, e, na hipótese de inexistência de cargo vago, ela exercerá suas atribuições como excedente, até a ocorrência de vaga;",
+    "C": "a reintegração em cargo de atribuições equivalentes, de acordo com o seu nível de escolaridade e com a remuneração que por ela era percebida quando do acidente, importando eventualmente na recondução de outro servidor que venha a estar ocupando tal cargo;",
+    "D": "a reversão ao cargo de origem, a fim de que seja mantida a remuneração que por ela era percebida quando do acidente, não sendo possível o exercício como excedente, caso o cargo que ela ocupava esteja provido, situação em que ela deverá ser posta em disponibilidade;",
+    "E": "a disponibilidade, com remuneração proporcional ao tempo de serviço, até o seu adequado aproveitamento em cargo que seja compatível com o seu nível de escolaridade e com remuneração equivalente, bem como com as limitações constatadas pela junta médica."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--34",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No regular exercício de suas atribuições, certa autoridade administrativa competente proferiu decisão administrativa que, mediante motivação clara, explícita e congruente, estabeleceu nova interpretação acerca de um conceito jurídico indeterminado, impondo, por conseguinte, novo dever aos administrados, de forma distinta de prática que vinha, até então, sendo reiteradamente adotada pela Administração Pública, que era de amplo conhecimento público. Diante dessa situação hipotética, à luz das normas sobre segurança jurídica e eficiência na criação e na aplicação do direito público, na forma do Decreto-Lei nº 4.657/1942 (LINDB), é correto afirmar que a mencionada decisão:",
+   "alternativas": {
+    "A": "é inválida, na medida em que não é possível a alteração de interpretação sobre norma de conteúdo indeterminado, sem a respectiva alteração legislativa;",
+    "B": "há de determinar a invalidação de situações plenamente constituídas, nas esferas administrativa, controladora ou judicial, com base na mudança posterior de orientação geral, mediante a devida justificação;",
+    "C": "importará na viabilidade de revisão quanto à validade das situações anteriores à nova orientação exclusivamente na esfera judicial, considerando que a prática administrativa reiterada apenas pode ser imposta ao controle administrativo;",
+    "D": "deverá ser implementada imediatamente para situações pendentes, independentemente da previsão de regime de transição, ainda que esse seja indispensável para que o novo dever seja cumprido de modo proporcional, equânime e eficiente;",
+    "E": "não poderá, nas esferas administrativa, controladora e judicial, respaldar a revisão quanto à validade dos atos cujos efeitos já tiverem se completado, para o que deve ser considerada a prática administrativa reiterada e de amplo conhecimento público até então adotada."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--35",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Diante de manifestações populares, visando a melhora na prestação de determinado serviço público estadual, concedido com base na Lei nº 8.987/1995, bem como pugnando pela diminuição no valor das respectivas tarifas, que recentemente sofreram aumento, Marcela decidiu aprimorar os seus conhecimentos em relação aos princípios que regem os serviços públicos, à luz do mencionado diploma legal e da jurisprudência dos Tribunais Superiores, vindo a concluir corretamente que:",
+   "alternativas": {
+    "A": "o serviço adequado é aquele que satisfaz, dentre outros aspectos, a continuidade, de modo que não é possível a sua interrupção em nenhuma hipótese;",
+    "B": "o contrato de concessão em questão é regido pelo princípio da atualidade que compreende a modernidade das técnicas, do equipamento e das instalações e a sua conservação, bem como a melhoria e expansão do serviço;",
+    "C": "o Poder Concedente pode alterar unilateralmente o valor da tarifa por Decreto, sem a previsão da respectiva fonte de custeio, para atender às manifestações em questão, em decorrência do princípio da modicidade tarifária;",
+    "D": "a fixação da tarifa, em decorrência do princípio da vinculação ao edital e ao contrato, deve levar em consideração a proposta vencedora da licitação, que somente poderá ser alterada em razão do percentual de reajuste estabelecido no respectivo instrumento;",
+    "E": "o estabelecimento de tarifas, diferenciadas em função das características técnicas e dos custos específicos provenientes do atendimento aos distintos segmentos, não é viável, considerando que o serviço adequado deve atender ao princípio da igualdade de tratamento entre os usuários."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--36",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As associações Bela e Glamourosa são organizações da sociedade civil que, nos últimos anos, celebraram regularmente instrumentos de parceria com o Poder Público, para a realização de projetos voltados para a proteção do meio ambiente, que é o principal foco de ambas, cuja atuação é reconhecida em âmbito internacional. Ocorre que, recentemente, as duas associações vêm enfrentando problemas na prestação de contas atinentes a um ou outro dos instrumentos formalizados, sendo certo que a associação Bela está omissa com relação à prestação de contas condizente a certo termo de fomento, enquanto a Glamourosa teve suas contas rejeitadas pela Administração Pública no que tange a determinado termo de colaboração, mas a respectiva apreciação está pendente de decisão de recurso com efeito suspensivo. Os representantes de ambas as associações estão convictos da possibilidade de sanar as mencionadas irregularidades. Considerando que tais associações estão interessadas em participar de chamamento público para a realização de um novo termo de fomento, à luz da Lei nº 13.019/2014 e suas alterações, guardadas as mencionadas circunstâncias e diante dos fatos estritamente narrados, é correto afirmar que:",
+   "alternativas": {
+    "A": "apenas a associação Glamourosa está impedida de celebrar a referida parceria, em decorrência da rejeição das contas atinentes ao aludido termo de colaboração, independentemente do recurso apresentado;",
+    "B": "nenhumas das duas associações poderá prontamente formalizar a aludida parceria, na medida em que ambas estão impedidas de realizar novos instrumentos com a Administração pelo prazo de cinco anos;",
+    "C": "apenas a associação Bela está impedida de prontamente celebrar a referida parceria, diante da omissão verificada com relação ao termo de fomento, que caracteriza uma das hipóteses em que não é possível a formalização de nova parceria;",
+    "D": "caso venha a sanar a omissão verificada, a associação Bela poderá prontamente formalizar a parceria em questão, mas a rejeição de contas no termo de colaboração da associação Glamourosa importa em impedimento para novas parcerias com a Administração pelo prazo de cinco anos, independentemente do recurso apresentado;",
+    "E": "não há qualquer impedimento para que qualquer das duas associações formalize o aludido termo de fomento, considerando que ambas têm atuação reconhecida em âmbito internacional e que as irregularidades são pontuais e sanáveis."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--37",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Caso os agentes competentes no regular exercício do poder de polícia administrativa verifiquem que em determinada farmácia estão sendo vendidos medicamentos vencidos, ou seja, fora do prazo de validade, que colocam em risco a saúde da população, cuja apreensão e inutilização tem fundamento legal, tais agentes devem promover a autuação do estabelecimento e, dentre outras medidas cabíveis:",
+   "alternativas": {
+    "A": "comunicar a existência dos medicamentos vencidos à polícia militar para que seja possível a apreensão de tais mercadorias;",
+    "B": "comunicar aos órgãos públicos pertinentes, para que seja formulado pleito judicial que possibilite a apreensão de tais mercadorias;",
+    "C": "apreender prontamente os referidos medicamentos vencidos, viabilizando o exercício da ampla defesa e do contraditório de forma diferida;",
+    "D": "notificar o particular para exercer a ampla defesa e o contraditório prévio, a fim de que, só depois, seja viável a apreensão dos aludidos medicamentos vencidos;",
+    "E": "apreender os medicamentos vencidos em questão, sem que haja em qualquer momento a garantia da ampla defesa e do contraditório, diante da gravidade da conduta do particular."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--38",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sociedade Beta praticou ato lesivo à Administração Pública do Estado Alfa, nos termos do Art. 5º, II, da Lei nº 12.846/2013, na medida em que, comprovadamente, financiou a prática de atos ilícitos previstos na mencionada norma. Em razão disso, as autoridades administrativas competentes instauraram o respectivo processo administrativo de responsabilização, com fulcro especificamente no aludido diploma legal, por meio do qual, após os trâmites regulares, além da penalidade de multa, na esfera administrativa, pode ser aplicada a sanção de:",
+   "alternativas": {
+    "A": "dissolução compulsória da pessoa jurídica;",
+    "B": "suspensão ou interdição de suas atividades;",
+    "C": "publicação extraordinária da decisão condenatória;",
+    "D": "perdimento de bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos da infração;",
+    "E": "proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e de instituições financeiras públicas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--39",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ao estudar para o concurso público de auditor de contas públicas da Controladoria Geral do Estado da Paraíba, Douglas teve que se aprofundar no sistema de controle interno do mencionado ente federativo, na forma constante da Lei Estadual nº 11.264/2018, vindo a concluir corretamente que:",
+   "alternativas": {
+    "A": "qualquer processo conduzido para o exercício da autotutela da Administração Pública, para fins da mencionada norma, deve ser considerado controle interno, a despeito da realização dos objetivos relacionados a operações, divulgação e conformidade no âmbito da respectiva estrutura de governança;",
+    "B": "o sistema de controle interno deve ser articulado por um Órgão Central, tendo como referência o modelo de três linhas de defesa, sendo que a primeira linha de defesa é constituída pelas funções de supervisão, monitoramento e assessoramento quanto a aspectos relacionados aos riscos e controles internos da gestão do órgão ou entidade;",
+    "C": "os órgãos e entidades do Estado da Paraíba, para que o controle interno seja eficaz, deverão estabelecer objetivos claros a serem alcançados nos níveis estratégicos e de operações, objetivos esses especificados em cinco categorias distintas, em razão da gradação dos riscos de cada atividade;",
+    "D": "tal sistema deve abranger a função de avaliação de conformidade, compreendida como atividade objetiva de verificação dos atos de gestão, com finalidade de confirmar se esses atos atendem às exigências legais aplicáveis e comunicar tempestivamente aos gestores, quando da ocorrência de não conformidade;",
+    "E": "o controle interno compreende os métodos utilizados pela Administração para desenvolver a eficiência e eficácia nas operações e para avaliar o cumprimento dos programas, objetivos, metas e orçamentos, com exceção de procedimentos específicos de diferentes órgãos do Poder Executivo, ainda que tenham a aludida finalidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--40",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Matheus obteve graduação em direito e cursou mestrado em políticas públicas, tendo atuado em projetos de pesquisa especialmente voltados para o saneamento básico. Diante de tal experiência, atuou como secretário de diversos Municípios nos últimos quinze anos. Contudo, em decorrência de condutas realizadas enquanto exercia tal cargo político no Município Delta, foi condenado pela prática de ato doloso de improbidade administrativa que causou prejuízo ao erário e que resultou, dentre outras penalidades, na aplicação de suspensão dos direitos políticos pelo prazo de cinco anos, por decisão proferida por órgão colegiado. Ocorre que o nome de Matheus está sendo cotado para ser indicado como diretor de certa empresa pública do Estado Ômega, que atua na área de saneamento básico. À luz do disposto na Lei nº 13.303/2016, é correto afirmar que ele:",
+   "alternativas": {
+    "A": "não pode ser indicado para diretor da estatal em questão, pois não preenche todos os requisitos cumulativos necessários para tanto, enquanto perdurarem os efeitos da sanção de suspensão dos direitos políticos;",
+    "B": "não pode ser indicado para diretor da estatal em questão, pois, dentre outros requisitos, a norma exige a formação em engenharia que seja compatível com respectiva área de atuação no setor de saneamento básico;",
+    "C": "pode ser indicado para diretor da estatal em questão, pois preenche os requisitos necessários para tanto, especialmente a experiência mínima necessária, considerando que atuou por mais de dez anos no setor público;",
+    "D": "pode ser indicado para diretor da estatal em questão, pois preenche os requisitos cumulativos exigidos pela norma de regência quanto à experiência e formação, não existindo qualquer impedimento para tanto na situação descrita;",
+    "E": "não pode ser indicado para diretor da estatal em questão, pois a referida condenação por ato de improbidade importa em inelegibilidade que impede tal indicação desde a decisão do órgão colegiado até o transcurso do prazo de oito anos após o cumprimento da pena."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-40",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em junho de 2020, João, ex-Secretário Estadual de Fazenda, foi condenado, com trânsito em julgado, pela prática de ato de improbidade administrativa que causou prejuízo ao erário, por ter, culposamente, concedido benefício administrativo ao particular Antônio, sem a observância das formalidades legais e regulamentares aplicáveis à espécie.\n\nEm janeiro de 2023, no bojo de processo de cumprimento de sentença, João alegou que as alterações promovidas pela Lei nº 14.230/21 na Lei de Improbidade Administrativa devem retroagir, pois não existe mais ato de improbidade culposo.\n\nNo caso em tela, de acordo com a atual jurisprudência do Supremo Tribunal Federal, a tese de João",
+   "alternativas": {
+    "A": "não merece prosperar, pois exclusivamente os atos previstos na Lei de Improbidade que causam prejuízo ao erário ainda são puníveis na modalidade culposa.",
+    "B": "não merece prosperar, pois a norma benéfica que revogou a modalidade culposa do ato de improbidade administrativa é irretroativa para os processos de execução das penas, pela eficácia da coisa julgada.",
+    "C": "merece prosperar, pela aplicação do princípio da retroatividade da lei mais benéfica em matéria de direito sancionador, diante da indisponibilidade dos bens jurídicos tutelados pela lei de improbidade administrativa.",
+    "D": "não merece prosperar, pelo princípio tempus regit actum, aplicando-se a regra da irretroatividade da lei e a preservação dos atos jurídicos perfeitos, seja para os processos de conhecimento em andamento, seja para os casos em que já houve trânsito em julgado.",
+    "E": "merece prosperar, pelo princípio do in dubio pro reo que orienta a aplicação de normas relativas ao direito administrativo sancionador, haja vista que a nova lei dispõe que se aplicam ao sistema da improbidade os princípios constitucionais do direito administrativo sancionador."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-41",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à delegação e à avocação da competência administrativa, de acordo com a Doutrina de Direito Administrativo e a Lei nº 9.784/99, é correto afirmar que",
+   "alternativas": {
+    "A": "a competência administrativa não pode ser objeto de delegação, mas pode ser de avocação.",
+    "B": "a competência administrativa é renunciável nos casos de delegação e avocação legalmente admitidos.",
+    "C": "a delegação não precisa ser específica, se admitindo a delegação genérica, desde que haja a devida publicação do ato no diário oficial.",
+    "D": "podem ser objeto de delegação a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.",
+    "E": "não há, necessariamente, relação de verticalidade na delegação, mas o há na avocação, pois a lei estabelece a possibilidade de avocação temporária de competência atribuída a órgão hierarquicamente inferior."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

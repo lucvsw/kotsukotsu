@@ -1,0 +1,427 @@
+{
+ "lote": "da_018",
+ "materia_esperada": "Direito Administrativo",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-40",
+   "banca": "FGV",
+   "orgao": "Ministério Público da União",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Bertoldo, servidor público federal, praticou conduta escandalosa na repartição e insubordinação grave em serviço, pois, instado pelo seu superior ao cumprimento de certa tarefa inserida nas suas atribuições, respondeu aos gritos que não iria obedecer a ordem, deu um soco no rosto de seu superior e atirou o monitor de seu computador contra a parede. Foi ajuizada ação penal em face de Bertoldo, no bojo da qual foi instaurado incidente de insanidade mental. Os laudos médicos constataram a enfermidade psíquica de Bertoldo, indicando que o acusado era, ao tempo da ação, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento. Com base nisso, o juízo criminal proferiu sentença absolutória imprópria, com imposição de medida de segurança. Nessa situação, é correto afirmar que, no processo administrativo disciplinar instaurado em desfavor de Bertoldo pelos mesmos fatos:",
+   "alternativas": {
+    "A": "é possível a aplicação de pena de demissão, dado o caráter subjetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;",
+    "B": "é obrigatória a aplicação de pena de demissão, dado o caráter objetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;",
+    "C": "é obrigatória a aplicação de pena de suspensão, dado o caráter objetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;",
+    "D": "é possível a aplicação de pena de suspensão, dado o caráter subjetivo das infrações disciplinares e a independência entre as instâncias criminal e administrativa;",
+    "E": "descabe a fixação de sanção administrativa, impondo-se à Administração Pública o dever de avaliar a eventual concessão de licença para tratamento de saúde ou de aposentadoria por invalidez."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-24",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "José, servidor público municipal, estável, foi demitido da função pública, em caráter punitivo, por infração disciplinar, após ser submetido a processo administrativo. Em virtude da vacância do cargo, Carlos, que também é servidor público municipal estável, foi nomeado para ocupar o lugar de José. Ocorre que José, irresignado com a decisão que culminou com a sua demissão, ajuizou uma ação judicial visando à invalidação do ato administrativo. Ao final, o pedido foi julgado procedente. Diante de tais considerações, à luz da Lei Complementar nº 011/1998, que instituiu o Regime Jurídico dos Servidores Públicos Municipais, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "José será reconduzido ao cargo; Carlos será reintegrado.",
+    "B": "José será reintegrado ao cargo; Carlos será exonerado.",
+    "C": "José será reconduzido ao cargo; Carlos ficará em disponibilidade.",
+    "D": "José será reintegrado ao cargo; Carlos será reconduzido.",
+    "E": "José ficará em disponibilidade; Carlos será exonerado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-32",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei Complementar 138/09 do Município de Macaé dispõe, em seu Art. 2º, vários princípios que devem ser obedecidos. Entre eles há o inciso IV, que preconiza a “inviabilidade de criação, majoração ou extensão de qualquer benefício sem a correspondente fonte de custeio total”. Assinale a opção que apresenta a denominação desse instituto jurídico.",
+   "alternativas": {
+    "A": "Princípio da Moralidade.",
+    "B": "Princípio da Impessoalidade.",
+    "C": "Regra de Contrapartida.",
+    "D": "Regra de Noventena.",
+    "E": "Princípio da Anterioridade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-26",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No exercício de suas atribuições no cargo de analista de gestão pública da Prefeitura de Vitória, ao ser indagado acerca das modalidades de licitação previstas na Lei nº 14.133/2021, Marcelino indicou corretamente",
+   "alternativas": {
+    "A": "o convite.",
+    "B": "o pregão.",
+    "C": "a tomada de preços.",
+    "D": "o sistema de registro de preços.",
+    "E": "o concurso público de provas e títulos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-27",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Município Delta está analisando a viabilidade de conferir isenção no pagamento das tarifas de serviços públicos para a população mais carente da localidade, os quais foram objeto de delegação por meio de concessão, mediante o devido procedimento licitatório, razão pela qual estão sendo igualmente explorados os mecanismos para o restabelecimento do equilíbrio econômico- financeiro do contrato.\n\nConsiderando as questões atinentes à competência e que os serviços públicos a serem objeto do aludido benefício são saneamento básico, energia elétrica e gás canalizado, é correto afirmar que está no âmbito das atribuições do Município Delta, para fins de viabilizar tal isenção, a prestação",
+   "alternativas": {
+    "A": "de todos os referidos serviços públicos.",
+    "B": "apenas dos serviços de gás canalizado.",
+    "C": "apenas do serviço de energia elétrica.",
+    "D": "apenas do serviço público de saneamento básico.",
+    "E": "dos serviços de energia elétrica e de gás canalizado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-28",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Recentemente, foi noticiado nos veículos de comunicação que a Autoridade Nacional de Proteção de Dados (ANPD) suspendeu o uso de dados pessoais publicados em plataformas digitais de certa empresa controladora para o treinamento de sistemas de inteligência artificial.\n\nConsiderando as questões atinentes à organização administrativa e aos poderes ou prerrogativas da Administração Pública, é correta afirmar que a ANPD",
+   "alternativas": {
+    "A": "é um órgão da Administração Direta, que estava no exercício do poder hierárquico.",
+    "B": "é uma autarquia integrante da Administração Indireta, que estava no exercício do poder de polícia.",
+    "C": "é uma empresa pública integrante da Administração Direta, que estava no exercício do poder disciplinar.",
+    "D": "é uma entidade paraestatal, que não integra a Administração Direta ou Indireta, que estava no exercício do poder normativo.",
+    "E": "é uma sociedade de economia mista, que estava no exercício do poder discricionário."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-29",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Tuany é servidora pública municipal estável, que, no exercício de suas atribuições, praticou, dolosamente, a conduta de se utilizar de maquinário e insumos que estavam à sua disposição em razão do cargo que ocupava, para a realização de uma obra particular, condizente com a construção de uma piscina em sua residência, para a maior comodidade de sua família.\n\nDiante dessa situação hipotética, tendo em conta que um mesmo fato pode importar na responsabilização civil, administrativa e criminal dos agentes públicos, é correto afirmar que a conduta de Tuany",
+   "alternativas": {
+    "A": "não caracteriza qualquer ilícito criminal, civil, ou administrativo, na medida em que ela tem o direito de utilizar os bens públicos que estão à sua disposição, da forma que entender cabível.",
+    "B": "pode ser penalizada nas esferas civil, penal e administrativas, sendo certo que a responsabilização por improbidade tem natureza criminal, de modo que absorve o respectivo delito contra a Administração Pública.",
+    "C": "configura crime contra a Administração Pública, de modo que ela apenas pode ser responsabilizada na esfera penal, sendo vedada, assim, a apuração em qualquer outra esfera de responsabilidade, pois elas são absorvidas pela criminal.",
+    "D": "dá ensejo a diversos ilícitos tanto na esfera civil quanto na administrativa, mas caso ela venha a responder com base na lei de improbidade, a simples instauração de tal processo impede a deflagração de processo administrativo disciplinar com relação aos mesmos fatos.",
+    "E": "corresponde a ato de improbidade que importa em enriquecimento ilícito, sendo certo que a aplicação das penalidades previstas na respectiva norma (Lei nº 8.429/92) independe das sanções penais e de responsabilidade civis e administrativas previstas na legislação específica."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-30",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Dentre as modalidades de intervenção do Estado na propriedade, existe aquela que, em princípio, é restritiva, mas que pode se tornar supressiva, quando ocorre o perecimento do bem que dela tenha sido objeto, a ser indenizado, portanto posteriormente.\n\nÉ correto afirmar que tal modalidade de intervenção, que tem lugar nas situações que envolvem iminente perigo público, corresponde à",
+   "alternativas": {
+    "A": "limitação administrativa.",
+    "B": "ocupação provisória.",
+    "C": "requisição administrativa.",
+    "D": "servidão administrativa.",
+    "E": "desapropriação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-61",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Alfa deseja delegar seu poder de polícia, inclusive a aplicação de multas, a pessoa jurídica de direito privado integrante da Administração Pública indireta.\n\nNo caso em tela, de acordo com a atual jurisprudência do Supremo Tribunal Federal, a pretensão do Estado Alfa é",
+   "alternativas": {
+    "A": "inconstitucional, pois a fase do ciclo de polícia de sanção de polícia não pode ser delegada à pessoa jurídica de direito privado, ainda que integrante da Administração Pública indireta e prestadora de serviço público.",
+    "B": "inconstitucional, pois o poder de polícia é de exercício próprio de servidores públicos concursados integrantes da administração pública direta, haja vista que impõe ato de império com coercibilidade.",
+    "C": "constitucional, desde que a entidade tenha capital social, ainda que parcial, público e preste exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial, sendo dispensada lei em sentido formal.",
+    "D": "constitucional, desde que o faça por meio de lei e a entidade tenha capital social majoritariamente público e preste exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.",
+    "E": "constitucional, desde que o faça por meio de lei e que a entidade preste exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial e a delegação se limite às fases do ciclo de polícia de consentimento e fiscalização de polícia,"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-62",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em matéria de <u>prescrição</u>, de acordo com atual orientação do Supremo Tribunal Federal, a pretensão de ressarcimento ao erário fundada exclusivamente em título executivo extrajudicial consistente em decisão de Tribunal de Contas em face de agentes públicos,",
+   "alternativas": {
+    "A": "prescreve na forma da Lei nº 6.830/1980 (Lei de Execução Fiscal).",
+    "B": "prescreve em 15 (quinze) anos, na forma da Lei nº 10.406/2002 (Código Civil).",
+    "C": "é imprescritível, em qualquer hipótese, por expressa previsão constitucional.",
+    "D": "é imprescritível quando o ato ilícito que ensejou o dano ao erário também for tipificado como ato de improbidade administrativa, culposo ou doloso.",
+    "E": "é imprescritível, desde que a Corte de Contas declare que o ato ilícito que ensejou o dano ao erário consiste em ato de improbidade administrativa doloso."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-63",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Beta contratou regularmente, por tempo determinado, para atender à necessidade temporária de excepcional interesse público, servidores temporários.\n\nOcorre que, por ausência de lei específica dispondo sobre o tema, o Estado Beta não vem pagando a tais servidores o décimo terceiro salário e as férias remuneradas acrescidas do terço constitucional. Inconformados, os servidores ajuizaram ação judicial, pleiteando tais pagamentos.\n\nDe acordo com a jurisprudência do Supremo Tribunal Federal, no caso em tela, o pagamento de tais verbas aos servidores temporários",
+   "alternativas": {
+    "A": "não é devido, ainda que houvesse expressa previsão legal e/ou contratual em sentido contrário, haja vista que a Constituição da República veda a equiparação salarial entre servidores concursados e temporários.",
+    "B": "não é devido, salvo expressa previsão legal e/ou contratual em sentido contrário, ou se ficar comprovado desvirtuamento da contratação temporária, em razão de sucessivas e reiteradas renovações e/ou prorrogações.",
+    "C": "é devido, independentemente de expressa previsão legal e/ou contratual, haja vista que o próprio texto constitucional estabelece a obrigatoriedade de pagamento dessas parcelas remuneratórias a todos os trabalhadores, inclusive servidores contratados a qualquer título.",
+    "D": "é devido, independentemente de expressa previsão legal e/ou contratual, por analogia à norma constitucional que estabelece a obrigatoriedade de pagamento dessas parcelas remuneratórias a todos os trabalhadores da iniciativa privada.",
+    "E": "é devido, independentemente de expressa previsão legal e/ou contratual, por analogia à norma constitucional que estabelece a obrigatoriedade de pagamento dessas parcelas remuneratórias a todos os servidores públicos ocupantes de cargo efetivo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-64",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Governador do Estado Delta publicou, em janeiro de 2015, decreto declarando a utilidade pública, para fins de desapropriação, de imóvel de propriedade de Maria. Ocorre que, após o referido decreto, o Estado Delta não adotou qualquer medida para dar início à fase executória da desapropriação.\n\nNo caso em tela, de acordo com as normas de regência,",
+   "alternativas": {
+    "A": "ocorreu a caducidade do ato declaratório de desapropriação, pois já se passaram mais de cinco anos, contados da data da expedição do respectivo decreto.",
+    "B": "ocorreu a prescrição do ato declaratório de desapropriação, pois já se passaram mais de três anos, contados da data da expedição do respectivo decreto.",
+    "C": "ocorreu a decadência do ato declaratório de desapropriação, pois já se passou mais de um ano, contado da data da expedição do respectivo decreto.",
+    "D": "não ocorreu a extinção tácita do ato declaratório de desapropriação, pois ainda não transcorreu o prazo legal de quinze anos, contados da data da expedição do respectivo decreto.",
+    "E": "não ocorreu a extinção tácita do ato declaratório de desapropriação, pois ainda não transcorreu o prazo legal de dez anos, contados da data da expedição do respectivo decreto."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-65",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Ômega editou emenda à sua Constituição instituindo teto remuneratório para os servidores públicos estaduais (exceto Deputados Estaduais), limitado ao valor do subsídio mensal dos ministros do Supremo Tribunal Federal.\n\nDe acordo com a jurisprudência do STF, a citada norma é",
+   "alternativas": {
+    "A": "inconstitucional, porque a Constituição Estadual não pode fixar o teto remuneratório dos servidores públicos estaduais, pois tal matéria está reservada, de forma privativa, à lei complementar federal.",
+    "B": "inconstitucional, porque a Constituição da República faculta aos Estados, mediante emenda à Constituição Estadual, fixar o teto remuneratório dos servidores públicos estaduais, adotando, como limite único, o valor de 95% do subsídio mensal dos Ministros do Supremo Tribunal Federal.",
+    "C": "constitucional, porque a norma estadual, em simetria com a Constituição da República, pode estabelecer que o teto remuneratório dos servidores públicos estaduais seja limitado ao valor do subsídio mensal dos ministros do Supremo Tribunal Federal.",
+    "D": "constitucional, porque a Constituição da República já estabelece, em norma de repetição obrigatória, que o teto remuneratório dos servidores públicos estaduais está limitado ao valor do subsídio mensal dos ministros do Supremo Tribunal Federal.",
+    "E": "inconstitucional, porque a Constituição da República faculta aos Estados, mediante emenda à Constituição Estadual, fixar o teto remuneratório dos servidores públicos estaduais, adotando, como limite único, o valor do subsídio mensal dos desembargadores dos respectivos Tribunais de Justiça, limitado a 90,25% do subsídio mensal dos Ministros do Supremo Tribunal Federal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-66",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Alfa editou lei estadual estabelecendo a vinculação de reajuste de vencimentos de servidores públicos estaduais ao índice federal de correção monetária (Índice Nacional de Preços ao Consumidor – INPC, calculado pelo IBGE).\n\nDe acordo com a jurisprudência do Supremo Tribunal Federal, a citada lei estadual é",
+   "alternativas": {
+    "A": "constitucional, pois é permitida a vinculação ou equiparação de espécies remuneratórias para o efeito de remuneração de pessoal do serviço público, desde que por meio de lei específica.",
+    "B": "constitucional, pois a Constituição da República prevê que a remuneração dos servidores públicos somente poderá ser fixada ou alterada por lei específica, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices.",
+    "C": "inconstitucional, pois a vinculação do reajuste de vencimentos de servidores estaduais aos índices federais de correção monetária viola a Constituição, exceto se o Estado Alfa tiver obtido prévia autorização do IBGE e da União para utilização do INPC.",
+    "D": "inconstitucional, pois a vinculação do reajuste de vencimentos de servidores estaduais aos índices federais de correção monetária viola a Constituição, e o texto constitucional veda a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público.",
+    "E": "constitucional, pois, apesar de ser vedada a vinculação ou equiparação de quaisquer espécies de reajuste para o efeito de remuneração de pessoal do serviço público, a utilização de índices oficiais federais representa segurança jurídica na concretização do direito dos servidores à revisão geral anual de seus vencimentos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-67",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No ano de 2022, João, ocupante do cargo efetivo de Consultor do Tesouro Estadual do Estado Gama, praticou ato de improbidade administrativa consistente em receber dolosamente, para si, dinheiro, a título de presente de sociedade empresária que tinha interesse direto que podia ser amparado por ação ou omissão decorrente de suas atribuições como agente público.\n\nO Ministério Público, após investigação por meio de inquérito civil, ajuizou ação civil pública por ato de improbidade administrativa.\n\nCom receio de perder sua função pública, João pretende pedir exoneração e prestar novo concurso público para o cargo de Procurador do Estado Gama.\n\nNo caso em tela, de acordo com a Lei nº 8.429/92 (com redação dada pela Lei nº 14.230/21), a sanção de perda da função pública",
+   "alternativas": {
+    "A": "não mais figura como penalidade a ser eventualmente aplicada a João, que pode receber outras sanções, como suspensão dos direitos políticos de oito a dez anos.",
+    "B": "não mais figura como penalidade a ser eventualmente aplicada a João, que pode receber outras sanções, como pagamento de multa civil de até cem vezes o valor da remuneração percebida pelo agente.",
+    "C": "atinge automaticamente todo e qualquer cargo, emprego ou função pública exercidos por João no momento em que ocorrer o trânsito em julgado de eventual decisão condenatória.",
+    "D": "atinge automaticamente todo e qualquer cargo, emprego ou função pública exercidos por João no momento em que for publicada eventual sentença condenatória e eventual apelação não tem, em regra, efeito suspensivo.",
+    "E": "atinge apenas o vínculo da mesma qualidade e natureza que João detinha com o poder público na época do cometimento da infração, podendo o magistrado, em caráter excepcional, estendê-la aos demais vínculos, consideradas as circunstâncias do caso e a gravidade da infração."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-45",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, servidor público, acaba de assumir a chefia de determinado órgão público federal e, como sua primeira providência, solicitou ao Consultor Legislativo Márcio parecer sobre transparência ativa. Com base na lei de acesso à informação (Lei nº 12.527/2011), Márcio consignou que é dever daquele órgão público promover a divulgação, em local de fácil acesso, no âmbito de suas competências, de informações de interesse coletivo ou geral por ele produzidas ou custodiadas",
+   "alternativas": {
+    "A": "independentemente de requerimentos, que podem ser substituídos pela realização de audiências ou consultas públicas e incentivo à participação popular, em substituição à divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "B": "mediante provocação do interessado, sendo facultativa a divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "C": "mediante provocação de qualquer cidadão, sendo facultativa a divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "D": "mediante provocação de qualquer associação ou partido político, sendo facultativa a divulgação em sítio oficial da rede mundial de computadores (internet).",
+    "E": "independentemente de requerimentos, sendo obrigatória a divulgação em sítio oficial da rede mundial de computadores (internet)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-46",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Cláudia é servidora pública federal ocupante do mesmo cargo efetivo há dez anos e deseja afastar-se do serviço para participar, como aluna, em programa de pós-graduação stricto sensu consistente em mestrado em Direito Constitucional e Processo Legislativo em instituição de ensino superior no país, a fim de melhor se qualificar para o exercício de suas funções públicas. No entanto, diante da intensa carga horária do curso e dos horários oferecidos para as disciplinas obrigatórias, Cláudia verificou não ser possível que sua participação ocorra simultaneamente com o exercício do cargo ou mediante compensação de horário.\n\nDe acordo com o regime jurídico da Lei nº 8.112/1990, preenchidos os requisitos legais, Cláudia",
+   "alternativas": {
+    "A": "pode, no interesse da Administração, afastar-se do exercício do cargo efetivo, com a respectiva remuneração.",
+    "B": "tem direito subjetivo à participação em programa de pós- graduação stricto sensu, sem a respectiva remuneração.",
+    "C": "pode, no interesse da Administração, afastar-se do exercício do cargo efetivo, sem a respectiva remuneração.",
+    "D": "tem direito subjetivo à participação em programa de pós- graduação stricto sensu, sem a respectiva remuneração, desde que que não tenha se afastado por licença para tratar de assuntos particulares nos cinco anos anteriores à data do requerimento de afastamento.",
+    "E": "tem direito subjetivo à participação em programa de pós- graduação stricto sensu, com a respectiva remuneração, mas terá que permanecer no exercício de suas funções, após seu retorno, por um período mínimo igual ao dobro do afastamento concedido, sob pena de ressarcir os gastos do erário com seu aperfeiçoamento."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-47",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Presidente do Senado Federal, por estar sobrecarregado de trabalho, pretende delegar sua competência para editar ato normativo referente a determinada questão de pessoal ao servidor público Moacir, Diretor do Departamento de Recursos Humanos, que é especializado em gestão de pessoal no serviço público.\n\nNo caso em tela, de acordo com a Lei nº 9.784/1999, a pretensão de delegação é",
+   "alternativas": {
+    "A": "viável, desde que seja comprovada a qualificação técnica do servidor, no bojo de processo administrativo.",
+    "B": "viável, desde que a delegação seja aprovada pela maioria dos Senadores da República.",
+    "C": "inviável, pois a competência administrativa é, em regra, indelegável, irrenunciável e prorrogável.",
+    "D": "inviável, por vedação legal de delegação para a matéria indicada.",
+    "E": "inviável, por vedação legal de delegação de qualquer matéria para servidor público, mas seria possível delegação para outro parlamentar."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-48",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Senado Federal pretende realizar contratação que tem por objeto aquisição de peças de origem nacional necessárias à manutenção de equipamentos a serem adquiridas do fornecedor original desses equipamentos durante o período de garantia técnica, sendo certo que essa condição de exclusividade é indispensável para a vigência da garantia.\n\nNo caso em tela, nos termos da Lei nº 14.133/2021, a contratação pretendida",
+   "alternativas": {
+    "A": "deve ser precedida de necessário procedimento licitatório, haja vista a origem nacional das peças a serem adquiridas.",
+    "B": "pode ser objeto de dispensa de licitação, diante de expressa previsão legal.",
+    "C": "pode ser objeto de inexigibilidade de licitação, diante de expressa previsão legal.",
+    "D": "deve ser precedida de necessário procedimento licitatório, cuja modalidade é definida em razão do valor estimado da contratação.",
+    "E": "deve ser precedida de necessário procedimento licitatório, cuja modalidade é definida em razão da natureza da contratação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-49",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Maria, ocupante do cargo efetivo de Consultor Legislativo do Senado Federal, no exercício da função, na condução de determinado processo administrativo que tratava de questão meramente patrimonial, praticou ato ilícito que causou danos materiais a Carla, administrada que figurava como parte no mencionado processo.\n\nInconformada, Carla ajuizou ação indenizatória em face",
+   "alternativas": {
+    "A": "do Poder Legislativo Federal, com base em sua responsabilidade civil subjetiva, que independe da comprovação do dolo ou culpa de Maria, que está sujeita à ação regressiva, caso presente o elemento subjetivo em sua conduta.",
+    "B": "do Senado Federal, com base em sua responsabilidade civil objetiva, que independe da comprovação do dolo ou culpa de Maria, que está sujeita à ação regressiva, em razão de sua responsabilidade civil subjetiva.",
+    "C": "do Senado Federal, com base em sua responsabilidade civil subjetiva, que depende da comprovação do dolo ou culpa de Maria, que está sujeita à ação regressiva, caso presente o elemento subjetivo em sua conduta.",
+    "D": "da União, com base em sua responsabilidade civil objetiva, que independe da comprovação do dolo ou culpa de Maria, que, em caso de condenação da União, está sujeita à ação regressiva, diante de sua responsabilidade civil subjetiva.",
+    "E": "da União, com base em sua responsabilidade civil objetiva, e Maria, em caso de condenação da União, está sujeita à ação regressiva para ressarcimento ao erário, independentemente de ter agido com dolo ou culpa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

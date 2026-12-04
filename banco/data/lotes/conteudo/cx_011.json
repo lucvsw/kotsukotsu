@@ -1,0 +1,1220 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "A tira a seguir se refere às questões 18, 19 e 20.\n\nFigura: tira em quatro quadrinhos da personagem Mafalda. Quadrinho 1: Mafalda deitada de bruços lendo um livro grande (dicionário); do livro sai um balão com o texto, em espanhol: “DEMOCRACIA (del griego, demos, pueblo, y kratos, autoridad) Gobierno en que el pueblo ejerce la soberanía”. Quadrinho 2: o pai, a mãe e o irmão pequeno à mesa, em cena familiar, com Mafalda em primeiro plano, aparentemente rindo. Quadrinho 3: o pai, de pijama, à porta do quarto, olha para Mafalda deitada na cama, que ri; o irmão aparece em um berço ao lado. Quadrinho 4: Mafalda sentada, com a mão na cabeça, rindo, junto ao livro.",
+  "t1": "<u>Texto 3</u> “De origem ainda incerta, o pão, base da alimentação da quase totalidade dos seres humanos, é conhecido desde o período Neolítico. Inicialmente, era feito de grãos de cereais triturados com pedras, amassado com água e colocado sobre pedras quentes ou debaixo de cinzas para assar, o que resultava em um <u>pão achatado, duro e seco”.</u>",
+  "t2": "Atenção: o texto a seguir refere-se às duas próximas questões Um site da Internet fala o seguinte sobre a carreira de auditor:\n\n“Quando <u>a gente</u> fala em auditoria, muita gente fica <u>de orelha</u> <u>em pé</u>.\n\nA profissão é bastante <u>badalada</u> no mercado de trabalho e geralmente associada a <u>altos salários</u>.\n\nNo serviço público, <u>então</u>, é um dos cargos mais desejados!\n\nMas você sabe qual são as atribuições desses profissionais? Quanto eles ganham? Onde trabalham?\n\nDescubra o que faz um auditor e o que estudar para se tornar um!”",
+  "t3": "Atenção: o texto a seguir refere-se às duas próximas questões.\n\nNo mercado encontramos vários tipos de auditor. Entre as empresas, o interno e o externo são os mais comuns.\n\n<b>Auditor interno</b>? É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos. Eles devem identificar falhas ou atestar se os procedimentos internos são cumpridos à risca, buscando sempre um altíssimo padrão de qualidade.\n\n<b>Auditor externo</b>? Trabalha em um escritório especializado em auditoria e é chamado para atestar os dados patrimoniais e financeiros da empresa contratante.\n\nPor lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.\n\nBancos, seguradoras, fundos de investimento e demais instituições financeiras devem obrigatoriamente passar por uma auditoria a cada seis meses.",
+  "t4": "Atenção: o texto a seguir refere-se às três próximas questões.\n\n“Quando deve ocorrer uma auditoria empresarial?\n\nÉ preciso se livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem – porque ela deve ser feita quando está tudo bem, quando tudo está em perfeitas condições, pois isso pode garantir a ordem nos negócios a longo prazo Quanto maior a empresa, mais provável é que os pontos-chave exijam auditorias completas e frequentes – isso pode ser feito por especialistas internos qualificados ou consultores externos.\n\nPara determinar se sua empresa precisa de uma auditoria, considere se as informações em uma área específica são suficientemente transparentes, claras e seguras. Se não, definitivamente indica a necessidade de uma análise aprofundada.\n\nOutra orientação muito importante é conversar com os funcionários. Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos burocráticos e legais são cumpridos. Portanto, comece uma conversa.”\n\n(Redator Ponto Tel / 20/10/2021)",
+  "t5": "Atenção: o texto a seguir refere-se às seis próximas questões.\n\n“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.\n\nSabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão.\n\nAs Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.\n\nA Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.\n\nO que antes era feito em papel passou a ser digital e online, ou seja, hoje em dia a Receita Federal pode identificar uma operação clandestina antes mesmo de ser concluída.\n\nE, a partir de 2023, será possível cruzar a movimentação bancária gerada pelas empresas (de qualquer porte) com as informações repassadas pelas instituições financeiras, intermediadores financeiros e instituições de pagamento para arrecadar os tributos devidos nessas operações.\n\nNão importa a forma de transferência utilizada pelas empresas, TED, DOC, Pix etc. Tudo será informado para o fisco e, como já dissemos, no caso do Pix, a informação será retroativa.”\n\n(Arvi Consultoria)",
+  "t6": "Eu e ele No vertiginoso mundo dos computadores o meu, que devo ter há uns quatro ou cinco anos, já pode ser definido como uma carroça. Nosso convívio não tem sido muito confortável. Ele produz um texto limpo, e é só o que lhe peço. Desde que literalmente metíamos a mão no barro e depois gravávamos nossos símbolos primitivos com cunhas em tabletes até as laudas arrancadas da máquina de escrever para serem revisadas com esferográfica, não havia processo de escrever que não deixasse vestígio nos dedos. Nem o abnegado monge copiando escrituras na sua cela asséptica estava livre do tinteiro virado. Agora, não. Damos ordens ao computador, que faz o trabalho sujo por nós. Deixamos de ser trabalhadores braçais e viramos gerentes de texto. Ficamos pós‐industriais. Com os dedos limpos.\n\nMas com um custo. Nosso trabalho ficou menos respeitável. O que ganhamos em asseio perdemos em autoridade. A um computador não se olha de cima, como se olhava uma máquina de escrever. Ele nos olha na cara. Tela no olho. A máquina de escrever fazia o que você queria, mesmo que fosse a tapa. Já o computador impõe certas regras. Se erramos, ele nos avisa. Não diz “Burro!”, mas está implícito na sua correção. Ele é mais inteligente do que você. Sabe mais coisas, e está subentendido que você jamais aproveitará metade do que ele sabe. Que ele só desenvolverá todo o seu potencial quando estiver sendo programado por um igual. Isto é, outro computador. A máquina de escrever podia ter recursos que você também nunca usaria (abandonei a minha sem saber para o que servia “tabulador”, por exemplo), mas não tinha a mesma empáfia, o mesmo ar de quem só aguenta os humanos por falta de coisa melhor, no momento.\n\nEu e o computador jamais seríamos íntimos. Nosso relacionamento é puramente profissional. Mesmo porque, acho que ele não se rebaixaria ao ponto de ser meu amigo. E seu ar de reprovação cresce. Agora mesmo, pedi para ele enviar esta crônica para o jornal e ele perguntou: “Tem certeza?”\n\n(<b>Luís Fernando Veríssimo</b>)",
+  "t7": "Tecnologia Para começar, ele nos olha na cara. Não é como a máquina de escrever, que a gente olha de cima, com superioridade. Com ele é olho no olho ou tela no olho. Ele nos desafia. Parece estar dizendo: vamos lá, seu desprezível pré‐eletrônico, mostre o que você sabe fazer. A máquina de escrever faz tudo que você manda, mesmo que seja a tapa. Com o computador é diferente. Você faz tudo que ele manda. Ou precisa fazer tudo ao modo dele, senão ele não aceita. Simplesmente ignora você. Mas se apenas ignorasse ainda seria suportável. Ele responde. Repreende. Corrige. Uma tela vazia, muda, nenhuma reação aos nossos comandos digitais, tudo bem. Quer dizer, você se sente como aquele cara que cantou a secretária eletrônica. É um vexame privado. Mas quando você o manda fazer alguma coisa, mas manda errado, ele diz “Errado”. Não diz “Burro”, mas está implícito. É pior, muito pior. Às vezes, quando a gente erra, ele faz “bip”. Assim, para todo mundo ouvir. Comecei a usar o computador na redação do jornal e volta e meia errava. E lá vinha ele: “Bip!” “Olha aqui, pessoal: ele errou.” “O burro errou!”\n\nOutra coisa: ele é mais inteligente que você. Sabe muito mais coisa e não tem nenhum pudor em dizer que sabe. Esse negócio de que qualquer máquina só é tão inteligente quanto quem a usa não vale com ele. Está subentendido, nas suas relações com o computador, que você jamais aproveitará metade das coisas que ele tem para oferecer. Que ele só desenvolverá todo o seu potencial quando outro igual a ele o estiver programando. A máquina de escrever podia ter recursos que você nunca usaria, mas não tinha a mesma empáfia, o mesmo ar de quem só aguentava os humanos por falta de coisa melhor, no momento. E a máquina, mesmo nos seus instantes de maior impaciência conosco, jamais faria “bip” em público.\n\nDito isto, é preciso dizer também que quem provou pela primeira vez suas letrinhas dificilmente voltará à máquina de escrever sem a sensação de que está desembarcando de uma Mercedes e voltando à carroça. Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina. É outro tipo de relacionamento, mais formal e exigente. Mas é fascinante. Agora compreendo o entusiasmo de gente como Millôr Fernandes e Fernando Sabino, que dividem a sua vida profissional em antes dele e depois dele. Sinto falta do papel e da fiel Bic, sempre pronta a inserir entre uma linha e outra a palavra que faltou na hora, e que nele foi substituída por um botão, que, além de mais rápido, jamais nos sujará os dedos, mas acho que estou sucumbindo. Sei que nunca seremos íntimos, mesmo porque ele não ia querer se rebaixar a ser meu amigo, mas retiro tudo o que pensei sobre ele. Claro que você pode concluir que eu só estou querendo agradá‐lo, precavidamente, mas juro que é sincero.\n\nQuando saí da redação do jornal depois de usar o computador pela primeira vez, cheguei em casa e bati na minha máquina. Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha.\n\n(<b>VERÍSSIMO</b>, <b>Luis Fernando</b>. O Globo)",
+  "t8": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\n\nLeia o texto abaixo, sobre <u>gestão e governança</u>. A governança não se confunde com gestão: enquanto a <u>gestão executa atividades e processos, a governança</u> direciona, define políticas, estabelece prioridades e supervisiona resultados, garantindo que os objetivos organizacionais da empresa sejam alcançados de forma ética e eficiente . Ela envolve a definição de responsabilidades, a alocação de recursos e a criação de mecanismos de controle de atividades e monitoramento.",
+  "t9": "ATENÇÃO: O texto a seguir refere-se às duas próximas questões.\n\nUm Analista de Negócios de TI desempenha um papel crucial em unir a tecnologia e os objetivos empresariais. Este profissional é responsável por garantir que as soluções de TI estejam alinhadas com as necessidades e objetivos empresariais, promovendo assim eficiência e inovação. Dentro da categoria de alinhamento entre TI e negócios, o Analista de Negócios de TI (IT BA) identifica áreas de melhoria, documenta requisitos e garante que as soluções tecnológicas sejam implementadas de forma eficaz para aprimorar os processos estruturais das empresas modernas.",
+  "t10": "TEXTO 1 – O mito da maioridade penal Marcelo Freixo, O Globo, 02/04/2015 “Quando falo sobre redução da maioridade penal, costumo dizer que a sociedade precisa decidir em que banco quer ver a juventude. Se no banco da escola ou no banco dos réus. Anteontem, o Congresso Nacional sinalizou que prefere a segunda opção. A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou a constitucionalidade da PEC que reduz a maioridade penal de 18 para 16 anos”.",
+  "t11": "TEXTO 2 - O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção. Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica. Os poderes públicos, inclusive o Judiciário, estão em dívida com a sociedade por conta da inobservância do estatuto em sua integralidade.\n\nReconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente. (Aloysio Nunes Ferreira, Época).",
+  "t12": "A charge a seguir refere-se às questões 01 e 02.\n\nFigura: charge intitulada “Em um futuro bem próximo...”. Em um bar, dois homens estão sentados a uma mesa com copos; o do meio lê um jornal e, em pé ao lado, um terceiro homem de gravata-borboleta escuta com expressão preocupada. O homem da esquerda, sorrindo, diz: “Cara, das duas uma: ou Alaor ganhou na mega-sena ou recebeu uma baita herança...”. O homem do meio pergunta: “Mas por que você está dizendo isso?”. O da esquerda responde: “Fiquei sabendo que durante as quatro horas que durou a festa de 15 anos da filha dele, os garçons não pararam um minuto sequer de servir água pros convidados!”."
+ },
+ "questoes": [
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-18",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Nessa tira, a primeira informação sobre o vocábulo “democracia” – do grego, demos, povo, e kratos, autoridade – “governo em que o povo exerce a soberania” – tem caráter",
+   "alternativas": {
+    "A": "histórico.",
+    "B": "sintático.",
+    "C": "etimológico.",
+    "D": "morfológico.",
+    "E": "fonético."
+   },
+   "gabarito": "C",
+   "explicacao": "No verbete que Mafalda lê, a primeira informação ('del griego, demos, pueblo, y kratos, autoridad') indica a origem grega da palavra e o significado de seus formadores, ou seja, tem caráter etimológico. Só depois vem a definição ('gobierno en que el pueblo ejerce la soberanía'). Não se trata de informação histórica sobre o regime, nem de sintaxe, morfologia ou pronúncia.",
+   "conteudo_anterior": "Em um verbete de dicionário, a informação sobre a origem da palavra e o sentido de seus elementos formadores é a etimologia. A informação histórica trata da evolução do uso ao longo do tempo; a morfológica, da estrutura e formação (radical, afixos); a sintática, da função na oração; a fonética, dos sons. Para classificar uma informação, identifique de que aspecto da palavra ela trata.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-19",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A contínua risada da personagem Mafalda indica",
+   "alternativas": {
+    "A": "uma aprovação do regime democrático.",
+    "B": "uma crítica à elaboração dos dicionários.",
+    "C": "uma ironia diante da realidade democrática.",
+    "D": "uma visão humorística diante dos valores das gerações mais velhas.",
+    "E": "uma demonstração de desconhecimento do regime democrático."
+   },
+   "gabarito": "C",
+   "explicacao": "Mafalda passa a rir sem parar depois de ler que democracia é o governo em que o povo exerce a soberania: o riso revela que a definição soa como piada diante da realidade, isto é, ironia sobre a democracia real. Não há aprovação do regime (A), nem crítica ao dicionário (B) ou aos mais velhos (D); e ela entende bem a definição, tanto que ri dela (E).",
+   "conteudo_anterior": "Em tiras e quadrinhos, o riso, o gesto e a expressão do personagem comunicam a atitude dele diante do que é dito. Ironia é dizer ou sugerir o contrário do que se pensa, ou mostrar contraste entre o que se afirma e a realidade. Para interpretar, relacione a reação do personagem com o conteúdo da definição lida e com o contexto da fala.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-20",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Os quadrinhos da tira têm a finalidade de mostrar",
+   "alternativas": {
+    "A": "uma sequência cronológica.",
+    "B": "uma variedade de situações familiares.",
+    "C": "uma modificação de atitude dos pais.",
+    "D": "um acréscimo contínuo de argumentos.",
+    "E": "uma mudança contínua na atitude de Mafalda."
+   },
+   "gabarito": "A",
+   "explicacao": "Os quadros mostram momentos sucessivos: a leitura do verbete, o jantar à noite, a hora de dormir e o dia seguinte, sempre com Mafalda rindo. Eles marcam, portanto, uma sequência cronológica, que enfatiza a duração do riso. A atitude de Mafalda não muda (E), os pais não mudam de atitude (C) e não há argumentos sendo acrescentados (D).",
+   "conteudo_anterior": "Cada quadrinho de uma tira pode cumprir uma função na organização do texto: marcar passagem de tempo (sequência cronológica), mostrar situações diferentes, acrescentar argumentos ou registrar mudança de atitude de um personagem. Para identificar a finalidade, observe o que muda e o que se repete de um quadro para outro, incluindo marcas de tempo como dia, noite e dia seguinte.",
+   "texto": "t0"
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--5",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "A função de linguagem predominante no texto 3 é:",
+   "alternativas": {
+    "A": "metalinguística, pois explica a origem do vocábulo “pão”;",
+    "B": "emotiva, pois mostra opiniões pessoais de quem escreve;",
+    "C": "poética, pois constrói o texto com preocupações estéticas;",
+    "D": "referencial, pois fornece dados reais sobre a história do pão;",
+    "E": "conativa, pois tenta convencer o leitor das informações dadas."
+   },
+   "gabarito": "D",
+   "explicacao": "O texto 3 informa de modo objetivo a origem e o modo de preparo do pão no Neolítico, com foco no assunto: função referencial. Não explica a palavra 'pão' (metalinguística), não expõe sentimentos (emotiva), não tem elaboração estética (poética) nem apela ao leitor (conativa).",
+   "conteudo_anterior": "As funções da linguagem são: referencial (informa sobre o assunto, de modo objetivo), emotiva (expressa emoções do emissor), conativa (age sobre o receptor), poética (valoriza a forma), fática (testa o canal) e metalinguística (fala do próprio código). Em textos informativos e científicos, predomina a função referencial. Identifique a função pelo elemento da comunicação que está em foco.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--6",
+   "topico": "Coesão e coerência",
+   "enunciado": "“Inicialmente, era feito de grãos de cereais triturados com pedras, amassado com água e colocado sobre pedras quentes ou debaixo de cinzas para assar, o que resultava em um pão achatado, duro e seco.” O problema de escritura que ocorre nesse segmento do texto 3, é:",
+   "alternativas": {
+    "A": "uma possível ambiguidade;",
+    "B": "a ocorrência de um erro de ortografia;",
+    "C": "a presença de oralidade na língua escrita;",
+    "D": "o excesso de adjetivos, alguns dispensáveis;",
+    "E": "a existência de redundâncias desnecessárias."
+   },
+   "gabarito": "A",
+   "explicacao": "'Grãos de cereais triturados com pedras' admite duas leituras: os grãos eram moídos por meio de pedras (instrumento) ou eram triturados junto com pedras (companhia). Não há erro de ortografia, marca de oralidade, excesso de adjetivos ('achatado, duro e seco' são informativos) nem redundância.",
+   "conteudo_anterior": "Ambiguidade (anfibologia) é a possibilidade de duas leituras diferentes por falta de clareza na construção: por exemplo, quando um complemento ou adjunto pode se referir a mais de um termo ou ter mais de um valor (instrumento, companhia). Outros problemas de escritura são a redundância, o excesso de adjetivos, a oralidade na escrita e os erros ortográficos. Para identificar, releia o trecho perguntando se há mais de uma interpretação plausível.",
+   "texto": "t1"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-1",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Assinale a expressão que caracteriza mais a oralidade que a linguagem informal.",
+   "alternativas": {
+    "A": "a gente.",
+    "B": "de orelha em pé.",
+    "C": "badalada.",
+    "D": "altos salários.",
+    "E": "então."
+   },
+   "gabarito": "E",
+   "explicacao": "'Então', em 'No serviço público, então, é um dos cargos mais desejados!', funciona como marcador conversacional de ênfase, característico da fala. 'A gente', 'de orelha em pé' e 'badalada' são marcas de informalidade vocabular, que aparecem também na escrita informal; 'altos salários' é expressão neutra.",
+   "conteudo_anterior": "Linguagem oral e linguagem informal são conceitos diferentes: a informalidade é do vocabulário e da ausência de formalidade (gírias, \"a gente\", expressões coloquiais); a oralidade são marcas próprias da fala em um texto escrito, como marcadores conversacionais (então, né, tipo), repetições, hesitações e organização típica do discurso falado. Procure o elemento que organiza a fala, mais que o que é apenas coloquial.",
+   "texto": "t2"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-2",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "Assinale a frase mais proximamente ligada ao texto injuntivo.",
+   "alternativas": {
+    "A": "Quando a gente fala em auditoria, muita gente fica de orelha em pé.",
+    "B": "A profissão é bastante badalada no mercado de trabalho e geralmente associada a altos salários.",
+    "C": "No serviço público, então, é um dos cargos mais desejados!",
+    "D": "Mas você sabe qual são as atribuições desses profissionais? Quanto eles ganham? Onde trabalham?",
+    "E": "Descubra o que faz um auditor e o que estudar para se tornar um!"
+   },
+   "gabarito": "E",
+   "explicacao": "'Descubra o que faz um auditor e o que estudar...' orienta a ação do leitor com o verbo no imperativo, marca do texto injuntivo. As outras frases expõem informações, opinam ou fazem perguntas retóricas, sem dar instrução.",
+   "conteudo_anterior": "O texto injuntivo orienta o leitor a agir, geralmente com verbos no imperativo e segunda pessoa (descubra, veja, faça) ou outras formas de instrução. Já o texto expositivo apresenta informação, o opinativo emite avaliações, e perguntas retóricas podem servir para engajar o leitor sem dar ordens. Procure a frase que dirige uma instrução ao leitor.",
+   "texto": "t2"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-3",
+   "topico": "Coesão e coerência",
+   "enunciado": "O fragmento textual, retirado de um site sobre carreiras, mostra distintas marcas em sua estruturação.\n\nAssinale a marca acompanhada de um exemplo do texto, corretamente identificada.",
+   "alternativas": {
+    "A": "Paralelismo sintático: É o profissional contratado pela própria empresa para analisar e garantir o cumprimento dos regulamentos internos.",
+    "B": "Enumeração de termos: Bancos, seguradoras, fundos de investimento e demais instituições financeiras devem obrigatoriamente passar por uma auditoria a cada seis meses.",
+    "C": "Construção pleonástica: Por lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.",
+    "D": "Apelo a uma citação: Por lei, empresas de grande porte (faturamento acima de R$ 300 milhões anuais) e empresas de capital aberto precisam se submeter a um processo anual de auditoria externa.",
+    "E": "Introdução por referência histórica: No mercado encontramos vários tipos de auditor. Entre as empresas, o interno e o externo são os mais comuns."
+   },
+   "gabarito": "B",
+   "explicacao": "'Bancos, seguradoras, fundos de investimento e demais instituições financeiras' é uma enumeração de núcleos do sujeito. 'Por lei' não é citação nem pleonasmo, e o primeiro parágrafo não faz referência histórica.",
+   "conteudo_anterior": "Em textos expositivos, as marcas de estruturação mais frequentes são enumeração de termos, paralelismo sintático (mesma estrutura em termos coordenados), pleonasmo, citação, exemplificação, definição e comparação. Cada marca deve ser identificada a partir da estrutura do trecho: enumeração é a lista de elementos de mesma função; paralelismo exige estruturas idênticas; citação indica a fala de outrem.",
+   "texto": "t3"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-4",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Na frase “É o profissional contratado pela própria empresa para <u>analisar</u> e <u>garantir</u> o cumprimento dos regulamentos internos”, há dois infinitivos sublinhados.\n\nSe essa frase for reescrita, substituindo esses infinitivos por formas nominais, a forma adequada será:",
+   "alternativas": {
+    "A": "É o profissional contratado pela própria empresa para a análise e garantia do cumprimento dos regulamentos internos",
+    "B": "É o profissional contratado pela própria empresa para que analise e garanta o cumprimento dos regulamentos internos",
+    "C": "É o profissional contratado pela própria empresa para a análise e para garantir o cumprimento dos regulamentos internos",
+    "D": "É o profissional contratado pela própria empresa para analisar e para a garantia do cumprimento dos regulamentos internos",
+    "E": "É o profissional contratado pela própria empresa para que se analise e se garanta o cumprimento dos regulamentos internos"
+   },
+   "gabarito": "A",
+   "explicacao": "Trocar os dois infinitivos por formas nominais dá 'para a análise e garantia do cumprimento dos regulamentos internos', com os substantivos derivados regendo o complemento com 'de'. B e E trocam os infinitivos por orações desenvolvidas, e C e D nominalizam só um dos verbos, quebrando o paralelismo.",
+   "conteudo_anterior": "Nominalizar uma oração com infinitivo é substituir o verbo por substantivo derivado (analisar/análise, garantir/garantia), mantendo a regência do complemento e a relação com o termo anterior. Duas ações coordenadas por \"e\" podem ser retomadas por dois substantivos com o mesmo determinante ou com construções paralelas. É preciso manter o sentido e o paralelismo da frase.",
+   "texto": "t3"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Sobre a pergunta que dá título ao texto, é correto afirmar que a resposta a ela dada",
+   "alternativas": {
+    "A": "afirma a necessidade de solicitar aos funcionários a permissão de realizar-se uma auditoria válida.",
+    "B": "contraria uma ideia amplamente aceita.",
+    "C": "aconselha a realização de auditorias quando as informações de uma área específica são transparentes, claras e precisas.",
+    "D": "mostra a geral desinformação sobre o tema.",
+    "E": "indica que há necessidade de auditoria mesmo que as coisas não vão bem na empresa."
+   },
+   "gabarito": "B",
+   "explicacao": "A resposta começa com 'É preciso se livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem', ou seja, contraria uma ideia amplamente aceita. O texto não fala em pedir permissão aos funcionários (A), recomenda auditoria quando as informações não são transparentes (C, que inverte) e defende auditoria mesmo quando tudo vai bem (E inverte).",
+   "conteudo_anterior": "Textos com título em forma de pergunta costumam responder a ela de modo direto ou polêmico, e a resposta pode concordar com a opinião corrente ou contrariá-la. Identificar o papel da resposta exige ver o que o autor rejeita (\"é preciso se livrar da convicção de que...\") e o que propõe em seu lugar. Compare a resposta dada no texto com cada afirmação das alternativas.",
+   "texto": "t4"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-7",
+   "topico": "Coesão e coerência",
+   "enunciado": "Em todos os segmentos abaixo há a presença de dois termos sublinhados.\n\nAssinale a opção em que a presença do segundo termo é dispensável, por ser sinônimo perfeito do primeiro.",
+   "alternativas": {
+    "A": "porque ela deve ser feita <u>quando está tudo bem</u>, <u>quando</u> <u>tudo está em perfeitas condições</u>.",
+    "B": "mais provável é que os pontos-chave exijam auditorias <u>completas</u> e <u>frequentes</u>.",
+    "C": "isso pode ser feito <u>por especialistas internos qualificados</u> ou <u>consultores externos</u>.",
+    "D": "as informações em uma área específica são suficientemente <u>transparentes</u>, <u>claras e seguras</u>.",
+    "E": "Eles sabem melhor do que ninguém se os processos são seguidos e se os requisitos <u>burocráticos</u> e <u>legais</u> são cumpridos."
+   },
+   "gabarito": "A",
+   "explicacao": "'Quando está tudo bem' e 'quando tudo está em perfeitas condições' dizem a mesma coisa, então o segundo termo é dispensável. Nos outros pares os termos acrescentam informação diferente: 'completas' e 'frequentes', especialistas internos e consultores externos, 'transparentes' e 'claras e seguras', requisitos burocráticos e legais.",
+   "conteudo_anterior": "Dois termos coordenados podem acrescentar informação diferente (complementaridade) ou repetir o mesmo sentido (redundância, quando os termos são sinônimos perfeitos e um deles é dispensável). Para decidir, substitua um termo pelo outro e veja se o sentido muda: se não muda, o segundo é dispensável, mas se cada termo traz um traço de significado próprio, não são redundantes.",
+   "texto": "t4"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-8",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Em todas as frases abaixo há a presença do vocábulo SE, sublinhado.\n\nAssinale a frase em que a função desse vocábulo é diferente da função presente nas demais frases.",
+   "alternativas": {
+    "A": "... considere <u>se</u> as informações em uma área específica são suficientemente transparentes, claras e seguras.",
+    "B": "Para determinar <u>se</u> sua empresa precisa de uma auditoria.",
+    "C": "É preciso <u>se</u> livrar da convicção de que uma auditoria só é necessária quando as coisas não vão bem",
+    "D": "Eles sabem melhor do que ninguém <u>se</u> os processos são seguidos.",
+    "E": "...e <u>se</u> os requisitos burocráticos e legais são cumpridos."
+   },
+   "gabarito": "C",
+   "explicacao": "Em A, B, D e E, 'se' é conjunção integrante e introduz orações substantivas objetivas diretas (interrogativas indiretas: considere/determinar/sabem se...). Em C, 'se livrar' tem 'se' como pronome reflexivo, parte do verbo pronominal 'livrar-se'.",
+   "conteudo_anterior": "A palavra \"se\" tem várias funções: conjunção integrante (introduz oração subordinada substantiva, em especial interrogativa indireta, como \"saber se\"), conjunção condicional (\"se chover\"), pronome apassivador, índice de indeterminação do sujeito e pronome reflexivo (ou parte de verbo pronominal, como \"livrar-se\"). Para classificar, tente a substituição: \"caso\" indica condição, \"que\" indica conjunção integrante, e \"a si mesmo\" indica reflexivo.",
+   "texto": "t4"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Observe o primeiro parágrafo desse texto:\n\n“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.”\n\nSua função textual é a de",
+   "alternativas": {
+    "A": "informar aos leitores menos avisados sobre as diversas modalidades de operações financeiras.",
+    "B": "destacar a importância do Pix como operação financeira, no momento em que vivemos.",
+    "C": "mostrar o descrédito de algumas modalidades de operações financeiras diante do sucesso do Pix.",
+    "D": "antecipar alguns perigos advindos da grande movimentação financeira por meio do Pix.",
+    "E": "localizar uma discussão no momento presente, a fim de mostrar a atualização das instituições no processo de fiscalização."
+   },
+   "gabarito": "B",
+   "explicacao": "O primeiro parágrafo informa que o Pix já responde pela maioria das transações e superou TED e DOC, destacando sua importância no momento atual, o que prepara o tema do cruzamento de dados pelo fisco. Não explica as várias modalidades (A), não fala em descrédito das outras (C) nem antecipa perigos (D); a modernização da fiscalização (E) só aparece nos parágrafos seguintes.",
+   "conteudo_anterior": "Em questões de função textual, o que se avalia é o papel que um trecho cumpre dentro do texto: introduzir o tema, apresentar um dado de contexto, justificar, contrapor, concluir. Parágrafos de abertura costumam situar o leitor no assunto e preparar o desenvolvimento que virá depois. Para identificar a função, observe que informação o trecho traz e a que ela serve na sequência do raciocínio do autor, sem confundir com o que só aparece mais adiante.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-10",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "“Estamos em 2022 e, neste momento, a maioria das transações bancárias, segundo o Banco Central, é realizada na modalidade Pix. Essa modalidade já superou a TED e o DOC.”\n\nSobre a estruturação sintática e semântica desse primeiro parágrafo do texto, assinale a afirmação correta.",
+   "alternativas": {
+    "A": "A forma verbal “estamos” se refere apenas ao conjunto de leitores do texto.",
+    "B": "No termo “neste”, a forma do demonstrativo utilizada se prende ao fato de o momento estar anunciado antes.",
+    "C": "A expressão “a maioria das transações bancárias” pode levar o verbo da frase também para o plural.",
+    "D": "O termo “segundo o Banco Central” indica a falta de credibilidade dos autores do texto.",
+    "E": "No termo “a TED e o DOC” há um erro gramatical no emprego do primeiro artigo."
+   },
+   "gabarito": "C",
+   "explicacao": "Com sujeito formado por expressão partitiva seguida de plural ('a maioria das transações bancárias'), o verbo pode ficar no singular ('é realizada') ou ir ao plural ('são realizadas'). 'Estamos' inclui o autor e todos, não só os leitores (A); 'neste' indica o tempo presente, não algo anunciado antes (B); 'segundo o Banco Central' dá credibilidade à informação (D); e 'a TED' (transferência) está correta (E).",
+   "conteudo_anterior": "Na concordância verbal, quando o sujeito é uma expressão partitiva (a maioria de, grande parte de, a maior parte de) seguida de substantivo no plural, a norma culta admite o verbo no singular, concordando com o núcleo partitivo, ou no plural, concordando com o termo plural. Questões desse tipo também cobram o valor de pronomes demonstrativos, de pessoas verbais (a 1ª pessoa do plural pode incluir ou não o interlocutor) e de expressões que introduzem fontes de informação, como 'segundo'. Cada elemento do parágrafo tem função específica na construção do sentido.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Sabemos que no Brasil existe muita sonegação, muitas empresas, principalmente as menores, não declaram tudo aquilo que movimentam. Porém, do outro lado da mesa, está a Receita Federal — com supercomputadores e com analistas bem treinados para auditar as milhares de informações que chegam aos bancos de dados do órgão”.\n\nNesse fragmento do texto observamos que",
+   "alternativas": {
+    "A": "nem todos os delitos são punidos, porque falta modernização tecnológica e dedicação dos funcionários públicos.",
+    "B": "a sonegação fiscal tende a desaparecer no país, em função das providências legais tomadas contra ela.",
+    "C": "a conjunção “porém” faz a oposição, respectivamente, entre a legalidade e a ilegalidade.",
+    "D": "as providências legais aparecem sempre após a verificação de delitos.",
+    "E": "o termo “órgão” se refere ao termo anterior “supercomputadores”."
+   },
+   "gabarito": "D",
+   "explicacao": "O fragmento apresenta primeiro o delito (a sonegação) e, depois, introduzida por 'Porém', a reação do Estado (a Receita Federal com supercomputadores e analistas para auditar), e a banca leu nisso que as providências vêm depois da verificação dos delitos. As outras são falsas: o texto destaca justamente a modernização e o preparo dos analistas (A), não diz que a sonegação vai desaparecer (B), 'porém' opõe ilegalidade e legalidade nessa ordem, não o inverso (C), e 'órgão' retoma 'Receita Federal', não 'supercomputadores' (E).",
+   "conteudo_anterior": "Para interpretar um fragmento, é preciso reconhecer como as ideias se organizam: conectivos adversativos como 'porém' opõem duas informações, e a ordem em que elas aparecem indica a sequência lógica do raciocínio do autor. Deve-se ler o que o texto de fato afirma, sem acrescentar juízos que ele não faz. A pergunta sobre o que se pode observar no trecho pede a relação entre as ideias efetivamente apresentadas e seus efeitos de sentido.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-12",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "“As Secretarias de Fazenda Estaduais e as Prefeituras estão se modernizando cada vez mais (é o caso do DF, que possui a Malha Fiscal), com o uso de tecnologia para tratamento das informações recebidas através das obrigações acessórias, a fim de evitar a sonegação fiscal por parte das empresas e não deixar de arrecadar tributos.”\n\nAssinale a observação que está <u><b>em desacordo</b></u> com as informações e com a estruturação desse segmento textual.",
+   "alternativas": {
+    "A": "a forma do adjetivo “Estaduais” está errada, pois devia obrigatoriamente concordar com o substantivo “Fazenda”.",
+    "B": "o segmento entre parênteses mostra um exemplo da modernização dos órgãos de fiscalização.",
+    "C": "o termo “uso da tecnologia” indica uma valorização dos processos fiscalizatórios.",
+    "D": "o termo “para tratamento das informações recebidas” equivale a “para que se tratem as informações recebidas”.",
+    "E": "a locução “a fim de” mostra a finalidade das duas orações seguintes."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'Secretarias de Fazenda Estaduais', o adjetivo qualifica 'Secretarias' (são secretarias estaduais), e por isso está no plural; não teria de concordar com 'Fazenda'. As demais observações procedem: o parêntese dá um exemplo (o DF e sua Malha Fiscal), 'para tratamento das informações' equivale a 'para que se tratem as informações', e 'a fim de' introduz a finalidade das duas orações seguintes ('evitar' e 'não deixar de arrecadar').",
+   "conteudo_anterior": "Na concordância nominal, o adjetivo concorda em gênero e número com o substantivo a que se refere. Quando há expressões como 'Secretarias de Fazenda Estaduais', é preciso identificar qual é o núcleo qualificado pelo adjetivo. Também é útil saber que parênteses podem introduzir exemplos ou esclarecimentos, que 'para + substantivo' pode equivaler a uma oração subordinada e que 'a fim de' introduz finalidade.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-13",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Sobre as siglas empregadas no texto – DF, TED, DOC, SPED – assinale a afirmativa <u><b>incorreta</b></u>.",
+   "alternativas": {
+    "A": "A sigla DOC corresponde à forma abreviada de “documento”.",
+    "B": "A sigla SPED tem sua explicação entre parênteses por não ser de amplo conhecimento do público.",
+    "C": "As siglas TED e DOC são vistas pelo autor do texto como de amplo conhecimento dos leitores.",
+    "D": "O emprego de siglas traz como uma de suas consequências a economia de espaço gráfico.",
+    "E": "Todas as letras das siglas correspondem a palavras significativas da expressão original."
+   },
+   "gabarito": "A",
+   "explicacao": "DOC é sigla de 'Documento de Ordem de Crédito', não a forma abreviada de 'documento'. As demais afirmações são corretas: SPED vem explicada entre parênteses por ser pouco conhecida, TED e DOC são tratadas como familiares ao leitor, siglas economizam espaço e suas letras correspondem às palavras significativas da expressão (sem os conectivos).",
+   "conteudo_anterior": "Sigla é o conjunto das letras iniciais de uma denominação composta (como TED, DOC, SPED), em geral formada pelas iniciais das palavras de maior peso, sem os conectivos. Ela não equivale simplesmente a uma abreviatura de uma palavra isolada, e seu uso varia conforme o autor considere o termo conhecido ou não do leitor, explicando-a ou não. Para julgar afirmações sobre siglas, vale lembrar o que cada uma significa e como o texto as apresenta.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-14",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“A Receita Federal, através do sistema SPED (Sistema Público de Escrituração Digital), montou uma verdadeira armadilha para as pessoas físicas e jurídicas que não declaram suas movimentações financeiras.”\n\nNesse segmento do texto, o vocábulo “verdadeira” mostra o mesmo significado que na seguinte frase:",
+   "alternativas": {
+    "A": "Os caixas dos supermercados verificam sempre se as cédulas de alto valor recebidas são verdadeiras.",
+    "B": "As verdadeiras afirmações de Cristo deviam ser ouvidas com mais atenção, pois, não sendo falsas, geram o bem.",
+    "C": "As moedas achadas no navio naufragado são verdadeiras e foram cunhadas no século X.",
+    "D": "Os supercomputadores são verdadeiros espiões contra o crime.",
+    "E": "A única afirmação verdadeira do ministro foi desprezada pelos ouvintes."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'uma verdadeira armadilha', o adjetivo anteposto intensifica uma metáfora: o SPED funciona como autêntica armadilha. O mesmo ocorre em 'verdadeiros espiões contra o crime'. Nas outras frases, 'verdadeiro' tem o sentido literal de autêntico ou não falso (cédulas, moedas, afirmações).",
+   "conteudo_anterior": "Em português, a posição do adjetivo em relação ao substantivo pode mudar o sentido. Depois do substantivo, 'verdadeiro' tende a ter valor objetivo (autêntico, não falso); antes dele, costuma ter valor subjetivo, enfático ou figurado, intensificando uma caracterização, muitas vezes metafórica. Para comparar usos de uma palavra em frases diferentes, identifique em cada uma se o termo está em sentido literal ou figurado e qual a sua função.",
+   "texto": "t5"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“No vertiginoso mundo dos computadores o meu, que devo ter há uns quatro ou cinco anos, já pode ser definido como uma carroça.”\n\nEstá implícito nessa frase do texto que",
+   "alternativas": {
+    "A": "o envelhecimento de computadores é muito rápido.",
+    "B": "o preço dos computadores há alguns anos era bem mais baixo.",
+    "C": "a posse de um computador por pouco tempo nos dá ideia de nossa velhice.",
+    "D": "os computadores tornam‐se lentos com o passar do tempo.",
+    "E": "o tempo de vida útil de um computador é mais longo a cada dia."
+   },
+   "gabarito": "A",
+   "explicacao": "Se um computador de apenas quatro ou cinco anos já é uma 'carroça' num mundo 'vertiginoso', fica implícito que os computadores envelhecem (ficam obsoletos) muito depressa. O texto nada diz sobre preço (B) nem sobre a velhice do dono (C); a lentidão física (D) não é o ponto, e sim a obsolescência, e E inverte a ideia.",
+   "conteudo_anterior": "Inferência é a conclusão que o leitor tira do que está dito, sem que esteja escrito de forma explícita (implícito ou pressuposto). Para identificá-la, é preciso observar as informações dadas, os termos usados em sentido figurado e a relação entre eles. Nessa frase, chamam atenção o intervalo de tempo mencionado, o adjetivo 'vertiginoso' e a comparação do aparelho a uma 'carroça'.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-2",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O computador é personificado no texto, atribuindo‐se‐lhe ações humanas.\n\nAssinale o segmento que <u><b>não</b></u> comprova essa afirmativa.",
+   "alternativas": {
+    "A": "“Ele nos olha na cara. Tela no olho.”",
+    "B": "“Já o computador impõe certas regras.”",
+    "C": "“Se erramos, ele nos avisa.”",
+    "D": "“Não diz ‘Burro!’.”",
+    "E": "“Ele é mais inteligente do que você. Sabe mais coisas, e está subentendido que você jamais aproveitará metade do que ele sabe.”"
+   },
+   "gabarito": "D",
+   "explicacao": "Em A, B, C e E o computador realiza ações humanas: olha na cara, impõe regras, avisa, é inteligente e sabe coisas. Em D, o segmento isolado nega uma ação ('Não diz Burro!'): ele registra justamente o que o computador não faz, e por isso não comprova, por si só, a personificação. A distratora mais tentadora é C, mas 'avisar' é ação humana atribuída à máquina.",
+   "conteudo_anterior": "Personificação (ou prosopopeia) é a figura que atribui ações, sentimentos ou qualidades humanas a seres inanimados ou não humanos. Para reconhecê-la em um segmento, é preciso observar se há um verbo ou uma expressão que apresente o objeto realizando uma ação típica de gente, como falar, olhar, avisar ou pensar. Trechos que apenas negam uma ação ou descrevem o objeto sem lhe atribuir ato humano não bastam, por si só, para evidenciá-la.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-3",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "O computador do cronista “já pode ser definido como uma carroça” em função das seguintes características:",
+   "alternativas": {
+    "A": "sujeira / antiguidade.",
+    "B": "antiguidade / lentidão.",
+    "C": "lentidão / anacronismo.",
+    "D": "anacronismo / abnegação.",
+    "E": "abnegação / sujeira."
+   },
+   "gabarito": "C",
+   "explicacao": "Chamar algo de 'carroça' é, em sentido figurado, dizer que é lento e fora de seu tempo. O computador tem apenas quatro ou cinco anos, mas, no 'vertiginoso mundo dos computadores', isso basta para torná-lo lento e anacrônico. 'Antiguidade' (A e B) não serve, porque o aparelho não é antigo em termos absolutos; 'sujeira' e 'abnegação' não têm relação com a metáfora.",
+   "conteudo_anterior": "Comparações e metáforas transferem características de um ser para outro. Chamar algo de 'carroça' pode remeter a ideias como lentidão, ultrapassagem e inadequação ao tempo presente. Para interpretar a expressão, é preciso considerar o contexto: o intervalo de tempo mencionado e a velocidade das mudanças do universo de que o texto fala, e não apenas o sentido literal da palavra.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-4",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Ao dizer que “ficamos pós‐industriais”, o cronista nos caracteriza por meio da seguinte marca:",
+   "alternativas": {
+    "A": "um rápido crescimento do setor de industrial, em oposição ao de serviços.",
+    "B": "um aumento da tecnologia de informação.",
+    "C": "uma forte tendência para a luta trabalhista.",
+    "D": "a produção e demanda por serviços e a evolução do acesso à informação.",
+    "E": "o avanço na área dos direitos trabalhistas."
+   },
+   "gabarito": "B",
+   "explicacao": "A expressão fecha a sequência 'Damos ordens ao computador, que faz o trabalho sujo por nós. Deixamos de ser trabalhadores braçais e viramos gerentes de texto'. O que nos torna 'pós-industriais' é, portanto, o uso da tecnologia da informação, que substitui o trabalho manual de escrever. D descreve uma marca da sociedade pós-industrial em geral (demanda por serviços), mas o texto não fala de serviços; A, C e E não têm apoio no texto.",
+   "conteudo_anterior": "Sociedade pós-industrial é um conceito segundo o qual a economia passa a se organizar em torno de serviços, informação e conhecimento, e não mais da produção industrial e do trabalho braçal. No texto, a expressão aparece como fecho de um raciocínio anterior, e é nesse trecho que se encontra a justificativa do cronista. Para responder, identifique a marca apresentada pelo autor imediatamente antes da expressão.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-5",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "“Eu e o computador jamais seríamos íntimos.”\n\nAssinale a opção que indica a frase que <u><b>não</b></u> segue as regras de concordância verbal da norma culta.",
+   "alternativas": {
+    "A": "Tu e ele jamais serão íntimos.",
+    "B": "Tu e ele jamais sereis íntimos.",
+    "C": "Você e eu jamais seremos íntimos.",
+    "D": "Vocês e ele jamais sereis íntimos.",
+    "E": "Ela e ele jamais serão íntimos."
+   },
+   "gabarito": "D",
+   "explicacao": "Com sujeito composto de pessoas gramaticais diferentes, o verbo vai para a pessoa que prevalece: 'você e eu' = nós (seremos); 'tu e ele' = vós (sereis), admitindo-se também a 3ª do plural (serão); 'ela e ele' = eles (serão). Em D, 'vocês' e 'ele' são ambos de 3ª pessoa (o pronome de tratamento leva o verbo à 3ª pessoa), logo o certo é 'serão'; 'sereis' está errado.",
+   "conteudo_anterior": "Quando o sujeito é composto, o verbo vai ao plural e concorda com a pessoa gramatical que prevalece: a 1ª pessoa prevalece sobre a 2ª e a 3ª (eu e ele = nós), e a 2ª prevalece sobre a 3ª (tu e ele = vós, com a 3ª do plural também admitida). Pronomes de tratamento como 'você' e 'vocês' levam o verbo à 3ª pessoa. Para analisar cada frase, identifique as pessoas que compõem o sujeito e qual forma verbal a norma culta exige.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-6",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "“Mesmo porque, acho que ele não se rebaixaria ao ponto de ser meu amigo.”\n\nOs conectores no início desse segmento têm valor de",
+   "alternativas": {
+    "A": "acréscimo e causa.",
+    "B": "causa e concessão.",
+    "C": "concessão e explicação.",
+    "D": "explicação e oposição.",
+    "E": "oposição e acréscimo."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'Mesmo porque', 'mesmo' equivale a 'inclusive, além disso' e acrescenta um novo argumento ao que foi dito ('Nosso relacionamento é puramente profissional'), enquanto 'porque' introduz a causa desse fato. Daí acréscimo e causa. Não há ideia de concessão nem de oposição no trecho.",
+   "conteudo_anterior": "'Mesmo' pode funcionar como palavra de realce ou inclusão, com valor próximo de 'até', 'inclusive' ou 'além disso', acrescentando argumento. 'Porque' é conjunção que introduz causa ou explicação. Em locuções como 'mesmo porque', os dois elementos somam funções, e o valor do conector depende de como se articulam com a frase anterior. Concessão ('embora', 'ainda que') e oposição ('mas', 'porém') têm sentidos diferentes e usam outros conectores.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-7",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o texto, o computador",
+   "alternativas": {
+    "A": "não tem a mesma autoridade da máquina de escrever.",
+    "B": "tem a sinceridade de quem olha a tela no olho.",
+    "C": "é aparentemente mais inteligente do que qualquer um de nós.",
+    "D": "suporta os seres humanos por considerá‐los melhores.",
+    "E": "debocha dos usuários por vê‐los como máquinas ultrapassadas."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto diz que ao computador 'não se olha de cima' e que 'Ele nos olha na cara. Tela no olho': olhar nos olhos é atitude de quem encara, com franqueza; a banca leu aí a sinceridade do computador, que inclusive aponta nossos erros. A erra porque quem perdeu autoridade foi o usuário, não a máquina; C erra ao dizer 'aparentemente', pois o cronista afirma que 'Ele é mais inteligente do que você'; D e E contrariam o texto, que fala em aguentar os humanos 'por falta de coisa melhor'.",
+   "conteudo_anterior": "Em questões de compreensão, a resposta deve estar apoiada no que o texto diz explicitamente ou permite inferir de forma segura. Importa ler com atenção os termos que modalizam a informação (aparentemente, talvez, sempre) e a quem se atribui cada ação, quem tem poder ou autoridade na relação descrita. Trechos figurados, como 'olhar nos olhos' ou 'olhar de cima', exigem interpretar o sentido metafórico da atitude.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-8",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“pedi para ele enviar esta crônica para o jornal”\n\nAssinale a opção que indica a forma de reescrever‐se essa frase que <u><b>altera</b></u> o seu sentido original.",
+   "alternativas": {
+    "A": "Pedi‐lhe que enviasse esta crônica para o jornal.",
+    "B": "Pedi a ele que enviasse esta crônica para o jornal.",
+    "C": "Pedi‐lhe o envio desta crônica para o jornal.",
+    "D": "Pedi a ele o envio desta crônica para o jornal.",
+    "E": "Pedi para ele que envie esta crônica para o jornal."
+   },
+   "gabarito": "E",
+   "explicacao": "A, B, C e D mantêm o sentido: 'pedir algo a alguém' ou 'pedir a alguém que fizesse algo', com o pretérito imperfeito do subjuntivo ('enviasse') correlacionado ao pretérito perfeito 'pedi', ou com nominalização ('o envio'). Em E, 'Pedi para ele que envie' rompe a correlação temporal (presente do subjuntivo depois de 'pedi') e torna 'para ele' ambíguo (em favor dele), alterando o sentido original.",
+   "conteudo_anterior": "'Pedir' admite as construções 'pedir algo a alguém' e 'pedir a alguém que faça algo', em que a oração subordinada pode vir no subjuntivo, ou ainda a oração reduzida de infinitivo ('pedir para ele enviar'). Na correlação de tempos e modos verbais, um verbo principal no pretérito perfeito ('pedi') pede o pretérito imperfeito do subjuntivo ('enviasse') na subordinada. A nominalização, que troca o verbo por substantivo ('o envio'), em geral preserva o sentido. Reescrever sem alterar o sentido exige manter a ideia, o tempo e a relação entre os termos.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A pergunta final do computador tem a finalidade de",
+   "alternativas": {
+    "A": "desconfiar das intenções do cronista.",
+    "B": "alertar o cronista para o atraso do envio.",
+    "C": "ironizar o valor da crônica a ser enviada.",
+    "D": "criticar a linguagem empregada na crônica.",
+    "E": "debochar da inteligência dos humanos."
+   },
+   "gabarito": "C",
+   "explicacao": "O último parágrafo diz que o 'ar de reprovação' do computador cresce e dá como exemplo a pergunta 'Tem certeza?' ao enviar a crônica. No contexto, a pergunta insinua, com ironia, que o texto não teria qualidade para ser enviado. Não há desconfiança das intenções (A), atraso (B) ou crítica à linguagem (D); E generaliza para a inteligência dos humanos o que se refere à crônica.",
+   "conteudo_anterior": "Perguntas retóricas ou irônicas não buscam informação: servem para insinuar, criticar ou provocar uma reação no interlocutor. Para descobrir a finalidade de uma pergunta dentro de um texto, é preciso considerar o contexto, o tom do trecho em que aparece e o efeito que ela produz no personagem ou no leitor. Também vale distinguir o que o texto afirma explicitamente do que ele apenas insinua.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-10",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Há numerosos substantivos da Língua Portuguesa formados por derivação regressiva, ou seja, derivados de verbos.\n\nAssinale o vocábulo que <u><b>não</b></u> se encontra nesse caso.",
+   "alternativas": {
+    "A": "“Nosso <u>trabalho</u> ficou menos respeitável...”.",
+    "B": "“Mas com um <u>custo</u>”.",
+    "C": "“Nosso <u>convívio</u> não tem sido muito confortável”.",
+    "D": "“O que ganhamos em <u>asseio</u> perdemos em autoridade”.",
+    "E": "“Não havia <u>processo</u> de escrever...”."
+   },
+   "gabarito": "C",
+   "explicacao": "Na derivação regressiva, o substantivo nasce da redução do verbo, com troca da desinência por vogal temática: trabalhar > trabalho, custar > custo, assear > asseio, processar > processo. 'Convívio' não é a forma reduzida de 'conviver' (que daria 'convivo'); vem do latim convivium e se liga a 'conviver' por parentesco, não por derivação regressiva.",
+   "conteudo_anterior": "Na derivação regressiva (ou deverbal), um substantivo é formado pela redução de um verbo: retira-se a terminação verbal e acrescenta-se vogal temática nominal (-a, -e, -o), como em 'comprar > compra', 'pescar > pesca', 'abalar > abalo'. O processo vai do verbo ao substantivo, e não o contrário, e a palavra resultante indica geralmente ação ou resultado dela. Palavras que vêm de outra origem, como termos herdados do latim ou formados por outro processo, não se enquadram nessa categoria.",
+   "texto": "t6"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Sobre o título dado à crônica – Tecnologia – é correto observar que",
+   "alternativas": {
+    "A": "restringe‐se ao emprego do computador como exemplo da nova tecnologia.",
+    "B": "aborda o tema tecnologia sob o ponto de vista negativo.",
+    "C": "critica a pressa na adoção de novos aparelhos, sem sempre benéficos.",
+    "D": "considera a velha tecnologia como superior à nova.",
+    "E": "trata o tema como uma grande contribuição da ciência para o homem."
+   },
+   "gabarito": "A",
+   "explicacao": "Embora o título seja amplo ('Tecnologia'), a crônica trata apenas do computador, comparado à máquina de escrever, como representante da nova tecnologia (A). Não é uma visão só negativa (B), pois o cronista termina dizendo que o computador é 'fascinante' e que está 'sucumbindo'; não critica a pressa na adoção de aparelhos (C), não afirma a superioridade da máquina antiga (D) nem trata da contribuição da ciência (E).",
+   "conteudo_anterior": "O título de um texto pode ser amplo ou específico e dialoga com o conteúdo, que pode desenvolver um aspecto do tema. Em crônicas, é comum que um título genérico seja apoiado em situação concreta do cotidiano. Para analisar a relação entre título e texto, observe o que o autor desenvolve efetivamente, a posição que assume (positiva, negativa ou ambígua) e o tom (humor, ironia, crítica).",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-2",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "Nas alternativas a seguir, <u><b>à exceção de uma</b></u>, o autor humaniza o computador. Assinale‐a.",
+   "alternativas": {
+    "A": "“Para começar, ele nos olha na cara”.",
+    "B": "“Com o computador é diferente. Você faz tudo que ele manda”.",
+    "C": "“Simplesmente ignora você”.",
+    "D": "“Sabe muito mais coisa e não tem nenhum pudor em dizer que sabe”.",
+    "E": "“Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina”."
+   },
+   "gabarito": "E",
+   "explicacao": "Em A a D, o computador pratica ações humanas: olha na cara, manda, ignora, sabe e não tem pudor. Em E, o sujeito é 'nós' ('jamais teremos com ele a mesma confortável cumplicidade'): o trecho fala da relação do cronista com a máquina, e não atribui ao computador nenhuma ação ou sentimento humano.",
+   "conteudo_anterior": "Personificação (ou prosopopeia) atribui ações, sentimentos ou qualidades humanas a seres não humanos. Para identificá-la, observe se o sujeito do verbo ou da expressão é o ser inanimado (no caso, a máquina) e se a ação que lhe é atribuída é própria de pessoas. Segmentos em que o sujeito é humano ou em que se descreve a relação das pessoas com o objeto não atribuem, por si, atributos humanos ao objeto.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Com ele é olho no olho ou tela no olho”. Em termos de construção textual, vemos que, nesse pequeno fragmento, o cronista",
+   "alternativas": {
+    "A": "retifica um erro que cometeu.",
+    "B": "contraria algo dito antes.",
+    "C": "repara uma expressão figurada.",
+    "D": "explica algo confuso expresso anteriormente.",
+    "E": "esclarece uma expressão incoerente."
+   },
+   "gabarito": "C",
+   "explicacao": "O cronista usa a expressão feita 'olho no olho' e logo a ajusta para 'tela no olho', já que o computador não tem olhos, mas tela. Ele repara, isto é, acerta, uma expressão figurada para adequá-la à máquina (C). Não houve erro (A), contradição (B), nem algo confuso ou incoerente a esclarecer (D e E).",
+   "conteudo_anterior": "As frases feitas e expressões idiomáticas, como 'olho no olho', podem ser reaproveitadas por autores com pequenas alterações para produzir humor, ironia ou adequar a expressão ao contexto. Ao interpretar a construção textual, é preciso identificar o que o autor faz com a expressão original (mantém, altera, retifica, nega) e com que efeito. Reformulações assim são recursos de estilo, comuns em crônicas.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-4",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No final do texto, o cronista escreve: “...cheguei em casa e bati na minha máquina”.\n\nO humor desse segmento deriva",
+   "alternativas": {
+    "A": "da polissemia do verbo “bater”.",
+    "B": "da falta de coerência da ação do cronista.",
+    "C": "da semelhança entre a máquina e a mulher.",
+    "D": "do emprego do possessivo “minha” em relação à máquina.",
+    "E": "do fato de haver uma reação inesperada do cronista."
+   },
+   "gabarito": "A",
+   "explicacao": "'Bater na máquina' pode significar datilografar (bater à máquina) ou agredi-la. A frase seguinte, 'Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha', ativa o sentido de agressão e produz o humor, apoiado no duplo sentido do verbo (A). A reação não é incoerente (B), pois ele desconta na máquina a humilhação sofrida diante do computador.",
+   "conteudo_anterior": "Duplo sentido (ou ambiguidade intencional) ocorre quando uma palavra ou expressão admite duas leituras e o contexto ativa a leitura inesperada, o que costuma produzir humor. 'Bater na máquina' pode referir-se a escrever em máquina de escrever ou a agredir. Para descobrir de onde vem o humor, procure o trecho seguinte que reforça ou revela o segundo sentido, e o efeito que ele causa.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-5",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "A norma culta é respeitada nas frases a seguir, <u><b>à exceção de uma</b></u>. Assinale‐a.",
+   "alternativas": {
+    "A": "“Quando saí da redação do jornal depois de usar o computador pela primeira vez, cheguei em casa e bati na minha máquina”.",
+    "B": "“Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha”.",
+    "C": "“Outra coisa: ele é mais inteligente que você”.",
+    "D": "“Sabe muito mais coisa e não tem nenhum pudor em dizer que sabe”.",
+    "E": "“Esse negócio de que qualquer máquina só é tão inteligente quanto quem a usa não vale com ele”."
+   },
+   "gabarito": "A",
+   "explicacao": "Na norma culta, verbos de movimento como 'chegar' regem a preposição 'a' para indicar destino: 'cheguei a casa', e não 'cheguei em casa', construção corrente na fala mas condenada pela gramática tradicional. As demais frases não têm desvio: 'mais inteligente que você', 'muito mais coisa' e 'tão inteligente quanto' estão corretas.",
+   "conteudo_anterior": "Na norma culta, verbos de movimento como 'ir' e 'chegar' pedem a preposição 'a' para indicar destino ('cheguei a casa', 'fui ao cinema'). O uso de 'em' é frequente na fala e aceito na linguagem coloquial, mas a gramática tradicional o condena nesse caso. Na comparação, usam-se 'que' ou 'do que' com 'mais' e 'menos', e 'como' ou 'quanto' com 'tão' e 'tanto'. Cada frase deve ser avaliada pelas regras de regência e de comparação da norma-padrão.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Leia o trecho a seguir.\n\n“Sei que nunca seremos íntimos, mesmo porque ele não ia querer se rebaixar a ser meu amigo, mas retiro tudo o que pensei sobre ele”.\n\nAssinale a alternativa que apresenta o fragmento coerente com o trecho acima.",
+   "alternativas": {
+    "A": "“Para começar, ele nos olha na cara. Não é como a máquina de escrever, que a gente olha de cima, com superioridade”.",
+    "B": "“Com ele é olho no olho ou tela no olho. Ele nos desafia”.",
+    "C": "“Parece estar dizendo: vamos lá, seu desprezível pré‐ eletrônico, mostre o que você sabe fazer”.",
+    "D": "“Com o computador é diferente. Você faz tudo que ele manda. Ou precisa fazer tudo ao modo dele, senão ele não aceita”.",
+    "E": "“Às vezes, quando a gente erra, ele faz ‘bip’”."
+   },
+   "gabarito": "C",
+   "explicacao": "O trecho supõe que o computador se considera superior ao cronista e não 'ia querer se rebaixar' a ser seu amigo. A mesma ideia aparece em C, em que a máquina parece chamar o usuário de 'desprezível pré-eletrônico'. As outras opções tratam de igualdade ('olho no olho'), de imposição de regras ou do 'bip', e não do desprezo do computador pelo humano.",
+   "conteudo_anterior": "Coerência textual é a compatibilidade lógica entre ideias de um mesmo texto. Para identificar um fragmento coerente com um trecho dado, é preciso entender a ideia central do trecho, inclusive o que ele pressupõe sobre a relação entre os personagens, e verificar se o novo fragmento mantém a mesma lógica, sem contradição. O conector 'mesmo porque' acrescenta um argumento causal.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-7",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Assinale a alternativa em que os dois termos sublinhados possuem o mesmo valor semântico e gramatical.",
+   "alternativas": {
+    "A": "“Outra coisa: ele é <u>mais</u> inteligente que você. Sabe muito <u>mais</u> coisa e não tem nenhum pudor em dizer que sabe”.",
+    "B": "“Está subentendido, nas suas relações com o computador, <u>que</u> você jamais aproveitará metade das coisas <u>que</u> ele tem para oferecer”.",
+    "C": "“A máquina de escrever podia ter recursos que você nunca usaria, mas não tinha a mesma empáfia, o <u>mesmo</u> ar de quem só aguentava os humanos por falta de coisa melhor, no momento. E a máquina, <u>mesmo</u> nos seus instantes de maior impaciência conosco, jamais faria ‘bip’ em público”.",
+    "D": "“Está certo, jamais teremos <u>com</u> ele a mesma confortável cumplicidade que tínhamos <u>com</u> a velha máquina”.",
+    "E": "“Sinto falta do papel e da fiel Bic, sempre pronta <u>a</u> inserir entre uma linha e outra <u>a</u> palavra que faltou na hora, e que nele foi substituída por um botão...”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em D, as duas ocorrências de 'com' são preposições que introduzem o termo com quem se tem a cumplicidade (o computador e a velha máquina), com o mesmo valor de companhia ou relação. Nas demais, os valores diferem: 'mais' intensifica um adjetivo e depois quantifica um substantivo; 'que' é conjunção integrante e depois pronome relativo; 'mesmo' significa 'igual' e depois 'até, inclusive'; 'a' é preposição e depois artigo.",
+   "conteudo_anterior": "Uma mesma palavra pode ter valores gramaticais e semânticos distintos. 'Que' pode ser pronome relativo ou conjunção integrante, ou usado em comparações; 'mais' pode ser advérbio de intensidade ou pronome indefinido quantitativo; 'com' é preposição que pode indicar companhia, instrumento, modo ou relação. Para comparar, identifique em cada ocorrência a classe da palavra, a função na frase e o sentido que ela expressa.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-8",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Assinale a alternativa em que a troca de posição dos elementos <u><b>altera</b></u> seu significado.",
+   "alternativas": {
+    "A": "Confortável simplicidade.",
+    "B": "Velha máquina.",
+    "C": "Desprezível pré‐eletrônico.",
+    "D": "Vexame privado.",
+    "E": "Nenhuma reação."
+   },
+   "gabarito": "B",
+   "explicacao": "Anteposto, 'velha' tem valor afetivo, de antiga companheira ('a velha máquina' de sempre); posposto, 'máquina velha' indica uma máquina gasta, antiga. Nas demais, a inversão mantém o sentido: 'simplicidade confortável', 'pré-eletrônico desprezível', 'privado vexame' e 'reação nenhuma' (este último até reforça a negação, sem mudar o significado).",
+   "conteudo_anterior": "Em português, a posição do adjetivo em relação ao substantivo pode mudar o sentido: anteposto, tende a ter valor afetivo, subjetivo ou enfático; posposto, tende a ter valor objetivo, descritivo ou de classificação (um velho amigo é um amigo de longa data, e um amigo velho é um amigo idoso). Em outros casos, a inversão preserva o sentido. Analisar cada par exige considerar a classe e o significado das palavras trocadas.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-9",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“Dito isto, é preciso dizer também que quem provou pela primeira vez suas letrinhas dificilmente voltará à máquina de escrever sem a sensação de que está desembarcando de uma Mercedes e voltando à carroça. Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina”.\n\nAssinale a alternativa <u><b>inadequada</b></u> em relação a um componente desse segmento do texto.",
+   "alternativas": {
+    "A": "A expressão “Dito isto” se refere a algo dito anteriormente.",
+    "B": "O diminutivo “letrinhas” mostra o sentido depreciativo do diminutivo.",
+    "C": "“Mercedes” e “carroça” funcionam como antônimos no segmento do texto.",
+    "D": "“Está certo” mostra uma concordância do cronista.",
+    "E": "“Teremos” e “tínhamos” mostram dois tempos diferentes."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'suas letrinhas', o diminutivo expressa afeto e encanto pelas letras do computador, no contexto em que o cronista admite que quem as provou não volta à máquina; não há sentido depreciativo, por isso B é a inadequada. As demais estão corretas: 'Dito isto' retoma o que veio antes, 'Mercedes' e 'carroça' se opõem no contexto, 'Está certo' marca concordância do cronista, e 'teremos' (futuro) e 'tínhamos' (pretérito imperfeito) são tempos diferentes.",
+   "conteudo_anterior": "Em textos opinativos, expressões como 'Dito isto' funcionam como marcadores discursivos que retomam o que já foi dito e introduzem nova etapa do argumento. Diminutivos podem ter valor afetivo ou depreciativo, conforme o contexto, e não apenas indicar tamanho. 'Mercedes' e 'carroça' formam uma comparação entre dois meios de transporte, que se lê em sentido figurado. Para julgar comentários sobre esses elementos, relacione o sentido de cada termo ao contexto do trecho.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-10",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "“Sinto falta do papel e da fiel Bic, sempre pronta a <u>inserir</u> entre uma linha e outra a palavra que faltou na hora...”.\n\nAssinale a alternativa em que a substituição da forma reduzida sublinhada foi feita de forma adequada.",
+   "alternativas": {
+    "A": "que se insera.",
+    "B": "que se inserte.",
+    "C": "que se insira.",
+    "D": "que se enserisse.",
+    "E": "que se insertasse."
+   },
+   "gabarito": "C",
+   "explicacao": "O verbo 'inserir' segue o modelo de 'ferir': a 1ª pessoa do presente do indicativo é 'insiro', e dela vem o presente do subjuntivo 'insira'. Com o presente 'Sinto falta' e o valor de finalidade ou potencialidade, a forma desenvolvida adequada é 'que se insira' (C). 'Insera', 'inserte', 'enserisse' e 'insertasse' são formas inexistentes ou de outro verbo ('insertar').",
+   "conteudo_anterior": "Verbos terminados em -ir da conjugação de 'ferir' ou 'inserir' mudam a vogal do radical em algumas formas: presente do indicativo 'insiro, inseres, insere', presente do subjuntivo 'insira, insiras'. Para transformar uma oração reduzida de infinitivo em desenvolvida, usa-se conjunção ou pronome relativo e verbo flexionado, escolhendo tempo e modo coerentes com o verbo da oração principal. A partícula 'se' pode indicar voz passiva sintética ('que se insira').",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Sinto falta do papel e da fiel Bic, sempre pronta a inserir entre uma linha e outra a palavra que faltou na hora, e que nele foi substituída por um botão, que, além de mais rápido, jamais nos sujará os dedos, mas acho que estou sucumbindo”.\n\nCom esse segmento o autor mostra que ele",
+   "alternativas": {
+    "A": "continuará a preferir os antigos aparelhos de escrita.",
+    "B": "prefere o computador em função da higiene.",
+    "C": "está reconhecendo as vantagens oferecidas pelo computador.",
+    "D": "reconhece na máquina de escrever algumas vantagens técnicas.",
+    "E": "desistiu há muito tempo de escrever na máquina."
+   },
+   "gabarito": "C",
+   "explicacao": "O cronista diz sentir falta da Bic, mas reconhece que o botão que a substituiu é 'mais rápido' e 'jamais nos sujará os dedos', e conclui 'acho que estou sucumbindo', isto é, cedendo às vantagens do computador (C). A erra porque ele está mudando de posição; B reduz a preferência à higiene, quando a rapidez também é citada; D e E não têm apoio no trecho.",
+   "conteudo_anterior": "Para interpretar um segmento, é preciso identificar a atitude do autor e como ela evolui: concessões ('mas', 'além de'), reconhecimento de vantagens e conclusões ('acho que...') indicam a posição do enunciador. O sentido de verbos como 'sucumbir' (ceder, render-se) deve ser considerado ao lado das avaliações positivas e negativas feitas. A posição final do autor resulta do conjunto do trecho, não de uma frase isolada.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-12",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“Sinto falta do papel e da fiel Bic”\n\nNesse segmento, o cronista emprega o nome de uma marca em lugar de “caneta esferográfica”, caracterizando uma figura de linguagem denominada",
+   "alternativas": {
+    "A": "metáfora.",
+    "B": "hipérbole.",
+    "C": "eufemismo.",
+    "D": "metonímia.",
+    "E": "antítese."
+   },
+   "gabarito": "D",
+   "explicacao": "Usar a marca pelo produto ('Bic' por caneta esferográfica) é um caso de metonímia, figura que substitui um termo por outro com o qual mantém relação de contiguidade, não de semelhança. Não é metáfora (A), que se baseia em comparação implícita, nem hipérbole, eufemismo ou antítese.",
+   "conteudo_anterior": "Metonímia é a figura de linguagem que substitui um termo por outro com o qual mantém relação de contiguidade, como a marca pelo produto (Bic por caneta, Gillette por lâmina), o autor pela obra, o continente pelo conteúdo. Metáfora baseia-se em semelhança e comparação implícita; hipérbole é exagero; antítese contrapõe ideias opostas; eufemismo suaviza uma ideia. Identificar a figura exige observar a relação entre o termo usado e o termo substituído.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-13",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "As alternativas a seguir servem de exemplos da intromissão da língua falada na língua escrita, <u><b>à exceção de uma</b></u>. Assinale‐a.",
+   "alternativas": {
+    "A": "“Quando saí da redação do jornal depois de usar o computador pela primeira vez, cheguei em casa e bati na minha máquina”.",
+    "B": "“Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha”.",
+    "C": "“Claro que você pode concluir que eu só estou querendo agradá‐lo, precavidamente, mas juro que é sincero”.",
+    "D": "“Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina”.",
+    "E": "“Outra coisa: ele é mais inteligente que você”."
+   },
+   "gabarito": "A",
+   "explicacao": "Pelo gabarito, B, C, D e E trazem marcas da fala: a frase fragmentada e afetiva 'a pobrezinha' (B), 'Claro que' e 'juro que é sincero' (C), o marcador 'Está certo' (D) e o tópico solto 'Outra coisa:' (E). A seria uma frase narrativa comum, sem esses recursos. O problema é que ela contém 'cheguei em casa', regência típica da fala que a própria banca, na questão 5 da mesma prova, apontou como desvio da norma culta.",
+   "conteudo_anterior": "Marcas de oralidade na escrita incluem frases fragmentadas, expressões afetivas ou de ênfase ('Claro que', 'juro que'), marcadores conversacionais ('Está certo', 'Outra coisa:'), diminutivos de afeto e construções típicas de conversa. Já a língua escrita formal tende a apresentar frases completas, encadeadas e sem esses recursos. Para analisar, identifique em cada frase se há traços próprios da fala, como interpelação do interlocutor e informalidade.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-14",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“E a máquina, mesmo nos seus instantes de maior impaciência conosco, jamais faria ‘bip’ em público”. Com esse segmento do texto, o autor quer referir‐se a uma característica da máquina, que é a de",
+   "alternativas": {
+    "A": "não denunciar os erros do usuário publicamente.",
+    "B": "não produzir barulho algum, de tipo eletrônico.",
+    "C": "consertar os erros cometidos discretamente.",
+    "D": "reproduzir exatamente erros e acertos do usuário.",
+    "E": "demonstrar absoluta calma em seu trabalho."
+   },
+   "gabarito": "A",
+   "explicacao": "No primeiro parágrafo, o 'bip' é o sinal que expõe o erro do cronista 'para todo mundo ouvir' ('Olha aqui, pessoal: ele errou'). Dizer que a máquina de escrever 'jamais faria bip em público' significa que ela não denunciava publicamente os erros do usuário (A). B toma a expressão ao pé da letra, e C, D e E atribuem à máquina características não mencionadas.",
+   "conteudo_anterior": "Para interpretar um segmento, é preciso relacioná-lo ao restante do texto: elementos mencionados antes, como 'bip' em outro parágrafo, ajudam a entender referências posteriores. A expressão 'em público' indica uma situação de exposição diante de outras pessoas. Questões desse tipo pedem a inferência da característica atribuída à máquina com base no contexto do texto todo.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-15",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Pa arece estar dize endo: vamos lá á, seu desprezí ível pré‐eletrôn nico, mo ostre o que você ê sabe fazer”.\n\nSob bre os element tos desse segm mento, assinale e a alternativa que ind ica um coment tário <u><b>inadequad</b></u> <u><b>do</b></u>.",
+   "alternativas": {
+    "A": "Ao afirmar qu ue a máquina “parece estar dizendo”, o au utor evita o em prego da lin nguagem figur rada denomin nada personificação o.",
+    "B": "A expressão “v vamos lá” indic ca um incentivo o à mudança.",
+    "C": "Ao designar o o cronista como o “pré‐eletrônic co”, o computa ador quer mostrar o o anacronismo do usuário.",
+    "D": "A utilização d e “seu” em lug gar de “senhor r” indica a falta a de conhecimento o da norma cult ta por parte do computador.",
+    "E": "Ao desafiá‐lo a mostrar o q ue ele sabe faz zer, o computa ador pretende, na v verdade, humil há‐lo."
+   },
+   "gabarito": "D",
+   "explicacao": "Em 'seu desprezível pré-eletrônico', 'seu' é a forma de tratamento reduzida usada com valor depreciativo, como em 'seu tolo'; não revela desconhecimento da norma culta pelo computador, por isso D é o comentário inadequado. Os demais se sustentam: 'vamos lá' incita à ação, 'pré-eletrônico' marca o anacronismo do usuário, o desafio visa humilhá-lo, e 'parece estar dizendo' atenua a personificação, pois o computador não chega a falar.",
+   "conteudo_anterior": "A língua falada, em cenas de interação, pode empregar formas de tratamento como 'seu' (reduzido de 'senhor') diante de qualificativos, com valor afetivo ou depreciativo ('seu tolo'). Expressões como 'vamos lá' convidam o interlocutor a agir, e 'mostre' é imperativo, característico de quem dá ordens. Para avaliar comentários, deve-se considerar o sentido pragmático dos termos no contexto e a variedade de língua adotada (norma culta ou coloquial).",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-16",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“O jornal russo ‘Izvestia’ infor rmou nesta q quinta‐feira qu ue o Ser rviço Federal d de Proteção do o país comprou u 20 máquinas s de esc crever para evit tar que inform ações sigilosas s vazem por m eios ele trônicos. Segu ndo o diário, a medida fo i tomada apó ós a rev velação do esq uema de espio onagem dos Es stados Unidos, em jun ho”.\n\nNes sse caso, a info rmação",
+   "alternativas": {
+    "A": "dá razão ao c cronista, quant to às vantagen ns da máquina a de escrever.",
+    "B": "mostra a cau usa e a conseq quência da de ecisão de com prar máquinas.",
+    "C": "contribui para a o atraso tecno ológico da Rúss ia.",
+    "D": "indica uma va ntagem do uso o de máquinas d de escrever.",
+    "E": "demonstra qu ue a moderna te ecnologia não é é durável."
+   },
+   "gabarito": "D",
+   "explicacao": "A notícia diz que o governo russo comprou máquinas de escrever 'para evitar que informações sigilosas vazem por meios eletrônicos', o que aponta uma vantagem da máquina: não estar exposta à espionagem eletrônica (D). A erra porque o cronista não defende vantagens técnicas da máquina, e sim admite estar 'sucumbindo' ao computador; B erra porque a notícia traz a causa (espionagem) e a finalidade da compra, não sua consequência; C e E não têm apoio.",
+   "conteudo_anterior": "Ao ler uma notícia citada em uma crônica, é preciso distinguir o que o texto jornalístico informa (a compra de máquinas de escrever pela agência russa, a finalidade declarada, a fonte) do uso que o cronista faz do dado e do tom do comentário. O objetivo da medida, expresso por oração final ('para evitar que...'), indica a razão alegada. Identificar a vantagem apontada exige relacionar a finalidade da medida à diferença entre meios eletrônicos e mecânicos.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-17",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“Ag gora compree ndo o entusi iasmo de ge ente como M Millôr Fer rnandes e Ferna ando Sabino, qu ue dividem a su ua vida profissio onal em antes dele e de epois dele”.\n\nEss e segmento do o texto tem a fu unção de",
+   "alternativas": {
+    "A": "mostrar a im mportância do computador para a literat tura moderna.",
+    "B": "indicar a difer ença entre auto ores cultos e po opulares.",
+    "C": "demonstrar quer autores importantes já aderiram ao computador.",
+    "D": "comprovar a n necessidade do o uso do comp utador para tex xtos rápidos.",
+    "E": "informar ao le eitor sobre as va antagens da co mputação."
+   },
+   "gabarito": "C",
+   "explicacao": "Ao citar Millôr Fernandes e Fernando Sabino, que dividem a vida profissional 'em antes dele e depois dele', o cronista mostra que escritores importantes já aderiram ao computador e se entusiasmam com ele (C). O trecho não fala da literatura moderna em geral (A), não opõe autores cultos e populares (B), nem trata de textos rápidos (D) ou enumera vantagens da computação (E).",
+   "conteudo_anterior": "A função de um trecho dentro de um texto depende do que ele faz em relação ao argumento: pode exemplificar, justificar, conceder, contrapor, concluir, atenuar ou reforçar a tese. Citar nomes de pessoas conhecidas é recurso de argumento de autoridade ou de exemplificação. Para responder, identifique de que modo a referência a essas pessoas contribui para a posição do cronista.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-18",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“Ag gora compree ndo o entusi iasmo de ge ente como M Millôr Fer rnandes e Ferna ando Sabino, qu ue dividem a su ua vida profissio onal em antes dele e de epois dele”.\n\nNes sse segmento, c cinco termos es stabelecem a c oesão textual.\n\nAss sinale a alternat tiva em que a r referência coesi iva é adequada a.",
+   "alternativas": {
+    "A": "“Gente” se ref fere a termos fu uturos da progr ressão textual.",
+    "B": "O pronome re elativo “que” se refere a Ferna ndo Sabino.",
+    "C": "O possessivo “ “sua” se refere a “Fernando Sa abino”.",
+    "D": "Os dois pro onomes “ele” não se refe erem ao mes smo antecedente.",
+    "E": "Todos os term mos coesivos de e referem a term mos anteriorme ente expressos."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'gente como Millôr Fernandes e Fernando Sabino', 'gente' é especificada pelos nomes que vêm depois, isto é, refere-se a termos posteriores (catáfora), como afirma A. O relativo 'que' e o possessivo 'sua' remetem aos dois escritores, não só a Fernando Sabino (B e C); os dois 'ele' (em 'dele') retomam o mesmo antecedente, o computador (D); e, como 'gente' é catafórica, nem todos os termos retomam algo anterior (E).",
+   "conteudo_anterior": "A coesão referencial ocorre por pronomes e outros elementos que retomam termos anteriores (anáfora) ou antecipam termos posteriores (catáfora). O pronome relativo 'que' retoma o antecedente imediato; o possessivo 'sua' concorda com o possuidor e retoma o termo a que se refere; 'dele' (preposição + pronome) retoma pessoa já mencionada. Para analisar, identifique para cada termo o antecedente ou consequente e se há mais de um possível.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-19",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "A c rônica de Verís ssimo pode ser definida como",
+   "alternativas": {
+    "A": "uma narrativa a curta de cunho o pessoal.",
+    "B": "um depoimen nto sobre o choq que entre velho os e novos háb itos.",
+    "C": "uma argumen tação em defes sa do computad dor.",
+    "D": "uma descrição o das vantagens s das máquinas s de escrever.",
+    "E": "uma exposiçã ão de motivos técnicos para a adoção da n nova tecnologia."
+   },
+   "gabarito": "B",
+   "explicacao": "A crônica relata, em primeira pessoa, a experiência do cronista ao trocar a máquina de escrever pelo computador, com estranhamento e posterior adesão: é um depoimento sobre o choque entre velhos e novos hábitos (B). Não é predominantemente narrativa (A), já que os episódios narrados são poucos; não é uma defesa do computador (C), nem descrição das vantagens da máquina (D), nem exposição técnica (E).",
+   "conteudo_anterior": "Crônica é um gênero literário e jornalístico breve, em geral ligado ao cotidiano, com linguagem informal e tom pessoal, que pode misturar narração, comentário, humor e reflexão. Pode ter caráter de depoimento, de relato de experiência ou de ensaio. Para classificar o texto, observe o foco narrativo, o predomínio de sequências (narrativa, descritiva, argumentativa) e o objetivo do autor.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-conder-conder_2013_ns_economista_tipo_01-20",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Ob serve a charge a seguir.\n\nA c harge, em seus s elementos vis uais, mostra",
+   "alternativas": {
+    "A": "o fim da impre ensa escrita.",
+    "B": "uma homenag gem à máquina a de escrever.",
+    "C": "uma condenaç ção dos velhos pelo mercado de trabalho.",
+    "D": "o monopólio d da informação p pelos jornais.",
+    "E": "a condenação da palavra com mo veículo de c conhecimento."
+   },
+   "gabarito": "A",
+   "explicacao": "A charge mostra homens de luto, de cartola e roupas pretas, carregando um jornal enrolado ('NEWS') como se fosse um caixão, seguidos por uma mulher enlutada, com uma máquina de escrever à frente do cortejo. É um enterro do jornal impresso, ou seja, o fim da imprensa escrita (A). A máquina de escrever acompanha o cortejo como símbolo do mesmo mundo que morre, não é homenageada (B).",
+   "conteudo_anterior": "A charge é um gênero que usa humor e crítica social por meio de imagem, muitas vezes com poucos textos, comentando fatos da atualidade. Para interpretá-la, observe os elementos visuais (personagens, roupas, objetos, cenário), os símbolos (cor preta e cortejo para luto, por exemplo) e os textos que a acompanham, e relacione-os para entender a mensagem crítica. A leitura deve partir do que a imagem mostra.",
+   "texto": "t7"
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Sobre a estruturação desse texto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O texto tem a finalidade de definir os dois processos.",
+    "B": "O texto pretende mostrar a superioridade da governança sobre a gestão.",
+    "C": "O texto pretende mostrar objetivamente a diferença entre gestão e governança.",
+    "D": "O texto pode ser definido como argumentativo, pois expõe opiniões do enunciador do texto.",
+    "E": "O texto indica uma série de atividades da governança em ordem cronológica, montando um texto narrativo."
+   },
+   "gabarito": "C",
+   "explicacao": "O texto é organizado em torno do contraste 'enquanto a gestão executa..., a governança direciona...', ou seja, mostra de modo objetivo a diferença entre os dois conceitos. Não pretende definir completamente os dois processos (A), pois detalha apenas a governança; não afirma superioridade de um sobre o outro (B); não expõe opinião (D); e não narra fatos em ordem cronológica (E).",
+   "conteudo_anterior": "A estruturação de um texto se revela na organização das ideias: introdução do tema, desenvolvimento, contraposição de conceitos e conclusão. Conectivos de contraste, como 'enquanto', apontam comparação entre dois elementos. Ao analisar, verifique o que o texto de fato desenvolve (quais conceitos, em que extensão), se há definição, exemplificação ou contraste, e o tom empregado (objetivo ou opinativo).",
+   "texto": "t8"
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-10",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Nas opções a seguir, assinale aquela que traz uma função diferente do conectivo <u><b>de</b></u>.",
+   "alternativas": {
+    "A": "objetivos organizacionais da empresa.",
+    "B": "definição de responsabilidades.",
+    "C": "alocação de recursos.",
+    "D": "criação de mecanismos.",
+    "E": "controle de atividades."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'definição de responsabilidades', 'alocação de recursos', 'criação de mecanismos' e 'controle de atividades', o 'de' liga um substantivo de ação (definir, alocar, criar, controlar) ao ser que sofre essa ação: são complementos nominais. Em 'objetivos organizacionais da empresa', o 'de' indica posse ou pertencimento (os objetivos pertencem à empresa), função de adjunto adnominal. Por isso a opção A é a que destoa.",
+   "conteudo_anterior": "A preposição \"de\" pode estabelecer diferentes relações entre termos: posse, matéria, origem, assunto, causa, agente ou paciente. Quando o substantivo de ação é complementado por \"de\", o termo seguinte pode ser o objeto da ação (complemento nominal) ou o seu agente (adjunto adnominal). Identificar a função exige perguntar que relação existe entre os dois termos ligados.",
+   "texto": "t8"
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-11",
+   "topico": "Tipologia e gêneros textuais",
+   "enunciado": "Pela sua estrutura, esse pequeno texto deve ser classificado, quanto ao seu tipo, como",
+   "alternativas": {
+    "A": "injuntivo.",
+    "B": "informativo.",
+    "C": "descritivo e narrativo.",
+    "D": "descritivo e expositivo.",
+    "E": "argumentativo e expositivo."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto apresenta objetivamente o papel e as atribuições do Analista de Negócios de TI, sem defender tese nem dar instruções: é informativo. Não é injuntivo (não há ordens ou passos), não narra fatos em sequência temporal e não descreve características físicas; também não há argumentação a favor de um ponto de vista.",
+   "conteudo_anterior": "Os textos podem ser classificados por sua estrutura e finalidade: narrativo (fatos em sequência no tempo), descritivo (características), dissertativo-expositivo (explica, informa), dissertativo-argumentativo (defende ponto de vista), injuntivo (instrui, ordena) e outros. Textos informativos apresentam objetivamente dados e conceitos, sem defender tese. Para classificar, observe os verbos, o objetivo do autor e a presença de opinião, ordens ou sequências de ações.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-12",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Entre os adjetivos que aparecem nas opções abaixo, assinale aquele que mostra uma opinião do enunciador, indicando uma qualidade.",
+   "alternativas": {
+    "A": "papel crucial.",
+    "B": "objetivos empresariais.",
+    "C": "soluções tecnológicas.",
+    "D": "processos estruturais.",
+    "E": "empresas modernas."
+   },
+   "gabarito": "A",
+   "explicacao": "'Crucial' expressa um julgamento do enunciador sobre a importância do papel do analista: é um adjetivo avaliativo, subjetivo. 'Empresariais', 'tecnológicas' e 'estruturais' apenas classificam o substantivo (de empresa, de tecnologia, de estrutura), e 'modernas' situa as empresas no tempo sem emitir propriamente um juízo de valor.",
+   "conteudo_anterior": "Adjetivos classificam ou caracterizam o substantivo. Os adjetivos de relação ou classificatórios indicam pertencimento ou área (\"empresarial\", \"tecnológico\") e não exprimem opinião; os adjetivos avaliativos ou subjetivos expressam um julgamento do falante (\"importante\", \"excelente\", \"crucial\") e variam conforme o ponto de vista de quem fala. A distinção é útil para separar objetividade de subjetividade no texto.",
+   "texto": "t9"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o expresso no texto 1, depreende-se que o autor do texto:",
+   "alternativas": {
+    "A": "apoia a decisão da Comissão de Constituição e Justiça da Câmara;",
+    "B": "critica o sistema educacional, incapaz de manter as crianças na escola;",
+    "C": "desaprova a redução da maioridade penal de 18 para 16 anos;",
+    "D": "lamenta afetivamente o encaminhamento de menores para a prisão;",
+    "E": "aplaude a aprovação da constitucionalidade da PEC que reduz a maioridade penal."
+   },
+   "gabarito": "C",
+   "explicacao": "Ao dizer que a sociedade deve escolher entre o banco da escola e o banco dos réus e que o Congresso 'prefere a segunda opção', o autor deixa claro que desaprova a redução da maioridade penal. Por isso ele não apoia a decisão da CCJ nem aplaude a PEC (A, E); não critica o sistema educacional (B); e o texto não tem tom de lamento afetivo (D).",
+   "conteudo_anterior": "Em questões sobre a posição do autor, é preciso identificar a tese defendida e os recursos que a revelam: o título, adjetivos de valor, a forma como o autor apresenta cada lado de uma polêmica e a avaliação que faz de instituições e decisões citadas. Posição não precisa estar dita explicitamente; pode ser inferida do tom e da escolha de palavras. Deve-se distinguir o que o autor afirma do que ele apenas relata.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O autor do texto 1 apela para algumas estratégias argumentativas; a estratégia identificada de forma correta e adequada ao texto é:",
+   "alternativas": {
+    "A": "a criação de autoridade para os seus argumentos ao citar a Comissão de Constituição e Justiça da Câmara dos Deputados;",
+    "B": "o aumento da força de seus argumentos ao colocar as opiniões em primeira pessoa do singular;",
+    "C": "o apelo à intimidação do leitor, antecipando os perigos sociais de uma parte delinquente de nossa juventude;",
+    "D": "a utilização de um falso argumento “ou um ou outro”, ao dizer “no banco da escola ou no banco dos réus”;",
+    "E": "o uso de argumento apoiado em pública autoridade ao indicar a preferência do Congresso Nacional pela redução da maioridade penal."
+   },
+   "gabarito": "D",
+   "explicacao": "Ao reduzir a questão a duas saídas excludentes ('no banco da escola ou no banco dos réus'), o autor usa um falso dilema, como se não houvesse outras possibilidades. A CCJ e o Congresso não são citados como autoridade, mas criticados (A, E); a primeira pessoa não reforça a força do argumento (B); e não há intimidação do leitor com perigos da juventude (C).",
+   "conteudo_anterior": "Estratégias argumentativas comuns: argumento de autoridade (citar especialista ou instituição para sustentar a tese), exemplificação, comparação, relação de causa e consequência, apelo emocional e falso dilema (apresentar apenas duas opções como se fossem as únicas possíveis). Para identificar a estratégia, observe como o autor monta o raciocínio e se de fato recorre ao recurso apontado, não apenas à forma como o tema é tratado.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-3",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "“Se no banco da escola ou no banco dos réus. Anteontem, o Congresso Nacional sinalizou que prefere <u>a segunda opção</u>”.\n\nA forma correta dos demonstrativos na substituição do termo sublinhado é:",
+   "alternativas": {
+    "A": "esse/àquele;",
+    "B": "este/àquele;",
+    "C": "aquele a esse;",
+    "D": "aquele a este;",
+    "E": "esse a este."
+   },
+   "gabarito": "B",
+   "explicacao": "Na retomada de dois termos já citados, 'este' refere-se ao mais próximo (o banco dos réus, a segunda opção) e 'aquele' ao mais distante (o banco da escola). Como 'preferir' rege a preposição 'a' para o termo preterido, tem-se 'prefere este àquele', com crase da preposição com 'aquele'. 'Esse' (A, E) não serve para essa oposição entre termos citados.",
+   "conteudo_anterior": "Na retomada de dois termos, 'este' refere-se ao mais próximo (o último citado) e 'aquele' ao mais distante (o primeiro). O verbo 'preferir' é transitivo direto e indireto: prefere-se uma coisa (objeto direto) a outra (objeto indireto, com a preposição 'a'). A preposição 'a' seguida de 'aquele' resulta na contração 'àquele' (crase) e, diante de 'este', 'a este'. Na substituição, é preciso respeitar a regência e a ordem de proximidade.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A charge abaixo, publicada no jornal O Dia (PI) em 1 de abril de 2015, produz humor apoiada numa figura de linguagem expressa graficamente, figura essa denominada:",
+   "alternativas": {
+    "A": "metáfora;",
+    "B": "metonímia;",
+    "C": "hipérbole;",
+    "D": "pleonasmo;",
+    "E": "catacrese."
+   },
+   "gabarito": "C",
+   "explicacao": "A charge mostra um policial apontando a arma para um bebê que está nascendo, numa sala de parto iluminada pela luminária 'Redução da maioridade penal', e ordenando 'Saia com as mãos na cabeça!'. O humor nasce do exagero: levar a redução ao extremo de punir o recém-nascido. Esse exagero intencional é a hipérbole.",
+   "conteudo_anterior": "Figuras de linguagem comuns: hipérbole (exagero intencional), ironia (dizer o contrário do que se pensa), metáfora, metonímia, antítese, eufemismo, paradoxo, personificação. Charges frequentemente usam hipérbole ou ironia gráfica para criticar fatos da atualidade. Para identificá-la, observe o que está representado, o que há de exagerado, contraditório ou deslocado e o tema político ou social em debate.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A charge acima, do caricaturista Samuca, publicada no Diário de Pernambuco em 1 de abril de 2015, expõe um dos pontos de vista sobre a redução da maioridade penal, que pode ser expresso na seguinte frase:",
+   "alternativas": {
+    "A": "A infância abandonada pelos pais, que passam todo o dia fora de casa, acaba por cometer delitos que a levam para a cadeia;",
+    "B": "O fato de muitas crianças trocarem a sala de aula pelo campo de futebol pode ser o início de uma vida na ilegalidade;",
+    "C": "Crianças devem ser tratadas como tais e não serem passíveis de penas que atingem os adultos;",
+    "D": "O futebol, como outros esportes, pode servir de caminho para que as crianças não ingressem no mundo do crime;",
+    "E": "A redução da maioridade penal não deve atingir as crianças muito pequenas, que devem ocupar seu tempo em estudo e divertimento."
+   },
+   "gabarito": "C",
+   "explicacao": "A charge opõe dois quadros: um menino jogando bola e o mesmo menino com uniforme de presidiário arrastando bola de ferro presa ao pé. A mensagem é que crianças devem viver como crianças, e não receber penas próprias de adultos (C). A charge não trata de abandono pelos pais (A), não condena o futebol (B) nem o propõe como solução contra o crime (D), e não restringe a crítica às crianças muito pequenas (E).",
+   "conteudo_anterior": "Charges comentam criticamente fatos do cotidiano por meio de imagens, às vezes com contraste entre quadros (antes e depois, dois lados de uma questão). Para interpretá-las, descreva os elementos visuais (personagens, roupas, objetos como bolas e correntes) e o contraste entre eles, e relacione-os com a discussão que representam, no caso a redução da maioridade penal e o tratamento de menores.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Abaixo foram transcritos trechos de cartas de leitores de um jornal sobre a maioridade penal; a opção cujo posicionamento contraria especificamente uma afirmação do texto 1 é:",
+   "alternativas": {
+    "A": "“Ser a favor ou contra a redução da maioridade penal é um direito inalienável de cada cidadão, mas, alegar que a redução de 18 para 16 anos colocará a nossa juventude no sistema prisional é o mesmo que confundir alhos com bugalhos”.",
+    "B": "“O discurso contrário à redução da maioridade penal é o mesmo, assim como as justificativas para não adotá-la no país. Uma delas é a questão da precariedade do sistema penitenciário no Brasil”.",
+    "C": "“Preocupante que a CCJ tenha dado aval para que a proposta de redução da menoridade penal seja discutida e até votada no Congresso Nacional”.",
+    "D": "“Mandar adolescentes para a cadeia só irá piorar as coisas e aumentar ainda mais a violência e o crime na já conturbada sociedade brasileira”.",
+    "E": "“Ninguém acredita que essa redução da maioridade penal irá resolver a questão da segurança pública. Apenas acreditamos que homicidas serão, realmente, punidos”."
+   },
+   "gabarito": "A",
+   "explicacao": "O texto 1 afirma que reduzir a maioridade é escolher ver a juventude 'no banco dos réus'. A carta A contesta exatamente essa afirmação, dizendo que alegar que a redução colocará a juventude no sistema prisional é 'confundir alhos com bugalhos'. C e D concordam com o autor, B apenas resume argumentos contrários à redução, e E defende a redução sem rebater uma afirmação específica do texto.",
+   "conteudo_anterior": "Para saber se uma opinião contraria uma afirmação específica do texto, é preciso identificar com precisão o que o texto afirma e comparar com cada carta, observando se ela nega especificamente essa ideia ou se apenas discorda do tema em geral, ou até concorda. Não basta haver divergência genérica: a contradição deve incidir sobre a afirmação do texto.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-7",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Ao intitular o texto 1 como “O mito da maioridade penal” o autor do texto:",
+   "alternativas": {
+    "A": "antecipa um posicionamento sobre o tema abordado;",
+    "B": "mostra o tema como algo fora de época;",
+    "C": "destaca o tema como algo importante;",
+    "D": "considera o tema do ponto de vista literário;",
+    "E": "condena a discussão do tema."
+   },
+   "gabarito": "A",
+   "explicacao": "Chamar a redução da maioridade de 'mito' é qualificá-la como crença infundada, o que antecipa já no título a posição contrária que o autor desenvolverá. O título não diz que o tema está fora de época (B), não se limita a destacar sua importância (C), não adota ponto de vista literário (D) e não condena a discussão em si (E), mas sim a medida.",
+   "conteudo_anterior": "O título é elemento de construção do sentido e já pode antecipar a posição do autor. A palavra 'mito' tem dois sentidos principais: narrativa tradicional e crença sem fundamento na realidade. Para interpretar o título, relacione o termo escolhido ao conteúdo do texto e à postura que o autor assume ao longo dele.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-8",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A UOL Cotidiano lista uma série de razões contra e a favor da redução da maioridade penal; a razão abaixo que NÃO está adequadamente expressa contra a redução é:",
+   "alternativas": {
+    "A": "a redução da maioridade penal fere uma das cláusulas pétreas (aquelas que não podem ser modificadas por congressistas) da Constituição de 1988;",
+    "B": "a inclusão de jovens a partir de 16 anos no sistema prisional brasileiro não iria contribuir para a sua reinserção na sociedade;",
+    "C": "a pressão para a redução da maioridade penal está baseada em dados estatísticos e não em casos isolados;",
+    "D": "em vez de reduzir a maioridade penal, o governo deveria investir em educação e em políticas públicas para proteger os jovens e diminuir a vulnerabilidade deles ao crime;",
+    "E": "a redução da maioridade penal iria afetar, preferencialmente, jovens negros, pobres e moradores de áreas periféricas do Brasil, na medida em que este é o perfil de boa parte da população carcerária brasileira."
+   },
+   "gabarito": "C",
+   "explicacao": "Dizer que a pressão pela redução 'está baseada em dados estatísticos e não em casos isolados' legitima a medida, sendo argumento a favor dela; o argumento contrário seria o inverso (a pressão se apoia em casos isolados). As demais são razões contra a redução: cláusula pétrea (A), ineficácia na reinserção (B), preferência por educação e políticas públicas (D) e seletividade do sistema penal (E).",
+   "conteudo_anterior": "Em textos que listam argumentos a favor e contra uma medida, é importante saber classificar cada razão pela posição que sustenta. Argumentos contrários a uma medida criticam seus efeitos ou fundamentos, e os favoráveis a justificam. Para identificar o que não está adequadamente expresso, verifique, para cada item, se ele de fato fundamenta a posição indicada (contra) ou a oposta (a favor).",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-9",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "“O Brasil precisa alinhar a sua legislação à de países desenvolvidos como os Estados Unidos, onde, na maioria dos Estados, adolescentes acima de 12 anos de idade podem ser submetidos a processos judiciais da mesma forma que adultos”.\n\nSobre esse argumento, a afirmação correta é:",
+   "alternativas": {
+    "A": "mostra opinião contrária à redução da maioridade penal;",
+    "B": "indica a legislação de todos os estados americanos como parâmetro a ser seguido no Brasil;",
+    "C": "destaca os países desenvolvidos como exemplos onde a redução da maioridade penal não foi adotada;",
+    "D": "apela a um absurdo a fim de que a força de seu argumento seja intensificada;",
+    "E": "aponta um país considerado superior ao Brasil onde já se aplica a redução da maioridade penal para que sirva de exemplo."
+   },
+   "gabarito": "E",
+   "explicacao": "O argumento apresenta os Estados Unidos, país 'desenvolvido' e por isso tomado como superior, onde adolescentes já podem ser processados como adultos, como modelo a ser seguido pelo Brasil (E). Ele é favorável à redução (contra A e C), fala da 'maioria dos Estados', não de todos (B), e não recorre ao absurdo (D).",
+   "conteudo_anterior": "Argumento de comparação ou de exemplo: o autor aponta como modelo o que ocorre em outro país, em geral considerado desenvolvido, para justificar uma proposta. Para analisar, observe a conclusão defendida, a premissa usada (o que se faz no país citado), a quantificação ('na maioria dos Estados') e o pressuposto de que o exemplo estrangeiro merece ser seguido.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-10",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Em documento que circula pela Internet estão apontadas 18 razões para que não haja redução da maioridade penal; entre elas, a razão que se apoia em fator sem referência a valor ou desvalor intrínseco da redução é:",
+   "alternativas": {
+    "A": "a redução em foco esbarra no fato de o sistema prisional brasileiro não suportar mais pessoas;",
+    "B": "a redução da maioridade penal trata o efeito, mas não a causa;",
+    "C": "a redução da maioridade penal não afasta os adolescentes do crime;",
+    "D": "a redução pretendida afronta leis brasileiras e internacionais;",
+    "E": "a redução almejada não respeita os direitos de crianças e adolescentes."
+   },
+   "gabarito": "A",
+   "explicacao": "Em A, a objeção não diz que a redução é boa ou má em si, mas que o sistema prisional não comporta mais presos: é um obstáculo prático externo à medida. As demais avaliam a própria redução: trata o efeito e não a causa (B), não afasta os jovens do crime (C), afronta leis (D) e desrespeita direitos (E).",
+   "conteudo_anterior": "Argumentos contra uma medida podem avaliar a medida em si (seu valor, justiça ou eficácia) ou apontar obstáculos práticos externos a ela, como custos, estrutura, capacidade institucional ou condições de execução. Para distinguir, pergunte se a razão apresentada diz algo sobre a natureza da medida ou apenas sobre as condições em que seria aplicada.",
+   "texto": "t10"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Argumentativamente falando, as palavras do enunciador do texto 2:",
+   "alternativas": {
+    "A": "condenam o ECA por seu excesso de benevolência;",
+    "B": "aplaudem o Governo por suas medidas educativas;",
+    "C": "criticam os poderes públicos por só aplicarem as leis estabelecidas pelo ECA;",
+    "D": "apoiam o ECA, mas reconhecem limitações em alguns casos;",
+    "E": "defendem incondicionalmente a redução da maioridade penal."
+   },
+   "gabarito": "D",
+   "explicacao": "O enunciador elogia o ECA ('lei bem justa e generosa') e critica sua aplicação incompleta, mas conclui que 'em determinados casos, é preciso uma punição mais eficaz' do que a prevista no estatuto: apoia o ECA, reconhecendo limites (D). Ele não condena o ECA por benevolência (A), não aplaude o governo (B), critica os poderes públicos por não aplicarem o estatuto integralmente, e não por aplicá-lo (C), e não defende a redução de forma incondicional (E).",
+   "conteudo_anterior": "Para caracterizar a argumentação de um enunciador, é preciso identificar a tese central, as concessões (reconhecimentos de pontos contrários) e a conclusão. Em textos assim, é comum elogiar uma lei, criticar sua aplicação e propor um complemento. Distinga a posição do autor sobre a lei em si da posição sobre sua implementação, e leia as conclusões ('mas', 'porém', 'portanto').",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-12",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "“O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção”.\n\nA inclusão de uma vírgula entre os dois segmentos (texto 2) faz supor a implícita existência de um conector entre eles; tal conector deveria representar:",
+   "alternativas": {
+    "A": "uma concessão, como “ainda que”;",
+    "B": "uma adversidade, como “porém”;",
+    "C": "uma conclusão, como “logo”;",
+    "D": "uma explicação , como “pois”;",
+    "E": "uma proporcionalidade, como “à medida que”."
+   },
+   "gabarito": "B",
+   "explicacao": "Há contraste entre a qualidade da lei ('bem justa e generosa') e o fato de ela ser 'ainda largamente ignorada'; a segunda informação se opõe à expectativa criada pela primeira, o que corresponde a um conector adversativo como 'porém'. Não há conclusão (C), explicação (D) nem proporção (E). A concessão (A) também exprime contraste, mas 'ainda que' anteporia a ideia secundária e combinaria mal com o advérbio 'ainda' já presente.",
+   "conteudo_anterior": "Vírgula entre orações ou termos pode indicar um conector implícito: contraste ('porém', 'mas', 'contudo'), explicação ('pois'), conclusão ('portanto'), adição ('e') ou concessão ('embora'). Para descobrir qual, leia as duas informações e verifique a relação entre elas: se a segunda contraria a expectativa criada pela primeira, há oposição; se justifica, há explicação; se decorre dela, conclusão.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-13",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "“<u>Mesmo</u> quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, <u>mesmo</u> em casos em que isso não se justifica”.\n\nNesse segmento do texto 2 há duas ocorrências sublinhadas do vocábulo “mesmo”; sobre essas ocorrências, é correto afirmar que:",
+   "alternativas": {
+    "A": "ambas equivalem ao sentido de inclusão;",
+    "B": "só a primeira ocorrência indica concessão;",
+    "C": "só a segunda ocorrência indica concessão;",
+    "D": "só a primeira ocorrência indica inclusão;",
+    "E": "só a segunda ocorrência indica inclusão."
+   },
+   "gabarito": "A",
+   "explicacao": "Nas duas ocorrências, 'mesmo' equivale a 'até' ou 'inclusive': 'até quanto às sanções previstas no estatuto' e 'até em casos em que isso não se justifica'. Em ambas, a palavra inclui um elemento inesperado no conjunto do que se afirma, sem introduzir oração concessiva (que exigiria algo como 'mesmo que').",
+   "conteudo_anterior": "'Mesmo' pode ser adjetivo (o mesmo homem), pronome demonstrativo ('ela mesma') ou palavra denotativa de inclusão, equivalente a 'até' e 'inclusive' ('Mesmo as crianças vieram'), ou ainda advérbio ('mesmo assim'), e faz parte de locuções conjuntivas ('mesmo que'). Para classificá-lo, substitua pelas equivalências possíveis e observe se ele varia em gênero e número, o que ocorre quando é adjetivo ou pronome.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-14",
+   "topico": "Coesão e coerência",
+   "enunciado": "“Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de <u>outras</u> menos severas, como a <u>advertência</u>, a prestação de serviços à comunidade e a liberdade assistida, <u>que</u> (1) são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em <u>que</u> (2) <u>isso</u> não se justifica”.\n\nNesse segmento do texto 2, o elemento que NÃO estabelece coesão formal com nenhum termo anterior é:",
+   "alternativas": {
+    "A": "outras;",
+    "B": "advertência;",
+    "C": "que (1);",
+    "D": "que (2);",
+    "E": "isso."
+   },
+   "gabarito": "B",
+   "explicacao": "'Advertência' é o primeiro item de uma enumeração de exemplos e introduz um referente novo; não retoma nenhum termo anterior. Os demais fazem coesão referencial: 'outras' retoma 'sanções', 'que' (1) retoma as sanções enumeradas, 'que' (2) retoma 'casos' e 'isso' retoma a passagem direta à privação de liberdade.",
+   "conteudo_anterior": "Elementos de coesão referencial retomam termos já mencionados: pronomes relativos ('que'), pronomes indefinidos ('outras'), demonstrativos ('isso') e o conjunto de substantivos que remetem a um antecedente. Um termo que introduz uma informação nova, como o primeiro de uma enumeração, não retoma nada anterior. Para analisar, verifique para cada termo o antecedente a que remete.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-15",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "“O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção. Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica”.\n\nO adjetivo que, por sua tipologia, mostra um tipo diferente dos demais é:",
+   "alternativas": {
+    "A": "ignorada;",
+    "B": "previstas;",
+    "C": "severas;",
+    "D": "justa;",
+    "E": "generosa."
+   },
+   "gabarito": "B",
+   "explicacao": "'Previstas (no estatuto)' apenas registra um fato verificável, sem juízo de valor: é adjetivo objetivo. 'Justa', 'generosa' e 'severas' exprimem avaliação do enunciador, e 'ignorada', no contexto ('largamente ignorada'), também traz uma crítica, isto é, um julgamento. Por isso 'previstas' é o de tipo diferente.",
+   "conteudo_anterior": "Adjetivos podem ser objetivos, quando apenas descrevem ou classificam algo que se pode verificar, e subjetivos, quando exprimem avaliação do enunciador ('justa', 'generosa', 'severa'). Particípios com valor adjetivo também podem ser objetivos ('previstas no estatuto') ou carregar valoração, a depender do contexto. Para distinguir, pergunte se o termo expressa opinião de quem fala ou apenas um dado.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-16",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "A frase abaixo em que está ausente qualquer processo de intensificação de adjetivos é:",
+   "alternativas": {
+    "A": "“O Estatuto da Criança e do Adolescente, o ECA, é uma lei bem justa e generosa”;",
+    "B": "“...ainda largamente ignorada em suas medidas de proteção e promoção”;",
+    "C": "“Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência...”;",
+    "D": "“...a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas”;",
+    "E": "“...é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente”."
+   },
+   "gabarito": "D",
+   "explicacao": "Em D, 'frequentemente' indica frequência e não intensifica o adjetivo 'ignoradas'. Nas demais há intensificação ou gradação do adjetivo: 'bem justa' (A), 'largamente ignorada' (B), o comparativo de inferioridade 'menos severas' (C) e o de superioridade 'mais eficaz' (E).",
+   "conteudo_anterior": "A intensificação de adjetivos ocorre por advérbios de intensidade (muito, bem, extremamente), por sufixos (-íssimo), por comparativos e superlativos (mais, menos, tão) e por outros recursos. Advérbios de frequência (sempre, frequentemente) indicam com que regularidade algo ocorre, e não a intensidade da qualidade. Para decidir, identifique o adjetivo e o advérbio que o modifica, e a que ideia ele se liga.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Observe o gráfico a seguir e destaque a afirmação que se coaduna com os dados apresentados.",
+   "alternativas": {
+    "A": "Países desenvolvidos apoiam a redução da maioridade penal;",
+    "B": "A segurança se consegue com a retirada de elementos perigosos das ruas;",
+    "C": "A lei brasileira é mais rígida que a de muitos outros países desenvolvidos;",
+    "D": "As dúvidas sobre a idade ideal de responsabilidade penal é visível;",
+    "E": "Países subdesenvolvidos pretendem ressocializar os delinquentes."
+   },
+   "gabarito": "D",
+   "explicacao": "O infográfico, intitulado 'A melhor idade para a responsabilidade penal existe?', mostra idades muito diferentes entre países (de 8 anos no Reino Unido a 18 na Alemanha), o que evidencia a falta de consenso sobre a idade ideal (D). Ele não informa a posição dos países sobre a redução (A), nada diz sobre segurança (B) ou ressocialização (E) e não traz dados do Brasil (C).",
+   "conteudo_anterior": "Em questões sobre gráficos e infográficos, é preciso ler o título, a legenda, as unidades e os dados, e concluir apenas o que eles mostram. Dados que variam muito entre casos indicam falta de padrão, e dados que se repetem indicam consenso. Não se deve atribuir ao infográfico posição política, nem extrapolar informações ausentes, como juízos de valor ou causas.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-18",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto 2 aparece o seguinte segmento: “Mesmo quanto às sanções previstas no estatuto, antes de se chegar à internação, há uma série de outras menos severas, como a advertência, a prestação de serviços à comunidade e a liberdade assistida, que são frequentemente ignoradas, passando-se diretamente à privação de liberdade, mesmo em casos em que isso não se justifica”.\n\nSobre as sanções previstas, a afirmação correta é:",
+   "alternativas": {
+    "A": "as sanções estão dispostas, no texto, em ordem crescente de penalização;",
+    "B": "a internação aparece como menos grave do que a privação de liberdade;",
+    "C": "as sanções menos severas incluem a internação;",
+    "D": "as sanções aparecem citadas em ordem decrescente de rigor;",
+    "E": "as sanções citadas aparecem citadas aleatoriamente."
+   },
+   "gabarito": "A",
+   "explicacao": "As sanções 'menos severas' aparecem da mais branda para a mais rigorosa: advertência, prestação de serviços à comunidade e liberdade assistida, isto é, em ordem crescente de penalização (A). A internação é justamente a privação de liberdade, e não algo menos grave que ela (B), e não está entre as menos severas (C); a ordem não é decrescente (D) nem aleatória (E).",
+   "conteudo_anterior": "A gradação é a organização de elementos em ordem crescente ou decrescente de intensidade, importância ou gravidade. Em uma enumeração de sanções, a ordem pode refletir o grau de rigor, da mais branda à mais severa. Para interpretar, analise o sentido de cada elemento e compare a gravidade de cada um com os outros, bem como com o termo que serve de referência (a internação, no caso).",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-19",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "“Reconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente”.\n\nOs termos que, se trocados de posição, acarretam modificação de sentido, são:",
+   "alternativas": {
+    "A": "o único remédio / o remédio único;",
+    "B": "população jovem / jovem população;",
+    "C": "determinados casos / casos determinados;",
+    "D": "punição mais eficaz / mais eficaz punição;",
+    "E": "Estatuto da Criança e do Adolescente / Estatuto do Adolescente e da Criança."
+   },
+   "gabarito": "C",
+   "explicacao": "Anteposto, 'determinados' funciona como pronome indefinido ('determinados casos' = alguns casos); posposto, é adjetivo e significa 'definidos, precisos' ('casos determinados'). Nas demais trocas o sentido se mantém: 'o único remédio/o remédio único', 'população jovem/jovem população', 'punição mais eficaz/mais eficaz punição' e a inversão dos termos coordenados no nome do estatuto.",
+   "conteudo_anterior": "Em português, a posição de certos adjetivos em relação ao substantivo muda o sentido: anteposto, 'determinado' tem valor indefinido (certo, algum); posposto, significa definido, preciso, estabelecido. Outros adjetivos, como 'único', 'mesmo' e 'simples', também variam de sentido conforme a posição. Em outros pares, a troca de posição mantém o sentido. Para avaliar, analise cada par e a classe da palavra deslocada.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-20",
+   "topico": "Classes de palavras e morfologia",
+   "enunciado": "Entre as palavras abaixo, aquela que mostra uma formação distinta das demais é:",
+   "alternativas": {
+    "A": "promoção;",
+    "B": "proteção;",
+    "C": "internação;",
+    "D": "população;",
+    "E": "prevenção."
+   },
+   "gabarito": "D",
+   "explicacao": "'Promoção', 'proteção', 'internação' e 'prevenção' são substantivos que nomeiam a ação de um verbo (promover, proteger, internar, prevenir), formados com o sufixo '-ção'. 'População' não designa a ação de um verbo de uso corrente: é substantivo coletivo (conjunto de habitantes), ligado a 'povo', e por isso tem formação distinta.",
+   "conteudo_anterior": "Formação de palavras: substantivos em '-ção' costumam derivar de verbos e nomear a ação (promover > promoção, proteger > proteção). Há também substantivos coletivos, que indicam conjunto de seres, e outros processos de formação (prefixação, composição, derivação regressiva). Para encontrar a palavra de formação distinta, verifique a origem e o processo de formação de cada uma.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-21",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "“Reconheço que a punição não é o único remédio para a violência cometida pelos jovens. Evidentemente, políticas sociais, educação, prevenção, assistência social são medidas que, se aplicadas no universo da população jovem, terão o condão, efetivamente, de reduzir a violência. Mas, em determinados casos, é preciso uma punição mais eficaz do que aquelas preconizadas pelo Estatuto da Criança e do Adolescente”.\n\nNesse segmento do texto 2, o termo empregado em sentido conotativo (ou figurado) é:",
+   "alternativas": {
+    "A": "punição;",
+    "B": "remédio;",
+    "C": "violência;",
+    "D": "população;",
+    "E": "Estatuto."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'a punição não é o único remédio para a violência', 'remédio' não designa medicamento, mas solução ou meio de combater um mal social: é uso figurado (conotativo), por metáfora. 'Punição', 'violência', 'população' e 'Estatuto' estão em sentido literal (denotativo).",
+   "conteudo_anterior": "Sentido denotativo é o sentido literal, objetivo e dicionarizado da palavra. Sentido conotativo é o sentido figurado, que depende do contexto e traz valores subjetivos, como em metáforas (remédio para um problema social, por exemplo). Para classificar o uso de uma palavra, verifique se ela está sendo usada com seu significado básico ou transferido por analogia.",
+   "texto": "t11"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "A charge é produzida com alusão",
+   "alternativas": {
+    "A": "à crise de energia no país.",
+    "B": "à perda de controle da inflação.",
+    "C": "ao aumento geral de preços.",
+    "D": "à falta grave de água.",
+    "E": "ao consumo exagerado de álcool."
+   },
+   "gabarito": "D",
+   "explicacao": "Na charge, 'em um futuro bem próximo', um personagem conclui que alguém ficou rico ('ganhou na mega-sena ou recebeu uma baita herança') só porque os garçons serviram água sem parar numa festa. O humor depende da ideia de que a água se tornou artigo de luxo, o que alude à falta grave de água (D).",
+   "conteudo_anterior": "Charge é um texto humorístico, em geral verbo-visual, que critica fatos atuais por meio de ironia, exagero e alusão a acontecimentos conhecidos. Para interpretá-la, é preciso relacionar o que os personagens dizem e fazem com o fato do momento a que a cena alude. O humor costuma nascer de uma conclusão absurda ou inesperada tirada de uma situação cotidiana.",
+   "texto": "t12"
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-2",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A fala do primeiro personagem mostra o emprego de uma variação popular da língua portuguesa falada, o que é demonstrado",
+   "alternativas": {
+    "A": "pela utilização de vocábulos raros como “baita”.",
+    "B": "pelo emprego do vocativo “cara”.",
+    "C": "pela falta de pontuação.",
+    "D": "pela omissão de palavras como em “das duas uma”.",
+    "E": "pela referência a realidades populares como “mega-sena”."
+   },
+   "gabarito": "B",
+   "explicacao": "O vocativo 'cara', usado para se dirigir ao interlocutor, é típico da fala informal e popular (B). 'Baita' também é coloquial, mas não é vocábulo raro (A); a fala está pontuada (C); 'das duas uma' é expressão feita, não omissão de palavras (D); e mencionar a mega-sena não é marca linguística de variedade popular (E).",
+   "conteudo_anterior": "Variação popular ou coloquial é a língua falada em situações informais, com marcas como vocativos de intimidade, gírias, expressões feitas e ordem mais livre. A norma culta, ao contrário, usa vocabulário e construções padronizados da escrita formal. Para identificar a variação, observa-se que elementos do trecho são típicos da conversa entre pessoas próximas.",
+   "texto": "t12"
+  }
+ ]
+}

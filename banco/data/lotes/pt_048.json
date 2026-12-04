@@ -1,0 +1,534 @@
+{
+ "lote": "pt_048",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre os fragmentos textuais listados a seguir, assinale aquele que pode ser classificado como descritivo.",
+   "alternativas": {
+    "A": "Não há limitação maior do que aquilo que você pensa.",
+    "B": "Nunca tenha medo de sentar-se um pouco e pensar.",
+    "C": "Mude seus pensamentos e você mudará o mundo.",
+    "D": "É impressionante o que você não consegue quando não pergunta.",
+    "E": "O aparelho de fax: máquina que permite que uma pessoa amontoe trabalho na mesa da gente."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o pensamento a seguir.\n\n“Se você pensa que alguma coisa está certa só porque todos acham isso, não está pensando”.\n\nEsse pensamento se refere a um tipo de argumento que aparece utilizado no seguinte texto:",
+   "alternativas": {
+    "A": "Como disse Einstein, faça o que você gosta e nunca mais trabalhará.",
+    "B": "Uma pesquisa demonstrou que a população brasileira está ficando mais conservadora.",
+    "C": "Todo mundo sabe que aquele que fala muito pouco faz.",
+    "D": "Se chover, as ruas vão ficar alagadas e ninguém deve sair de casa.",
+    "E": "Como vou ganhar bastante dinheiro em meu novo negócio, poderei facilmente pagar o empréstimo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale o segmento textual que se classifica entre os textos injuntivos.",
+   "alternativas": {
+    "A": "Um breve comentário pode ser fruto de uma longa deliberação.",
+    "B": "A palavra é do tempo; o silêncio, da eternidade.",
+    "C": "Um investigador que tem todas as respostas sequer entende as questões.",
+    "D": "Se sua mente não é aberta, feche a boca também.",
+    "E": "O segredo é o primeiro assunto essencial nos negócios de Estado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o parágrafo inicial do romance Vidas Secas, de Graciliano Ramos.\n\n“Na planície avermelhada os juazeiros alargavam duas manchas verdes. Os infelizes tinham caminhado o dia inteiro, estavam cansados e famintos. Ordinariamente andavam pouco, mas como haviam repousado bastante na areia do rio seco, a viagem progredira bem três léguas. Fazia horas que procuravam uma sombra. A folhagem dos juazeiros apareceu longe, através dos galhos pelados da catinga rala.”\n\nA respeito desse parágrafo é correto afirmar que se trata de um texto",
+   "alternativas": {
+    "A": "narrativo, com inserções descritivas.",
+    "B": "exclusivamente descritivo.",
+    "C": "integralmente narrativo.",
+    "D": "narrativo com inserções argumentativas",
+    "E": "descritivo com inserções argumentativas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-11",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir.\n\n“A Carteira de Identidade Nacional (CIN) está revolucionando a identificação dos cidadãos. Com um padrão nacional e um número único para todas as unidades da Federação, a emissão deste documento traz uma série de benefícios. De acordo com o Ministério da Gestão e Inovação em Serviços Públicos (MGI), já foram emitidas quatro milhões de unidades da nova Carteira de Identidade Nacional em todo o país. Em Rondônia, o serviço está disponível desde dezembro de 2023, e até o mês de março, foram cadastradas e emitidas um total de 26.844 CIN.” (UOL)\n\nQuanto à sua tipologia textual, esse segmento é do tipo",
+   "alternativas": {
+    "A": "publicitário.",
+    "B": "propagandístico.",
+    "C": "informativo.",
+    "D": "didático.",
+    "E": "expressivo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-12",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o seguinte texto destinado a vender um tipo de caneta esferográfica.\n\n“A Caneta Cristal faz jus ao nome: mostra uma transparência cristalina, podendo-se acompanhar a disponibilidade de tinta no depósito. É muito elegante com sua pequena tampa que impede o vazamento de tinta para a roupa do usuário. Sua tinta seca rapidissimamente. É mais barata que as concorrentes no mercado”.\n\nEm relação a esse texto, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "Como toda publicidade mostra somente aspectos positivos do produto.",
+    "B": "O texto apela para a sedução ao destacar a elegância da caneta anunciada.",
+    "C": "O texto também se utiliza da intimidação ao indicar o perigo de vazamento de tinta.",
+    "D": "A publicidade cita vantagem do usuário no terreno econômico, citando preço mais baixo.",
+    "E": "O texto aborda também aspectos práticos vantajosos no uso do produto."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-13",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a frase a seguir.\n\n“Há sempre tempo para se dizer alguma coisa, mas não para se ficar em silêncio”.\n\nAssinale a modificação estrutural dessa frase que não está adequada.",
+   "alternativas": {
+    "A": "Mudar formas reduzidas para formas desenvolvidas: “Há sempre tempo para que se diga alguma coisa, mas não para que se fique em silêncio”.",
+    "B": "Mudança de voz passiva para voz ativa: “Há sempre tempo para que digamos alguma coisa, mas não para que fiquemos em silêncio”.",
+    "C": "Inversão na posição de termos: “Nem sempre há tempo para se ficar em silêncio, mas há sempre tempo para se dizer alguma coisa”.",
+    "D": "Troca de forma impessoal por forma personalizada: “Há sempre tempo para que digamos alguma coisa, mas não para que fiquemos em silêncio”.",
+    "E": "Mudança de tempo da frase para o passado: “Houve sempre tempo para que disséssemos algo, mas não para que ficássemos em silêncio”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-14",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que mostra um erro quanto à norma culta da língua.",
+   "alternativas": {
+    "A": "Minha saúde está boa. A idade é que está ruim.",
+    "B": "As palavras são os médicos de uma mente doente.",
+    "C": "Grande parte da saúde consiste em desejá-la",
+    "D": "Os médicos acusam a natureza, os enfermos aos médicos.",
+    "E": "Dar nome a uma doença é apressar-lhe os avanços."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-15",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que se comete um erro de pontuação.",
+   "alternativas": {
+    "A": "Riso. O mais inocente de todos os diuréticos.",
+    "B": "Todos os maus são bebedores de água: está bem provado com o dilúvio.",
+    "C": "Para o homem sensual, todo alimento é doce.",
+    "D": "O doutor Riso e o doutor Sono: os dois melhores médicos que existem.",
+    "E": "Eu prefiro consultar médicos, mas ela videntes."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-16",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase a seguir que se apresenta em ordem direta.",
+   "alternativas": {
+    "A": "Deus manda a comida e o diabo manda os cozinheiros.",
+    "B": "Todos os trabalhos, comendo, passam depressa.",
+    "C": "Difícil coisa é entrar em discussões com a barriga vazia.",
+    "D": "É a mente que enriquece o corpo.",
+    "E": "Se os sentidos mentem, nossa razão é falsa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-17",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Num diálogo teatral, um dos personagens diz a seguinte frase:\n\n— Só sairei daqui amanhã de manhã.\n\nEssa frase, em discurso indireto, seria",
+   "alternativas": {
+    "A": "Ele disse que só sairia daquele lugar no dia seguinte, pela manhã.",
+    "B": "Ele disse que só saía de lá amanhã pela manhã.",
+    "C": "Ele disse que só sairia de lá na manhã do amanhã.",
+    "D": "Ele disse que só saía daquele lugar na manhã do dia seguinte.",
+    "E": "Ele disse que só sairia daqui na manhã do dia seguinte."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-18",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que não mostra marcas de linguagem informal.",
+   "alternativas": {
+    "A": "Os animais pastam; a gente come.",
+    "B": "A mesa mata mais gente do que a guerra.",
+    "C": "Tem tempo que eles não vêm aqui.",
+    "D": "Me disseram que a verdade apareceria.",
+    "E": "Eles vieram com um disse me disse, mas não acreditei."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-19",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que predomina a função metalinguística da linguagem.",
+   "alternativas": {
+    "A": "Mentes criativas são conhecidas por resistirem a todo tipo de mau treinamento.",
+    "B": "Nada revela com tanta segurança o caráter de uma pessoa como a sua voz.",
+    "C": "Comida saudável é tudo o que se come antes do término da data de validade.",
+    "D": "A ginástica é vulgar porque faz as pessoas cheirarem mal.",
+    "E": "A caixa cerebral de um homem rotineiro é um porta-joias vazio."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-20",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Redação Oficial se apoia em alguns pilares, entre os quais a correção, a clareza e a brevidade.\n\nAssinale a frase em que foram seguidas todas essas normas.",
+   "alternativas": {
+    "A": "A cura é uma questão de tempo, mas às vezes também é uma questão de oportunidade repentina.",
+    "B": "Estar doente, considero, um dos grandes prazeres da vida, contanto que não se esteja doente demais.",
+    "C": "Nossa mãe lhe preveniu várias vezes de que deveria economizar para a velhice.",
+    "D": "Quem disse que ganhar ou perder não importa provavelmente perdeu.",
+    "E": "Os jogos das crianças são ocupações sérias, pois somente os adultos jogam jogos de crianças."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-56",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O texto intitulado Second-Generation Fiscal Rules: Balancing Simplicity, Flexibility, and Enforceability, elaborado por diversos autores e publicado em abril de 2018 fornece uma definição clara e concisa de regras fiscais, explicando seu propósito e objetivos principais. Pode ser considerado um texto de referência introdutório sobre o tema das regras fiscais.\n\nAssim, a partir dos conceitos de regras fiscais disseminados a partir dessa fonte de referência, a estratégia que pode ajudar os países a equilibrar a simplicidade e a flexibilidade na implementação de regras fiscais é",
+   "alternativas": {
+    "A": "aumentar o número de regras operacionais para garantir maior flexibilidade.",
+    "B": "criar regras fiscais complexas para abranger todas as situações possíveis.",
+    "C": "estabelecer um âncora da dívida como objetivo de longo prazo.",
+    "D": "adotar cláusulas de escape claras e enfatizar regras de gastos para permitir a operação de estabilizadores automáticos.",
+    "E": "reter a abordagem incremental e fragmentada na reforma das regras fiscais."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-57",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O texto intitulado “Second-Generation Fiscal Rules: Balancing Simplicity, Flexibility, and Enforceability”, elaborado por diversos autores e publicado em abril de 2018 fornece uma definição clara e concisa de regras fiscais, explicando seu propósito e objetivos principais. Pode ser considerado um texto de referência introdutório sobre o tema das regras fiscais.\n\nAssim, a partir dos conceitos de regras fiscais disseminados a partir dessa fonte de referência, responda: Relacione cada tipo de regra fiscal de segunda geração com suas respectivas características:\n\n1. Cláusulas de escape mais detalhadas. 2. Regras que permitem a operação de estabilizadores automáticos. 3. Mecanismos de correção para garantir o retorno à conformidade. 4. Introdução de Fiscal Councils independentes. ( ) Se baseia em órgãos criados para monitorar e avaliar a conformidade das políticas fiscais com as regras estabelecidas, visando fortalecer a governança fiscal e reduzir a interferência política na implementação das políticas fiscais. ( ) Geralmente incluem a definição de medidas corretivas a serem adotadas, prazos para implementação e monitoramento rigoroso para garantir o cumprimento das ações corretivas. ( ) Buscam promover uma política fiscal contracíclica e suavizar os ciclos econômicos. ( ) Permitem desvios temporários dos limites estabelecidos em situações excepcionais, como crises econômicas ou desastres naturais, fornecendo orientações claras sobre as condições em que podem ser acionadas e os procedimentos para retornar à conformidade.\n\nAssinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "1 – 3 – 2 – 4.",
+    "C": "2 – 1 – 4 – 3.",
+    "D": "3 – 4 – 2 – 1.",
+    "E": "4 – 3 – 2 – 1."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alesc24-analista-legislativo-iii-economistacns108-tipo-1-67",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado de Santa Catarina",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "À luz da Análise Econômica do Direito (AED, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) Ao analisar determinado projeto de lei, por exemplo, a questão, na ótica da AED, é se essa norma é mais eficiente do que a situação no status quo. ( ) A AED parte da premissa de que os agentes econômicos se comportam de forma racional, maximizando seus benefícios líquidos e utilizando toda informação disponível em seu processo de tomada de decisão. ( ) A introdução de uma norma jurídica gera benefícios para alguns agentes e custos para outros agentes. Caso o benefício total seja maior que o custo total da introdução de determinada norma, essa é eficiente no sentido de Kaldor- Hicks.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – V.",
+    "B": "V – V – F.",
+    "C": "V – F – V.",
+    "D": "F – F – V.",
+    "E": "F – V – V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto:\n\nQuando entrei no terrível vagão, ele estava ocupado por duas pessoas. Uma, dobrada, coberta, dormia profundamente. A coberta superior estava manchada, de fundo amarelado, como pele de leopardo. Vendem-se muitas mantas assim nas lojas de artigos de viagens, mas pude notar logo depois que se tratava realmente da pele de um animal selvagem; do mesmo modo, o boné da pessoa adormecida me pareceu ser de feltro branco bastante delicado. O outro viajante, uma aparência simpática, parecia ter passado dos trinta anos e mostrava-se como figura insignificante que passa confortavelmente as noites em estradas de ferro.\n\nNesse fragmento textual, para criar sinais de história realista e verdadeira, o narrador apela para a seguinte estratégia:",
+   "alternativas": {
+    "A": "seleciona uma situação banal da qual não precisa fornecer muitos detalhes, exatamente por sua banalidade.",
+    "B": "fornece algumas marcas caracterizadoras dos dois personagens presentes no texto, destacando sua banalidade.",
+    "C": "indica traços descritivos do ambiente, mostrando-o como se nada houvesse nele de excepcional.",
+    "D": "mostra detalhes variados e bastante pitorescos dos objetos descritos.",
+    "E": "dá ao leitor informações sobre personagens e ambiente, mostrando-os como bastante conhecidos do narrador."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-1-0.png"
+   ]
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que mostra a palavra mais numa classe gramatical diferente das demais.",
+   "alternativas": {
+    "A": "O mercado está prisioneiro de mais um círculo vicioso: piora porque piorou e porque piorou, piora.",
+    "B": "Os ingleses conquistaram o mundo porque não aguentavam mais a própria cozinha.",
+    "C": "Quanto mais vejo o estrangeiro, mais amo a minha pátria.",
+    "D": "Não é mais possível aprender tudo de cor. Um homem instruído não é mais o homem que sabe muitas coisas; é o homem que sabe onde buscar informações.",
+    "E": "Muda-se mais facilmente de religião do que de café"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir mostram termos ligados pela conjunção OU.\n\nAssinale a frase em que essa conjunção mantém o valor de alternativa (e não de adição).",
+   "alternativas": {
+    "A": "João ou Pedro deve ser eleito presidente da empresa.",
+    "B": "A alegria ou a tristeza fazem parte da vida.",
+    "C": "Inglês ou francês são idiomas falados pelos turistas",
+    "D": "Os clientes leem livros ou revistas enquanto esperam.",
+    "E": "Vasco ou Flamengo são times de longa tradição."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um guitarrista americano produziu o seguinte pensamento:\n\nO crítico de rock é alguém que não sabe escrever, entrevistando gente que não sabe falar, para gente que não sabe ler.\n\nSobre a estruturação ou a significação desse pequeno texto, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "O termo “de rock” funciona como complemento nominal do termo anterior.",
+    "B": "Todos os elementos da cadeia comunicativa citados no texto são marcados pela ignorância.",
+    "C": "O pensamento acima revela um preconceito fortíssimo contra os amantes de rock.",
+    "D": "A opinião expressa no texto pode advir da experiência pessoal do autor, já que se trata de um guitarrista.",
+    "E": "A injustiça desse texto provém de ser uma opinião fundamentada em uma autoridade duvidosa."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "John Steinbeck, prêmio Nobel, declarou o seguinte:\n\nO homem é o único animal que bebe sem ter sede, come sem ter fome e fala sem ter nada a dizer.\n\nEm relação ao significado e à estruturação desse pequeno texto, assinale a afirmativa incorreta.",
+   "alternativas": {
+    "A": "A frase ficaria mais enfática se invertêssemos a posição do termo inicial: O único animal que bebe sem ter sede, come sem ter fome e fala sem ter nada a dizer é o homem.",
+    "B": "A inversão de alguns segmentos do texto em nada modificaria o sentido da frase: O homem é o único animal que come sem ter fome, bebe sem ter sede e fala sem ter nada a dizer.",
+    "C": "Os segmentos finais do texto mostram preocupação com rigoroso paralelismo sintático.",
+    "D": "Segundo a opinião do autor do texto, a marca principal do homem é a irracionalidade.",
+    "E": "Nem todas as ações citadas como marcas humanas estão presentes, por oposição, nos outros animais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que não expressa uma noção de tempo abstrato.",
+   "alternativas": {
+    "A": "Nas asas do tempo, a tristeza voa.",
+    "B": "Quem mata o tempo não é assassino, é suicida.",
+    "C": "O tempo perdido não se encontra nunca mais.",
+    "D": "O tempo é o melhor professor. Infelizmente, ele mata todos os seus estudantes",
+    "E": "O tempo gasto na viagem foi de duas horas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a utilização do acento grave indicativo da crase é realizada de forma errada.",
+   "alternativas": {
+    "A": "Jamais alguém se arrependeu de ter-se acostumado à madrugar e à ter-se casado jovem.",
+    "B": "Tempo é o suspiro de adeus do sol à terra.",
+    "C": "Saio todos os dias às cinco horas e não permito que o meu trabalho interfira no meu jogo de tênis.",
+    "D": "O momento de extrair uma lição da história está sempre à mão para os sábios.",
+    "E": "Quando assumi, quatro anos atrás, estávamos à beira do precipício."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Tocantins – ALETO",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os adjetivos podem representar estados, qualidades, características e relações.\n\nAssinale a frase que mostra um tipo de adjetivo diferente dos demais.",
+   "alternativas": {
+    "A": "Nunca houve criança tão amável que a própria mãe não ficasse satisfeita ao conseguir adormecê-la.",
+    "B": "Nada mais perversamente cruel que uma adorável criança.",
+    "C": "Mesmo estando doentes, as crianças não ficam caladas.",
+    "D": "Quando as crianças estão quietas é porque fizeram alguma coisa errada.",
+    "E": "As tangerinas verdes não amadurecem fora do pé."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

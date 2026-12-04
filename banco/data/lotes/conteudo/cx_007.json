@@ -1,0 +1,794 @@
+{
+ "instrucoes": "Estas questões dependem de um texto-base, que agora vem junto (`textos`, ligado pela chave `texto` de cada questão).\nReescreva o `conteudo` de cada questão: a matéria que a pessoa precisa saber para responder, mostrada num botão ANTES da\nresposta. De 2 a 5 frases. Diferente da versão anterior (escrita sem o texto, só com o conceito geral), agora ligue o\nconceito ao texto: situe o trecho ou a ideia que o item cobra (que parágrafo, a que se refere o termo, qual o tema e a\nestrutura do argumento, qual o papel do conectivo ou da palavra naquele ponto) e diga o que a habilidade exige ali\n(distinguir o que o texto afirma do que se pode inferir e do que extrapola; o valor semântico do conectivo; o referente\ndo pronome; o efeito da mudança de pontuação etc.).\nNÃO revele o gabarito: não diga se o item está certo ou errado, não parafraseie a resposta, não aponte a alternativa e\nnão afirme nem negue a afirmação específica do item. Dê ao aluno o caminho e o contexto, e deixe o julgamento para ele.\nSem dicas de pegadinha (\"atenção à palavra 'sempre'\"). Use a `explicacao` (que já confere o gabarito) como base factual,\nsem copiá-la. Questões anuladas (gabarito vazio ou X) recebem só o conceito ligado ao texto.\nFórmulas, se houver, em LaTeX entre \\( e \\); \"$\" não delimita fórmula.\nGrave cx_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "textos": {
+  "t0": "Uma pesquisa feita na Universidade Federal Fluminense (UFF) gerou um método para detecção de notícias falsas, as chamadas fake news, nas redes sociais, com o uso de inteligência artificial (IA). A técnica é fruto de um estudo do engenheiro de telecomunicações Nicollas Rodrigues, em sua dissertação de mestrado pela universidade.\n\nO estudante e seu orientador, Diogo Mattos, professor do Laboratório de Ensino e Pesquisa em Redes de Nova Geração da UFF, desenvolveram uma ferramenta de IA capaz de diferenciar fatos de notícias falsas, a partir da análise de palavras e estruturas textuais, com precisão de 94%.\n\nIsso significa que, a cada 100 notícias analisadas, a ferramenta conseguiu acertar se era fato ou boato em 94 situações. No total, foram analisadas mais de 30 mil mensagens publicadas em uma rede social na Internet.\n\n“Testamos três metodologias e duas tiveram sucesso maior. A gente indica, no final dos resultados, a possibilidade de utilizar ambas em conjunto, de forma complementar”, explica Rodrigues.\n\nA primeira metodologia consistiu em abastecer um algoritmo com notícias verdadeiras e depois treinar o algoritmo para reconhecer essas notícias. Aquelas que não se encaixavam no perfil aprendido eram classificadas como fake news.\n\nA outra abordagem é semelhante à primeira no que se refere à análise textual, mas, no lugar do algoritmo, foi utilizada metodologia estatística que analisa a frequência com que determinadas palavras e combinações de palavras aparecem nas fake news.\n\nOs resultados do trabalho podem-se transformar em ferramentas úteis para o usuário da Internet identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior com aquela informação.\n\n“Pode-se transformar a ferramenta em um plugin [ferramenta que apresenta recursos adicionais ao programa principal] compatível com algumas redes sociais. E, a partir do momento em que você usa a rede social, o plugin vai poder indicar não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa, de acordo com alguns parâmetros, como erros de português. Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa”, explica Rodrigues.\n\nInternet: <www.cartacapital.com.br> (com adaptações).",
+  "t1": "De acordo com o humanismo, as experiências ocorrem dentro de nós e devemos encontrar em nosso interior o sentido de tudo o que acontece, impregnando desse modo o universo de significado. Os dataístas acreditam que experiências não têm valor se não forem compartilhadas e que não precisamos — na verdade não podemos — encontrar significado em nosso interior. Só precisamos gravar e conectar nossa experiência ao grande fluxo de dados, e os algoritmos vão descobrir seu significado e nos dizer o que fazer.\n\nÀ pergunta “o que faz os humanos serem superiores aos outros animais?” o dataísmo apresenta uma resposta inédita e simples. Em si mesmas, as experiências humanas não são superiores às dos lobos ou elefantes. Cada bit de dados é tão bom num caso como no outro. Contudo, um humano pode escrever um poema sobre sua experiência e postá-lo online, enriquecendo com isso o sistema global de processamento de dados. Isso confere valor aos seus bits. Um lobo não é capaz de fazer isso. Daí que todas as experiências do lobo — por mais profundas e complexas que possam ser — resultam inúteis. Não é de admirar que nos ocupemos tanto em converter nossas experiências em dados. Não é uma questão de tendência ou moda. É uma questão de sobrevivência. Temos de provar a nós mesmos e ao sistema que ainda temos valor. E o valor reside não em ter tido experiências, e sim em fazer delas um fluxo livre de dados.\n\nYuval Noah Harari. Homo Deus: uma breve história do amanhã. Paulo Geiger (Trad.).\n\n1.ª ed. São Paulo: Companhia das Letras, 2016, p. 389 (com adaptações). Em relação às ideias e aos aspectos linguísticos do texto apresentado, julgue os seguintes itens.",
+  "t2": "Suposta esta primeira verdade, certa e infalível; a segunda cousa que suponho com a mesma certeza é que a restituição do alheio sob pena da salvação não só obriga aos súditos e particulares, senão também aos cetros e às coroas. Cuidam, ou devem cuidar alguns príncipes que, assim como são superiores a todos, assim são senhores de tudo, e é engano. A lei da restituição é lei natural e lei divina. Enquanto lei natural, obriga aos reis, porque a natureza fez iguais a todos; e enquanto lei divina, também os obriga, porque Deus, que os fez maiores que os outros, é maior que eles. Esta verdade só tem contra si a prática e o uso. Mas por parte deste mesmo uso argumenta assim São Tomás, o qual é hoje o meu doutor, e nestas matérias o de maior autoridade: a rapina, ou roubo, é tomar o alheio violentamente contra vontade de seu dono: “os príncipes tomam muitas cousas a seus vassalos violentamente, e contra sua vontade; logo, parece que o roubo é lícito em alguns casos, porque se dissermos que os príncipes pecam nisto, todos eles, ou quase todos se condenariam”. Oh que terrível e temerosa consequência e quão digna de que a considerem profundamente os príncipes, e os que têm parte em suas resoluções e conselhos! Responde ao seu argumento o mesmo Doutor angélico (...). Respondo (diz S. Tomás) que, se os príncipes tiram dos súbditos o que segundo justiça lhes é devido para conservação do bem comum, ainda que o executem com violência, não é rapina ou roubo. Porém, se os príncipes tomarem por violência o que se lhes não deve, é rapina e latrocínio. Donde se segue que estão obrigados à restituição como os ladrões, e que pecam tanto mais gravemente que os mesmos ladrões, quanto mais perigoso e mais comum o dano com que ofendem a justiça pública, de que eles estão postos por defensores.\n\nPadre António Vieira. Sermão do bom ladrão. Pregado na Igreja da Misericórdia de Lisboa, no ano de 1655. Internet: <dominiopublico.com.br> (com adaptações). Julgue os itens a seguir, referentes a ideias e aspectos gramaticais do texto precedente.",
+  "t3": "Texto CG1A1-I A apropriação colonial das terras indígenas muitas vezes se iniciava com alguma alegação genérica de que os povos forrageadores viviam em um estado de natureza — o que significava que eram considerados parte da terra, mas sem nenhum direito a sua propriedade. A base para o desalojamento, por sua vez, tinha como premissa a ideia de que os habitantes daquelas terras não trabalhavam. Esse argumento remonta ao Segundo tratado sobre o governo (1690), de John Locke, em que o autor defendia que os direitos de propriedade decorrem necessariamente do trabalho. Ao trabalhar a terra, o indivíduo “mistura seu trabalho” a ela; nesse sentido, a terra se torna, de certo modo, uma extensão do indivíduo. Os nativos preguiçosos, segundo os discípulos de Locke, não faziam isso. Não eram, segundo os lockianos, “proprietários de terras que faziam melhorias”; apenas as usavam para atender às suas necessidades básicas com o mínimo de esforço.\n\nJames Tully, uma autoridade em direitos indígenas, aponta as implicações históricas desse pensamento: considera-se vaga a terra usada para a caça e a coleta e, “se os povos aborígenes tentam submeter os europeus a suas leis e costumes ou defender os territórios que durante milhares de anos tinham erroneamente pensado serem seus, então são eles que violam o direito natural e podem ser punidos ou ‘destruídos’ como animais selvagens”. Da mesma forma, o estereótipo do nativo indolente e despreocupado, levando uma vida sem ambições materiais, foi utilizado por milhares de conquistadores, administradores de latifúndios e funcionários coloniais europeus na Ásia, na África, na América Latina e na Oceania como pretexto para obrigar os povos nativos ao trabalho, com meios que iam desde a escravização pura e simples ao pagamento de taxas punitivas, corveias e servidão por dívida.\n\nDavid Graeber e David Wengrow. O despertar de tudo: uma nova história da humanidade. São Paulo: Cia das Letras, 2022, p. 169-170 (com adaptações). Com base nas ideias veiculadas no texto CG1A1-I, julgue os itens a seguir.",
+  "t4": "Texto CG1A1 No momento em que realizamos uma leitura, ativamos circuitos cerebrais que nós, seres humanos, levamos milhares de anos para desenvolver: os da leitura. Decodificar letras, símbolos e significados transformou o nosso cérebro e nossa sociedade, e criou algo que não existia quando a nossa espécie surgiu.\n\nDe acordo com Maryanne Wolf, cientista cognitiva, professora da Universidade da Califórnia em Los Angeles, “Nós pensamos na linguagem como algo natural, e deduzimos que o domínio da língua escrita é algo natural também. Mas não é, nem um pouco.” Ela completa: “E, quanto mais você lê, mais esse sistema molda o cérebro, de modo cumulativo. Dá a ele todo um conhecimento, toda uma construção de processos que eu chamo de habilidade de leitura profunda.”\n\nWolf, no entanto, adverte que a habilidade de leitura profunda está sob risco, por causa dos hábitos digitais modernos, como o de apenas “passar os olhos” em textos online. A pesquisadora explica que um cérebro neurotípico já nasce com os circuitos que permitem que nossos olhos enxerguem e que as nossas cordas vocais produzam os sons da fala. Mas ele não nasce com um circuito projetado para a leitura.\n\nO processo provavelmente começou por volta do ano 3300 a.C., com o povo sumério, na Mesopotâmia, onde hoje fica o Iraque. Os sumérios criaram o sistema cuneiforme, de cunhar símbolos em argila — embora existam debates entre alguns cientistas de que os precursores da escrita possam ter sido os egípcios, com seus hieróglifos.\n\nDe qualquer modo, decifrar símbolos passou a exigir mais do cérebro do que apenas enxergar. Era preciso associar aquele símbolo a algum objeto, conceito ou emoção, e também a algum som. Wolf explica: “Os símbolos de escrita começaram a surgir mais ou menos 6 mil anos atrás. E exigiram uma mudança no cérebro, em que um símbolo visual passou a representar um conceito e ser expressado por linguagem.” Ela acrescenta, ainda, que os cientistas acreditam que os nossos ancestrais “reciclaram” para a leitura circuitos antes usados para o reconhecimento de objetos.\n\nEm 1989, um grupo de pesquisadores acompanhou a atividade cerebral de pessoas enquanto elas olhavam uma série de caracteres — alguns deles com significado e outros aleatórios, que não significavam nada em particular. E, quando as pessoas olhavam para os caracteres que tinham significado real — ou seja, eram uma palavra de um idioma —, ativavam-se áreas muito mais amplas da visão e também células específicas que a nossa espécie desenvolveu para processar o sentido de letras, palavras e sons. Uma única palavra é capaz de despertar no cérebro todo um acervo de conceitos relacionados. Como exemplo, Wolf cita um experimento feito anos atrás pelo cientista cognitivo David Swinney. Os participantes do estudo, quando liam a palavra inglesa bug, pensavam não só no significado básico do termo — inseto —, como também em “bugs de informática” e até mesmo no carro Fusca (que em inglês se chama beetle, nome de um inseto).\n\nInternet: <www.bbc.com> (com adaptações). Com base nas ideias do texto CG1A1, julgue os seguintes itens.",
+  "t5": "<b>Texto CG1A1</b>\n\nNo momento em que realizamos uma leitura, ativamos circuitos cerebrais que nós, seres humanos, levamos milhares de anos para desenvolver: os da leitura. Decodificar letras, símbolos e significados transformou o nosso cérebro e nossa sociedade, e criou algo que não existia quando a nossa espécie surgiu.\n\nDe acordo com Maryanne Wolf, cientista cognitiva, professora da Universidade da Califórnia em Los Angeles, “Nós pensamos na linguagem como algo natural, e deduzimos que o domínio da língua escrita é algo natural também. Mas não é, nem um pouco.” Ela completa: “E, quanto mais você lê, mais esse sistema molda o cérebro, de modo cumulativo. Dá a ele todo um conhecimento, toda uma construção de processos que eu chamo de habilidade de leitura profunda.”\n\nWolf, no entanto, adverte que a habilidade de leitura profunda está sob risco, por causa dos hábitos digitais modernos, como o de apenas “passar os olhos” em textos <i>online</i>. A pesquisadora explica que um cérebro neurotípico já nasce com os circuitos que permitem que nossos olhos enxerguem e que as nossas cordas vocais produzam os sons da fala. Mas ele não nasce com um circuito projetado para a leitura.\n\nO processo provavelmente começou por volta do ano 3300 a.C., com o povo sumério, na Mesopotâmia, onde hoje fica o Iraque. Os sumérios criaram o sistema cuneiforme, de cunhar símbolos em argila — embora existam debates entre alguns cientistas de que os precursores da escrita possam ter sido os egípcios, com seus hieróglifos.\n\nDe qualquer modo, decifrar símbolos passou a exigir mais do cérebro do que apenas enxergar. Era preciso associar aquele símbolo a algum objeto, conceito ou emoção, e também a algum som. Wolf explica: “Os símbolos de escrita começaram a surgir mais ou menos 6 mil anos atrás. E exigiram uma mudança no cérebro, em que um símbolo visual passou a representar um conceito e ser expressado por linguagem.” Ela acrescenta, ainda, que os cientistas acreditam que os nossos ancestrais “reciclaram” para a leitura circuitos antes usados para o reconhecimento de objetos.\n\nEm 1989, um grupo de pesquisadores acompanhou a atividade cerebral de pessoas enquanto elas olhavam uma série de caracteres — alguns deles com significado e outros aleatórios, que não significavam nada em particular. E, quando as pessoas olhavam para os caracteres que tinham significado real — ou seja, eram uma palavra de um idioma —, ativavam-se áreas muito mais amplas da visão e também células específicas que a nossa espécie desenvolveu para processar o sentido de letras, palavras e sons. Uma única palavra é capaz de despertar no cérebro todo um acervo de conceitos relacionados. Como exemplo, Wolf cita um experimento feito anos atrás pelo cientista cognitivo David Swinney. Os participantes do estudo, quando liam a palavra inglesa <i>bug</i>, pensavam não só no significado básico do termo — inseto —, como também em “<i>bugs</i> de informática” e até mesmo no carro Fusca (que em inglês se chama <i>beetle</i>, nome de um inseto).\n\nInternet: <www.bbc.com> (com adaptações).\n\nJulgue os itens que se seguem, relativos a aspectos linguísticos do texto CG1A1 e ao vocabulário nele empregado.",
+  "t6": "Texto CB1A1AAA [ℓ1] A atividade de busca por dados e informações e a interpretação de seu significado, o que se conhece hoje por inteligência, sempre desempenhou um papel preponderante na [ℓ4] história da humanidade, principalmente na política internacional, em maior ou menor grau, conforme a época.\n\nAtualmente, como em nenhum outro período da [ℓ7] história, crescem e se multiplicam as agências governamentais em uma complexa rede internacional à procura de ameaças veladas ou qualquer tipo de informação considerada sensível, [ℓ10] em um jogo estratégico de poder e influência globais. E é esse processo de identificação de ameaças, a busca por informações e dados, que pretende detectar intenções dissimuladas [ℓ13] que ocultem os mais diversos interesses, o que chamo de guerra secreta. Essa modalidade de guerra se desenvolve entre agências ou serviços secretos, em uma corrida para ver quem [ℓ16] chega primeiro. Trata-se do mais complexo dos conflitos, pois ocorre nas sombras, nos bastidores do poder, identificando propagandas enganosas, desinformação, e celebrando acordos [ℓ19] cujas partes sabem antecipadamente que nunca serão cumpridos. Muitas das informações levantadas por agentes secretos em ações de espionagem foram utilizadas em guerras [ℓ22] ou mesmo serviram de pivô central para desencadear tais conflitos.\n\nConvivemos com a guerra secreta há muito tempo, [ℓ25] embora de forma não perceptível, e, a cada ciclo histórico, com maior intensidade.\n\nAndré Luís Woloszyn. Guerra nas sombras: os bastidores dos serviços secretos internacionais. São Paulo: Editora Contexto, 2013, p. 7-8 (com adaptações). A respeito das ideias e das estruturas linguísticas do texto CB1A1AAA, julgue os itens seguintes."
+ },
+ "questoes": [
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com o texto CG1A1, o método desenvolvido na UFF",
+   "alternativas": {
+    "A": "tem-se mostrado promissor no que diz respeito à avaliação da confiabilidade do conteúdo veiculado nas redes sociais.",
+    "B": "detecta notícias falsas veiculadas nas redes sociais e envia uma notificação aos usuários.",
+    "C": "foi testado por meio de diferentes metodologias, que levaram a diferentes resultados quanto à sua eficácia.",
+    "D": "responde à demanda da sociedade atual de combate às fake news em circulação.",
+    "E": "está restrito ao uso acadêmico ainda, mas seus criadores pretendem popularizá-lo."
+   },
+   "gabarito": "A",
+   "explicacao": "O texto relata que a ferramenta diferencia fatos de notícias falsas 'com precisão de 94%' e que os resultados 'podem-se transformar em ferramentas úteis' para o usuário: o método se mostra promissor na avaliação da confiabilidade do conteúdo, como diz A. B trata como realidade o que é só possibilidade (o plugin). C é a distratora mais tentadora, mas o texto não diz que o método foi testado por metodologias que produziram resultados diferentes sobre sua eficácia: as metodologias testadas compõem a própria pesquisa, e duas tiveram sucesso maior. D e E extrapolam.",
+   "conteudo_anterior": "Em questões de compreensão, compare cada alternativa com o que o texto diz sobre o método, seus resultados e seu uso. Verifique índices de acerto, objetivos da ferramenta e as ressalvas citadas pelos pesquisadores, e atente a termos como \"promissor\", \"garantir\" e \"substituir\". Conclusões que ultrapassam o que os pesquisadores afirmam não se sustentam no texto.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo as ideias veiculadas no texto CG1A1, as fake news",
+   "alternativas": {
+    "A": "cresceram exponencialmente na última década.",
+    "B": "podem ser diferenciadas das notícias que veiculam fatos com base, por exemplo, na ocorrência de erros de português.",
+    "C": "consistem em notícias cuja veracidade é incerta.",
+    "D": "são veiculadas somente em ambiente virtual.",
+    "E": "representam 94% das mensagens que circulam nas redes sociais."
+   },
+   "gabarito": "B",
+   "explicacao": "No último parágrafo, Rodrigues diz que o plugin poderá indicar que uma notícia pode ser falsa 'de acordo com alguns parâmetros, como erros de português', o que corresponde à alternativa B. O texto não fala em crescimento exponencial (A), não define fake news como notícia de veracidade incerta (C), não diz que circulam só no meio virtual (D) e os 94% se referem à precisão da ferramenta, não à proporção de mensagens falsas (E).",
+   "conteudo_anterior": "Em itens sobre o que o texto informa, a alternativa deve corresponder ao dito, sem acrescentar dados ou generalizações. Confira o que o texto diz especificamente sobre fake news (suas características, o modo de identificá-las, a quantidade, a evolução) e quais critérios (parâmetros) são citados por quem desenvolveu a ferramenta.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-3",
+   "topico": "Pontuação",
+   "enunciado": "Com relação ao emprego dos sinais de pontuação, a correção gramatical do texto CG1A1 seria prejudicada caso fosse eliminada a vírgula empregada logo após",
+   "alternativas": {
+    "A": "‘parâmetros’ (segundo período do último parágrafo).",
+    "B": "“Rodrigues” (segundo período do primeiro parágrafo).",
+    "C": "‘indica’ (segundo período do quarto parágrafo).",
+    "D": "“falsas” (segundo parágrafo).",
+    "E": "“total” (segundo período do terceiro parágrafo)."
+   },
+   "gabarito": null,
+   "explicacao": "Questão anulada. Pela análise das opções, só a C prejudicaria a correção: em 'A gente indica, no final dos resultados, a possibilidade', as vírgulas isolam um adjunto adverbial intercalado; retirar só a primeira deixaria uma vírgula solta entre o objeto direto e o restante da oração. As demais vírgulas (após 'parâmetros', 'Rodrigues', 'falsas' e 'total') podem ser suprimidas sem erro gramatical, embora algumas mudem a ênfase ou o sentido. O motivo exato da anulação não aparece no material; é provável que a banca tenha aceitado recursos sobre a supressibilidade de mais de uma vírgula ou sobre a localização das referências.",
+   "conteudo_anterior": "As vírgulas que isolam termos intercalados (adjuntos adverbiais, apostos, orações explicativas) são empregadas em pares; retirar só uma deixa uma vírgula solta. A vírgula também não separa o sujeito do verbo, nem o verbo do complemento. Para cada opção, identifique o termo que a vírgula isola e o que aconteceria se uma delas fosse eliminada.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-4",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical do texto CG1A1 e a coerência de suas ideias seriam preservadas caso o segmento “para detecção de notícias falsas” (primeiro período do primeiro parágrafo) fosse substituído por",
+   "alternativas": {
+    "A": "para se detetar de notícias falsas.",
+    "B": "para que se detete de notícias falsas.",
+    "C": "para detetar notícias falsas.",
+    "D": "para que fosse detectadas notícias falsas.",
+    "E": "para que seja detectado notícias falsas."
+   },
+   "gabarito": "C",
+   "explicacao": "'Para detetar notícias falsas' troca o substantivo 'detecção' pelo infinitivo do verbo transitivo direto 'detetar' (variante registrada de 'detectar'), sem preposição antes do objeto, e mantém correção e coerência. A e B inserem indevidamente a preposição 'de' antes do objeto direto. D e E erram a concordância da voz passiva: o sujeito é 'notícias falsas', exigindo 'fossem detectadas' e 'sejam detectadas'.",
+   "conteudo_anterior": "A nominalização (\"detecção\") pode ser substituída por oração reduzida de infinitivo. O verbo \"detectar\" (e \"detetar\", variante) é transitivo direto, ou seja, não pede preposição antes do objeto. Em reescritas, observe também a regência, a concordância e o uso do \"se\" (apassivador ou de indeterminação do sujeito).",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-5",
+   "topico": "Colocação pronominal",
+   "enunciado": "Cada uma das próximas opções apresenta um trecho do texto CG1A1 seguido de uma proposta de reescrita. Assinale a opção em que a proposta de reescrita apresentada preserva o sentido e a correção gramatical do texto, considerando as regras de colocação pronominal.",
+   "alternativas": {
+    "A": "“Aquelas que não se encaixavam” (segundo período do quinto parágrafo): Aquelas que não encaixavam-se",
+    "B": "“no que se refere à análise textual” (sexto parágrafo): no que remete-se à análise textual",
+    "C": "‘utilizar ambas em conjunto’ (segundo período do quarto parágrafo): utilizar elas em conjunto",
+    "D": "“treinar o algoritmo” (primeiro período do quinto parágrafo): treiná-lo",
+    "E": "“para reconhecer essas notícias” (primeiro período do quinto parágrafo): para reconhecerem-nas"
+   },
+   "gabarito": "D",
+   "explicacao": "Substituir o objeto direto 'o algoritmo' por pronome oblíquo após infinitivo gera 'treiná-lo' (queda do -r e forma 'lo'), o que é correto e mantém o sentido. A e B erram a colocação: o pronome relativo 'que' e o 'no que' atraem a próclise ('que não se encaixavam', 'no que se refere'), e B ainda troca o verbo. C usa o pronome reto 'elas' como objeto direto, o que a norma-padrão não aceita. E flexiona o infinitivo no plural ('reconhecerem'), alterando a concordância com o sujeito implícito, que é singular (o algoritmo).",
+   "conteudo_anterior": "Regras de colocação pronominal: a próclise (pronome antes do verbo) ocorre com palavras atrativas, como negações, pronomes relativos e conjunções subordinativas. A ênclise (depois do verbo) ocorre quando o verbo inicia a oração. Com infinitivo e pronome oblíquo \"o, a, os, as\", o -r do verbo cai e o pronome assume a forma \"lo/la\" (treiná-lo). Analise cada reescrita pelas condições de próclise e ênclise.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-6",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "No quinto parágrafo do texto CG1A1, a oração “para reconhecer essas notícias” expressa circunstância de",
+   "alternativas": {
+    "A": "conformidade.",
+    "B": "causa.",
+    "C": "explicação.",
+    "D": "condição.",
+    "E": "finalidade."
+   },
+   "gabarito": "E",
+   "explicacao": "Em 'treinar o algoritmo para reconhecer essas notícias', a oração introduzida por 'para' + infinitivo indica o objetivo do treinamento: é uma oração subordinada adverbial final reduzida de infinitivo. Equivale a 'para que reconheça essas notícias'. Não há ideia de conformidade, causa, explicação ou condição.",
+   "conteudo_anterior": "A oração subordinada adverbial pode exprimir circunstâncias como causa, consequência, condição, conformidade, finalidade, concessão e tempo. A oração adverbial final indica objetivo ou finalidade e é introduzida por \"para\", \"a fim de\", \"para que\". Em forma reduzida, costuma vir com \"para\" + infinitivo. A conformidade, por sua vez, é indicada por \"conforme\", \"segundo\".",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-7",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A correção gramatical e o sentido do segundo parágrafo do texto CG1A1 seriam mantidos se o verbo “diferenciar” fosse substituído por",
+   "alternativas": {
+    "A": "discernir.",
+    "B": "contrariar.",
+    "C": "deferir.",
+    "D": "cotejar.",
+    "E": "discrepar."
+   },
+   "gabarito": "A",
+   "explicacao": "'Discernir' significa distinguir, separar mentalmente uma coisa de outra, e aceita a mesma construção: 'discernir fatos de notícias falsas'. 'Cotejar' (D), a distratora mais próxima, significa comparar, confrontar, sem a ideia de separar uma coisa da outra. 'Contrariar', 'deferir' (atender a pedido) e 'discrepar' (divergir) têm sentidos diferentes.",
+   "conteudo_anterior": "Na substituição de verbos, é preciso verificar o significado e a regência. \"Diferenciar\" no sentido de distinguir exige complemento (\"diferenciar A de B\"). Verbos de grafia ou som parecidos mudam completamente de sentido: discernir (distinguir), cotejar (comparar), discrepar (divergir), deferir (conceder), contrariar (opor-se). Confira se o substituto aceita a mesma construção e mantém o sentido.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-8",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "Mantendo-se o sentido e a correção gramatical do sétimo parágrafo do texto CG1A1, o vocábulo “assim” poderia ser substituído por",
+   "alternativas": {
+    "A": "porquanto.",
+    "B": "dessa maneira.",
+    "C": "por tanto.",
+    "D": "sobretudo.",
+    "E": "adicionalmente."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'identificar notícias que apresentam indícios de fake news e, assim, ter cautela maior', 'assim' significa 'desse modo', 'dessa maneira', retomando a identificação como meio de chegar à cautela. 'Porquanto' é causal, 'sobretudo' é de realce e 'adicionalmente' é aditivo. 'Por tanto', grafado separado, não é a conjunção conclusiva 'portanto' e fica incorreto no contexto.",
+   "conteudo_anterior": "\"Assim\" pode ter valor de modo (\"dessa maneira\") ou de conclusão (\"portanto\"). Conjunções como \"porquanto\" (explicativa/causal), \"sobretudo\" (realce), \"adicionalmente\" (adição) e \"por tanto\" (sequência errada de \"portanto\") têm sentidos distintos. Para a substituição, identifique o valor que \"assim\" assume no contexto e os valores de cada conectivo da lista.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-9",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No texto CG1A1, a palavra ‘assertiva’ (segundo período do último parágrafo) está empregada com o mesmo sentido de",
+   "alternativas": {
+    "A": "pungente.",
+    "B": "suspeita.",
+    "C": "equivocada.",
+    "D": "ambígua.",
+    "E": "categórica."
+   },
+   "gabarito": "E",
+   "explicacao": "O plugin vai indicar 'não que a notícia é falsa, de maneira assertiva, mas que ela pode ser falsa': 'assertiva' opõe-se à possibilidade, significando afirmação firme, categórica. 'Suspeita' e 'ambígua' expressam o contrário, 'equivocada' significa errada e 'pungente', dolorosa ou mordaz.",
+   "conteudo_anterior": "\"Assertiva\" vem de \"asserção\", afirmação; em seu sentido adjetivo, indica o que é afirmado com firmeza, de modo categórico. O sentido depende do contexto: pergunte o que o texto contrapõe a essa maneira de afirmar. Vocábulos como pungente (que fere), suspeita, equivocada e ambígua pertencem a outros campos semânticos.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_CG1_01-10",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "No último parágrafo do texto CG1A1, seria maior o grau de formalidade do trecho ‘Também existe a possibilidade de fazer uma aplicação na própria Web, onde você cola o texto da notícia e essa aplicação vai te dizer se aquilo se assemelha ou não a uma notícia falsa’, garantidos a correção gramatical e o sentido original do texto, se tal trecho fosse reescrito da seguinte maneira:",
+   "alternativas": {
+    "A": "É possível, também, de fazer uma aplicação na própria Web, que a pessoa cola o texto da notícia e a mesma, imediatamente, avalia se aquilo assemelha-se ou não com uma notícia falsa.",
+    "B": "É também possível se fazer uma aplicação na própria Web, onde o usuário cola o texto da notícia e ela diz-lhe se aquilo se assemelha ou não a uma notícia falsa.",
+    "C": "Também há a possibilidade de fazer, na própria Web, uma aplicação na qual o usuário cole o texto da notícia e receba a informação de que aquilo se assemelha ou não a uma notícia falsa.",
+    "D": "Há, também, a possibilidade de fazer uma aplicação na própria Web. Ao colar o texto da notícia na aplicação, ela lhe informa se aquilo se assemelha ou não a uma notícia falsa.",
+    "E": "Também há a possibilidade de fazer uma aplicação na própria Web na qual, ao colar o texto da notícia, essa aplicação te diz se aquilo se parece ou não com uma notícia falsa."
+   },
+   "gabarito": "C",
+   "explicacao": "C troca o 'onde' (que não se refere a lugar) por 'na qual', elimina o 'você' genérico e o 'te' coloquial ('o usuário cole... e receba a informação') e mantém a correção e o sentido. A tem erros ('possível de fazer', 'que a pessoa cola', 'a mesma' como pronome). B mantém o 'onde' informal. D cria uma oração reduzida ('Ao colar') cujo sujeito implícito não é 'ela', a aplicação. E mantém o 'te' coloquial e quebra a estrutura da frase ('na qual, ao colar..., essa aplicação te diz').",
+   "conteudo_anterior": "Formalidade na linguagem escrita envolve evitar pronomes e construções coloquiais (\"você\", \"te\", \"a gente\", \"onde\" sem sentido de lugar), manter a concordância e a regência e usar a norma-padrão. \"Onde\" só deve indicar lugar físico; para outros casos usa-se \"em que\", \"no qual\". Nas reescritas, confira regência (como \"é possível fazer\", sem \"de\"), pronomes e conectivos.",
+   "texto": "t0"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-1",
+   "topico": "Termos da oração",
+   "enunciado": "Pela organização das ideias expressas no primeiro período do texto, entende-se que o segmento “de significado” exerce a função sintática de complemento do termo nominal “universo”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'impregnando desse modo o universo de significado', o verbo 'impregnar' pede dois complementos: o que se impregna ('o universo', objeto direto) e de que se impregna ('de significado', complemento verbal preposicionado). 'De significado' não se liga ao substantivo 'universo' (não se trata de um 'universo de significado'), mas ao verbo. O item está errado.",
+   "conteudo_anterior": "Os verbos transitivos podem pedir complemento direto (sem preposição) e complemento indireto ou relativo (com preposição). Verbos como \"impregnar\" admitem a estrutura \"impregnar algo de alguma coisa\". Para classificar o termo \"de significado\", identifique o verbo, o que ele pede e se o termo integra a regência do verbo ou é complemento de um substantivo (complemento nominal).",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-2",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Das relações coesivas do quarto período do segundo parágrafo conclui-se que a forma pronominal “lo”, em “postá-lo”, retoma não um vocábulo específico, mas a ideia expressa na primeira oração do período, motivo por que “lo” se classifica, na oração em que ocorre, como um pronome demonstrativo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'um humano pode escrever um poema sobre sua experiência e postá-lo online', o que se posta é o poema: 'lo' retoma o vocábulo específico 'um poema'. É pronome pessoal oblíquo átono na função de objeto direto, não pronome demonstrativo (como 'o' em 'isso' ou 'aquilo', que pode retomar uma ideia inteira). As duas partes do item estão erradas.",
+   "conteudo_anterior": "Pronomes oblíquos átonos (o, a, os, as, lhe, lhes) retomam termos mencionados e funcionam como objeto direto ou indireto, conforme a regência do verbo. Depois de verbo no infinitivo terminado em -r, o pronome \"o/a\" assume as formas \"lo/la\" (postá-lo). Para classificar, identifique o termo retomado (um vocábulo ou uma ideia inteira) e a regência do verbo \"postar\".",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-3",
+   "topico": "Termos da oração",
+   "enunciado": "No início do segundo parágrafo, o emprego da preposição em “À pergunta” justifica-se por sua função de complemento dos termos adjetivos “inédita e simples”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A ordem direta é 'o dataísmo apresenta uma resposta inédita e simples à pergunta...'. A preposição 'a' é exigida pelo substantivo 'resposta' (resposta a algo); 'à pergunta' é complemento desse nome, deslocado para o início do período. Os adjetivos 'inédita' e 'simples' não pedem complemento com 'a'. O item está errado.",
+   "conteudo_anterior": "Complemento nominal completa o sentido de um substantivo, adjetivo ou advérbio e vem ligado por preposição (\"resposta à pergunta\", \"amor à pátria\"). Cada nome abstrato pede sua preposição, a regência nominal. Para identificar a função, reorganize a frase na ordem direta e verifique a qual palavra a preposição se liga, se ao substantivo ou aos adjetivos.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-4",
+   "topico": "Termos da oração",
+   "enunciado": "No quarto período do segundo parágrafo, o sujeito de referência da oração “enriquecendo com isso o sistema global de processamento de dados” é “um humano”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No período 'um humano pode escrever um poema sobre sua experiência e postá-lo online, enriquecendo com isso o sistema global de processamento de dados', quem escreve, posta e, com isso, enriquece o sistema é 'um humano'. A oração reduzida de gerúndio tem o mesmo sujeito da oração principal. O item está certo.",
+   "conteudo_anterior": "O gerúndio em oração reduzida costuma ter o mesmo sujeito da oração principal, e a concordância e o sentido ajudam a identificá-lo. Oração reduzida de gerúndio pode indicar modo, causa, tempo, condição ou consequência. Para achar o sujeito da oração com \"enriquecendo\", pergunte quem realiza essa ação no período e a que oração ela se liga.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Entende-se da leitura do texto que o dataísmo nega o caráter subjetivo das experiências humanas postulado pelo humanismo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Para o humanismo, 'as experiências ocorrem dentro de nós' e o sentido deve ser encontrado 'em nosso interior'. Os dataístas sustentam que 'não precisamos — na verdade não podemos — encontrar significado em nosso interior' e que as experiências não têm valor se não forem compartilhadas. Logo, o dataísmo nega o caráter subjetivo e interior das experiências postulado pelo humanismo, e o item está certo.",
+   "conteudo_anterior": "Em interpretação de texto, comparar o humanismo e o dataísmo exige entender o que cada corrente considera fonte de sentido. O humanismo é a visão que coloca a experiência individual e subjetiva como fonte de valor e de sentido. Já o dataísmo é uma corrente que valoriza o fluxo de informações e dados. Confira o que o texto atribui a cada doutrina sobre onde o sentido é encontrado.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-6",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Conclui-se da leitura do texto que, de acordo com o dataísmo, a superioridade dos humanos sobre os animais está na possibilidade de os primeiros enriquecerem o sistema global de processamento de dados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz que, em si mesmas, as experiências humanas não são superiores às dos animais, 'Contudo, um humano pode escrever um poema... e postá-lo online, enriquecendo com isso o sistema global de processamento de dados. Isso confere valor aos seus bits. Um lobo não é capaz de fazer isso.' A superioridade, para o dataísmo, está justamente nessa possibilidade, como afirma o item.",
+   "conteudo_anterior": "Para responder a questões de conclusão, localize a justificativa que o texto dá ao que ele atribui a cada corrente, sem trazer ideias de fora. O dataísmo avalia as coisas pela contribuição ao fluxo de informação. Verifique, pelo trecho, se o texto estabelece a comparação entre humanos e outros animais e em que critério ele se baseia.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-7",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Deduz-se da leitura do texto que a complexidade e a profundidade das experiências humanas ou de outro animal são indiferentes no dataísmo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que 'todas as experiências do lobo — por mais profundas e complexas que possam ser — resultam inúteis' e que 'o valor reside não em ter tido experiências, e sim em fazer delas um fluxo livre de dados'. Assim, para o dataísmo, complexidade e profundidade não importam; o que conta é a conversão em dados. O item está certo.",
+   "conteudo_anterior": "Quando uma questão pede que se deduza algo do texto, é preciso partir dos critérios de valor que o texto atribui à corrente em questão. Conectores concessivos, como \"por mais... que\", indicam que um fator não altera o resultado. Releia o trecho sobre o valor das experiências e identifique o que o dataísmo considera relevante e o que considera irrelevante.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-8",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do modo como o autor se posiciona no texto que ele é um crítico do humanismo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho, o autor expõe as teses do humanismo e do dataísmo, atribuindo as ideias a seus defensores ('De acordo com o humanismo', 'Os dataístas acreditam', 'o dataísmo apresenta uma resposta'). Não há juízo de valor seu contra o humanismo; ao contrário, ele descreve a lógica dataísta. Não se pode depreender que seja crítico do humanismo, e o item está errado.",
+   "conteudo_anterior": "Em textos expositivos, o autor pode apresentar ideias de outros sem aderir a elas. Marcadores como \"de acordo com\", \"segundo\" e \"os dataístas acreditam\" atribuem a ideia a outra voz. Para saber a posição do autor, procure no texto avaliações próprias (adjetivos, verbos de opinião, ironia) e distinga-as da exposição de teses alheias.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-9",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Estariam mantidas as relações sintático-semânticas estabelecidas no último período do texto, bem como a coerência de suas ideias, caso se deslocasse, no trecho “E o valor reside não em ter tido experiências”, o vocábulo “não\" para imediatamente depois da preposição “em”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No original, 'o valor reside não em ter tido experiências, e sim em fazer delas um fluxo livre de dados', a negação incide sobre o complemento inteiro e se opõe a 'e sim em fazer'. Com o deslocamento ('reside em não ter tido experiências'), o valor passaria a estar em não ter tido experiências, o que muda o sentido, desfaz a correlação 'não... e sim' e torna o período incoerente. O item está errado.",
+   "conteudo_anterior": "Em reescrita, o deslocamento de um advérbio de negação muda o alcance da negação. A estrutura \"não em X, e sim em Y\" opõe dois complementos, e o \"não\" delimita o que é negado: o complemento que vem depois dele. Mover \"não\" para outra posição pode alterar o que se nega e quebrar o paralelismo com \"e sim\". Verifique, em cada versão, o que fica sob o alcance da negação.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-10",
+   "topico": "Sintaxe do período (coordenação e subordinação)",
+   "enunciado": "A oração que compõe o segundo período do segundo parágrafo classifica-se como subordinada adverbial comparativa.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O segundo período do segundo parágrafo, 'Em si mesmas, as experiências humanas não são superiores às dos lobos ou elefantes', tem um único verbo ('são') e forma um período simples, de oração absoluta. 'Às dos lobos ou elefantes' é complemento nominal do adjetivo 'superiores', e não oração subordinada adverbial comparativa, que exigiria conectivo e verbo próprios (como 'do que' + verbo). O item está errado.",
+   "conteudo_anterior": "Período simples é o que tem uma só oração (absoluta), com um único verbo ou locução verbal. Período composto tem duas ou mais orações. As orações subordinadas adverbiais comparativas aparecem em períodos compostos, com conjunção comparativa e, muitas vezes, verbo elíptico. Para classificar, conte os verbos do período e veja se algo está subordinado a outra oração.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Da leitura do texto, em que predomina a tipologia dissertativo-expositiva, entende-se que os dataístas atribuem ao fluxo de informações um valor supremo, sendo os dados a fonte definitiva de verdade e compreensão do mundo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto expõe ideias (predomínio dissertativo-expositivo) e mostra que, para os dataístas, basta 'conectar nossa experiência ao grande fluxo de dados, e os algoritmos vão descobrir seu significado e nos dizer o que fazer', e que o valor está em fazer das experiências 'um fluxo livre de dados'. Daí se entende que atribuem ao fluxo de informações valor supremo, como fonte de significado e compreensão. O item está certo.",
+   "conteudo_anterior": "O tipo textual dissertativo-expositivo apresenta e explica ideias de modo objetivo, sem defender uma tese própria. Em interpretação, é preciso verificar o que o texto atribui à corrente em estudo, sem acrescentar juízos de valor do leitor. Releia o trecho em que se descreve a atitude dos adeptos diante dos dados e do fluxo de informação.",
+   "texto": "t1"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-12",
+   "topico": "Termos da oração",
+   "enunciado": "No trecho “porque a natureza fez iguais a todos” (quarto período), o emprego da preposição que introduz o segmento “a todos” justifica-se pela regência do verbo fazer, empregado, na estrutura sintática em questão, com dois complementos: um direto e um indireto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'a natureza fez iguais a todos', 'fazer' tem o sentido de 'tornar' e é transitivo direto com predicativo do objeto: a natureza fez todos iguais. 'A todos' é objeto direto preposicionado (preposição de realce, comum com o pronome 'todos' e no estilo de Vieira), e 'iguais' é predicativo desse objeto. Não há objeto indireto, por isso o item está errado.",
+   "conteudo_anterior": "Alguns verbos mudam de transitividade conforme o sentido. \"Fazer\" no sentido de \"tornar\" aparece com objeto direto e predicativo do objeto (\"fez todos iguais\"). Há também o objeto direto preposicionado, em que o complemento direto é introduzido por preposição, por exemplo com pronomes ou com \"a todos\". Para classificar o termo, reescreva a frase em ordem direta e veja que função cabe a cada termo.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-13",
+   "topico": "Termos da oração",
+   "enunciado": "No primeiro período, o segmento “do alheio” funciona como adjunto adnominal, entendendo-se do texto que ao “alheio”, ou seja, ao outro, ao estranho, cabe a ação de restituição para a própria salvação.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'a restituição do alheio', 'alheio' é substantivo que significa 'o que pertence a outrem', e 'do alheio' indica o que é restituído: é complemento nominal (valor paciente) de 'restituição', não adjunto adnominal. O sentido também está errado: quem deve restituir são os que tomaram o alheio, inclusive reis e príncipes ('obriga aos súditos e particulares, senão também aos cetros e às coroas'), e não 'o outro'.",
+   "conteudo_anterior": "Complemento nominal completa o sentido de um nome abstrato (substantivo, adjetivo ou advérbio) e tem valor passivo (\"a restituição do alheio\" = o alheio é restituído). Adjunto adnominal tem valor ativo ou caracterizador. Para distinguir, veja se o termo preposicionado é o paciente da ação expressa pelo substantivo (complemento nominal) ou se indica agente, posse ou qualidade (adjunto).",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-14",
+   "topico": "Pontuação",
+   "enunciado": "No quarto período, a supressão das vírgulas que isolam a oração “que os fez maiores que os outros” prejudicaria a coerência das ideias que sustentam o texto, baseadas na fé católica.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'porque Deus, que os fez maiores que os outros, é maior que eles', as vírgulas marcam uma oração adjetiva explicativa, que acrescenta um atributo de Deus, único. Sem as vírgulas, a oração passaria a restritiva e sugeriria que há vários deuses, dos quais se destaca aquele que fez os reis maiores. Isso contraria o monoteísmo da fé católica que sustenta o sermão, e o item está certo.",
+   "conteudo_anterior": "Oração adjetiva explicativa vem entre vírgulas e acrescenta uma informação sobre o antecedente, que já é bem definido, enquanto a restritiva, sem vírgulas, delimita o antecedente dentre vários. Tirar as vírgulas transforma a explicativa em restritiva, e o sentido muda. Para um antecedente único, como Deus, o texto pode trazer implicações conforme a doutrina em que se baseia.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-15",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "No texto, é evidente a concepção de que o poder real se justificava pelo direito divino dos reis.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Vieira afirma que a lei divina obriga os reis 'porque Deus, que os fez maiores que os outros, é maior que eles'. A superioridade dos reis é apresentada como obra de Deus, o que expressa a concepção do direito divino dos reis, ainda que o pregador a use para lembrar que os reis também estão sujeitos à lei de Deus. O item está certo.",
+   "conteudo_anterior": "Direito divino dos reis é a teoria política segundo a qual o poder dos monarcas tem origem em Deus e deve obediência só a Ele, o que legitima o poder real. Em interpretação, procure no texto como o autor explica a superioridade dos reis e a quem ela é atribuída. O texto é um sermão do padre Antônio Vieira, do século XVII.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-16",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "No trecho “se os príncipes tomarem por violência o que se lhes não deve, é rapina e latrocínio” (penúltimo período), a estrutura sintática “o que se lhes não deve” corresponde a o que não lhes é devido.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'o que se lhes não deve', 'se' é pronome apassivador (voz passiva sintética: 'o que não é devido'), 'lhes' é o complemento indireto (a eles, os príncipes) e a negação está intercalada, como no português clássico. Passando para a voz passiva analítica e para a ordem atual, obtém-se 'o que não lhes é devido', com o mesmo sentido. O item está certo.",
+   "conteudo_anterior": "Em português clássico, os pronomes oblíquos podiam ficar longe do verbo, separados por palavras como a negação (\"se lhes não deve\" = \"não lhes é devido\"). O \"se\" com verbo transitivo direto é pronome apassivador (voz passiva sintética), e \"lhes\" é complemento indireto. Para avaliar uma reescrita, passe a construção para a ordem atual e a voz passiva analítica e compare o sentido.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-17",
+   "topico": "Termos da oração",
+   "enunciado": "No quarto período, o termo “maiores”, em “que os fez maiores”, é uma qualificação atribuída a “os”, forma pronominal cujo referente é “reis”, no trecho “obriga aos reis”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No período, 'enquanto lei divina, também os obriga, porque Deus, que os fez maiores que os outros, é maior que eles', o pronome 'os' retoma 'reis' ('obriga aos reis'). Em 'que os fez maiores', 'maiores' é predicativo do objeto, ou seja, uma qualidade atribuída a 'os'. O item está certo.",
+   "conteudo_anterior": "O pronome oblíquo \"os\" retoma um termo mencionado antes e funciona como objeto direto. O adjetivo \"maiores\" pode ser predicativo do objeto, caracterizando-o. Para analisar, identifique a quem o pronome \"os\" se refere no texto e que termo caracteriza esse referente na oração em questão.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-18",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No segmento “Enquanto lei natural” (quarto período), o termo “Enquanto” expressa circunstância de tempo concomitante.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Enquanto lei natural, obriga aos reis... e enquanto lei divina, também os obriga', 'enquanto' não marca tempo: equivale a 'na condição de', 'como', indicando sob que aspecto a lei da restituição é considerada. Não há ideia de simultaneidade temporal, que 'enquanto' teria em 'enquanto ele dormia'. O item está errado.",
+   "conteudo_anterior": "A palavra \"enquanto\" pode ter vários valores: tempo (simultaneidade, \"enquanto estudava, ouvia música\"), proporção, contraste (\"ele é rico, enquanto ela é pobre\") ou o de \"na qualidade de\", \"como\", em construções como \"enquanto professor\". Para decidir, tente substituir por \"durante o tempo em que\" e por \"na condição de\" e veja qual preserva o sentido do trecho.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-19",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Pela construção dos sentidos do trecho “Respondo (diz S. Tomás) que, se os príncipes tiram dos súbditos o que segundo justiça lhes é devido para conservação do bem comum, ainda que o executem com violência, não é rapina ou roubo” (antepenúltimo período), é correto concluir que o termo “lhes” remete a “príncipes”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "São Tomás distingue o que os príncipes tiram dos súditos 'o que segundo justiça lhes é devido para conservação do bem comum' (não é roubo) do que tomam 'o que se lhes não deve' (é rapina). O que é devido, segundo a justiça, é devido aos príncipes, como tributo para o bem comum; logo, 'lhes' remete a 'príncipes'. O item está certo.",
+   "conteudo_anterior": "Em interpretação de textos argumentativos antigos, é preciso entender o raciocínio: o autor cita uma autoridade (S. Tomás) para distinguir duas situações e extrair um princípio. Pronomes como \"lhes\" retomam os termos anteriores, e orações com \"ainda que\" indicam concessão. Reconstitua o argumento e verifique a que se refere cada pronome e que condição torna a ação legítima ou ilegítima.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TCU_25_AUFC-E853346980B6093207C3ECF8630F11E71C8F39D74F9D7881E2AB5DE760FB5366-20",
+   "topico": "Pontuação",
+   "enunciado": "No sexto período do texto, o trecho introduzido pelo sinal de dois-pontos empregado após o vocábulo “autoridade” consiste na explicitação do termo que está elíptico em “o de maior autoridade”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O termo elíptico em 'o de maior autoridade' é 'doutor' ('o doutor de maior autoridade'), já recuperável pelo contexto. Os dois-pontos depois de 'autoridade' introduzem o conteúdo do argumento anunciado em 'argumenta assim São Tomás': a definição de rapina e o raciocínio sobre os príncipes. Não explicitam o termo elíptico, por isso o item está errado.",
+   "conteudo_anterior": "Os dois-pontos introduzem enumeração, explicação, citação ou esclarecimento do que foi dito antes. Elipse é a omissão de um termo facilmente recuperável pelo contexto. Para analisar o item, identifique qual termo está omitido em \"o de maior autoridade\" e o que o trecho depois dos dois-pontos acrescenta.",
+   "texto": "t2"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto mostra evasivas utilizadas por europeus para legitimar a apropriação colonial de terras indígenas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto mostra que a apropriação das terras começava com 'alguma alegação genérica' de que os povos viviam em estado de natureza, apoiada na ideia de que não trabalhavam, e que o estereótipo do nativo indolente foi usado 'como pretexto'. Essas alegações são evasivas, isto é, subterfúgios usados pelos europeus para legitimar a apropriação. O item está certo.",
+   "conteudo_anterior": "Em interpretação, evasivas são justificativas vagas usadas para encobrir intenções. O texto trata da apropriação de terras por colonizadores europeus e dos argumentos usados para legitimá-la. Verifique no texto o tipo de justificativa citada no início do argumento, a quem o texto a atribui e como os autores a descrevem.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O texto informa que, antes da chegada dos europeus, as populações nativas dos territórios colonizados não trabalhavam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto não informa que os nativos não trabalhavam: apresenta essa ideia como premissa usada pelos colonizadores ('tinha como premissa a ideia de que os habitantes daquelas terras não trabalhavam') e como estereótipo que servia de pretexto. Diz ainda que eles usavam a terra para atender às suas necessidades, o que já é uma forma de trabalho. O item atribui ao texto a visão que ele critica e está errado.",
+   "conteudo_anterior": "Em compreensão, é preciso diferenciar o que o texto informa como fato do que ele apresenta como argumento ou premissa de outras pessoas. Verbos de atribuição, como \"segundo\", \"tinha como premissa\" e \"alegava\", indicam que a ideia pertence a quem a disse. Confira, no trecho, se a ideia é afirmada pelos autores ou atribuída aos colonizadores.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O emprego do adjetivo “preguiçosos” (penúltimo período do primeiro parágrafo) revela uma opinião preconceituosa dos autores do texto a respeito das populações nativas colonizadas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O período 'Os nativos preguiçosos, segundo os discípulos de Locke, não faziam isso' atribui expressamente a qualificação aos lockianos. Os autores reproduzem essa visão para criticá-la, como mostra o restante do texto, que trata o 'estereótipo do nativo indolente' como pretexto. O adjetivo não revela preconceito dos autores, e o item está errado.",
+   "conteudo_anterior": "Em textos com discurso indireto, é preciso identificar quem emite o julgamento. Expressões como \"segundo os discípulos de Locke\" atribuem a opinião a terceiros, e o autor pode reproduzi-la para criticá-la. Para saber se o adjetivo revela a opinião dos autores, verifique se o texto atribui a qualificação a alguém e como o contexto trata essa visão.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-4",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "O trecho ‘são eles que violam o direito natural e podem ser punidos ou ‘destruídos’ como animais selvagens’, no penúltimo período do segundo parágrafo, exprime a perspectiva de James Tully.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Tully 'aponta as implicações históricas desse pensamento', isto é, do pensamento lockiano usado pelos colonizadores. O trecho sobre os aborígenes que 'violam o direito natural' e podem ser 'destruídos' reproduz a lógica dos colonizadores, e a ironia de 'tinham erroneamente pensado serem seus' mostra que Tully não a endossa. O item atribui a Tully uma perspectiva que ele critica e está errado.",
+   "conteudo_anterior": "Em textos que reportam diferentes pontos de vista, é preciso identificar a voz a que cada afirmação pertence. Autores que descrevem o pensamento de outros, de seus adeptos ou dos colonizadores, e comentadores como Tully, que analisam essas teorias, ocupam posições distintas. Verifique se o trecho expressa a perspectiva do estudioso ou a do pensamento por ele analisado.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-5",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que seus autores corroboram a explicação de James Tully acerca do direito de propriedade aplicado às terras colonizadas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os autores apresentam Tully como 'uma autoridade em direitos indígenas' e usam sua análise para mostrar as consequências do pensamento lockiano. Em seguida, continuam no mesmo sentido ('Da mesma forma, o estereótipo do nativo indolente... foi utilizado... como pretexto'). Isso permite inferir que corroboram a explicação de Tully, e o item está certo.",
+   "conteudo_anterior": "Inferir a posição dos autores exige observar como eles apresentam as fontes que citam: o uso de expressões como \"autoridade em direitos indígenas\" e de conectores aditivos (\"da mesma forma\") revela adesão ou distanciamento. Para julgar o item, observe como o texto introduz Tully e se os autores continuam o raciocínio dele ou o contestam.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-6",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Infere-se do primeiro parágrafo, especialmente por causa do emprego da forma verbal “defendia” (terceiro período), que John Locke desistiu de defender os direitos de propriedade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'o Segundo tratado sobre o governo (1690), de John Locke, em que o autor defendia que os direitos de propriedade decorrem necessariamente do trabalho', o pretérito imperfeito apenas situa no passado a tese sustentada na obra de 1690. Nada no texto indica que Locke tenha abandonado essa posição; o imperfeito não expressa desistência. O item está errado.",
+   "conteudo_anterior": "O pretérito imperfeito do indicativo (\"defendia\") situa uma ação no passado, de duração ou habitual, sem indicar que ela terminou ou foi abandonada. Para saber se o autor desistiu de uma ideia, é preciso haver no texto indicação explícita de mudança de posição. Em textos acadêmicos, o imperfeito é muito usado para apresentar ideias de obras passadas.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-7",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No primeiro período do primeiro parágrafo, a forma pronominal “sua” tem como referente o termo “povos forrageadores”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho 'eram considerados parte da terra, mas sem nenhum direito a sua propriedade', o direito negado aos povos é o direito à propriedade da terra: 'sua' retoma 'terra'. Se remetesse a 'povos forrageadores', o trecho falaria da propriedade dos próprios povos, o que não faz sentido. O item está errado.",
+   "conteudo_anterior": "Pronomes possessivos de terceira pessoa (seu, sua) podem ser ambíguos e retomam o termo que faz sentido no contexto, nem sempre o mais próximo. Para determinar o referente de \"sua\", substitua pelo termo candidato e verifique a coerência: pergunte \"de quem ou de quê é a propriedade?\" e veja de que o texto trata.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-8",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No trecho ‘se os povos aborígenes tentam submeter os europeus a suas leis e costumes ou defender os territórios que durante milhares de anos tinham erroneamente pensado serem seus’ (segundo parágrafo), o vocábulo ‘que’ remete a ‘povos aborígenes’.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'defender os territórios que durante milhares de anos tinham erroneamente pensado serem seus', o pronome relativo 'que' retoma 'os territórios': os aborígenes pensavam que os territórios eram seus. 'Povos aborígenes' é o sujeito implícito de 'tinham pensado', não o antecedente do relativo. O item está errado.",
+   "conteudo_anterior": "O pronome relativo \"que\" retoma o antecedente imediatamente anterior, e é possível testá-lo reescrevendo a oração adjetiva com o antecedente no lugar do pronome. O relativo exerce função sintática dentro da oração que introduz (sujeito, objeto direto etc.). Verifique, no trecho, qual termo anterior seria o objeto de \"defender\" e qual seria o sujeito da oração adjetiva.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-9",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "A expressão “Da mesma forma”, no último período do segundo parágrafo, reforça a continuidade da argumentação do período anterior.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Da mesma forma' introduz um novo exemplo do mesmo tipo de uso ideológico: depois da ideia de terra 'vaga', o estereótipo do nativo indolente, também usado como pretexto para dominar. A expressão marca semelhança e adição, reforçando a continuidade da argumentação do período anterior. O item está certo.",
+   "conteudo_anterior": "\"Da mesma forma\" é locução adverbial de comparação e funciona como conectivo de adição ou continuidade: ela introduz um novo elemento que segue a mesma linha do anterior. Em outros casos, locuções como \"por outro lado\" ou \"ao contrário\" indicam oposição. Para saber o valor de \"da mesma forma\", verifique a relação entre os dois períodos que ela liga.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-10",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No segundo parágrafo, o sentido do vocábulo “nativos” (último período) abrange a ideia de “aborígenes” (primeiro período).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Aborígenes' designa os habitantes originários de um território, e o segundo parágrafo os menciona no contexto das terras colonizadas. No último período, 'povos nativos' se refere aos habitantes originários da Ásia, da África, da América Latina e da Oceania, sentido mais amplo que abrange os aborígenes. O item está certo.",
+   "conteudo_anterior": "Aborígene é o habitante originário de uma região, aquele que está ali desde os primórdios. Nativo é aquele que nasceu no lugar e é originário dele. Os dois termos pertencem ao mesmo campo semântico e podem ser empregados como sinônimos em contextos coloniais. Verifique, no texto, a quem se refere cada um dos termos.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-11",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "No primeiro período do segundo parágrafo, a palavra “implicações” tem o mesmo sentido de impertinências.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'aponta as implicações históricas desse pensamento', 'implicações' significa consequências, desdobramentos. 'Impertinências' são atitudes ou ditos inoportunos, descabidos ou insolentes. As palavras têm sentidos distintos, e o item está errado.",
+   "conteudo_anterior": "\"Implicação\" significa consequência, desdobramento ou o que decorre de algo (e também envolvimento em algo). \"Impertinência\" é atitude ou fala inconveniente, inoportuna. Outros termos próximos de \"implicação\" são \"repercussão\" e \"efeito\". Para avaliar a troca, confirme o sentido de cada palavra no contexto da frase.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-12",
+   "topico": "Termos da oração",
+   "enunciado": "No último período do segundo parágrafo, a oração “para obrigar os povos nativos ao trabalho” funciona como complemento do termo “pretexto”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'foi utilizado... como pretexto para obrigar os povos nativos ao trabalho', a oração reduzida de infinitivo especifica de que é o pretexto: completa o sentido do substantivo 'pretexto' (pretexto para alguma coisa). Por isso a banca a considera complemento desse termo, e o item está certo.",
+   "conteudo_anterior": "Complemento nominal completa o sentido de um substantivo, adjetivo ou advérbio, geralmente com preposição; pode ser uma oração subordinada substantiva completiva nominal. O substantivo \"pretexto\" é transitivo (pretexto para alguma coisa) e pede um complemento. Para saber a função da oração iniciada por \"para\", pergunte \"pretexto para quê?\" e veja se a oração completa o sentido do substantivo, ou se indica finalidade da ação verbal.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-13",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No último período do segundo parágrafo, o termo “europeus” concorda com “milhares”.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'milhares de conquistadores, administradores de latifúndios e funcionários coloniais europeus', o adjetivo 'europeus' qualifica os substantivos enumerados (os conquistadores, administradores e funcionários eram europeus), e não 'milhares', que é um numeral indicando quantidade. A forma coincide (masculino plural), mas a concordância se faz com os substantivos. O item está errado.",
+   "conteudo_anterior": "Adjetivos concordam em gênero e número com o substantivo que modificam. Quando um adjetivo qualifica vários substantivos enumerados, pode concordar com todos eles ou com o mais próximo. \"Milhares\" é substantivo coletivo numeral, que pode aparecer com \"de\" e um especificador no plural. Para verificar a concordância, identifique o termo qualificado por \"europeus\".",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-14",
+   "topico": "Crase",
+   "enunciado": "No trecho ‘os povos aborígenes tentam submeter os europeus a suas leis’ (segundo parágrafo), a inserção do sinal indicativo de crase no vocábulo ‘a’ resultaria em incorreção gramatical no texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'submeter os europeus a suas leis', o 'a' singular antecede um termo no plural ('suas leis'), o que mostra que é apenas preposição, sem artigo. Para haver crase seria preciso o artigo plural: 'às suas leis'. Acentuar o 'a' singular seria erro, por isso o item está certo.",
+   "conteudo_anterior": "A crase resulta da fusão da preposição \"a\" com o artigo definido feminino \"a(s)\". Ela exige que o termo seguinte seja feminino e admita artigo, e que a concordância entre a preposição \"a\" e o artigo seja possível: com palavra no plural, o artigo também seria plural (\"às\"). \"Submeter alguém a algo\" rege a preposição \"a\". Para decidir, observe o gênero e o número da palavra seguinte e se o possessivo admite artigo.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-15",
+   "topico": "Regência verbal e nominal",
+   "enunciado": "A substituição de “remonta ao” (terceiro período do primeiro parágrafo) por remonta o prejudicaria a correção gramatical e a coerência das ideias originais do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No sentido de ter origem em, datar de, o verbo 'remontar' rege a preposição 'a': 'Esse argumento remonta ao Segundo tratado'. Sem a preposição ('remonta o'), a construção fica incorreta e sem o sentido original, pois 'remontar' transitivo direto significa montar de novo ou elevar. O item está certo.",
+   "conteudo_anterior": "O verbo \"remontar\", no sentido de \"ter origem em\" ou \"datar de\", é transitivo indireto e rege a preposição \"a\" (\"remonta ao século XVII\"). Sem a preposição, o verbo adquire outro uso, o de \"elevar\" ou \"subir\" (remontar um navio, remontar a pipa) e muda o sentido. Em questões de regência, confira a transitividade do verbo em cada acepção.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-16",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical e a coerência das ideias do quarto período do primeiro parágrafo seriam preservadas caso ele fosse reescrito da seguinte maneira O sujeito “mistura seu trabalho” à terra quando a cultiva, e, assim, ela, em alguma medida, passa a ser uma parte dele.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O original diz 'Ao trabalhar a terra, o indivíduo \"mistura seu trabalho\" a ela; nesse sentido, a terra se torna, de certo modo, uma extensão do indivíduo'. A reescrita troca 'Ao trabalhar' por 'quando a cultiva', 'a ela' por 'à terra' (com crase correta), 'nesse sentido' por 'assim' e 'de certo modo... uma extensão do indivíduo' por 'em alguma medida, passa a ser uma parte dele'. A pontuação está correta e as ideias são preservadas, por isso o item está certo.",
+   "conteudo_anterior": "Em reescritas, a troca de oração reduzida de infinitivo por oração desenvolvida deve preservar as relações de sentido: \"Ao trabalhar\" tem valor temporal (quando trabalha), e o pronome \"ela\" retoma o termo anterior. A expressão \"em alguma medida\" é equivalente a \"de certo modo\". Verifique a regência de \"misturar\" e a correção da concordância e da pontuação na nova versão.",
+   "texto": "t3"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Infere-se do texto que circuitos cerebrais de uma pessoa que sabe ler funcionam de maneira diferente dos de uma pessoa que não desenvolveu esse aprendizado.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz que, ao ler, 'ativamos circuitos cerebrais' próprios da leitura, que o cérebro 'não nasce com um circuito projetado para a leitura' e que, 'quanto mais você lê, mais esse sistema molda o cérebro'. Se a leitura cria e molda circuitos que não são inatos, é legítimo inferir que o cérebro de quem sabe ler funciona de modo diferente do de quem não desenvolveu essa habilidade.",
+   "conteudo_anterior": "Questões de inferência pedem uma conclusão que decorre logicamente do que o texto afirma, ainda que não esteja escrita literalmente. A inferência válida precisa ter base nas informações do texto, sem acrescentar dados externos e sem extrapolar além do que foi dito. Para julgar, localize no texto os trechos que tratam do tema do item e veja se a conclusão proposta é consequência deles.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "De acordo com a pesquisadora mencionada no texto, a habilidade de leitura profunda deixará de existir, pois as pessoas estão desenvolvendo o hábito de se limitar a leituras fragmentadas e rápidas de textos online.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Wolf 'adverte que a habilidade de leitura profunda está sob risco' por causa de hábitos como 'passar os olhos' em textos online. Estar sob risco é uma ameaça, não uma previsão categórica de desaparecimento. O item extrapola ao afirmar que a habilidade 'deixará de existir'.",
+   "conteudo_anterior": "Nas questões de interpretação, a banca compara o item com o que o texto diz de fato, atentando para a força das formulações. Palavras como risco, ameaça, possibilidade e probabilidade expressam graus diferentes de certeza, e a mudança de grau altera o sentido do que foi dito. Extrapolar o texto, transformando hipótese em certeza, é um dos tipos de erro de interpretação cobrados.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-3",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Segundo o texto, o ato de ler possibilita que áreas cerebrais em desuso voltem a ser utilizadas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto afirma que os ancestrais 'reciclaram' para a leitura circuitos 'antes usados para o reconhecimento de objetos', ou seja, circuitos em uso foram reaproveitados para nova função. Em nenhum momento diz que a leitura faz áreas cerebrais em desuso voltarem a funcionar. O item atribui ao texto uma ideia que ele não contém.",
+   "conteudo_anterior": "Em interpretação de texto, atribuir ao autor uma ideia só é correto quando ela aparece no texto de forma explícita ou pode ser extraída dele por inferência segura. Mencionar um tema ou um fenômeno não equivale a afirmar uma relação específica entre ele e outro. Por isso é preciso identificar exatamente o que o texto diz sobre o assunto antes de aceitar a paráfrase do item.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-4",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No início do primeiro parágrafo, a expressão “No momento em que” poderia ser substituída por Na medida que, sem prejuízo da correção gramatical e da coerência das ideias do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'No momento em que' tem valor temporal. 'Na medida que' não é forma aceita pela norma-padrão, que exige 'na medida em que', locução de valor causal ou proporcional, ou 'à medida que', de valor proporcional. A troca, portanto, prejudica a correção e altera a relação de sentido, por isso o item está errado.",
+   "conteudo_anterior": "As locuções conjuntivas de tempo, causa e proporção são formas fixas, e cada uma tem regência própria. 'No momento em que' e 'quando' indicam tempo. 'Na medida em que' tem valor causal ou proporcional, e 'à medida que' tem valor proporcional. A norma-padrão registra 'na medida em que' e 'à medida que', e a troca de conectivos só é possível se mantiver a correção e a relação de sentido.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-5",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "No final do primeiro parágrafo, o trecho “e criou algo que não existia quando a nossa espécie surgiu” poderia ser reescrito, sem alteração do sentido do texto e sem prejuízo da sua correção gramatical, da seguinte forma: e quando a nossa espécie surgiu, criou algo que não existia.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No original, 'quando a nossa espécie surgiu' se liga a 'não existia': a leitura criou algo que não existia no surgimento da espécie. Na reescrita 'e quando a nossa espécie surgiu, criou algo que não existia', a oração temporal passa a modificar 'criou', sugerindo que a criação ocorreu no surgimento da espécie. O sentido muda, por isso o item está errado.",
+   "conteudo_anterior": "Na reescrita de frases, a mudança de posição de uma oração pode alterar a que termo ela se liga e, com isso, o sentido da frase. Uma oração adverbial ou adjetiva se relaciona com o verbo ou o substantivo ao qual está próxima, de modo que deslocá-la pode redirecionar a modificação. Uma reescrita só é válida se preservar as relações entre os termos e a correção gramatical.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-6",
+   "topico": "Conectivos e relações de sentido",
+   "enunciado": "No segundo parágrafo, as conjunções ‘Mas’ (segundo período) e ‘E’ (terceiro período) são intercambiáveis, de forma que a substituição de uma pela outra, embora alterasse o sentido do texto, não prejudicaria nem a sua correção gramatical nem a coerência das suas ideias.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Mas não é, nem um pouco' contrapõe a crença de que o domínio da escrita é natural; trocar por 'E não é' eliminaria a oposição e deixaria a fala contraditória. Já 'E, quanto mais você lê' acrescenta informação à fala anterior; trocar por 'Mas' criaria uma oposição inexistente. A troca compromete a coerência, por isso o item está errado.",
+   "conteudo_anterior": "As conjunções coordenativas expressam relações distintas: aditivas (e, nem) somam informações, e adversativas (mas, porém, contudo) opõem ideias. Trocar uma conjunção por outra muda a relação lógica entre as orações e pode torná-las contraditórias ou incoerentes, ainda que a frase continue gramatical. Para avaliar uma substituição, identifique a relação que cada conectivo estabelece no contexto.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-7",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "No terceiro período do segundo parágrafo, o pronome ‘você’ faz referência à coletividade, de maneira geral, ou, ainda, a um indivíduo inespecífico.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'quanto mais você lê, mais esse sistema molda o cérebro', Wolf não se dirige a um interlocutor determinado: 'você' tem valor genérico, equivalente a 'qualquer pessoa' ou 'a gente'. Refere-se, portanto, às pessoas em geral ou a um indivíduo qualquer, como diz o item.",
+   "conteudo_anterior": "O pronome 'você' pode ter referência determinada, quando se dirige a um interlocutor específico, ou valor genérico (indeterminado), equivalendo a 'a gente', 'qualquer pessoa' ou 'todos'. O contexto mostra qual dos usos ocorre: em afirmações de caráter geral, sem interlocutor identificado, o pronome tende a ter sentido genérico. Na coesão referencial, é preciso verificar a quem ou a que o termo remete.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-8",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A forma verbal “adverte” (primeiro período do terceiro parágrafo) poderia ser substituída por ensina, mantendo-se a correção gramatical e os sentidos originais do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Wolf, no entanto, adverte que a habilidade de leitura profunda está sob risco', 'adverte' significa alerta, chama a atenção para um perigo. 'Ensina' perderia esse valor de alerta, apresentando a ideia como simples transmissão de conhecimento. O sentido original não se mantém, por isso o item está errado.",
+   "conteudo_anterior": "Na substituição de verbos, o que importa é o sentido que a palavra tem no contexto. Verbos de dizer e de pensar têm nuances distintas: 'advertir' significa alertar, chamar a atenção para um perigo, enquanto 'ensinar' significa transmitir conhecimento. Sinônimos só são intercambiáveis quando mantêm o valor semântico e a regência exigida pela construção original.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-9",
+   "topico": "Pronomes e coesão referencial",
+   "enunciado": "Entende-se da leitura do texto que o “processo” mencionado no primeiro período do quarto parágrafo é o processo de mudança dos circuitos cerebrais que possibilitou ao ser humano a capacidade de ler.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'O processo' retoma o que vinha sendo discutido nos parágrafos anteriores: o cérebro não nasce com circuito para a leitura, que teve de ser desenvolvido ao longo de milhares de anos. O quarto parágrafo situa o início desse processo nos sumérios, por volta de 3300 a.C., e o quinto descreve a mudança cerebral que a decifração de símbolos exigiu. Logo, trata-se do processo de mudança dos circuitos cerebrais que permitiu ler.",
+   "conteudo_anterior": "Na coesão referencial, substantivos como 'processo' podem funcionar como retomada de ideias já expostas, resumindo um conjunto de informações dos parágrafos anteriores (anáfora). Para identificar a que o termo se refere, deve-se examinar o que vinha sendo tratado antes dele e o que o parágrafo seguinte desenvolve. A referência correta é a que se sustenta no encadeamento do texto.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-10",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "A correção gramatical do texto seria mantida caso se substituísse “existam” (segundo período do quarto parágrafo) por hajam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'embora existam debates', 'existir' é pessoal e concorda com o sujeito 'debates'. 'Haver' com sentido de existir é impessoal e fica na 3ª pessoa do singular: 'embora haja debates'. A forma 'hajam' fere a norma-padrão, por isso o item está errado.",
+   "conteudo_anterior": "O verbo 'existir' é pessoal e concorda em número e pessoa com seu sujeito: existe um debate, existem debates. O verbo 'haver' no sentido de existir ou ocorrer é impessoal, ficando sempre na 3ª pessoa do singular: há debates, havia dúvidas, haja debates. Por ser impessoal, 'haver' não concorda com o termo que o acompanha, ao contrário de seus sinônimos pessoais.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-12",
+   "topico": "Tempos e modos verbais",
+   "enunciado": "Estaria mantida a coerência das ideias do texto caso a forma verbal ‘reciclaram’ (último período do quinto parágrafo) fosse substituída pela locução tenham reciclado.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'os cientistas acreditam que os nossos ancestrais reciclaram', o verbo 'acreditar' admite na oração subordinada tanto o indicativo quanto o subjuntivo. 'Acreditam que os nossos ancestrais tenham reciclado' mantém o fato no passado e apenas reforça seu caráter de hipótese, sem prejuízo da coerência. Por isso o item está certo.",
+   "conteudo_anterior": "O verbo que introduz a oração subordinada determina o modo do verbo dela. Verbos como 'acreditar' admitem indicativo, quando expressam certeza, ou subjuntivo, quando expressam dúvida ou hipótese. O pretérito perfeito composto do subjuntivo ('tenham reciclado') indica ação concluída e se forma com o presente do subjuntivo de 'ter' mais o particípio. A troca de tempo ou modo é aceitável quando preserva a correção e o sentido global do trecho.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-13",
+   "topico": "Semântica e significação das palavras",
+   "enunciado": "A correção gramatical do texto e o seu sentido original seriam mantidos caso o vocábulo “aleatórios” (primeiro período do último parágrafo) fosse substituído pela expressão sem sentido.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No trecho 'alguns deles com significado e outros aleatórios, que não significavam nada em particular', 'aleatórios' qualifica caracteres dispostos ao acaso, sem critério. 'Sem sentido' descreve a ausência de significado, que o texto já expressa na oração 'que não significavam nada em particular'; a troca altera a caracterização dos caracteres e torna a oração seguinte redundante. Para a banca, o sentido original não se mantém, por isso o item está errado.",
+   "conteudo_anterior": "'Aleatório' significa o que depende do acaso, sem ordem ou critério definido. 'Sem sentido' indica ausência de significado, e os dois termos nem sempre são sinônimos perfeitos no contexto. Na substituição de palavras, é preciso verificar se o novo termo mantém o sentido original e se não gera redundância, mudança de ênfase ou perda de informação.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-14",
+   "topico": "Termos da oração",
+   "enunciado": "No segundo período do último parágrafo, a expressão “áreas muito mais amplas da visão” integra o sujeito da oração expressa pela forma verbal “ativavam-se”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'ativavam-se áreas muito mais amplas da visão e também células específicas', o 'se' é partícula apassivadora: equivale a 'áreas... e células... eram ativadas'. O sujeito é composto e posposto, e 'áreas muito mais amplas da visão' é um de seus núcleos, por isso o verbo está no plural. O item está certo.",
+   "conteudo_anterior": "A partícula 'se' pode ser pronome apassivador ou índice de indeterminação do sujeito. Na voz passiva sintética, o verbo transitivo direto se junta ao 'se' e concorda com o sujeito paciente: vendem-se casas equivale a casas são vendidas. O sujeito pode vir posposto ao verbo e ser composto, e para identificá-lo basta transpor a frase para a voz passiva analítica.",
+   "texto": "t4"
+  },
+  {
+   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-11",
+   "topico": "Ortografia e acentuação",
+   "enunciado": "A eliminação do acento gráfico na palavra “hieróglifos” (final do quarto parágrafo) não geraria incorreção no texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "'Hieróglifo' admite duas pronúncias registradas no VOLP: a proparoxítona 'hieróglifo', que leva acento, e a paroxítona 'hieroglifo', terminada em -o e por isso sem acento. Retirar o acento resulta na variante 'hieroglifos', também correta, por isso o item está certo.",
+   "conteudo_anterior": "A acentuação segue o padrão de tonicidade e da terminação da palavra, e o Vocabulário Ortográfico da Língua Portuguesa (VOLP) registra palavras com mais de uma pronúncia aceita. Quando a sílaba tônica varia, a grafia e o acento também variam: proparoxítonas são sempre acentuadas, enquanto paroxítonas terminadas em -o não recebem acento. Algumas palavras de origem grega admitem duas pronúncias registradas, com grafias e acentuação diferentes.",
+   "texto": "t5"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-1",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Para o autor do texto, há muito tempo o mundo encontra-se em uma guerra cuja intensidade aumenta a cada ciclo histórico e cujos efeitos já estão bem divulgados.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O último parágrafo afirma: 'Convivemos com a guerra secreta há muito tempo, embora de forma não perceptível, e, a cada ciclo histórico, com maior intensidade'. A primeira parte do item (guerra antiga, de intensidade crescente) confere, mas dizer que seus efeitos 'já estão bem divulgados' contraria o caráter 'não perceptível' e o fato de ela ocorrer 'nas sombras'. Por isso o item está errado.",
+   "conteudo_anterior": "Em interpretação de texto, uma paráfrase só é fiel quando cada informação atribuída ao autor tem respaldo no que foi escrito. Ao reformular, é possível alterar sem querer elementos como tempo, intensidade, abrangência ou o grau de conhecimento público de um fenômeno. A leitura deve se apoiar no que o texto afirma, evitando completá-lo com ideias próprias.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-2",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que a guerra secreta é o mais complexo dos conflitos porque é um jogo estratégico de poder, de interesses e de influência que se desenvolve em um espaço específico: nos bastidores do poder político internacional, onde governos semeiam inverdades e encenam acordos sem validade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que a guerra secreta 'Trata-se do mais complexo dos conflitos, pois ocorre nas sombras, nos bastidores do poder, identificando propagandas enganosas, desinformação, e celebrando acordos' que não serão cumpridos. O item muda a causa e os agentes: atribui a governos a ação de semear inverdades, quando o texto fala em identificar propaganda enganosa, e restringe o conflito ao 'poder político internacional', ao passo que o texto o situa entre agências ou serviços secretos. Por isso está errado.",
+   "conteudo_anterior": "Itens de 'depreensão' pedem que se verifique se a ideia atribuída ao texto corresponde ao que foi dito, incluindo causas, agentes e circunstâncias. Uma paráfrase pode manter o assunto e, ao mesmo tempo, alterar quem pratica a ação, o que a motiva ou como ela se dá. É preciso distinguir o que o texto afirma sobre um fenômeno do que atribui a determinados sujeitos.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-3",
+   "topico": "Colocação pronominal",
+   "enunciado": "A próclise observada em “se multiplicam” (R.7) e “se desenvolve” (R.14) é opcional, de modo que o emprego da ênclise nesses dois casos também seria correto — multiplicam-se e desenvolve-se, respectivamente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'crescem e se multiplicam' (R.7) e 'Essa modalidade de guerra se desenvolve' (R.14), não há palavra atrativa antes do pronome: a conjunção coordenativa 'e' e o sujeito expresso não obrigam a próclise. Também não há verbo iniciando oração, que imporia a ênclise. Assim, 'multiplicam-se' e 'desenvolve-se' também seriam corretos, e o item está certo.",
+   "conteudo_anterior": "Na colocação pronominal, a próclise é obrigatória diante de palavras atrativas, como negações, pronomes relativos e indefinidos, conjunções subordinativas e advérbios sem pausa. A ênclise é a regra quando o verbo inicia a oração, e a mesóclise ocorre com futuro do presente ou do pretérito. Fora dessas situações, a posição do pronome átono em relação ao verbo é facultativa, e a conjunção coordenativa 'e' não é palavra atrativa.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-4",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Os vocábulos “é” (R.10) e “que” (R.12) poderiam ser suprimidos, sem prejuízo para a correção gramatical do texto, visto que constituem expressão de realce sem função sintática no período em que se inserem.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'E é esse processo de identificação de ameaças, a busca por informações e dados, que pretende detectar intenções dissimuladas', o par 'é... que' apenas realça o sujeito, sem função sintática. Retirando-o, tem-se 'E esse processo de identificação de ameaças, a busca por informações e dados, pretende detectar...', período correto. O item está certo.",
+   "conteudo_anterior": "A expressão de realce 'é que' (ou 'é... que') é um recurso de ênfase que pode ser retirado sem alterar a estrutura sintática da oração, pois não exerce função de termo. Em geral, ela destaca um elemento da frase, como o sujeito ou um adjunto. Para saber se o período continua correto sem o realce, basta ler a frase omitindo essas palavras e verificar a concordância e a regência.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-5",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No trecho “poder e influência globais” (R.10), a palavra “globais” apresenta flexão de plural porque caracteriza tanto “poder” quanto “influência” e, nesse caso, seria gramaticalmente incorreto seu emprego no singular — poder e influência global.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Adjetivo posposto a dois substantivos pode ir ao plural (masculino, se houver gêneros diferentes), referindo-se a ambos, ou concordar com o mais próximo. Assim, 'poder e influência global' seria gramaticalmente aceitável, o que tornaria errada a segunda parte do item. O provável motivo da anulação é a ambiguidade: no singular, 'global' poderia ser lido como referindo-se só a 'influência', o que altera o sentido, e a redação do item mistura correção gramatical com essa mudança de sentido.",
+   "conteudo_anterior": "Quando um adjetivo se refere a dois ou mais substantivos, a concordância admite mais de uma solução. Se o adjetivo vem depois dos substantivos, pode ir ao plural, no masculino se houver gêneros diferentes, ou concordar com o substantivo mais próximo. Se vem antes, concorda com o mais próximo. A banca avalia se a construção respeita essas possibilidades da norma-padrão.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB1_01-6",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical e os sentidos do texto seriam preservados caso seu primeiro parágrafo fosse desmembrado em dois períodos da seguinte forma: A busca de dados e informações, e a interpretação do significado destes, tratam-se do que hoje se conhece pelo nome de inteligência. Mais ou menos, conforme a época, essa atividade sempre teve papel predominante na história humana, sobretudo na de política internacional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na reescrita, 'A busca de dados e informações, e a interpretação do significado destes, tratam-se do que hoje se conhece...' é incorreta: 'tratar-se de' é expressão impessoal, sem sujeito, sempre na 3ª pessoa do singular. Além disso, há vírgula indevida separando o segundo núcleo do sujeito, e 'Mais ou menos' não equivale a 'em maior ou menor grau'. Por isso o item está errado.",
+   "conteudo_anterior": "Na reescrita com desmembramento de períodos, é preciso conferir concordância, pontuação e preservação de sentido. 'Tratar-se de' é verbo impessoal (índice de indeterminação do sujeito) e fica sempre na 3ª pessoa do singular. A vírgula não separa partes do sujeito da própria oração, e locuções como 'mais ou menos' têm sentido próprio, diferente de 'em maior ou menor grau', o que pode alterar o sentido original.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-11",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Depreende-se do texto que a guerra secreta é o mais complexo dos conflitos porque é um jogo estratégico de poder, de interesses e de influência que se desenvolve em um espaço específico: nos bastidores do poder político internacional, onde governos semeiam inverdades e encenam acordos sem validade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz que a guerra secreta 'Trata-se do mais complexo dos conflitos, pois ocorre nas sombras, nos bastidores do poder, identificando propagandas enganosas, desinformação, e celebrando acordos' que não serão cumpridos. O item muda a causa e os agentes: atribui a governos a ação de semear inverdades, quando o texto fala em identificar propaganda enganosa, e restringe o conflito ao 'poder político internacional', ao passo que o texto o situa entre agências ou serviços secretos. Por isso está errado.",
+   "conteudo_anterior": "Itens de 'depreensão' pedem que se verifique se a ideia atribuída ao texto corresponde ao que foi dito, incluindo causas, agentes e circunstâncias. Uma paráfrase pode manter o assunto e, ao mesmo tempo, alterar quem pratica a ação, o que a motiva ou como ela se dá. É preciso distinguir o que o texto afirma sobre um fenômeno do que atribui a determinados sujeitos.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-12",
+   "topico": "Colocação pronominal",
+   "enunciado": "A próclise observada em “se multiplicam” (R.7) e “se desenvolve” (R.14) é opcional, de modo que o emprego da ênclise nesses dois casos também seria correto — multiplicam-se e desenvolve-se, respectivamente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'crescem e se multiplicam' (R.7) e 'Essa modalidade de guerra se desenvolve' (R.14), não há palavra atrativa antes do pronome: a conjunção coordenativa 'e' e o sujeito expresso não obrigam a próclise. Também não há verbo iniciando oração, que imporia a ênclise. Assim, 'multiplicam-se' e 'desenvolve-se' também seriam corretos, e o item está certo.",
+   "conteudo_anterior": "Na colocação pronominal, a próclise é obrigatória diante de palavras atrativas, como negações, pronomes relativos e indefinidos, conjunções subordinativas e advérbios sem pausa. A ênclise é a regra quando o verbo inicia a oração, e a mesóclise ocorre com futuro do presente ou do pretérito. Fora dessas situações, a posição do pronome átono em relação ao verbo é facultativa, e a conjunção coordenativa 'e' não é palavra atrativa.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-13",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "Os vocábulos “é” (R.10) e “que” (R.12) poderiam ser suprimidos, sem prejuízo para a correção gramatical do texto, visto que constituem expressão de realce sem função sintática no período em que se inserem.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'E é esse processo de identificação de ameaças, a busca por informações e dados, que pretende detectar intenções dissimuladas', o par 'é... que' apenas realça o sujeito, sem função sintática. Retirando-o, tem-se 'E esse processo de identificação de ameaças, a busca por informações e dados, pretende detectar...', período correto. O item está certo.",
+   "conteudo_anterior": "A expressão de realce 'é que' (ou 'é... que') é um recurso de ênfase que pode ser retirado sem alterar a estrutura sintática da oração, pois não exerce função de termo. Em geral, ela destaca um elemento da frase, como o sujeito ou um adjunto. Para saber se o período continua correto sem o realce, basta ler a frase omitindo essas palavras e verificar a concordância e a regência.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-14",
+   "topico": "Concordância verbal e nominal",
+   "enunciado": "No trecho “poder e influência globais” (R.10), a palavra “globais” apresenta flexão de plural porque caracteriza tanto “poder” quanto “influência” e, nesse caso, seria gramaticalmente incorreto seu emprego no singular — poder e influência global.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Adjetivo posposto a dois substantivos pode ir ao plural (masculino, se houver gêneros diferentes), referindo-se a ambos, ou concordar com o mais próximo. Assim, 'poder e influência global' seria gramaticalmente aceitável, o que tornaria errada a segunda parte do item. O provável motivo da anulação é a ambiguidade: no singular, 'global' poderia ser lido como referindo-se só a 'influência', o que altera o sentido, e a redação do item mistura correção gramatical com essa mudança de sentido.",
+   "conteudo_anterior": "Quando um adjetivo se refere a dois ou mais substantivos, a concordância admite mais de uma solução. Se o adjetivo vem depois dos substantivos, pode ir ao plural, no masculino se houver gêneros diferentes, ou concordar com o substantivo mais próximo. Se vem antes, concorda com o mais próximo. A banca avalia se a construção respeita essas possibilidades da norma-padrão.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-15",
+   "topico": "Reescrita de frases (correção e sentido)",
+   "enunciado": "A correção gramatical e os sentidos do texto seriam preservados caso seu primeiro parágrafo fosse desmembrado em dois períodos da seguinte forma: A busca de dados e informações, e a interpretação do significado destes, tratam-se do que hoje se conhece pelo nome de inteligência. Mais ou menos, conforme a época, essa atividade sempre teve papel predominante na história humana, sobretudo na de política internacional.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na reescrita, 'A busca de dados e informações, e a interpretação do significado destes, tratam-se do que hoje se conhece...' é incorreta: 'tratar-se de' é expressão impessoal, sem sujeito, sempre na 3ª pessoa do singular. Além disso, há vírgula indevida separando o segundo núcleo do sujeito, e 'Mais ou menos' não equivale a 'em maior ou menor grau'. Por isso o item está errado.",
+   "conteudo_anterior": "Na reescrita com desmembramento de períodos, é preciso conferir concordância, pontuação e preservação de sentido. 'Tratar-se de' é verbo impessoal (índice de indeterminação do sujeito) e fica sempre na 3ª pessoa do singular. A vírgula não separa partes do sujeito da própria oração, e locuções como 'mais ou menos' têm sentido próprio, diferente de 'em maior ou menor grau', o que pode alterar o sentido original.",
+   "texto": "t6"
+  },
+  {
+   "id": "CEB-ANT_ABIN_17-378_ABIN_CB2_01-16",
+   "topico": "Compreensão e interpretação de texto",
+   "enunciado": "Para o autor do texto, há muito tempo o mundo encontra-se em uma guerra cuja intensidade aumenta a cada ciclo histórico e cujos efeitos já estão bem divulgados.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O último parágrafo afirma: 'Convivemos com a guerra secreta há muito tempo, embora de forma não perceptível, e, a cada ciclo histórico, com maior intensidade'. A primeira parte do item (guerra antiga, de intensidade crescente) confere, mas dizer que seus efeitos 'já estão bem divulgados' contraria o caráter 'não perceptível' e o fato de ela ocorrer 'nas sombras'. Por isso o item está errado.",
+   "conteudo_anterior": "Em interpretação de texto, uma paráfrase só é fiel quando cada informação atribuída ao autor tem respaldo no que foi escrito. Ao reformular, é possível alterar sem querer elementos como tempo, intensidade, abrangência ou o grau de conhecimento público de um fenômeno. A leitura deve se apoiar no que o texto afirma, evitando completá-lo com ideias próprias.",
+   "texto": "t6"
+  }
+ ]
+}

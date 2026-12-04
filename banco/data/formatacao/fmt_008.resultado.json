@@ -1,0 +1,317 @@
+{
+ "lote": "fmt_008",
+ "grupos": [
+  {
+   "grupo": "g91",
+   "contexto": "Considerando a microeconomia, julgue os itens a seguir, conforme as condições e hipóteses apresentadas em cada item.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-63",
+     "enunciado": "Para uma função utilidade do tipo \\(U(x,y)=(x+y)^{1/2}\\), em que \\(x\\) e \\(y\\) são as quantidades consumidas de cada um dos dois bens disponíveis na economia, a taxa marginal de substituição entre os bens \\(x\\) e \\(y\\) é alterada por transformações monotônicas na função utilidade.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-64",
+     "enunciado": "Caso a função utilidade de um consumidor seja dada por \\(U(x,y)=x^{\\frac{1}{2}}+y\\), em que \\(x\\) e \\(y\\) são as quantidades consumidas de cada um dos dois bens disponíveis na economia, o efeito-renda da demanda por \\(x\\) será nulo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte da imagem termina em 'quantidades'; o restante do enunciado veio do texto extraído."
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-65",
+     "enunciado": "Considerando uma economia com apenas duas firmas que produzem o mesmo produto \\(q\\) e que possuem custo marginal de produção igual a 50, suponha que a demanda pelo produto \\(q\\) nessa economia seja dada pela função \\(P=300-\\dfrac{q}{4}\\), em que \\(P\\) é o preço do produto e \\(q\\) é a quantidade consumida do produto. Nesse contexto, se \\(q_1\\) é a quantidade produzida do produto \\(q\\) pela firma 1 e \\(q_2\\) é a quantidade produzida do produto \\(q\\) pela firma 2, no equilíbrio de Cournot, o preço será igual a \\(P=300-\\dfrac{1000}{12}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-66",
+     "enunciado": "Considere que uma empresa possua uma função de produção Cobb-Douglas dada por \\(Q(K,L)=K^{\\alpha}L^{\\beta}\\), em que \\(K\\) e \\(L\\) representam, respectivamente, as quantidades de capital e trabalho necessárias para a produção do produto \\(Q\\), sendo \\(\\alpha\\) e \\(\\beta\\) constantes positivas. Nesse caso, a elasticidade de escala é igual a \\(\\alpha+\\beta\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-68",
+     "enunciado": "Considerando-se que a função de custo total de uma firma seja dada por \\(CT=2x^3-180x^2+7200x+540\\), em que \\(x\\) é a quantidade produzida do produto, é correto afirmar que, nesse caso, o estágio racional de produção se inicia para um nível de produto igual a 15 unidades.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g92",
+   "contexto": "Julgue os itens a seguir, a respeito da teoria microeconômica.",
+   "questoes": [
+    {
+     "id": "CEB-POLC_AL_22-701_POLC_AL_004_01-113",
+     "enunciado": "Considerando-se que o custo total (CT) de uma firma possa ser calculado por \\(CT(q)=100+4e^{2q}-5q\\), é correto afirmar que o custo marginal (CMg) será dado por \\(CMg(q)=8e^{2q}-5\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g93",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-60",
+     "enunciado": "Se a função utilidade (\\(u\\)) do consumidor for descrita pela equação \\(u=5x^{1/2}y^{1/2}\\), então, sendo \\(p_x=2\\) o preço do bem \\(x\\), \\(p_y=10\\) o preço do bem \\(y\\), e \\(w=100\\) a riqueza do consumidor, a cesta ótima do consumidor será dada por",
+     "alternativas": {
+      "A": "\\(x=25\\) e \\(y=5\\).",
+      "B": "\\(x=30\\) e \\(y=10\\).",
+      "C": "\\(x=35\\) e \\(y=15\\).",
+      "D": "\\(x=40\\) e \\(y=20\\).",
+      "E": "\\(x=45\\) e \\(y=25\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g94",
+   "contexto": "Considerando uma empresa com tecnologia dada pela função de produção \\(Y(K,L)=K^{0,2}L^{0,8}\\), em que \\(K\\) e \\(L\\) representam, respectivamente, as quantidades de capital e de trabalho necessárias para a produção do produto \\(Y\\), julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-111",
+     "enunciado": "A elasticidade de escala da função de produção \\(Y\\) é igual a 1, tendo tal função de produção retornos constantes de escala.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-112",
+     "enunciado": "A taxa marginal de substituição técnica entre \\(K\\) e \\(L\\) dessa empresa é igual a \\(\\dfrac{4\\cdot K}{L}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g95",
+   "contexto": "Com base na teoria do consumidor, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-113",
+     "enunciado": "Para uma função utilidade \\(U(x,y)=\\text{Min}\\,(4x,2y)\\), em que \\(x\\) e \\(y\\) correspondem às quantidades consumidas de cada um dos dois bens disponíveis na economia, cujos preços são dados por \\(p_x=p_y\\), caso \\(p_x\\) passe a ser o dobro de \\(p_y\\), o efeito-substituição será nulo e toda variação na demanda pelos bens decorrerá do efeito-renda.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g96",
+   "contexto": "Os moradores de determinada região têm função utilidade dada por \\(U(x,y)=-4x+y\\), em que \\(x\\) representa a quantidade de horas de música ao vivo produzidas por um bar da região e \\(y\\), a quantidade de dinheiro ganho por esses moradores, de forma que mais horas de música ao vivo gera menos utilidade e mais dinheiro gera mais utilidade. O bar tem função lucro dada por \\(\\pi(x)=20x-x^2\\).\n\nCom base nessa situação hipotética, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-117",
+     "enunciado": "Caso aos moradores seja garantido o direito ao silêncio e o bar seja impedido de compensá-los pelo desconforto gerado, então a quantidade de horas de música produzida será a mesma da quantidade produzida na situação em que se viabilize a possibilidade de negociação e se atribua ao bar o direito de executar tais músicas.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_002_01-118",
+     "enunciado": "Caso o bar tenha direito conferido pela prefeitura local para disponibilizar música ao vivo para os seus clientes e os moradores não tenham meios de negociar por menos horas de música, haverá 20 horas de música ao vivo, o que excede a quantidade eficiente.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g97",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-64",
+     "enunciado": "A imposição de um tributo tem um efeito duplo sobre o equilíbrio de mercado de concorrência perfeita: varia o preço, mas também a quantidade transacionada. Esse duplo efeito implica que ambos, consumidores e produtores, paguem uma parcela do total de tributos recolhidos pelo Estado. Normalmente, a capacidade de repasse da carga tributária de um agente para o outro vai depender da capacidade de reação do primeiro agente à variação do preço causada pelo tributo. Considerando-se um bem cuja demanda seja uma curva decrescente em função do preço, se \\(\\varepsilon\\) indica a elasticidade-preço da oferta desse bem, é correto afirmar que o produtor consegue repassar a totalidade dos tributos aos consumidores quando se observa",
+     "alternativas": {
+      "A": "\\(0<\\varepsilon<1\\).",
+      "B": "\\(\\varepsilon=0\\).",
+      "C": "\\(\\varepsilon\\to\\infty\\).",
+      "D": "\\(1<\\varepsilon<2\\).",
+      "E": "\\(\\varepsilon=1\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g98",
+   "contexto": "<b>Texto 3A3-I</b>\n\nModelos de oligopólio são elaborados com a intenção de explicar como as relações entre grandes competidores dentro de um mercado afetam a quantidade produzida, o preço final do produto e o bem-estar dos agentes. Dois modelos simples que oferecem percepções interessantes sobre o tema são o duopólio de Cournot e o duopólio de Stackelberg.\n\nConsidere que duas firmas, A e B, produzam certo produto com custo marginal constante e igual a 5 unidades monetárias por unidade produzida para as duas firmas, bem como que a demanda do mercado seja tal que os consumidores se dispõem a pagar \\(p=8-0,01(q_{\\text{A}}+q_{\\text{B}})\\) quando as firmas A e B produzem as quantidades \\(q_{\\text{A}}\\) e \\(q_{\\text{B}}\\), respectivamente. Assuma que a informação é geral e perfeita entre todos os agentes.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-66",
+     "enunciado": "Considerando-se que as firmas mencionadas no texto 3A3-I estarão no duopólio de Cournot se decidirem simultaneamente o quanto produzir, é correto afirmar que, nesse caso, a produção total será de",
+     "alternativas": {
+      "A": "200 unidades, sendo 125 da firma A e 75 da firma B.",
+      "B": "300 unidades, sendo 150 de cada firma.",
+      "C": "300 unidades, sendo 200 da firma A e 100 da firma B.",
+      "D": "200 unidades, sendo 100 de cada firma.",
+      "E": "250 unidades, sendo 125 de cada firma."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-67",
+     "enunciado": "Se as firmas mencionadas no texto 3A3-I estiverem em um duopólio de Stackelberg, em que a firma A seja a líder, então a produção total das duas firmas será",
+     "alternativas": {
+      "A": "igual à observada no duopólio de Cournot, e a firma A produzirá a maior parte.",
+      "B": "menor que a observada no duopólio de Cournot, e a firma A produzirá a maior parte.",
+      "C": "maior que a observada no duopólio de Cournot, e a firma B produzirá a maior parte.",
+      "D": "menor que a observada no duopólio de Cournot, e a firma B produzirá a maior parte.",
+      "E": "maior que a observada no duopólio de Cournot, e a firma A produzirá a maior parte."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g99",
+   "contexto": "Em relação à teoria da produção, ao equilíbrio da firma e à economia do bem-estar, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_PA_25_SERVIDOR-2DF32B284D7EA83F64088E4846E3569EAA7DB4486BB4B0CB28B36791657C6892-59",
+     "enunciado": "Uma função de produção Cobb-Douglas \\(Q(K,L)=A\\cdot K^{\\alpha}\\cdot L^{\\beta}\\) tem rendimentos decrescentes de escala se \\(\\alpha+\\beta<1\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g100",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-33",
+     "enunciado": "Considere os dados abaixo dos pontos A e B de uma curva de demanda:\n\n- Ponto A: Preço = 4; Quantidade = 120\n- Ponto B: Preço = 6; Quantidade = 90\n\nDo ponto A para o ponto B dessa curva de demanda, a elasticidade-preço dessa demanda será igual a",
+     "alternativas": {
+      "A": "0, ou seja, será perfeitamente inelástica nesse trecho.",
+      "B": "-0,5, ou seja, será inelástica nesse trecho.",
+      "C": "-1, ou seja, apresentará elasticidade unitária.",
+      "D": "- 2, ou seja, será elástica nesse trecho.",
+      "E": "- 3/5, ou seja, será elástica nesse trecho."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g101",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-33",
+     "enunciado": "Suponha, em um cenário inicial, as seguintes funções oferta e demanda de um mercado de refrigerantes em uma cidade:\n\n- Oferta: Qs = 1 + 2P\n- Demanda: Qd = 4 - P\n\nQs e Qd são as quantidades ofertadas e demandadas de refrigerantes (em milhares de latinhas) e P é o preço médio de mercado dos refrigerantes (em R$).\n\nAgora assuma um novo cenário em que ocorra um choque positivo de demanda que desloque a curva de demanda paralelamente em 3 unidades (em milhares de latinhas). O preço de equilíbrio <i>no cenário inicial</i> e a quantidade ofertada de equilíbrio <i>no novo cenário</i> são, respectivamente, iguais a",
+     "alternativas": {
+      "A": "1 e 2.",
+      "B": "1 e 5.",
+      "C": "2 e 1.",
+      "D": "2 e 3.",
+      "E": "1 e 3."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g102",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-34",
+     "enunciado": "Considere dois pontos A e B de uma curva de demanda, dados por:\n\n- A: Preço = 2, Quantidade = 100.\n- B: Preço = 1, Quantidade = 200.\n\nAs elasticidades pelo método do ponto médio, considerando o ponto A e o ponto B como iniciais, respectivamente, serão iguais a",
+     "alternativas": {
+      "A": "–1 e –1.",
+      "B": "–2 e –1.",
+      "C": "–1 e –2.",
+      "D": "–2 e –2.",
+      "E": "–0,5 e –0,5."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g103",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-compesa-nivel_superior_-_analista_de_gestao_-_economia_-_tipo01-39",
+     "enunciado": "Com relação às curvas de custo, analise as afirmativas a seguir.\n\nI. O valor da integral entre 0 e \\(q\\) da curva de custo marginal fornece o custo total de produzir \\(q\\) unidades.\n\nII. Se o custo marginal é a razão entre a variação de custo e a variação de quantidade produzida (\\(\\Delta q\\)), então o custo marginal da primeira unidade produzida é igual ao custo variável médio dessa mesma primeira unidade.\n\nIII. A curva de custo total médio é decrescente quando ela está acima da curva de custo marginal e é crescente quando está abaixo da curva de custo marginal.\n\nAssinale:",
+     "alternativas": {
+      "A": "se somente a afirmativa I estiver correta.",
+      "B": "se somente a afirmativa II estiver correta.",
+      "C": "se somente a afirmativa III estiver correta.",
+      "D": "se somente as afirmativas II e III estiverem corretas.",
+      "E": "se todas as afirmativas estiverem corretas."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g104",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_economia_do_trabalho_renda_e_prev-71",
+     "enunciado": "Suponha que uma empresa opere com uma função de produção de Cobb-Douglas dada por \\(f(l,k)=l^{a}k^{b}\\), em que \\(l\\) é o insumo trabalho, \\(k\\) é o insumo capital e os parâmetros \\(a\\) e \\(b\\) são não negativos.\n\nSuponha ainda que\n\n- O preço do trabalho seja dado pelo salário \\(w\\) e o custo do capital seja dado pela taxa de juros \\(r\\).\n- Seja \\(p\\) o preço do produto dado pelo mercado e \\(y\\), o nível de produção da empresa.\n\nAssim, a função custo que é obtida quando a empresa escolhe a quantidade de insumos com o objetivo de minimizá-lo será",
+     "alternativas": {
+      "A": "inversamente proporcional a \\(y\\) e diretamente proporcional a \\(l\\) e \\(k\\).",
+      "B": "linearmente crescente em relação a \\(w\\), \\(r\\) e \\(y\\).",
+      "C": "não depende dos rendimentos de escala da tecnologia.",
+      "D": "crescente mais do que linearmente em relação a \\(y\\), quando \\(a+b<1\\).",
+      "E": "decrescente em relação a \\(w\\), \\(r\\) e \\(y\\), quando \\(a+b=0\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g105",
+   "contexto": "Ao valor de compra e instalação de uma antena de transmissão estão associados os custos de material (\\(x_1\\)), de mão de obra (\\(x_2\\)), de transporte (\\(x_3\\)), de infraestrutura (\\(x_4\\)) e de importação de componentes (\\(x_5\\)), os quais estão relacionados conforme o sistema a seguir. O conjunto de todas as soluções (\\(x_1\\), \\(x_2\\), \\(x_3\\), \\(x_4\\) e \\(x_5\\)) desse sistema é denotado por \\(S\\), e \\(S_0\\subseteq S\\) é o subconjunto das soluções viáveis, ou seja, soluções com \\(x_1\\), \\(x_2\\), \\(x_3\\), \\(x_4\\) e \\(x_5\\) assumindo valores positivos.\n\n\\[\\begin{cases} x_1+2x_2-x_3-x_4+x_5=0 \\\\ x_1+3x_2-x_3-2x_4+2x_5=0 \\\\ 2x_1+3x_2-x_3-2x_4+x_5=0 \\end{cases}\\]\n\nConsiderando a situação hipotética precedente, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-101",
+     "enunciado": "O subconjunto \\(S_0\\) é infinito.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O início do texto-base (antes de 'transmissão') está cortado nos recortes e no texto extraído; matéria marcada 'Não classificada' (é Álgebra Linear). Início do texto-base (\"Ao valor de compra e instalação de uma antena de\") conferido no PDF original."
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-102",
+     "enunciado": "O conjunto \\(S\\) é um espaço vetorial de dimensão 4, pelo menos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-103",
+     "enunciado": "Os custos \\((1, 1, 2, 2, 1)\\) e \\((2, 1, 3, 3, 2)\\) pertencem ao conjunto \\(S\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

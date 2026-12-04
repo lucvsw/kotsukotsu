@@ -1,0 +1,555 @@
+{
+ "lote": "fmt_012",
+ "grupos": [
+  {
+   "grupo": "g138",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "Certa seguradora tem uma reserva inicial de $ 1.000 para pagamento de indenizações por sinistros. Após t meses, a reserva de risco da seguradora, segundo o modelo de ruína de Cramér-Lundberg, é dada por ���� = 1.000 + � ∙� −����, em que c é o prêmio recolhido mensalmente pela seguradora (considerado constante no modelo), e ���� é o total de indenizações pagas pela seguradora no intervalo �0, ��, sendo lim →������/�� = � > 0. Considerando a situação precedente, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-103",
+     "numero": 103,
+     "formato": "CE",
+     "enunciado_extraido": "Se a seguradora cobrar um prêmio mensal de $ 80, e, nos primeiros seis meses, for acumulado um total de indenizações por sinistros de $ 1.200, então a seguradora poderá suportar pagar indenizações de $ 150 por mês nos próximos seis meses sem entrar em ruína eventual.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-103-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-104",
+     "numero": 104,
+     "formato": "CE",
+     "enunciado_extraido": "Para que não ocorra ruína, é necessário que, quando � →∞, o prêmio recolhido mensalmente seja pelo menos igual à média das indenizações pagas por mês, ou seja, � ≥�.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-104-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-104-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g139",
+   "caderno": "065_SUSEP_003_01.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "Uma seguradora cobra um prêmio anual único de seus segurados, que, no ano passado, foi de $ 1.200. Para calcular o prêmio deste ano, o atuário sugeriu um modelo segundo a teoria da credibilidade e, para tanto, coletou dados dos últimos 10 anos a respeito dos sinistros indenizados. A despesa média da seguradora com essas sinistralidades foi de $ 800 por ano, por segurado. Ao todo, foram reportados � = 625 sinistros. A fórmula para o fator de credibilidade sugerido pelo atuário corresponde ao da credibilidade clássica, � = ��/10.000. Com base nos dados apresentados nessa situação hipotética, julgue o item a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_003_01-105",
+     "numero": 105,
+     "formato": "CE",
+     "enunciado_extraido": "Conforme o modelo sugerido pelo atuário, o prêmio calculado para este ano é maior que $ 1.000.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_003_01-105-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g140",
+   "caderno": "MATRIZ_433_FUBCB1__PAG_4.PDF",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Julgue os itens seguintes, relativos ao programa de navegação Internet Explorer 11 e aos mecanismos de busca avançada no Google.",
+   "questoes": [
+    {
+     "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-47",
+     "numero": 47,
+     "formato": "CE",
+     "enunciado_extraido": "Se, em uma sessão, a página inicial do Internet Explorer 11 for alterada, ela somente aparecerá novamente quando se abrir uma nova sessão de navegação ou janela e se clicar o botão Início — — ou, ainda, se forem usadas as teclas de atalho � + �.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-47-0.png"
+     ]
+    },
+    {
+     "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-50",
+     "numero": 50,
+     "formato": "CE",
+     "enunciado_extraido": "O mecanismo de busca do Google permite encontrar imagens com base em diversos filtros, como, por exemplo, o tamanho e o tipo da imagem; contudo, não é possível pesquisar imagens por meio de sua(s) cor(es).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-50-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-50-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g141",
+   "caderno": "065_SUSEP_004_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "A respeito do CMMI 2.0 e do MPS.BR � Referência Guia Geral MPS Software 2023, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-96",
+     "numero": 96,
+     "formato": "CE",
+     "enunciado_extraido": "No MPS.BR, é permitida a exclusão total do processo AQU, se este não for executado na organização, e a exclusão parcial dos resultados OSW 8-10 do processo OSW, devendo as exclusões ser justificadas e aprovadas pelo avaliador líder no guia de avaliação.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-96-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-97",
+     "numero": 97,
+     "formato": "CE",
+     "enunciado_extraido": "No CMMI, os níveis de capacidade estão estruturados do nível 0 ao nível 4 e indicam o grau de maturidade de áreas de processo individuais no modelo por estágio.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-97-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-97-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g142",
+   "caderno": "DPUADM10_006_10.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-14",
+     "numero": 14,
+     "formato": "ME",
+     "enunciado_extraido": "Com relação aos aplicativos para edição de textos, planilhas e apresentações em ambiente Windows, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "No modo de apresentação de slides do MSPowerPoint, que pode ser acionado por meio da tecla � ou do botão , é possível visualizar os slides de uma apresentação em conjuntos de quatro slides por tela.",
+      "B": "Ao se inserir em um documento do Word um índice analítico, é necessário que todas as entradas do índice estejam marcadas por meio de um estilo específico.",
+      "C": "O comando Fórmula de uma tabela do Word permite acionar o Excel para que possa ser incluída, dentro do documento, uma tabela do Excel com campos pré-formatados para cálculos numéricos.",
+      "D": "A extensão de arquivos .DOCX do Windows é uma alternativa para que sejam salvos textos que possam ser abertos em outros ambientes operacionais, como o Linux, por exemplo.",
+      "E": "No Word, pode-se inserir uma quebra de página após a última linha digitada teclando-se simultaneamente � e �."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-14-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g143",
+   "caderno": "MEC14_CBNS01_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Acerca do sistema operacional Linux e do editor de texto BrOffice Writer, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-55",
+     "numero": 55,
+     "formato": "CE",
+     "enunciado_extraido": "Ao se pressionar, simultaneamente, as teclas � + �, no BrOffice Writer, serão mostrados os caracteres não imprimíveis.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-55-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g144",
+   "caderno": "MS13_CBNS_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Janela do PowerPoint 2010 Janela do Word 2010 As figuras acima mostram janelas do Word 2010, do PowerPoint 2010 e do Excel 2010. Com relação a essas janelas e a esses programas, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-36",
+     "numero": 36,
+     "formato": "CE",
+     "enunciado_extraido": "Sabendo-se que a planilha do Excel 2010 mostra valores de contas de luz e água dos meses de janeiro e fevereiro, é correto afirmar que, para inserir a soma das contas de luz relativas a esses dois meses na célula D2 e a soma das contas de água na célula D3, será suficiente executar a seguinte sequência de ações: clicar a célula D2; digitar =B2+C2 e, em seguida, teclar �; clicar novamente a célula D2 e clicar ; clicar a célula D3 e clicar .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-36-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-36-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-37",
+     "numero": 37,
+     "formato": "CE",
+     "enunciado_extraido": "Para aplicar negrito à primeira linha do texto do documento do Word, é suficiente aplicar um clique triplo em alguma palavra dessa linha e, em seguida, clicar o botão . Se, após essa ação, for clicado novamente o botão , a formatação em negrito será desfeita.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-37-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-37-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_MS_13-MS13_CBNS_01-38",
+     "numero": 38,
+     "formato": "CE",
+     "enunciado_extraido": "Para que as letras utilizadas no eslaide sejam exibidas na janela do Power Point 2010 em tamanho maior, será suficiente clicar o botão .",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-38-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_MS_13-MS13_CBNS_01-38-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g145",
+   "caderno": "analista-em-gestao-publica-economistaangp-03-tipo-1.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-60",
+     "numero": 60,
+     "formato": "ME",
+     "enunciado_extraido": "Uma amostra aleatória simples de tamanho 25 de uma variável populacional com média desconhecida � e variância suposta igual a 4 foi obtida e resultou numa média amostral igual a 5,48.\n\nLembre-se de que, se Z tem distribuição normal padrão, então P[ -1,96 < Z < 1,96] = 0,95. Um intervalo de 95% de confiança para � será então dado aproximadamente por",
+     "alternativas_extraidas": {
+      "A": "(4,70; 6,26)",
+      "B": "(4,50; 6,46)",
+      "C": "(4,30; 6,66)",
+      "D": "(4,10; 6,86)",
+      "E": "(3,90; 7,06)"
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-60-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g146",
+   "caderno": "059_SEFAZRJANALISTA_CG_01.pdf",
+   "materia": "AFO e Orçamento Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-7",
+     "numero": 7,
+     "formato": "ME",
+     "enunciado_extraido": "receita despesa previsão inicial $ 3.000 dotação inicial $ 3.000 previsão atualizada $ 2.800 despesa empenhada $ 2.700 lançada $ 2.600 liquidada $ 2.200 realizada $ 2.300 paga $ 1.800 Com base nos dados apresentados na tabela precedente, relativos ao planejamento e à execução da receita e da despesa orçamentárias no ano 1 em determinada entidade do setor público, é correto afirmar que, no balanço orçamentário da entidade, o resultado orçamentário do exercício foi",
+     "alternativas_extraidas": {
+      "A": "deficitário em $ 700.",
+      "B": "deficitário em $ 400.",
+      "C": "nulo.",
+      "D": "superavitário em $ 100.",
+      "E": "superavitário em $ 500."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_CG_01-7-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g147",
+   "caderno": "cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e-financas-publicasauditorcontabilfinancas-tipo-1.pdf",
+   "materia": "AFO e Orçamento Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--59",
+     "numero": 59,
+     "formato": "ME",
+     "enunciado_extraido": "Um instrumento que desde 2015 tem alterado a dinâmica de aplicação de recursos do orçamento da União são as emendas parlamentares impositivas, conforme demonstrado na tabela a seguir, com valores executados expressos em milhões de reais:\n\n<u>Tipo</u> <u>Ano</u> <u>De bancada Individual</u> <u>Total</u> <u>2015</u> <u>-</u> <u>1.810,3</u> <u>1.810,3</u> <u>2016</u> <u>-</u> <u>4.194,9</u> <u>4.194,9</u> <u>2017</u> <u>644,2</u> <u>3.628,7</u> <u>4.272,9</u> <u>2018</u> <u>1.564,5</u> <u>7.259,3</u> <u>8.823,8</u> <u>2019</u> <u>2.023,9</u> <u>6.521,5</u> <u>8.545,4</u> <u>2020</u> <u>4.273,6</u> <u>8.195,0 12.468,6</u> <u>2021</u> <u>4.097,7</u> <u>8.466,4 12.564,1</u> <u>2022</u> <u>4.008,8</u> <u>9.385,6 13.394,4</u> <u>2023</u> <u>4.312,1 16.147,9 20.460,0</u> <u>Total</u> <u>20.924,8 65.609,6 86.534,4</u> Nota: Valores de 2023 atualizados até 09/11/2023. Fonte: Tesouro Transparente.\n\nA análise dos valores apresentados na tabela, à luz do regramento sobre emendas parlamentares no âmbito federal, permite afirmar que:",
+     "alternativas_extraidas": {
+      "A": "desde 2015, as emendas parlamentares impositivas representam 2% da receita corrente líquida do exercício;",
+      "B": "o montante destinado às emendas parlamentares impositivas é dividido em quotas iguais entre senadores e deputados;",
+      "C": "no ano de 2022, pelo menos cerca de R$ 6,7 bilhões devem ter sido destinados a ações e serviços públicos de saúde;",
+      "D": "o montante de recursos de emendas de bancada deverá ser integralmente aplicado em investimentos na área de saúde;",
+      "E": "em 2021, o montante total de emendas impositivas deveria representar até 2,2% da receita corrente líquida de referência."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--59-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g148",
+   "caderno": "assessoramento_em_orcamentos_orcamento_e_analise_economicae4cns02_tipo_1.pdf",
+   "materia": "AFO e Orçamento Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-64",
+     "numero": 64,
+     "formato": "ME",
+     "enunciado_extraido": "Orçamentos são regularmente elaborados por entes públicos em todos os lugares. O modelo de orçamento incremental pode ser estendido de maneira ampla a outros países a partir da teoria comparativa de processos orçamentários. Há várias diferenças significativas entre os processos orçamentários: tamanho, riqueza, previsibilidade e cultura política. Com base nas variáveis riqueza e previsibilidade, Wildavsky propõe que sejam considerados cinco processos orçamentários, indicados de forma esquemática no quadro a seguir.\n\nCom relação aos cinco processos apontados por Wildavsky, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) Quando o processo orçamentário se desenvolve em ambiente que combina riqueza e previsibilidade elaboram-se orçamentos incrementais. ( ) Quando o processo orçamentário se desenvolve em países pobres, caracterizados pela falta de recursos e com ambientes e comportamentos imprevisíveis, os orçamentos são condicionados pelas receitas. ( ) A incerteza e a instabilidade política retiram as condições necessárias para o processo incremental e os orçamentos tornam-se repetitivos.\n\nAs afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "F, V e F.",
+      "B": "F, V e V.",
+      "C": "V, F e F.",
+      "D": "V, V e F.",
+      "E": "V, F e V."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-64-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g149",
+   "caderno": "area-economico-financeira-contratacoescns102-tipo-1.pdf",
+   "materia": "AFO e Orçamento Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-23",
+     "numero": 23,
+     "formato": "ME",
+     "enunciado_extraido": "Os dados da tabela a seguir foram extraídos do Balanço Financeiro de 2023 de determinado ente federativo.\n\nFonte: Balanço Geral do Ente Federativo Com base nessas informações, assinale a opção correta em relação aos princípios orçamentários.",
+     "alternativas_extraidas": {
+      "A": "Revela-se o Princípio da não afetação a partir da formulação: (RO + RE) - (DO + DE) = (SF - SI).",
+      "B": "Revela-se o Princípio da exatidão a partir da formulação: (RO + RE) - (DO + DE) = (SF - SI).",
+      "C": "Revela-se o Princípio do equilíbrio a partir da formulação: (RO + RE) - (DO + DE) = (SF - SI).",
+      "D": "Revela-se o Princípio do orçamento bruto a partir da formulação: (RO + RE) - (DO + DE) = (SF - SI).",
+      "E": "Revela-se o Princípio da unidade a partir da formulação: (RO + RE) - (DO + DE) = (SF - SI)."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns102-tipo-1-23-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g150",
+   "caderno": "area-economico-financeira-contratacoescns202-tipo-1.pdf",
+   "materia": "AFO e Orçamento Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-1",
+     "numero": 1,
+     "formato": "ME",
+     "enunciado_extraido": "O gráfico abaixo apresenta a evolução das Necessidades de Financiamento do Setor Público (NFSP) primária e nominal, entre janeiro de 2020 e dezembro de 2023.\n\nCom base no exposto, julgue se as afirmativas a seguir são falsas (F) ou verdadeiras (V).\n\n( ) Os elevados gastos com juros explicam a NFSP em termos nominais aquém da NFSP do resultado primário. ( ) A elevada taxa de juros do país no período é a principal causa direta da NFSP nominal acima da NFSP primária. ( ) As causas do aumento da NFSP primária e nominal em junho de 2020 e dezembro de 2023 são similares: juros elevados.\n\nAs afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "V – V – V.",
+      "B": "F – F – F.",
+      "C": "V – V – F.",
+      "D": "F – F – V.",
+      "E": "F – V – F."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-1-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g151",
+   "caderno": "area-economico-financeira-contratacoescns202-tipo-1.pdf",
+   "materia": "AFO e Orçamento Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-8",
+     "numero": 8,
+     "formato": "ME",
+     "enunciado_extraido": "Considere o conceito adotado de Resultado Fiscal do Governo e a tabela a seguir.\n\nValores Correntes Discriminação <u>em R$ bilhões</u> Resultado Primário Governo Central – acima 72,16 <u>da linha</u> Ajustes Metodológicos 0,86 Discrepância Estatística 2,27 Resultado Primário do Governo Central – ?? <u>abaixo da linha</u> Juros Nominais -185,85 Resultado Nominal do Governo Central ??\n\nFonte: STN Com base nas informações acima, analise as afirmativas a seguir.\n\nI. Necessidade de Financiamento do Governo Central foi de R$75,29. II. Necessidade de Financiamento do Governo Central foi de -R$110,55. III. O valor a ser considerado para a avaliação do cumprimento da meta de resultado nominal deve ser o apurado pela metodologia acima da linha.\n\nEstá correto o que se afirma em",
+     "alternativas_extraidas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I e II, apenas."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-8-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g152",
+   "caderno": "TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-ECO)_Tipo_1.pdf",
+   "materia": "AFO e Orçamento Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-37",
+     "numero": 37,
+     "formato": "ME",
+     "enunciado_extraido": "O ciclo de aprovação, execução, controle e prestação de contas do orçamento público apresenta uma série de etapas com suas competências. Associe os órgãos/poderes e suas respectivas competências no ciclo orçamentário.\n\n(1) Controle interno ( ) Elaboração do Projeto de Lei Orçamentária (2) Órgão central de ( ) Elaboração do quadro de contabilidade detalhamento da despesa (3) Órgão central de ( ) Elaboração da proposta de planejamento Programação Financeira (4) Unidade Orçamentária ( ) Execução do Orçamento ( ) Acompanhamento, avaliação e correção de rumos A associação correta é:",
+     "alternativas_extraidas": {
+      "A": "3 - 3 - 2 - 4 - 1;",
+      "B": "3 - 2 - 1 - 4 - 2;",
+      "C": "4 - 3 - 2 - 3 - 1;",
+      "D": "4 - 3 - 2 - 2 - 1;",
+      "E": "2 - 1 - 3 - 4 - 2."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia__NS-37-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g153",
+   "caderno": "auditor-de-controle-externo-ace-ciencias-economicascienciaseconomicas-tipo-1.pdf",
+   "materia": "Administração Pública e Gestão",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-14",
+     "numero": 14,
+     "formato": "ME",
+     "enunciado_extraido": "Uma Instituição de Ensino Superior (IES) formulou um mapa estratégico visando a organizar os objetivos estratégicos para os próximos dez anos, considerando as dimensões tradicionais do modelo Balanced Scorecard (BSC). Dentre os objetivos, estão contemplados em uma mesma dimensão o aumento da receita e o reinvestimento na IES, bem como a captação de recursos para pesquisas. Em relação ao mapa estratégico, é correto afirmar que os indicadores pertencem à dimensão:",
+     "alternativas_extraidas": {
+      "A": "do aprendizado;",
+      "B": "educacional;",
+      "C": "financeira;",
+      "D": "dos processos internos;",
+      "E": "da sociedade."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-14-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g154",
+   "caderno": "cns005-auditor-fiscal-de-controle-externo-economia-cns005-tipo-1.pdf",
+   "materia": "Administração Pública e Gestão",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-50",
+     "numero": 50,
+     "formato": "ME",
+     "enunciado_extraido": "O Estado Alfa apresentou um quadro de grave desequilíbrio financeiro, fato que o impulsionou a aderir ao plano de recuperação fiscal firmado junto ao Governo Federal, e com base nos parâmetros previstos na legislação vigente.\n\nO plano previa uma série de medidas administrativas, orçamentárias e financeiras a serem desenvolvidas pelo Estado Alfa, a fim de reestabelecer seu equilíbrio financeiro.\n\nO Tribunal de Contas do Estado Alfa instaurou um instrumento de fiscalização com a finalidade de examinar, no período de execução do plano, a legalidade, a legitimidade e a tempestividade dos atos de gestão dos responsáveis pela execução daquele plano.\n\nNesse sentido, o instrumento de fiscalização mais adequado à finalidade da atividade de controle externo é denominado",
+     "alternativas_extraidas": {
+      "A": "monitoramento.",
+      "B": "levantamento.",
+      "C": "auditoria operacional.",
+      "D": "auditoria de regularidade.",
+      "E": "acompanhamento."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-50-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g155",
+   "caderno": "tecnico_de_nivel_superior_-_economia_-_tipo01.pdf",
+   "materia": "Atualidades e Realidade Brasileira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-29",
+     "numero": 29,
+     "formato": "ME",
+     "enunciado_extraido": "“En ntende‐se por intervenção a rtística a ação o sobre algo, que aca arreta reações diretas ou ind diretas; o ato d de se envolver r em um ma situação, pa ara evitar ou i incentivar que algo aconteça a; a alte eração do esta abelecido ou a interação. Os p principais aspe ctos que e caracterizam essa forma de arte são a rela ação entre a ob bra e o m meio (espaço e e público), a aç ção imediata s sobre determin nado tem mpo e lugar, o i intuito de provo ocar reações e transformaçõe s no com mportamento, concepções e e percepções dos indivíduos s, a inte errupção do cu urso normal da as coisas atravé és da surpresa, a, do hum mor, da ironia, da crítica, do estranhamento o. Sua implanta ação na paisagem é rev versível, por isso o o seu caráter efêmero.”\n\n(Ada aptado de e‐enciclo opédia Itaú Cultura al de termos e conc ceitos das artes visu uais ‐ http p://www.itaucultura al.org.br/.)\n\nEst a definição de intervenção a rtística caracte eriza alguma(s) das obr ras de artistas b baianos exemp lificadas nas im magens a seguir. .\n\nImag gem I Mario Cravo Júnio or, Fonte da Rampa a do Mercado (Salva ador/Bahia, 1970).\n\nImag em II Bel Borba, Mos saicos, Avenida do Contorno (Salvador r/Bahia, 1998).\n\nImage em III Baldomiro, “ “Arte na Lagoa do A Abaeté” (Salvador/B Bahia, 2000).\n\nCom m base na de efinição acima a, assinale a opção que in dica cor rretamente a(s) ) imagem(ns) q que correspond de(m) a exempl lo(s) de “intervenção”.",
+     "alternativas_extraidas": {
+      "A": "Apenas a imag gem I.",
+      "B": "Apenas a imag gem II.",
+      "C": "Apenas a imag gem III.",
+      "D": "Apenas as ima agens I e II.",
+      "E": "As imagens I, II e III."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-29-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g156",
+   "caderno": "analista-legislativo-ciencias-economicascns108-tipo-1.pdf",
+   "materia": "Atualidades e Realidade Brasileira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-27",
+     "numero": 27,
+     "formato": "ME",
+     "enunciado_extraido": "Em 2024, o Tribunal Superior Eleitoral (TSE) aprovou uma resolução para regulamentar o uso da inteligência artificial (IA) durante as eleições municipais a serem realizadas em outubro. A norma proíbe manipulações de conteúdo falso para criar ou substituir imagem ou voz de candidato com objetivo de prejudicar ou favorecer candidaturas. Também foi aprovada a restrição do uso de chatbots humanizados e avatares para intermediar a comunicação das campanhas com pessoas reais nas redes sociais.\n\nAdaptado de https://agenciabrasil.ebc.com.br/ A resolução sobre IA objetiva",
+     "alternativas_extraidas": {
+      "A": "coibir a produção e circulação de deepfakes.",
+      "B": "restringir o uso de ferramentas de IA simbólica.",
+      "C": "retomar a veiculação de propagandas eleitorais em mídias tradicionais, como rádio e televisão.",
+      "D": "proibir o uso de ferramentas de coleta e seleção em bases de dados com fins eleitorais.",
+      "E": "limitar o uso de assistente virtual programado por AI para divulgação do programa partidário."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-27-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g157",
+   "caderno": "cns301-auditor-de-controle-externo-planejamento-economiacns301-tipo-1.pdf",
+   "materia": "Atualidades e Realidade Brasileira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-30",
+     "numero": 30,
+     "formato": "ME",
+     "enunciado_extraido": "A respeito da obra do artista contemporâneo Éder Oliveira, leia um trecho de sua entrevista e observe uma de suas telas.\n\nEssa obra é um autorretrato do meu trabalho. Ali consta tudo que venho fazendo nos últimos anos. Em um primeiro plano, tem um homem que está sendo forçado por um policial a ser fotografado. O policial puxa o rosto dele. Depois a foto vai para um jornal, eu me aproprio do jornal. E nessa de transformar em pintura, eu propositalmente cubro um pouco a identidade desse homem. Quando ele vira pintura, ele deixa de ser aquela pessoa. Eu pinto essas pessoas todas de vermelho, de azul. Isso ajuda a torná-los menos reconhecíveis enquanto indivíduos, enquanto fulano que foi preso por tal coisa. Então, é por isso que o meu braço cobre a identidade dele fazendo uma tarja vermelha. Uma alegoria do meu trabalho, um autorretrato.\n\nTrecho adaptado de entrevista com o artista paraenese Éder de Oliveira in: https://www.revistaderivasanaliticas.com.br/index.php/eder Éder Oliveira, Autorretrato, 2016. Óleo sobre tela, 297 x 205 cm.\n\nCom base na entrevista e na imagem, analise as afirmativas a seguir sobre a obra de Éder Oliveira.\n\nI. O artista se especializou no gênero autorretrato, usado para investigar a própria individualidade, única e irrepetível, em um contexto paraense marcado pelo hibridismo cultural. II. As fotos, publicadas em jornais, de homens presos, ou supostos autores de crimes, são ressignificadas pictoricamente e denunciam a construção de uma identidade social negativa e violenta associada aos ditos homens comuns, os negros, mestiços e caboclos amazonenses. III. A obra explora as relações entre retrato, imagem e identidade, estabelecendo um diálogo entre arte e mídia para denunciar mecanismos de invisibilidade e estigmatização social.\n\nEstá correto o que se afirma em",
+     "alternativas_extraidas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-30-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

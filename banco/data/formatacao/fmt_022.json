@@ -1,0 +1,608 @@
+{
+ "lote": "fmt_022",
+ "grupos": [
+  {
+   "grupo": "g291",
+   "caderno": "660_TCESC_004_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Nabuco tem um valor V a receber na data de hoje e seu devedor quer negociar a substituição do pagamento do valor V por uma série de cinco pagamentos mensais, o primeiro a vencer um mês a partir de hoje, a uma taxa de juros de 5% ao mês. Acerca dessa situação hipotética e considerando an | i = [1 – (1 + i)–n] / i como o fator de valor atual de uma série de n pagamentos postecipados uniformes à taxa de juros i e, ainda, as aproximações 1,05–2 = 0,91 e 1,05–5 = 0,78, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-77",
+     "numero": 77,
+     "formato": "CE",
+     "enunciado_extraido": "Na data do terceiro pagamento, logo após a realização deste, o saldo devedor calculado pelo sistema de amortização constante será maior que o saldo devedor calculado pelo sistema francês (tabela Price).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-77-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-77-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g292",
+   "caderno": "106ANATEL14_009_21.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "investimento projeto ano 1 ano 2 ano 3 inicial A R$ 100 R$ 30 R$ 40 R$ 50 B R$ 150 R$ 50 R$ 50 R$ 70 C R$ 200 R$ 10 R$ 100 R$ 120 A tabela acima apresenta dados de fluxos de caixa esperados dos investimentos relativos aos projetos A, B e C. Considerando a taxa de atratividade definida para investimento igual a 5% a.a. e que 1,10 e 1,15 sejam valores aproximados para 1,052 e 1,053, respectivamente, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-118",
+     "numero": 118,
+     "formato": "CE",
+     "enunciado_extraido": "A taxa de rentabilidade do projeto B é inferior à taxa de rentabilidade do projeto C.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-118-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-119",
+     "numero": 119,
+     "formato": "CE",
+     "enunciado_extraido": "De acordo com o método do valor presente líquido, a melhor alternativa de investimento é o projeto A.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-119-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-119-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-120",
+     "numero": 120,
+     "formato": "CE",
+     "enunciado_extraido": "O índice de lucratividade do projeto B é superior a 1,03.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-120-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-120-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g293",
+   "caderno": "ANTAQ09_001_1.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Em relação aos conceitos básicos de macroeconomia, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-64",
+     "numero": 64,
+     "formato": "CE",
+     "enunciado_extraido": "O consumo independente da renda, também chamado de consumo autônomo, determina o ponto em que a curva de consumo agregado corta o eixo das ordenadas de um gráfico do tipo consumo versus nível de renda nacional.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANTAQ2009-ANTAQ09_001_1-64-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANTAQ2009-ANTAQ09_001_1-64-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g294",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-31",
+     "numero": 31,
+     "formato": "ME",
+     "enunciado_extraido": "M n g n ( ) = (1 + 100) A i/ R$ f n ( ) = (1 + A ni/ 100) A b n períodos Os gráficos acima ilustram as evoluções dos montantes obtidos a partir de dois investimento de um mesmo capital C, remunerados à taxa de juros de i% ao período, durante n períodos. Nesses gráficos, A representa o valor dos montantes quando n = 0 e b, a quantidade de períodos decorridos até que os montantes se igualem novamente. Com base nessas informações, julgue os itens que se seguem. I A função f corresponde ao montante obtido à taxa de juros simples, e a função g corresponde ao montante obtido à taxa de juros compostos. II b = 1. III A = C. IV Se, ao final do segundo período, o montante descrito pela função g for o dobro do montante descrito pela função f, então, considerando 1,414 como valor aproximado para , a taxa de juros de i% deverá ser superior a 240% ao período. Assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Apenas os itens I e III estão certos.",
+      "B": "Apenas os itens I e IV estão certos.",
+      "C": "Apenas os itens II e III estão certos.",
+      "D": "Apenas os itens II e IV estão certos.",
+      "E": "Todos os itens estão certos."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-31-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g295",
+   "caderno": "SEGER13_003_06.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEGER_ES_12-SEGER13_003_06-37",
+     "numero": 37,
+     "formato": "ME",
+     "enunciado_extraido": "Considerando-se a teoria keynesiana em um gráfico representativo da função consumo, em que os eixos são formados pela oferta agregada e pela demanda agregada, é correto afirmar que, ao se traçar uma reta de 45º, existirá poupança agregada nessa economia sempre que",
+     "alternativas_extraidas": {
+      "A": "a função consumo estiver exatamente ao longo da linha de 45º.",
+      "B": "a função consumo for igual à demanda agregada da economia.",
+      "C": "a propensão marginal a consumir for igual a 1.",
+      "D": "a função consumo estiver acima da linha de 45º.",
+      "E": "a função consumo estiver abaixo da linha de 45º."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_SEGER_ES_12-SEGER13_003_06-37-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g296",
+   "caderno": "cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-42",
+     "numero": 42,
+     "formato": "ME",
+     "enunciado_extraido": "O gráfico a seguir apresenta como a inflação variou no tempo em um dado período histórico.\n\nFonte: Gremaud, A. P. et al. Economia Brasileira Contemporânea. 8a ed., 2017. pág. 102.\n\nAs setas A, B e C indicam, respectivamente, períodos de",
+     "alternativas_extraidas": {
+      "A": "aceleração inflacionária, deflação e hiperinflação.",
+      "B": "variação inflação, inflação negativa e inflação moderada.",
+      "C": "desaceleração inflacionária, deflação e inflação elevada.",
+      "D": "desinflação, deflação e hiperinflação.",
+      "E": "Inflação acelerada, desinflação e hiperinflação."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-42-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g297",
+   "caderno": "cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-52",
+     "numero": 52,
+     "formato": "ME",
+     "enunciado_extraido": "Considere o seguinte fluxo de caixa de um projeto de investimento.\n\n<u>Anos</u> 0 1 2 <u>R$</u> <u>(400.000)</u> <u>214.000</u> <u>228.980</u> Utilize a tabela abaixo para responder ao que se pede em segu<u>ida.</u> <u>N</u> 320 321 322 323 324 325 <u><b>N</b></u>2 <u>102.400 103.041 103.684 104.329 104.976 105.625</u> Com base nessas informações, é correto afirmar que a Taxa Interna de Retorno é",
+     "alternativas_extraidas": {
+      "A": "6,75% a.a.",
+      "B": "7,00% a.a.",
+      "C": "7,25% a.a.",
+      "D": "7,50% a.a.",
+      "E": "8,00% a.a."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-52-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g298",
+   "caderno": "201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-18",
+     "numero": 18,
+     "formato": "ME",
+     "enunciado_extraido": "A charge a seguir refere-se à desaceleração do ritmo de crescimento da economia chinesa, observada a partir de 2012.\n\nAssinale a opção que apresenta um dos fatores responsáveis por essa desaceleração.",
+     "alternativas_extraidas": {
+      "A": "A queda dos investimentos em serviços, o que desestimulou o consumo interno.",
+      "B": "A diminuição da expansão dos setores imobiliário e da construção civil, que deixaram de captar investimentos.",
+      "C": "A retração da economia de mercado, pelo fechamento das Zonas Econômicas Especiais.",
+      "D": "A alta no preço internacional das commodities importadas pelo país, como o minério de ferro e o petróleo.",
+      "E": "A política de valorização do yuan, que limitou a capacidade de exportar do país."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa2016-201605_Analista_de_Gestao__Economista___NS011__Tipo_1-18-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g299",
+   "caderno": "conder_2013_ns_economista_tipo_01.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-61",
+     "numero": 61,
+     "formato": "ME",
+     "enunciado_extraido": "Considere o modelo IS‐LM descrito no gráfico a seguir:\n\nNesse caso, uma política fiscal contracionista",
+     "alternativas_extraidas": {
+      "A": "é totalmente ineficaz pois este caso se trata da armadilha da liquidez.",
+      "B": "é totalmente ineficaz devido ao efeito crowding‐out, que troca gastos privados por gastos públicos.",
+      "C": "tem o efeito oposto sobre produto e juros de uma política monetária expansionista.",
+      "D": "tem impacto nulo na taxa de juros pois este é o caso clássico.",
+      "E": "reduz os juros, incentivando o aumento dos gastos privados que substituem os gastos públicos."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-61-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g300",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-37",
+     "numero": 37,
+     "formato": "ME",
+     "enunciado_extraido": "A tabela a seguir apresenta os preços de produtos que compõem a base de cálculo de um índice de preços hipotético.\n\n<u>Valor [R$]</u> <u>Produto</u> <u>Jan. 22</u> <u>Fev. 22</u> <u>P1</u> <u>15,00</u> <u>15,00</u> <u>P2</u> <u>20,00</u> <u>25,00</u> <u>P3</u> <u>10,00</u> <u>14,00</u> Com base nos dados fornecidos, a inflação no período em questão, em valores percentuais, é de",
+     "alternativas_extraidas": {
+      "A": "10,0.",
+      "B": "15,0.",
+      "C": "20,0.",
+      "D": "25,0.",
+      "E": "32,5."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-37-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g301",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-40",
+     "numero": 40,
+     "formato": "ME",
+     "enunciado_extraido": "Considere uma usina hipotética onde deseja-se instalar um novo gerador. O fluxo de caixa (FC) associado a esse novo investimento, calculado para uma taxa de retorno (T1) é mostrado na tabela a seguir.\n\nDa análise do fluxo de caixa apresentado, é correto concluir que",
+     "alternativas_extraidas": {
+      "A": "o investimento no novo gerador dará retorno no 5º mês.",
+      "B": "a taxa de retorno considerada no investimento foi de 10%.",
+      "C": "o investimento no novo gerador dará retorno no 7º mês.",
+      "D": "considerando-se uma taxa de retorno T2 > T1, o tempo de retorno do investimento diminuirá.",
+      "E": "o investimento inicial para a instalação do gerador foi de R$ 3500,00."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-40-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g302",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-43",
+     "numero": 43,
+     "formato": "ME",
+     "enunciado_extraido": "Sejam dois países hipotéticos, doravante denominados <b>X</b> e <b>Y</b>, cujos consumos de energia, fornecidos em unidade de energia (UE), e produtos internos brutos, fornecidos em unidade monetária (UM) são apresentados na tabela a seguir.\n\nConsumo de energia PIB País Ano <u>[EU]</u> <u>[UM]</u> <u>2010</u> 40 80 X <u>2020</u> 50 120 <u>2010</u> 45 100 Y <u>2020</u> 65 105 Através da análise da intensidade energética (IE) desses países, assinale a afirmativa correta.",
+     "alternativas_extraidas": {
+      "A": "A IE do país <b>X</b>, no ano de 2010, é igual 2 UM/EU.",
+      "B": "No ano de 2010, o país Y foi menos eficiente energeticamente do que o país <b>X</b>.",
+      "C": "No intervalo de 10 anos considerado, há bons resultados na política de eficiência energética do país <b>X</b>.",
+      "D": "No intervalo de 10 anos considerado, há bons resultados na política de eficiência energética do pais <b>Y</b>.",
+      "E": "No intervalo de 10 anos considerado, ambos os países implantaram políticas de eficiência energética que surtiram bons resultados."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-43-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g303",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-51",
+     "numero": 51,
+     "formato": "ME",
+     "enunciado_extraido": "Os dados apresentados na tabela a seguir representam a distribuição de 100 domicílios residenciais, por classe de consumo de energia elétrica mensal, medidos em 2016.\n\n<u>Faixa de Consumo</u> <u>Frequência Absoluta</u> <u>0 ⊢ 100</u> 12 <u>100 ⊢ 200</u> 25 <u>200 ⊢ 300</u> 30 <u>300 ⊢ 400</u> 25 <u>400 ⊢ 800</u> 8 O consumo médio mensal, em kWh, pode ser estimado em",
+     "alternativas_extraidas": {
+      "A": "180.",
+      "B": "254.",
+      "C": "275.",
+      "D": "300.",
+      "E": "336."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-51-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g304",
+   "caderno": "ape-economia-de-energiacns001-tipo-1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-47",
+     "numero": 47,
+     "formato": "ME",
+     "enunciado_extraido": "Uma fábrica irá adquirir um equipamento elétrico para expandir seu processo fabril. Existem no mercado dois tipos de equipamentos, um convencional e outro eficiente.\n\nOs dados dos equipamentos estão na tabela a seguir.\n\n<u>Dados</u> <u>Convencional</u> <u>Eficiente</u> Consumo (kWh/ano) <u>100.000</u> <u>90.000</u> Custo (103 R$) <u>1.000</u> 900 Tarifa da energia (R$/kWh) <u>0.25</u> <u>0,25</u> Vida útil (anos) 50 50 O tempo de retorno não descontado para a escolha do equipamento eficiente é",
+     "alternativas_extraidas": {
+      "A": "10 anos.",
+      "B": "20 anos.",
+      "C": "30 anos.",
+      "D": "40 anos.",
+      "E": "50 anos."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe24-ape-economia-de-energiacns001-tipo-1-47-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g305",
+   "caderno": "ape-economia-de-energiacns001-tipo-1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe24-ape-economia-de-energiacns001-tipo-1-68",
+     "numero": 68,
+     "formato": "ME",
+     "enunciado_extraido": "O consumo de energia, de forma ampla, engloba diversos setores além da geração de energia elétrica. Parte significativa do consumo de energia é atribuído, por exemplo, aos transportes, setor em que predomina a gasolina e o óleo diesel. Assim, embora quase 90% da energia elétrica gerada provenha de fontes renováveis, quando ampliado o conceito de energia, esse percentual cai para menos de 50%.\n\nEm relação às diversas fonte de energia e à sua relevância no mercado de combustíveis, analise as afirmativas a seguir.\n\nI. O mercado de derivados de petróleo mostrou nos últimos anos um saldo exportador, ou seja, o Brasil exportou mais derivados de petróleo do que importou. A forte demanda internacional sustenta essa situação como uma tendência para os próximos 10 anos. II. Considerando os últimos 10 anos, houve, na média, um aumento no consumo de biodiesel no Brasil, que hoje figura entre os maiores produtores desse biocombustível. A matéria prima mais usada para sua fabricação, no Brasil, é o óleo de soja. III. O mercado de energia no âmbito residencial é dominado pela energia elétrica, pela lenha e pelo gás natural.\n\nEstá correto o que se afirma em",
+     "alternativas_extraidas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "III, apenas.",
+      "D": "I e II, apenas.",
+      "E": "II e III, apenas."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe24-ape-economia-de-energiacns001-tipo-1-68-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g306",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_tardens003_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-16",
+     "numero": 16,
+     "formato": "ME",
+     "enunciado_extraido": "Suponha que o único bem produzido por um país seja suco de laranja com morango. Para produzir esse suco é necessário produzir laranja e morango. O processo produtivo é descrito na tabela a seguir.\n\n<u>Produto</u> <u>Valor do Produto</u> <u>Insumos</u> <u>Laranja</u> 20 0 <u>Morango</u> 10 0 Suco de Laranja 50 30 <u>com Morango</u> Os valores do Produto Agregado, do Valor Adicionado e do Valor Bruto da Produção da economia desse país são iguais, respectivamente, a",
+     "alternativas_extraidas": {
+      "A": "80, 80 e 80.",
+      "B": "50, 50 e 80.",
+      "C": "50, 50 e 50.",
+      "D": "20, 20 e 80.",
+      "E": "20, 80 e 50."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-16-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g307",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_tardens003_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-18",
+     "numero": 18,
+     "formato": "ME",
+     "enunciado_extraido": "A partir da Conta Produto Interno Bruto, obtém-se o PIB e a DIB (Despesa Interna Bruta) a preços de mercado (pm). Essa Conta é representada na tabela abaixo.\n\n<u>Débito</u> <u>Crédito</u> <u>a. Salários</u> <u>a. Consumo Familiar</u> <u>b.</u> <u>b. Consumo do Governo</u> <u>c. Impostos Indiretos</u> <u>c.</u> d. d. Formação Bruta de Capital <u>Fixo</u> <u>e. Exportações não-fatores</u> <u>f. (-) Importações não-fatores</u> <u>Total: PIBpm</u> <u>Total: DIBpm</u> Marque a opção que preenche corretamente os termos em branco do lado do Débito (itens b e d) e do <u>lado</u> do Crédito (item c).",
+     "alternativas_extraidas": {
+      "A": "b = Juros, aluguéis e lucros; c = Investimentos em bens de capital; d = Subsídios.",
+      "B": "b = Juros, aluguéis e lucros; c = Variação de Estoques; d = Subsídios.",
+      "C": "b = Excedente Operacional Bruto; c = Variação de Estoques; d = (-) Subsídios.",
+      "D": "b = PIB custo de fatores – salários; c = Total de Investimentos; d = Impostos Diretos.",
+      "E": "b = Juros, aluguéis e lucros; c = Depreciação; d = (-) Subsídios."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-18-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g308",
+   "caderno": "sudene_2013_ns_economista_tipo_01.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-66",
+     "numero": 66,
+     "formato": "ME",
+     "enunciado_extraido": "Em relação às razões relacionadas para a privatização das empresas estatais na década de 1990, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) A baixa qualidade dos serviços prestados. ( ) O déficit financeiro dessas empresas. ( ) A alteração no quadro tecnológico internacional.\n\nAs afirmativas são, respectivamente,",
+     "alternativas_extraidas": {
+      "A": "F, V e F.",
+      "B": "V, F e F.",
+      "C": "V, F e V.",
+      "D": "V, V e F.",
+      "E": "V, V e V."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-66-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g309",
+   "caderno": "TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-ECO)_Tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-93",
+     "numero": 93,
+     "formato": "ME",
+     "enunciado_extraido": "A Jordan S.A. está analisando três projetos diferentes para escolher apenas um deles. Cada um exige um investimento inicial de R$700.000,00. Mike, diretor-geral da empresa, estipulou um período máximo de payback descontado de quatro anos, a uma taxa de juros nula. As entradas de caixa associadas a cada projeto são descritas pela tabela a seguir.\n\nEntradas de caixa Ano Projeto A Projeto B Projeto C 1 150.000 50.000 200.000 2 200.000 100.000 200.000 3 200.000 150.000 150.000 4 200.000 200.000 50.000 5 200.000 250.000 50.000 6 200.000 300.000 50.000 7 200.000 350.000 50.000 8 200.000 400.000 50.000 O(s) projeto(s) que atende(m) à exigência do diretor-geral da empresa é(são):",
+     "alternativas_extraidas": {
+      "A": "projeto A;",
+      "B": "projeto B;",
+      "C": "projeto C;",
+      "D": "projetos A e C;",
+      "E": "projetos B e C."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia__NS-93-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g310",
+   "caderno": "TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-ECO)_Tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-39",
+     "numero": 39,
+     "formato": "ME",
+     "enunciado_extraido": "Luiz Afonso está analisando quatro possíveis projetos diferentes para implementar em sua empresa, a L.A magazine. Cada um desses projetos exige um investimento inicial de R$500.000,00 e apresenta entradas de caixa descritas na tabela a seguir.\n\n<u>Entradas de caixa</u> Ano(s) Projeto A Projeto B Projeto C Projeto D 1 100.000 50.000 75.000 200.000 2 100.000 100.000 75.000 75.000 3 100.000 150.000 100.000 50.000 4 50.000 150.000 100.000 50.000 5 50.000 150.000 100.000 50.000 6 50.000 150.000 100.000 50.000 Suponha que a metodologia escolhida por Luiz Afonso na avaliação dos projetos é a de payback. Se o dono da L.A. magazine estipulou um período máximo de 5 anos na sua avaliação de payback e supondo que a taxa de juros é nula, tem- se que o(s) projeto(s) que atende(m) à sua exigência é(são):",
+     "alternativas_extraidas": {
+      "A": "apenas o Projeto A;",
+      "B": "apenas o Projeto B;",
+      "C": "apenas o Projeto C;",
+      "D": "apenas o Projeto D;",
+      "E": "todos os projetos."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista__AJ-E-39-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g311",
+   "caderno": "MATRIZ_039_CAESB_016_00_Com Justificativas_OK.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-58",
+     "numero": 58,
+     "formato": "ME",
+     "enunciado_extraido": "Em relação aos modelos de amortização utilizados em operações financeiras, julgue os itens subsequentes. I No sistema de amortização constante (SAC), as parcelas têm valores decrescentes ao longo do tempo, pois a amortização é constante e os juros incidem sobre o saldo devedor remanescente. II No sistema de amortização price (tabela price), as parcelas possuem valores fixos ao longo do tempo, sendo os juros no início do período mais elevados, enquanto a amortização aumenta gradativamente. III No sistema de amortização misto, cada prestação (pagamento) é a média aritmética das prestações respectivas no sistema price e no sistema de amortização constante (SAC). Assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Apenas o item I está certo.",
+      "B": "Apenas o item III está certo.",
+      "C": "Apenas os itens I e II estão certos.",
+      "D": "Apenas os itens II e III estão certos.",
+      "E": "Todos os itens estão certos."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM_JUSTIFICATIVAS_OK-58-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g312",
+   "caderno": "ANEEL10_004_11.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "Tendo como referência os conceitos e as aplicações da matemática financeira, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANEEL2010-ANEEL10_004_11-84",
+     "numero": 84,
+     "formato": "CE",
+     "enunciado_extraido": "A chamada tabela Price é um caso particular do sistema de amortização francês, que se caracteriza por amortizações decrescentes, juros fixos e prestações variáveis, cujo período é maior que aquele a que se refere a taxa.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANEEL2010-ANEEL10_004_11-84-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANEEL2010-ANEEL10_004_11-84-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g313",
+   "caderno": "FINEP09_012_12.pdf",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FINEP2009-FINEP09_012_12-34",
+     "numero": 34,
+     "formato": "ME",
+     "enunciado_extraido": "Julgue os itens subsequentes, relativos a custos, avaliação de estoque Um servidor tomou um empréstimo de R$ 10.000,00 à taxa de 1% ao mês, para ser pago em 25 parcelas mensais e I consecutivas pelo sistema de amortização constante (SAC). A tabela a seguir ilustra parte da planilha de amortização desse empréstimo. II valor da saldo juros amortização mês prestação devedor (R$) (R$) (R$) (R$) III 0 0 0 0 10.000 1 500 100 400 9.600 2 496 96 400 9.200 3 492 92 400 9.000 ... ... ... ... ... 24 408 8 400 400 25 404 4 400 0 Nesse caso, a relação percentual entre o total de juros pagos e o valor do empréstimo é de A B",
+     "alternativas_extraidas": {
+      "A": "13%. C D",
+      "B": "15%. E",
+      "C": "15,5%.",
+      "D": "16%.",
+      "E": "17,5%."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FINEP2009-FINEP09_012_12-34-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

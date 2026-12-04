@@ -1,0 +1,433 @@
+{
+ "lote": "pt_044",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Valores democráticos Deu no Datafolha: para 62% dos brasileiros, a democracia “é sempre melhor que qualquer outra forma de governo”. Folgo em saber que a imagem da democracia vai bem, mas a frase é verdadeira?\n\nEu não faria uma afirmação tão forte. Como Churchill, acho melhor limitar a comparação ao universo do conhecido. \"Ninguém pretende que a democracia seja perfeita ou sem defeito. Tem‐se dito que a democracia é a pior forma de governo, salvo todas as demais que têm sido experimentadas de tempos em tempos\", proclamou o estadista britânico.\n\nCom efeito, não há necessidade de transformar a democracia num valor religioso. Ela deve ser defendida por suas virtudes práticas. Para descobri‐las, precisamos listar seus defeitos.\n\nJá desde Platão sabemos que ela é sensível à ação dos demagogos. E, quanto mais avançamos no conhecimento do cérebro e da psicologia humana, descobrimos novas e mais sutis maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão na hora de fazer suas escolhas. É verdade que, com a prática, os cidadãos aprendem a defender‐se, mas, de modo geral, são os marqueteiros que têm a vantagem.\n\nOutro ponto sensível e delicado é o levantado pelo economista Bryan Caplan. A democracia até tende a limitar o radicalismo nas situações em que os eleitores se dividem bastante sobre um tema, mas ela se revela impotente nos assuntos em que vieses cognitivos estão em operação, como é o caso da fixação de políticos e eleitores por criar empregos, mesmo que eles reduzam a eficiência econômica.\n\nSe a democracia se presta a manipulações e não evita que a maioria tome decisões erradas, por que ela é boa? Bem, além de promover a moderação em parte das controvérsias, ela oferece um caminho para grupos antagônicos disputarem o poder de forma institucionalizada e pouco violenta. É menos do que sonhavam os iluministas, mas dado o histórico de nossa espécie, isso não é pouco.\n\n(Hélio Schwartsman, Folha de São Paulo, 01/04/2014)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-1",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Deu no Datafolha: para 62% dos brasileiros, a democracia ‘é sempre melhor que qualquer outra forma de governo’\".\n\nEssa frase inicial do texto serve para",
+   "alternativas": {
+    "A": "dar credibilidade a ele, já que indica um grande órgão de imprensa como responsável pela informação prestada.",
+    "B": "introduzir o tema de uma discussão que vai ser realizada, de forma imparcial, no artigo.",
+    "C": "apresentar o resultado de uma pesquisa que vai servir de ponto de partida para uma discussão a ser informada no texto.",
+    "D": "demonstrar que mais da metade do povo brasileiro considera a democracia como a menos ruim das formas de governo.",
+    "E": "mostrar, pelo uso de aspas, que a afirmação prestada deve ser encarada como ironia."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-2",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Em todos os segmentos a seguir, há formas de graus de adjetivos, à exceção de um. Assinale‐o.",
+   "alternativas": {
+    "A": "“...a democracia ‘é sempre melhor que qualquer outra forma de governo’”.",
+    "B": "“Eu não faria uma afirmação tão forte”.",
+    "C": "“...acho melhor limitar a comparação ao universo do conhecido”.",
+    "D": "“Tem‐se dito que a democracia é a pior forma de governo...”",
+    "E": "“...descobrimos novas e mais sutis maneiras de influenciar...”"
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-3",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Já desde Platão sabemos que ela é sensível à ação dos demagogos. E, quanto mais avançamos no conhecimento do cérebro e da psicologia humana, descobrimos novas e mais sutis maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão na hora de fazer suas escolhas”.\n\nSobre as três ocorrências do vocábulo “mais”, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Todas as ocorrências pertencem à mesma classe gramatical.",
+    "B": "A segunda ocorrência é o único caso de pronome indefinido.",
+    "C": "O único caso de adjetivo é a terceira ocorrência.",
+    "D": "A primeira e a segunda ocorrências não pertencem à mesma classe.",
+    "E": "As três ocorrências pertencem a classes gramaticais diferentes."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-4",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Ninguém pretende que a democracia seja perfeita ou sem defeito. Tem‐se dito que a democracia é a pior forma de governo, salvo todas as demais que têm sido experimentadas de tempos em tempos”.\n\nA estratégia estrutural na formulação desse pensamento de Churchill apela para",
+   "alternativas": {
+    "A": "a intertextualidade.",
+    "B": "a polissemia.",
+    "C": "a ironia.",
+    "D": "a antítese.",
+    "E": "o pleonasmo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-5",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O tema do texto pode ser definido como",
+   "alternativas": {
+    "A": "uma discussão sobre os valores da democracia na História.",
+    "B": "uma análise dos valores que mantêm a democracia em voga.",
+    "C": "uma crítica a alguns aspectos deficientes do regime democrático.",
+    "D": "uma apreciação sobre os primitivos valores da democracia.",
+    "E": "um alerta diante da possibilidade de a democracia desaparecer."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-6",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O texto da prova é classificado como jornalístico opinativo. Esse tipo de texto apresenta a seguinte característica:",
+   "alternativas": {
+    "A": "a presença de várias vozes.",
+    "B": "a demonstração de imparcialidade.",
+    "C": "a ausência de opinião pessoal.",
+    "D": "a predominância da linguagem coloquial.",
+    "E": "a estruturação clara das ideias apresentadas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-7",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta a frase em que a nominalização da forma verbal é realizada de forma adequada.",
+   "alternativas": {
+    "A": "“...acho melhor limitar a comparação...” / acho melhor o limite da comparação...",
+    "B": "“...os cidadãos aprendem a defender‐se...” / os cidadãos aprendem autodefesa...",
+    "C": "“...como é o caso da fixação de políticos e eleitores por criar empregos...” / como é o caso da fixação de políticos e eleitores pela criatividade de empregos...",
+    "D": "“Bem, além de promover a moderação...” / Bem, além de provocação da moderação...",
+    "E": "“...precisamos listar seus defeitos...” / precisamos do alistamento de seus defeitos..."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-8",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“‘Tem‐se dito que a democracia é a pior forma de governo, salvo todas as demais que têm sido experimentadas de tempos em tempos’, proclamou o estadista britânico”.\n\nO verbo “proclamar” indica, ao leitor do texto, que as palavras de Churchill foram ditas",
+   "alternativas": {
+    "A": "em voz alta e com solenidade.",
+    "B": "com solenidade e discrição.",
+    "C": "com discrição e de forma pomposa.",
+    "D": "de forma pomposa e em linguagem erudita.",
+    "E": "em linguagem erudita e em voz alta."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-9",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Sobre os vários comentários sobre a democracia, assinale aquele que reproduz corretamente o valor a ela atribuído no texto.",
+   "alternativas": {
+    "A": "Parte dos brasileiros, na pesquisa do Datafolha, mostra uma desilusão diante da realidade prática do regime.",
+    "B": "Churchill exalta a superioridade da democracia em face das demais formas de governo.",
+    "C": "Platão mostra que a democracia devia ser defendida por suas virtudes práticas, e não por seu valor religioso.",
+    "D": "O economista Bryan Caplan mostra a capacidade democrática de moderação de conflitos e sua possibilidade de criação de empregos.",
+    "E": "O autor do texto caracteriza a democracia como o sonho político dos iluministas e a possibilidade de, por meio dela, institucionalizar a violência."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-10",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“E, quanto mais avançamos no conhecimento do cérebro e da psicologia humana, descobrimos novas e mais sutis maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão na hora de fazer suas escolhas”.\n\nOs meios argumentativos, utilizados na propaganda política, são muito diversificados. Assinale a opção em que o meio empregado é caracterizado corretamente.",
+   "alternativas": {
+    "A": "“Vote em X: ele defende o meio ambiente” / sentimentalismo.",
+    "B": "“Vote em X: ele defenderá os seus salários” / intimidação pelo medo.",
+    "C": "“Vote em X: a experiência a seu serviço” / tentação.",
+    "D": "“Vote em X: na defesa da família” / sedução.",
+    "E": "“Vote em X: um exemplo de trabalho” / bom‐senso."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-11",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta a frase do texto que motiva a progressão textual.",
+   "alternativas": {
+    "A": "“Deu no Datafolha: para 62% dos brasileiros, a democracia ‘é sempre melhor que qualquer outra forma de governo’”.",
+    "B": "“Folgo em saber que a imagem da democracia vai bem, mas a frase é verdadeira?”",
+    "C": "“Eu não faria uma afirmação tão forte. Como Churchill, acho melhor limitar a comparação ao universo do conhecido”.",
+    "D": "“‘Ninguém pretende que a democracia seja perfeita ou sem defeito. Tem‐se dito que a democracia é a pior forma de governo, salvo todas as demais que têm sido experimentadas de tempos em tempos’, proclamou o estadista britânico”.",
+    "E": "“Com efeito, não há necessidade de transformar a democracia num valor religioso. Ela deve ser defendida por suas virtudes práticas”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-12",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“E, quanto mais avançamos no conhecimento do cérebro e da psicologia humana, descobrimos novas e mais sutis maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão na hora de fazer suas escolhas”.\n\nEsse segmento do texto tem um problema de redação, que é",
+   "alternativas": {
+    "A": "o emprego da primeira pessoa do plural das formas verbais.",
+    "B": "o erro de concordância nominal no emprego do adjetivo “humana”.",
+    "C": "a colocação errada dos termos em “mais sutis maneiras”.",
+    "D": "o erro de regência em “influenciar os eleitores”.",
+    "E": "a possibilidade de ambiguidade em “que usam...razão”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-14",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“... ela oferece um caminho para grupos antagônicos disputarem o poder...”.\n\nAssinale a opção que apresenta a forma de reescrever‐se esse segmento do texto, mantendo seu sentido original.",
+   "alternativas": {
+    "A": "Um caminho é oferecido para a disputa do poder por grupos antagônicos.",
+    "B": "Ela oferece a grupos antagônicos um caminho para a disputa do poder.",
+    "C": "Ela oferece um caminho a fim de que o poder ser disputado por grupos antagônicos.",
+    "D": "Um caminho será oferecido para o poder ser disputado por grupos antagônicos.",
+    "E": "Para grupos antagônicos disputarem o poder, um caminho é oferecido para ela."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-15",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Assinale a opção em que um substantivo é adjetivado por um só termo de valor adjetivo.",
+   "alternativas": {
+    "A": "“Ninguém pretende que a democracia seja perfeita ou sem defeito”.",
+    "B": "“E quanto mais avançamos no conhecimento do cérebro e da psicologia humana...”",
+    "C": "“...descobrimos novas e mais sutis maneiras de influenciar os eleitores...”",
+    "D": "“...disputarem o poder de forma institucionalizada e pouco violenta...”",
+    "E": "“Outro ponto sensível e delicado é o levantado pelo economista Bryan Caplan”"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-16",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta a frase em que o vocábulo se tem valor diferente dos demais.",
+   "alternativas": {
+    "A": "“Se a democracia se presta a manipulações...”",
+    "B": "“Tem‐se dito que a democracia é a pior forma de governo”",
+    "C": "“...os cidadãos aprendem a defender‐se...”",
+    "D": "“...os eleitores se dividem bastante sobre o tema...”",
+    "E": "“...mas ela se revela impotente nos assuntos...”"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-21",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A expressão Big Data é utilizada para descrever o contexto da informação contemporânea, caracterizada pelo volume, velocidade e variedade de dados disponíveis, em escala inédita.\n\nCom relação às características do Big Data, analise as afirmativas a seguir.\n\nI. O volume da informação se refere ao fato de que certas coleções de dados atingem a faixa de gigabytes (bilhões de bytes), terabytes (trilhões), petabytes (milhares de trilhões) ou mesmo exabytes (milhões de trilhões). II. A velocidade está relacionada à rapidez com a qual os dados são produzidos e tratados para atender á demanda, o que significa que não é possível armazená‐los todos, de modo que somos obrigados a escolher dados para guardar e outros para descartar. III. A variedade significa que os dados de hoje aparecem em todos os tipos de formatos, como, por exemplo, arquivos de texto, e‐mail, medidores e sensores de coleta de dados, vídeo, áudio, dados de ações do mercado ou transações financeiras.\n\nAssinale:",
+   "alternativas": {
+    "A": "se somente a afirmativa I estiver correta.",
+    "B": "se somente a afirmativa II estiver correta.",
+    "C": "se somente a afirmativa III estiver correta.",
+    "D": "se somente as afirmativas I e II estiverem corretas.",
+    "E": "se todas as afirmativas estiverem corretas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-29",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado da Bahia",
+   "ano": 2014,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“En ntende‐se por intervenção a rtística a ação o sobre algo, que aca arreta reações diretas ou ind diretas; o ato d de se envolver r em um ma situação, pa ara evitar ou i incentivar que algo aconteça a; a alte eração do esta abelecido ou a interação. Os p principais aspe ctos que e caracterizam essa forma de arte são a rela ação entre a ob bra e o m meio (espaço e e público), a aç ção imediata s sobre determin nado tem mpo e lugar, o i intuito de provo ocar reações e transformaçõe s no com mportamento, concepções e e percepções dos indivíduos s, a inte errupção do cu urso normal da as coisas atravé és da surpresa, a, do hum mor, da ironia, da crítica, do estranhamento o. Sua implanta ação na paisagem é rev versível, por isso o o seu caráter efêmero.”\n\n(Ada aptado de e‐enciclo opédia Itaú Cultura al de termos e conc ceitos das artes visu uais ‐ http p://www.itaucultura al.org.br/.)\n\nEst a definição de intervenção a rtística caracte eriza alguma(s) das obr ras de artistas b baianos exemp lificadas nas im magens a seguir. .\n\nImag gem I Mario Cravo Júnio or, Fonte da Rampa a do Mercado (Salva ador/Bahia, 1970).\n\nImag em II Bel Borba, Mos saicos, Avenida do Contorno (Salvador r/Bahia, 1998).\n\nImage em III Baldomiro, “ “Arte na Lagoa do A Abaeté” (Salvador/B Bahia, 2000).\n\nCom m base na de efinição acima a, assinale a opção que in dica cor rretamente a(s) ) imagem(ns) q que correspond de(m) a exempl lo(s) de “intervenção”.",
+   "alternativas": {
+    "A": "Apenas a imag gem I.",
+    "B": "Apenas a imag gem II.",
+    "C": "Apenas a imag gem III.",
+    "D": "Apenas as ima agens I e II.",
+    "E": "As imagens I, II e III."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-29-0.png"
+   ]
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma marca estrutural de um texto é a presença do paralelismo sintático, ou seja, da repetição de uma mesma construção.\n\nAssinale a opção que documenta essa estrutura.",
+   "alternativas": {
+    "A": "Há flores em todas as estações, assim como loucuras em todas as idades.(Jouy)",
+    "B": "Eu sou homem na natureza antes de ser da sociedade. (Marquês de Sade)",
+    "C": "Considerai como crescem os lírios do campo; eles não trabalham nem fiam. (Mateus 6, 28)",
+    "D": "Pois a arte pode errar, mas a natureza não falha. (John Dryden)",
+    "E": "Não está provado que a pulga, que vive no camundongo, tema o gato. (Henri Michaux)"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um tipo de figura de retórica muito conhecido é a prosopopeia, na qual se atribuem qualidades e características humanas a seres irracionais ou inanimados.\n\nDas seguintes frases retiradas de obras de Machado de Assis, identifique a que exemplifica uma prosopopeia.",
+   "alternativas": {
+    "A": "“Tudo neve; chegava a gelar-nos um sol de neve.” (Memórias Póstumas de Brás Cubas)",
+    "B": "“Foi uma cena de delírio; o cachorro pagava as carícias de Rubião, latindo, pulando, beijando-lhe as mãos”. (Quincas Borba)",
+    "C": "“Ninguém o viu em todo esse tempo nos lugares onde ele era mais assíduo. Foram seis dias, não digo de reclusão, mas de completa solidão.” (A Mão e a Luva)",
+    "D": "“Não estava magra; estava transparente.” (Memórias Póstumas de Brás Cubas)",
+    "E": "“Eu não sou propriamente um autor defunto, mas um defunto autor.” (Memórias Póstumas de Brás Cubas)"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-2-0.png"
+   ]
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia com atenção o texto a seguir, retirado do romance lusitano O Barão de Lavos.\n\n“Naquela noite de março, desabrida e húmida, uma grande animação fervilhava alacremente ao fundo da Rua do Salitre. Era em 1867. Frente a frente, as Variedades e o Circo Price alinhavam os seus bicos de gás festeiros, a que as vergastadas do noroeste impunham um tremelilhar inquieto. Quinta feira — noite de cabriolas com sobrescrito à fina sociedade. Enchente certa no Circo. De cada lado do portal da entrada, um semicírculo compacto de gente se agitava, tendo por centro cada um seu postigo de bilheteiro, e ambos por igual colados, premidos sofregamente contra a parede verdoenga do barracão, e arredondando pela rua fora, numa irregularidade gritada e confusa, a toda a largura do macadame.”\n\nSobre a sua tipologia textual, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Trata-se de um texto narrativo, que mostra as ações de uma noite de enchente num circo.",
+    "B": "Mostra um texto de tipo informativo sobre uma sequência de acontecimentos ocorridos numa noite de março.",
+    "C": "Exemplifica um texto publicitário, divulgando as atividades de uma empresa circense.",
+    "D": "Apresenta um texto descritivo, tendo por foco o cenário de uma noite agitada em função da presença de um circo.",
+    "E": "Compõe-se de frases que, indiretamente, recomendam ao leitor a ida ao circo, exemplificando um texto injuntivo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

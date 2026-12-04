@@ -1,0 +1,450 @@
+{
+ "lote": "da_017",
+ "materia_esperada": "Direito Administrativo",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-42",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Município Alfa pretende delegar, por lei, à sociedade de economia mista municipal Beta, empresa estatal municipal de capital social majoritariamente público, que presta exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial, o poder de polícia de trânsito, inclusive quanto à aplicação de multas, em razão das atividades de policiamento do trânsito na cidade Alfa.\n\nNo caso em tela, de acordo com a atual jurisprudência do Supremo Tribunal Federal, a delegação pretendida é",
+   "alternativas": {
+    "A": "constitucional, pois os atos de consentimento, de fiscalização e de aplicação de sanções podem ser delegados à estatal municipal Beta, por meio de lei.",
+    "B": "constitucional, pois todas as fases do ciclo de polícia, inclusive a fase da ordem de polícia, podem ser delegadas a quaisquer entidades da administração indireta, em razão da supremacia do interesse público.",
+    "C": "inconstitucional, pois nenhuma fase do ciclo de polícia pode ser objeto de delegação à pessoa jurídica de direito privado e eventual lei que assim dispuser será considerada inconstitucional.",
+    "D": "inconstitucional, pois as fases do ciclo de polícia de atos de consentimento, de fiscalização e de aplicação de sanções não podem ser delegados à estatal Beta, que possui um regime jurídico complemente diverso daquele aplicável à Fazenda Pública.",
+    "E": "constitucional, apenas se a delegação ocorrer por meio de emenda à Lei Orgânica Municipal, que pode promover legitimamente a delegação de todas as fases do ciclo de polícia à pessoa jurídica de direito privado integrante da administração indireta municipal."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-43",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei de Introdução às Normas do Direito Brasileiro estabelece que as autoridades públicas devem atuar para aumentar a segurança jurídica na aplicação das normas, inclusive por meio de regulamentos, súmulas administrativas e respostas a consultas.\n\nNeste contexto, de acordo com o citado diploma legal,",
+   "alternativas": {
+    "A": "tais instrumentos terão caráter vinculante em relação ao órgão ou entidade a que se destinam, até ulterior revisão.",
+    "B": "tais instrumentos terão caráter de recomendação em relação ao órgão ou entidade a que se destinam, pelo prazo de 5 (cinco) anos, salvo se em prazo inferior houver revisão.",
+    "C": "a decisão em processo administrativo não poderá impor compensação por benefícios indevidos ou prejuízos anormais ou injustos resultantes do processo ou da conduta dos envolvidos.",
+    "D": "a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna, não poderá ser precedida de consulta pública para manifestação de interessados, mas será objeto de ampla publicidade após a elaboração dos atos.",
+    "E": "a revisão, na esfera administrativa, quanto à validade de ato cuja produção já se houver completado levará em conta as orientações gerais atuais, e não as da época, sendo permitido que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-44",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O regime próprio de previdência social dos servidores titulares de cargos efetivos tem caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.\n\nNesse contexto, de acordo com o atual texto da Constituição da República, o servidor abrangido por regime próprio de previdência social será aposentado",
+   "alternativas": {
+    "A": "compulsoriamente, com proventos proporcionais ao tempo de contribuição, necessariamente aos 70 (setenta) anos de idade, na forma de lei complementar.",
+    "B": "por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando suscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas anuais para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo.",
+    "C": "voluntariamente, desde que cumprido tempo mínimo de 10 (dez) anos de efetivo exercício no serviço público e cinco anos no cargo efetivo em que se dará a aposentadoria, bem como observada a idade de 65 (sessenta e cinco) anos, se homem, e 63 (sessenta e três) anos de idade, se mulher, com proventos proporcionais ao tempo de contribuição.",
+    "D": "voluntariamente, desde que cumprido tempo mínimo de 10 (dez) anos de efetivo exercício no serviço público e cinco anos no cargo efetivo em que se dará a aposentadoria, bem como observada a idade de 60 (sessenta) anos de idade e 35 (trinta e cinco) de contribuição, se homem, e 55 (cinquenta e cinco) anos de idade e 35 (trinta e cinco) de contribuição, se mulher.",
+    "E": "no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-45",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O tratamento de dados pessoais cujo acesso é público deve considerar a finalidade, a boa-fé e o interesse público que justificaram sua disponibilização.\n\nEm tema de requisitos para o tratamento de dados pessoais, segundo a Lei Geral de Proteção de Dados Pessoais – LGPD), o tratamento de dados pessoais somente poderá ser realizado em algumas hipóteses.\n\nEssas hipóteses são apresentadas nas opções a seguir, <u><b>à exceção</b></u> <u><b>de uma</b></u>. Assinale-a.",
+   "alternativas": {
+    "A": "Proteção da vida ou da incolumidade física do titular ou de terceiro.",
+    "B": "Cumprimento de obrigação legal ou regulatória pelo controlador.",
+    "C": "Realização de estudos por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais.",
+    "D": "Tutela da saúde em sentido amplo, sem exclusivamente em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+    "E": "Necessidade para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular, a pedido do titular dos dados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-46",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei Complementar nº 741/2019 do Estado de Santa Catarina dispõe sobre a estrutura organizacional básica e o modelo de gestão da Administração Pública do Poder Executivo Estadual.\n\nEm matéria de estrutura organizacional do citado ente federativo, de acordo com a mencionada lei, a Controladoria- Geral do Estado (CGE) faz parte do(a)",
+   "alternativas": {
+    "A": "Gabinete do Vice-Governador do Estado.",
+    "B": "Gabinete do Governador do Estado.",
+    "C": "Procuradoria-Geral do Estado",
+    "D": "Auditoria-Geral do Estado.",
+    "E": "Conselho de Governo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-54",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Avalie se as afirmativas a seguir estão em consonância com os princípios fundamentais da Administração Pública:\n\nI. Na Administração Pública não há liberdade nem vontade pessoal, de modo que é lícito fazer tudo que a lei não proíbe. II. Os atos dos funcionários públicos são sempre imputados ao órgão para o qual oficiam, de forma que o ato de um agente é na verdade o ato de um órgão. III. Todo ato administrativo deve ser publicado, com exceção dos que possuem sigilo nos casos de segurança nacional, investigações policiais ou de interesse superior da Administração, conforme previstos na lei.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-54",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Alfa pretende adquirir determinado imóvel cujas características de instalações e de localização tornam necessária sua escolha, a fim de servir de sede para sua Controladoria Geral, diante da ampliação das atividades do órgão, no contexto de fortalecimento do sistema de controle interno do ente federativo.\n\nFoi instaurado um processo administrativo que tem por objeto estudar a aquisição pretendida, no bojo do qual foi realizada avaliação prévia do bem, do seu estado de conservação, dos custos de adaptações, pois imprescindíveis às necessidades de utilização, e do prazo de amortização dos investimentos.\n\nNeste contexto, consoante dispõe a Lei nº 14.133/2021, a aquisição pretendida",
+   "alternativas": {
+    "A": "deve ser objeto de prévia e imprescindível licitação, cuja modalidade será decidida discricionariamente pelo Administrador Público entre concorrência e pregão.",
+    "B": "deve ser objeto de prévia e imprescindível licitação, cuja modalidade será necessariamente o leilão, diante da natureza da contratação e de expressa previsão legal.",
+    "C": "pode ser objeto de dispensa de licitação, mediante a devida comprovação de que o valor estimado para a contratação está de acordo com o preço de mercado e as justificativas que demonstrem a imprescindibilidade da aquisição e a inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto.",
+    "D": "pode ser objeto de inexigibilidade de licitação, mediante a devida certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto e as justificativas que demonstrem a singularidade do imóvel a ser comprado que evidenciem vantagem para o Estado Alfa.",
+    "E": "pode ser objeto de dispensa de licitação, mediante a devida comprovação de que o valor estimado para a contratação está de acordo com o preço de mercado e as justificativas que demonstrem a singularidade do imóvel a ser comprado que evidenciem vantagem para o Estado Alfa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-55",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Lei nº 14.133/2021, a princípio, poderá disputar licitação ou participar da execução de contrato, direta ou indiretamente,",
+   "alternativas": {
+    "A": "autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ele relacionados.",
+    "B": "pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da licitação em decorrência de sanção que lhe foi imposta.",
+    "C": "pessoa física que, dez anos antes da divulgação do edital, tenha sido condenada judicialmente, com trânsito em julgado, por submissão de trabalhadores a condições análogas às de escravo.",
+    "D": "empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ela necessários.",
+    "E": "aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, devendo essa proibição constar expressamente do edital de licitação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-56",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em matéria de procedimentos auxiliares das licitações e das contratações, há aquele que poderá ser usado nas seguintes hipóteses de contratação:\n\nI. paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas; II. com seleção a critério de terceiros: caso em que a seleção do contratado está a cargo do beneficiário direto da prestação; III. em mercados fluidos: caso em que a flutuação constante do valor da prestação e das condições de contratação inviabiliza a seleção de agente por meio de processo de licitação.\n\nTrata-se de processo administrativo de chamamento público em que a Administração Pública convoca interessados em prestar serviços ou fornecer bens, na forma prevista em lei.\n\nDe acordo com a Lei nº 14.133/2021, o procedimento auxiliar acima descrito é denominado",
+   "alternativas": {
+    "A": "pré-qualificação.",
+    "B": "credenciamento.",
+    "C": "registro cadastral.",
+    "D": "sistema de registro de preços.",
+    "E": "procedimento de manifestação de interesse."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-59",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei nº 8.987/1995 dispõe sobre o regime de concessão e permissão da prestação de serviços públicos. Consoante dispõe o citado diploma legal, o contrato de concessão",
+   "alternativas": {
+    "A": "não poderá conter cláusula quanto à exigência da publicação de demonstrações financeiras periódicas da concessionária.",
+    "B": "não poderá admitir a subconcessão, ainda que expressamente autorizada pelo poder concedente e precedida de concorrência.",
+    "C": "não poderá prever que a transferência de concessão ou do controle societário da concessionária sem prévia anuência do poder concedente implicará a caducidade da concessão.",
+    "D": "poderá prever o emprego de mecanismos privados para resolução de disputas decorrentes ou relacionadas ao contrato, inclusive a arbitragem, a ser realizada no Brasil e em língua portuguesa, nos termos da lei.",
+    "E": "deverá prever que incumbe à concessionária a execução do serviço concedido, cabendo-lhe responder por todos os prejuízos causados ao poder concedente, aos usuários ou a terceiros, mas a fiscalização exercida pelo órgão competente deve excluir ou atenuar essa responsabilidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-60",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As cláusulas dos contratos de parceria público-privada, consoante dispõe a Lei nº 11.079/2004, devem prever",
+   "alternativas": {
+    "A": "o prazo de vigência do contrato, compatível com a amortização dos investimentos realizados, não inferior a 5 (cinco), nem superior a 35 (trinta e cinco) anos, incluindo eventual prorrogação.",
+    "B": "a responsabilidade civil direta do parceiro privado acerca de eventuais danos a terceiros, vedada a previsão de repartição de riscos entre as partes, no que se refere a caso fortuito, força maior, fato do príncipe e álea econômica extraordinária.",
+    "C": "a realização de vistoria dos bens reversíveis, não podendo o parceiro público reter os pagamentos ao parceiro privado, no valor necessário para reparar as irregularidades eventualmente detectadas.",
+    "D": "a manutenção do equilíbrio econômico e financeiro do contrato, pelo princípio da segurança jurídica, vedada a previsão de mecanismos para a preservação da atualidade da prestação dos serviços.",
+    "E": "a modicidade das tarifas, vedada a previsão de compartilhamento com a Administração Pública de ganhos econômicos efetivos do parceiro privado decorrentes da redução do risco de crédito dos financiamentos utilizados pelo parceiro privado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-26",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A sociedade empresária X pretendia obter a permissão de uso de bem público pertencente ao Município de Fortaleza, em situação na qual o interesse social o exigia.\n\nAo consultar sua assessoria a respeito dos requisitos exigidos pela Lei Orgânica do Município de Fortaleza para que a permissão seja obtida, foi corretamente esclarecido ao Diretor-Presidente da sociedade empresária X que ela",
+   "alternativas": {
+    "A": "depende de autorização legislativa e de licitação, devendo ser formalizada mediante contrato administrativo.",
+    "B": "sempre depende de licitação e será formalizada mediante contrato administrativo, não carecendo de autorização legislativa.",
+    "C": "pressupõe a realização de oferta pública do bem, de caráter simplificado, com posterior celebração de termo administrativo.",
+    "D": "pressupõe o uso específico e transitório do bem, sendo formalizada por termo administrativo, e terá a duração máxima de doze meses.",
+    "E": "depende de licitação, ressalvadas as exceções legais, sempre que houver mais de um interessado, e será formalizada mediante termo administrativo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-36",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Imagine uma situação em que certa empresa pública não esteja promovendo a transparência ativa de suas informações, na medida em que não está veiculando dados que são de interesse público e que não estão abarcadas pelo sigilo.\n\nCaso seja apresentado, por determinado interessado, pedido de acesso a tais informações, à luz do disposto na Lei nº 12.527/2011 (Lei de Acesso à Informação), assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O deferimento do acesso às informações em análise depende da indicação dos motivos determinantes para a sua obtenção.",
+    "B": "A mencionada empresa pública não tem a obrigação de fornecer as informações em questão, em decorrência de sua personalidade jurídica de direito privado.",
+    "C": "A norma em comento impõe a proteção das informações pela aludida entidade administrativa, mas não a sua disponibilidade, autenticidade e integridade.",
+    "D": "O pedido de acesso a tais informações pelo mencionado interessado deverá conter a identificação do requerente e a especificação da informação requerida.",
+    "E": "A referida entidade administrativa pode impor exigências para que o requerente tenha acesso às informações em comento, ainda que tais exigências possam inviabilizar a sua solicitação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-37",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Certo órgão da Administração Pública verificou a necessidade de promover uma contratação em que haverá transferência de tecnologia de produtos estratégicos para o Sistema Único de Saúde (SUS), conforme elencados em ato da direção nacional do SUS, inclusive por ocasião da aquisição desses produtos durante as etapas de absorção tecnológica, e em valores compatíveis com aqueles definidos no instrumento firmado para a transferência de tecnologia.\n\nConsiderando que a licitação é viável, diante da existência de mais de um fornecedor, as autoridades competentes, para analisar as peculiaridades acerca da necessidade de realizar licitação em relação à situação descrita, em consonância com o disposto na Lei nº 14.133/2021, concluíram corretamente que é",
+   "alternativas": {
+    "A": "necessária a realização de licitação na modalidade leilão.",
+    "B": "possível dispensar a realização de licitação.",
+    "C": "impositivo o reconhecimento da inexigibilidade de licitação.",
+    "D": "admitida a licitação na modalidade convite.",
+    "E": "cabível a contratação direta em qualquer de suas modalidades."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-38",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No exercício de suas atribuições, Durvalina precisa apreciar diversos processos administrativos, há muito represados no órgão em que atua, os quais versam sobre a validade de atos administrativos.\n\nDiante dessa situação hipotética, à luz do disposto na Lei nº 9.784/99, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A Administração tem o prazo de dez anos para revogar os atos administrativos eivados de nulidade insanável e o mesmo prazo para convalidar os vícios sanáveis.",
+    "B": "Não há prazo para a Administração exercer o direito de anular os atos eivados de vícios insanáveis, aplicando-se o prazo de cinco anos apenas para os defeitos sanáveis.",
+    "C": "Na análise da validade de atos que gerem efeitos patrimoniais contínuos, o prazo decadencial de cinco anos deve ser contado do primeiro pagamento.",
+    "D": "Os atos que apresentam vícios insanáveis poderão ser convalidados pela própria Administração a qualquer tempo, ainda que importem em prejuízos a terceiros.",
+    "E": "No caso de o ato não apresentar vícios, ainda será possível à Administração promover a sua anulação em decorrência de motivo de conveniência e oportunidade, a qualquer tempo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-39",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com vistas a regulamentar as respectivas disposições constitucionais, a Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000) delimita como despesa total com pessoal o somatório dos gastos do ente da Federação com os ativos, os inativos e os pensionistas, relativos a mandatos eletivos, cargos, funções ou empregos, civis, militares e de membros de Poder, com quaisquer espécies remuneratórias, tais como vencimentos e vantagens, fixas e variáveis, subsídios, proventos da aposentadoria, reformas e pensões, inclusive adicionais, gratificações, horas extras e vantagens pessoais de qualquer natureza, bem como encargos sociais e contribuições recolhidas pelo ente às entidades de Previdência.\n\nNesse contexto, é correto afirmar que a Lei Complementar nº 101/2000 estabelece que a despesa total com pessoal, em cada período de apuração para os Municípios, <u><b>não</b></u> poderá exceder o seguinte percentual da receita corrente líquida:",
+   "alternativas": {
+    "A": "20%.",
+    "B": "30%.",
+    "C": "50%.",
+    "D": "60%.",
+    "E": "70%."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-ebserh24-grupo-4-economia-e-estatisticae4cnsgp04-tipo-1-40",
+   "banca": "FGV",
+   "orgao": "Empresa Brasileira de Serviços Hospitalares - EBSERH",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No exercício de suas atribuições públicas, Amélia foi instada a se manifestar acerca da delimitação e do tratamento dos dados pessoais sensíveis dispostos na Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais).\n\nNesse cenário, com base no mencionado Diploma Legal, assinale a opção que apresenta uma informação correta a ser prestada por Amélia.",
+   "alternativas": {
+    "A": "Dados pessoais de saúde são considerados sensíveis, mas o respectivo tratamento pode ser realizado sem consentimento, quando for indispensável para a tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+    "B": "O endereço, o telefone e a data de nascimento são dados pessoais sensíveis, de modo que o respectivo tratamento exige consentimento do titular, que não precisa, contudo, ser de forma específica e destacada.",
+    "C": "Opiniões políticas ou dados sobre convicção religiosa não são considerados dados pessoais sensíveis, de modo que a eles não deve ser conferido o respectivo tratamento especial, submetendo-se, por conseguinte, aquele referente ao tratamento de dados em geral.",
+    "D": "Dados genéticos e biométricos da pessoa natural não se enquadram como dados pessoais sensíveis, sendo certo, no entanto, que o seu tratamento apenas pode ser realizado mediante consentimento do titular, de forma específica e destacada, não sendo cabível a dispensa do consentimento ainda que indispensável para a realização de estudos por órgão de pesquisa e garantia à anonimização.",
+    "E": "Filiação a sindicato ou a organização filosófica ou política são informações que não estão abarcadas pelo conceito de dados pessoais sensíveis, de modo que, em regra, podem ser tratados sem o consentimento do titular."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-36",
+   "banca": "FGV",
+   "orgao": "Ministério Público da União",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Poder Executivo Federal promoveu, de ofício, o deslocamento de cargo de provimento efetivo ocupado, no âmbito do quadro geral de pessoal, para outro órgão do mesmo Poder, com prévia apreciação do órgão central do Sistema de Pessoal Civil da Administração Federal (SIPEC). A medida foi adotada para ajustamento de lotação e da força de trabalho às necessidades dos serviços. Nessa situação, é correto afirmar que ocorreu uma:",
+   "alternativas": {
+    "A": "redistribuição;",
+    "B": "remoção;",
+    "C": "readaptação;",
+    "D": "reversão;",
+    "E": "substituição."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-36-0.png"
+   ]
+  },
+  {
+   "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-37",
+   "banca": "FGV",
+   "orgao": "Ministério Público da União",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A autoridade administrativa federal competente, no intuito de eliminar situação contenciosa na aplicação do direito público, resolveu celebrar compromisso com os interessados, observando as formalidades previstas na Lei de Introdução às Normas do Direito Brasileiro. A respeito do compromisso em questão, é correto afirmar que:",
+   "alternativas": {
+    "A": "pode conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral;",
+    "B": "deve prever com clareza as obrigações das partes, o prazo para seu cumprimento e as sanções aplicáveis em caso de descumprimento;",
+    "C": "deve produzir automaticamente efeitos retroativos, por expressa determinação legal;",
+    "D": "tem como pressuposto a existência de razões de relevante interesse particular ou geral;",
+    "E": "exige a prévia realização de consulta pública, dispensada a oitiva do órgão jurídico."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-38",
+   "banca": "FGV",
+   "orgao": "Ministério Público da União",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Determinado órgão da Administração Pública promoveu licitação para a contratação de serviços de engenharia com vistas à reforma de sua sede. Na etapa de julgamento, duas propostas foram idênticas conforme os critérios previstos em edital. Dentre os critérios de desempate entre duas ou mais propostas adotados pela Lei Federal nº 14.133/2021, é correto apontar:",
+   "alternativas": {
+    "A": "o desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle;",
+    "B": "a contratação, pelo licitante, de mulheres vítimas de violência doméstica;",
+    "C": "a utilização, pelo licitante, de bens reciclados, recicláveis ou biodegradáveis;",
+    "D": "a contratação, pelo licitante, de oriundos ou egressos do sistema prisional;",
+    "E": "a utilização, pelo licitante, de bens manufaturados e serviços originários de Estados Partes do Mercado Comum do Sul (Mercosul)."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-39",
+   "banca": "FGV",
+   "orgao": "Ministério Público da União",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Adalgisa ajuizou ação de indenização por danos morais em face da concessionária de serviço público que realiza a coleta e o tratamento de esgoto em sua cidade. Na inicial, Adalgisa afirmou morar nas redondezas de uma estação de tratamento de esgoto operada pela ré, que emitiria um mau odor causador de profunda violação à sua dignidade humana. Os elementos de prova produzidos ao longo do processo demonstraram que, de fato, a atividade exercida pela estação de tratamento de esgoto descumpria as normas de regência e causava a emissão de odores fétidos que atingiam a região em que residia Adalgisa, gerando nesta desconforto, frustração, desespero e problemas de saúde, principalmente respiratórios. Nessa situação, é possível afirmar que:",
+   "alternativas": {
+    "A": "a responsabilidade da concessionária de serviço público por danos a terceiros exige a demonstração de dolo ou culpa, sendo possível a inversão do ônus da prova ope judicis;",
+    "B": "a responsabilidade da concessionária de serviço público e do poder concedente é solidária, sendo facultado a Adalgisa exigir o pagamento de quaisquer deles na fase de cumprimento de sentença;",
+    "C": "a responsabilidade civil da concessionária de serviço público é objetiva, não havendo necessidade de demonstração de culpa ou dolo de seus agentes;",
+    "D": "a responsabilidade da concessionária de serviço público por danos a terceiros exige a demonstração de dolo ou culpa, assegurada a inversão do ônus da prova ope legis;",
+    "E": "a responsabilidade civil da concessionária de serviço público é baseada na teoria do risco integral, não havendo necessidade de demonstração do nexo causal entre conduta e resultado danoso."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

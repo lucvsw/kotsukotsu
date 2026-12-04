@@ -1,0 +1,532 @@
+{
+ "lote": "pt_062",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia com atenção o texto a seguir, incluído em um informe publicitário de <u>www.planetasustentável.com.br.</u> O que deve mudar no clima? Estimativas preliminares indicam que a elevação da temperatura global provocará um aumento da evaporação da água dos solos e alterações no balanço hídrico. Fenômenos que levariam, por exemplo, a uma redução do cultivo de plantas de clima temperado no Brasil. Ao mesmo tempo, haveria uma redução de geadas no sul, sudeste e sudoeste do país, o que beneficiaria culturas adaptadas ao clima tropical nessas áreas. Também são previstas modificações na circulação atmosférica próxima à superfície, o que impactaria o potencial de geração de energia eólica do Brasil, considerado um dos maiores do mundo. Sobre a estruturação ou a significação dos elementos desse texto, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O objetivo principal da campanha enunciada acima é promover mudanças de cultivo em alguns pontos do Brasil.",
+    "B": "A consequência das alterações meteorológicas que mais afetariam a vida dos brasileiros é a que impacta o potencial de geração de energia eólica no país.",
+    "C": "A construção de frases e parágrafos apresenta uma organização e estruturação clara e, por isso, a linguagem é de fácil compreensão, o que é adequado em um anúncio publicitário.",
+    "D": "Na linha 4 do texto, a palavra fenômenos refere-se globalmente a estimativas preliminares, elevação da temperatura global, aumento da evaporação dos solos e alterações no balanço hídrico.",
+    "E": "A expressão <u>por exemplo</u>, nas linhas 3 e 4, expressa o sentido de retificação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os elementos de coesão estão destacados em todas as frases a seguir. Assinale o conector que tem seu valor semântico corretamente indicado.",
+   "alternativas": {
+    "A": "<u>Conforme</u> o noticiário da noite, as reportagens do jornal paulista vão acrescentar novas informações à discussão. / semelhança.",
+    "B": "As mudanças meteorológicas modificarão o sistema de plantio, <u>por conseguinte</u> o país poderá começar a produzir frutos diferentes. / explicação.",
+    "C": "Todos os atletas participaram da competição, <u>exceto</u> os que já tinham sido eliminados nas provas anteriores. / ressalva.",
+    "D": "A polícia chegou <u>imediatamente</u>, pegando os meliantes em flagrante delito. / duração de tempo.",
+    "E": "Os prêmios serão <u>possivelmente</u> pagos ainda esta semana. / afirmação."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir mantêm relação de sentido com a proteção ao meio ambiente, <u>à exceção de uma</u>. Assinale-a.",
+   "alternativas": {
+    "A": "As pontes construídas sobre os rios levaram meses para ficarem prontas.",
+    "B": "Os rios passaram a mostrar menos força no fluxo de água após a construção da barragem.",
+    "C": "As árvores da região sofreram com a seca antecipada, mas só algumas morreram.",
+    "D": "A água potável certamente será uma das maiores riquezas de um país, futuramente.",
+    "E": "O uso de certos combustíveis deve ser proibido futuramente, em função do prejuízo que trazem ao ar."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Leia o texto descritivo a seguir. O dicionário era relativamente grosso, com uma capa de couro escura, coberta por uma folha amarela em que estavam escritas as informações sobre o tipo de livro que era. Sobre a descrição acima, assinale afirmativa adequada.",
+   "alternativas": {
+    "A": "Os adjetivos empregados no texto mostram qualidades do objeto descrito.",
+    "B": "A descrição do dicionário só abrange marcas externas da obra.",
+    "C": "O texto mostra poucas informações sobre o livro em função das limitações provocadas pela localização do observador.",
+    "D": "O observador valoriza o produto descrito por meio de opiniões positivas.",
+    "E": "O objeto descrito segue, em sua descrição, o movimento do todo para as partes."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que mostra um jogo de palavras em sua construção.",
+   "alternativas": {
+    "A": "Quem inventou o trabalho não tinha o que fazer.",
+    "B": "Melhor do que roubar um banco é fundar um.",
+    "C": "Apaixonar-se é criar uma religião que tem um deus falível.",
+    "D": "Há dois tipos de esposas: a que arruma a casa e a que se arruma.",
+    "E": "A melancolia é o prazer de estar triste."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que todos os sinais de pontuação estão corretamente empregados.",
+   "alternativas": {
+    "A": "A única pergunta idiota, é aquela que você não faz.",
+    "B": "Se você está seguindo no rumo errado, lembre-se: de que Deus encheu a estrada de retornos.",
+    "C": "As ideias geniais são aquelas, que nos espantamos de não ter tido, antes.",
+    "D": "O que prevemos raramente ocorre: o que menos esperamos geralmente acontece.",
+    "E": "Os prazeres são relâmpagos; os sofrimentos, séculos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a passagem da voz ativa para a passiva com auxiliar foi feita de forma adequada.",
+   "alternativas": {
+    "A": "A fúria provê as armas. / As armas são provindas pela fúria.",
+    "B": "A paz é o tempo em que os políticos dizem tolices. / A paz é o tempo de as tolices serem ditas",
+    "C": "Bons sentimentos jamais criam boas estratégias. / Boas estratégias jamais foram criadas por bons sentimentos.",
+    "D": "A flecha dignifica o alvo. / O alvo é dignificado pela flecha.",
+    "E": "Guerra implica baixas. / Baixas foram implicadas pela guerra."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção cuja oração sublinhada tem o valor de consequência.",
+   "alternativas": {
+    "A": "Fazer política é a arte de dividir o bolo de tal maneira <u>que cada</u> <u>um pensa ter ficado com o pedaço maior.</u>",
+    "B": "A política depende mais ou menos dos políticos, <u>assim como o</u> <u>tempo depende dos astrônomos.</u>",
+    "C": "Um poderoso faz-nos bastante bem, <u>quando não nos faz mal.</u>",
+    "D": "A política não é nenhuma ciência, <u>como supõem muitos</u> <u>senhores professores,</u> é apenas uma arte.",
+    "E": "<u>Porque todo mundo quer viver à custa do governo</u>, o governo acaba vivendo à custa de todo o mundo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que se enquadra entre textos injuntivos.",
+   "alternativas": {
+    "A": "Faça sempre o bem, não importa a quem.",
+    "B": "Os cidadãos de um país podem mudá-lo.",
+    "C": "Para encontrar a resposta certa você deve fazer a pergunta certa.",
+    "D": "O verão é mais incômodo que o inverno.",
+    "E": "Sempre haverá um conflito entre o bom e o ótimo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-11",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sabe-se, sobre as alturas de 5 mulheres, que: - Bianca tem 3 cm a menos que Alice; - Carla tem 3 cm a mais que Dalva; - Alice tem 20 cm a menos que Érica; - Bianca tem 1,57 m de altura. Com base nessas informações, é correto concluir que, entre as 5 mulheres,",
+   "alternativas": {
+    "A": "Alice é a mais baixa.",
+    "B": "Bianca é mais baixa que Érica.",
+    "C": "Carla é mais alta que Alice.",
+    "D": "Dalva é mais alta que Érica.",
+    "E": "Érica é a mais alta."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-12",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considere uma sequência infinita de números em que, a partir do 2º, cada termo corresponde ao triplo do termo que o antecede subtraído de 2 unidades. Se o 4º termo dessa sequência vale 82, então o 1º termo é um número",
+   "alternativas": {
+    "A": "menor que 2,5.",
+    "B": "maior que 2,5 e menor que 3,5.",
+    "C": "maior que 3,5 e menor que 4,5.",
+    "D": "maior que 4,5 e menor que 5,5.",
+    "E": "maior que 5,5."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-13",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considere um quadrado 𝑨𝑩𝑪𝑫. Sobre o lado 𝑨𝑩, há um ponto 𝑷 e, sobre o lado 𝑩𝑪, há um ponto 𝑸. A partir de 𝑷, traça-se o segmento 𝑷𝑴 paralelo ao lado 𝑩𝑪 do quadrado. De forma análoga, a partir de 𝑸, traça-se o segmento 𝑸𝑵 paralelo ao lado 𝑨𝑩 do quadrado. 𝑹 é o ponto de interseção entre os segmentos 𝑷𝑴 e 𝑸𝑵 de modo que 𝑩𝑷𝑹𝑸 é um quadrado. Se a medida de 𝑫𝑵 é três vezes a medida de 𝑩𝑷 e a soma das medidas dos lados do retângulo 𝑪𝑸𝑹𝑴 é 20 cm, então a medida em centímetros dos lados do quadrado 𝑨𝑩𝑪𝑫 é um número",
+   "alternativas": {
+    "A": "menor que 10,5.",
+    "B": "maior que 10,5 e menor que 11,5.",
+    "C": "maior que 11,5 e menor que 12,5.",
+    "D": "maior que 12,5 e menor que 13,5.",
+    "E": "maior que 13,5."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-14",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os seis elementos de uma matriz formada por 2 linhas e 3 colunas são {1, 2, 3, 4, 5 e 6}. As colunas são contadas da esquerda para a direita e as linhas, de cima para baixo. Sabe-se que: - a soma dos elementos da primeira coluna é 10; - a soma dos elementos da segunda coluna é 5; - a soma dos elementos da primeira linha é 8. O elemento que ocupa a posição correspondente à segunda linha e à terceira coluna é",
+   "alternativas": {
+    "A": "1.",
+    "B": "2.",
+    "C": "3.",
+    "D": "4.",
+    "E": "5."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-22",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Acerca dos bens do Município, nos termos da Lei Orgânica de Macaé/RJ, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Todos os bens públicos imóveis municipais são administrados pelo Poder Executivo Municipal.",
+    "B": "Os bens do Município são prescritíveis, não podendo ser adquiridos por usucapião.",
+    "C": "O Município poderá dar nome de pessoas vivas a bens públicos.",
+    "D": "A alienação de bens móveis dependerá de autorização legislativa e concorrência pública, sendo esta dispensada nos casos de doação e permuta.",
+    "E": "A aquisição de bens imóveis por permuta dependerá de prévia avaliação e autorização legislativa."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-27",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Nos termos da Lei Orgânica do Município de Macaé/RJ, assinale a opção que indica uma atribuição que compete privativamente à Câmara Municipal, sem a sanção do Prefeito.",
+   "alternativas": {
+    "A": "Autorizar isenções, anistias fiscais e remissão de dívidas.",
+    "B": "Aprovar a autorização de empréstimo de interesse do Município.",
+    "C": "Autorizar a concessão de auxílios e subvenções.",
+    "D": "Dispor quanto aos bens de domínio público.",
+    "E": "Aprovar o Plano Diretor."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a estruturação do seguinte parágrafo:\n\n“Inicialmente, defendendo a natureza, o homem defende a si próprio: ele satisfaz o instinto de conservação da espécie. As inumeráveis agressões das quais se sente culpado, em relação ao meio natural (ou ao meio ambiente, como se costuma dizer) não ocorrem sem consequências funestas para a saúde e para a integridade de seu patrimônio hereditário. É preciso lembrarmos que, em função da poluição radioativa causada pelas explosões de bombas nucleares, todos os habitantes do planeta, sobretudo os jovens, trazem em seu esqueleto os átomos do metal radioativo. Que, pelo emprego abusivo de inseticidas, o leite de todas as mães contém uma certa dose do pernicioso DDT? Proteger a natureza é então, em primeiro lugar, realizar uma tarefa de higiene planetária.”\n\nSobre a estruturação desse pequeno texto, assinale a única opção <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "O termo “Inicialmente” serve de vocábulo introdutório ao que vai ser expresso e supõe continuidade de outros tópicos",
+    "B": "O segundo período inicia a enumeração de algumas coisas das quais o homem deve defender-se.",
+    "C": "O terceiro período mostra consequência funesta para a saúde humana da agressão atômica.",
+    "D": "O quarto período mostra um segundo exemplo de consequência funesta para nossa saúde, mas ainda de forma duvidosa, já que termina por uma pergunta.",
+    "E": "A palavra “então”, no último período do texto serve de conclusão ao que foi expresso no texto."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe as frases abaixo; assinale a opção em que o processo de evitar-se a repetição de palavras idênticas foi corretamente identificado.",
+   "alternativas": {
+    "A": "Meu primo comprou uma <u>casa</u> na Barra da Tijuca, mas a <u>nova</u> <u>casa</u> parece não ter agradado. / ampliação do termo original.",
+    "B": "<u>Pelé</u> e <u>Gérson</u> foram magníficos jogadores; <u>os dois</u> jogaram na seleção brasileira. / substituição por pronome.",
+    "C": "<u>Atravessar uma rua com o sinal aberto ao trânsito;</u> eis aí <u>uma</u> <u>atitude</u> imprudente. / substituição por sinônimo.",
+    "D": "Preciso comprar <u>um carro novo</u>; comprando-o, eu viajo. / Substituição por pronome demonstrativo.",
+    "E": "As roupas <u>modernas</u> custam muito caro e, por isso, vou parar de comprar essas marcas da modernidade. / Substituição por paráfrase."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um dos problemas da língua escrita é a troca indevida entre palavras semelhantes na forma, mas de significados distintos (parônimos). Entre as frases abaixo, retiradas de um romance de Machado de Assis, assinale aquela em que houve uma troca equivocada entre COSTUMAR e ACOSTUMAR.",
+   "alternativas": {
+    "A": "“Eu estava <b>costumada</b> a admirá-lo de longe. Conhecia-o pouco, mas meu irmão falava-me muita vez a seu respeito nas cartas que me escrevia para Minas, e Raquel fazia coro com ele.”",
+    "B": "“— Seu irmão tem certo entusiasmo por mim, disse Félix; é natural que exagere os meus méritos. Quanto à filha do coronel, é uma criança, que se <b>acostumou</b> a ver-me com olhos de irmã mais moça.”",
+    "C": "“Lívia tratou-o com a <b>costumada</b> afabilidade, talvez com afabilidade maior. Como a confiança de Félix não se havia alterado, Lívia usava assim uma dissimulação honesta, por simples motivo de piedade e gratidão.”",
+    "D": "“Anoitecera; Moreirinha estava mais alegre que nunca, e pagava a hospitalidade do médico com as suas galhofas <b>costumadas</b>.”",
+    "E": "“O tom decidido do rapaz abalou o escravo, cujo espírito, <b>acostumado</b> à obediência, não sabia quase distingui-la do dever.”"
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase abaixo em que a vírgula é empregada por necessidade de clareza.",
+   "alternativas": {
+    "A": "Se mosquito fosse malandro, mordia antes e zunia depois.",
+    "B": "Há flores em todas as estações, assim como loucuras em todas as idades.",
+    "C": "Meu pai admirava o esforço, e a preguiça considerava desprezível.",
+    "D": "Procura na natureza e, se souberes encontrar, acharás o que procurares.",
+    "E": "Viver muito, eis a ambição de quase todos, poucos, porém, têm a ambição de viver bem."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todos os pensamentos abaixo há duas orações; assinale a opção em que a inversão de posicionamento dessas orações é feita de forma <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "Seja legal com suas crianças, pois elas é que escolherão seu asilo. / As suas crianças é que escolherão seu asilo, por isso seja legal com elas.",
+    "B": "O problema com as crianças é que elas não são retornáveis. / As crianças não são retornáveis e esse é o problema.",
+    "C": "Crianças são como cimento molhado, tudo que cai nelas deixa uma marca. / Tudo que cai nas crianças deixa uma marca, como no cimento molhado.",
+    "D": "A melhor coisa que você pode dar às crianças, depois de bons hábitos, são boas lembranças. / Boas lembranças, depois de bons hábitos, são a melhor coisa que você pode dar às crianças.",
+    "E": "Crianças são as mensagens vivas que nós enviamos a um tempo futuro. / As mensagens vivas que enviamos futuramente ao mundo são as crianças."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe abaixo o trecho introdutório do romance A Condessa Vésper, de Aluísio Azevedo:\n\n“Nos fins de um verão que já vai longe, uma carruagem, de cúpula erguida e faróis apagados, seguia a todo o trote pela pitoresca estrada da Gávea.\n\nSeriam onze horas da noite.\n\nÀ certa altura, no lugar mais sombreado do caminho, a carruagem parou, e dela se apearam dois sujeitos vestidos de casaca. O mais velho destes, que teria o duplo dos vinte anos do outro, pagou ao cocheiro, e logo que o carro tornou por onde viera, puseram-se os dois apeados a caminhar silenciosamente pela estrada acima”.\n\nSobre a estruturação desse trecho, a afirmação adequada é:",
+   "alternativas": {
+    "A": "o segmento é integralmente narrativo.",
+    "B": "os dois primeiros parágrafos são de tipo descritivo.",
+    "C": "o trecho narrativo começa com o segundo parágrafo.",
+    "D": "o último parágrafo mostra trechos argumentativos.",
+    "E": "o último parágrafo mistura textos expositivos e argumentativos."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A frase com voz passiva do modo infinitivo pode ser substituída por um nome abstrato.\n\nAssinale a frase em que essa modificação foi feita de forma <u><b>inadequada</b></u>.",
+   "alternativas": {
+    "A": "O soldado temia ser desconsiderado pelo comandante / O soldado temia a desconsideração do comandante.",
+    "B": "Os professores queriam ser encarregados da prova / Os professores queriam a carregação da prova.",
+    "C": "O presidente gostava de ser elogiado pelos eleitores / O presidente gostava do elogio dos eleitores.",
+    "D": "O candidato gostou de ser admoestado pelo juiz / O candidato gostou da admoestação do juiz.",
+    "E": "O autor apreciou ser eleito para a Academia / O autor apreciou a eleição para a Academia."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte segmento textual: “As folhas caindo lembram sempre lágrimas derramadas pelas grandes árvores tristes que choram em função do fim do ano, do fim das auroras de temperatura agradável e dos doces crepúsculos”.\n\nSobre esse fragmento de texto, assinale a afirmação <u><b>inadequada</b></u> à estruturação do texto.",
+   "alternativas": {
+    "A": "Os dois termos que se comparam no texto são as folhas e as lágrimas.",
+    "B": "As folhas fazem parte do mundo figurado, enquanto o mundo real é representado pelas lágrimas.",
+    "C": "O fator de comparação entre os elementos comparados é o movimento de queda.",
+    "D": "A função da comparação, nesse caso, é a poética, ou seja, a criação de mundo paralelo esteticamente atraente.",
+    "E": "O termo que estabelece formalmente a comparação entre elementos é o verbo “lembrar”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Certos textos provocam riso, tristeza, exaltação, emoções... Tais textos mostram um tom, isto é, características que provocam um estado afetivo particular. Entre os pensamentos abaixo, assinale aquele que mostra um tom cômico.",
+   "alternativas": {
+    "A": "Aquele que deixa de aprender durante a juventude, perde o passado e está morto para o futuro.",
+    "B": "A pobreza consiste em se sentir pobre.",
+    "C": "Uma comissão consiste em uma reunião de pessoas importantes que sozinhas não podem fazer nada, mas que juntas decidem que nada pode ser feito.",
+    "D": "O ruim de ser rico é viver com pessoas ricas.",
+    "E": "Somente a riqueza faz o avarento ser pobre."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todas as frases abaixo são iniciadas por um termo preposicionado; a forma adequada de reescrever uma dessas frases, eliminando a preposição e mantendo o sentido original, é:",
+   "alternativas": {
+    "A": "Neste livro, há um capítulo sobre esse assunto / Este livro contém um capítulo sobre esse assunto.",
+    "B": "No preço do hotel, está compreendido o café da manhã / O preço do hotel cobra o café da manhã.",
+    "C": "Para este rio afluem as águas de todo o vale / Este rio deságua as águas de todo o vale.",
+    "D": "No interesse de todos, as eleições devem acontecer / O interesse de todos evita a realização das eleições.",
+    "E": "Pela letra se nota que o aluno escreveu apressadamente / A letra anota a escrita apressada do aluno."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "lote": "fmt_010",
+ "grupos": [
+  {
+   "grupo": "g115",
+   "caderno": "038_ANM_016_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Uma distribuição conjunta das variáveis � e � é dada pela função de densidade (\n, �) = 1 − � − , em que 0 ≤\n ≤2, 0 ≤� ≤2 e 3\n + 2� ≤2. Considerando essas informações, bem como (\n, �) = 0 para os demais pontos, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-65",
+     "numero": 65,
+     "formato": "CE",
+     "enunciado_extraido": "[�] > [�].",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-65-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-66",
+     "numero": 66,
+     "formato": "CE",
+     "enunciado_extraido": "A probabilidade de um ponto escolhido aleatoriamente do conjunto [0, 2] × [0, 3] estar localizado no quadrado unitário [0, 1]� é maior que 50%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-66-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-66-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-67",
+     "numero": 67,
+     "formato": "CE",
+     "enunciado_extraido": "� e � são independentes. Uma agência de vigilância é responsável pela fiscalização",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-67-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-67-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g116",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "70 ��\r = 2\n = �� . Com base no teorema central do limite e na lei dos grandes números, julgue os próximos itens, considerando Φ���0,975\n = 1,96.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-71",
+     "numero": 71,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que �, �, … , � sejam variáveis aleatórias com distribuições exponenciais de parâmetro \" = 1/2 independentes e identicamente distribuídas. Nesse caso, se # = �� ��⋯� � , então, para que ��1,5 ≤ # ≤2,5 ≥0,95, � é necessário que $ ≥62.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-71-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-72",
+     "numero": 72,
+     "formato": "CE",
+     "enunciado_extraido": "Suponha que sejam escolhidos aleatoriamente 1.024 números do intervalo [0, 1], satisfazendo-se uma distribuição uniforme, e que � represente o %-ésimo número escolhido. Nesse caso, se # = �� ��⋯� �.���",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-72-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g117",
+   "caderno": "959_BCB_CB1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "� �(� = �)\n\n−2 5� −1 � 0 2� +1 3� +2 4� Considerando que � representa uma variável aleatória com suporte � ∈{−2, −1, 0, +1, +2}, cuja função de distribuição de probabilidade é dada no quadro acima, na qual � é uma constante real positiva, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-26",
+     "numero": 26,
+     "formato": "CE",
+     "enunciado_extraido": "A moda de � é igual a zero.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-26-0.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-27",
+     "numero": 27,
+     "formato": "CE",
+     "enunciado_extraido": "��� = 1� = 0,2.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-27-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-27-1.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-28",
+     "numero": 28,
+     "formato": "CE",
+     "enunciado_extraido": "� segue uma distribuição contínua, pois � é uma constante real positiva.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-28-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-28-1.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-29",
+     "numero": 29,
+     "formato": "CE",
+     "enunciado_extraido": "A média de � é igual a zero.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-29-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-29-1.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-30",
+     "numero": 30,
+     "formato": "CE",
+     "enunciado_extraido": "A mediana de � é igual ou superior a 1.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-30-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-30-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g118",
+   "caderno": "959_BCB_CB1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Supondo que � e � sejam duas variáveis contínuas e mutuamente independentes, tais que ��� � 0� 0,3 e ��� � 0\r 0,7, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-31",
+     "numero": 31,
+     "formato": "CE",
+     "enunciado_extraido": "Considerando-se que as médias de � e � sejam iguais a 1 e que o coeficiente de variação de � seja igual ao dobro do coeficiente de variação de �, é correto concluir que a variância de � deve ser igual ao dobro da variância de �.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-31-0.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-32",
+     "numero": 32,
+     "formato": "CE",
+     "enunciado_extraido": "O primeiro quartil da variável � é inferior a zero.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-32-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-32-1.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-33",
+     "numero": 33,
+     "formato": "CE",
+     "enunciado_extraido": "A probabilidade de ocorrência simultânea dos eventos � � 0 e � � 0 é igual a 0,21.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-33-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-33-1.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-34",
+     "numero": 34,
+     "formato": "CE",
+     "enunciado_extraido": "Em relação aos eventos � � 0 e � � 0, é correto afirmar que a probabilidade condicional ��V � 0|W � 0� deve ser superior a 0,3.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-34-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-34-1.png"
+     ]
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-35",
+     "numero": 35,
+     "formato": "CE",
+     "enunciado_extraido": "Se o desvio padrão de � for igual a 3 e se o desvio padrão de � for igual a 4, então o desvio padrão da diferença � � � será igual a 5.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-35-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-BCB_24-959_BCB_CB1_01-35-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g119",
+   "caderno": "848_SEFIN_CE_ANALISTA_003_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Considere que uma variável aleatória X se comporte de acordo com a seguinte equação em diferenças estocásticas.\n\n�� � 5 6 ���� 1 6 ���\n � �� 3 4 ���� � 1 8 ��� Diante dessas informações, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-119",
+     "numero": 119,
+     "formato": "CE",
+     "enunciado_extraido": "O processo estocástico é um ARMA(1, 1).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-119-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-120",
+     "numero": 120,
+     "formato": "CE",
+     "enunciado_extraido": "O processo estocástico representado possui raiz unitária.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-120-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-120-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g120",
+   "caderno": "065_SUSEP_CG1_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "A partir do perfil de sinistros em determinado tipo de apólices de automóveis, um analista categorizou os eventos em: sinistro com culpa (�); sinistro sem culpa (�); e ausência de sinistro (�). Além disso, ele considerou a variável aleatória contínua �, que representa o tempo de habilitação do condutor (em anos), e definiu o evento tempo de habilitação inferior a 2 anos como D. Em relação a essa situação hipotética, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-16",
+     "numero": 16,
+     "formato": "CE",
+     "enunciado_extraido": "Os eventos �, � e � são mutuamente independentes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-16-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-17",
+     "numero": 17,
+     "formato": "CE",
+     "enunciado_extraido": "Suponha que a probabilidade de um condutor se envolver em sinistro com culpa seja ���� 0,2 e que ���|�� 0,4. Nessa situação, ��� ∩�� 0,2 � ����.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-17-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-17-1.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-18",
+     "numero": 18,
+     "formato": "CE",
+     "enunciado_extraido": "A variável aleatória � pode ser caracterizada por uma função de distribuição de probabilidade ��� ��, em que � denota um tempo de habilitação em anos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-18-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-18-1.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-19",
+     "numero": 19,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que ���� 0,2, ���� 0,1 e ���� 0,7 e que ���|�� 0,3, ���|�� 0,2 e ���|�� 0,1. Com base nessas considerações, conclui-se que 15% dos condutores possuem tempo de habilitação inferior a 2 anos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-19-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-19-1.png"
+     ]
+    },
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_CG1_01-20",
+     "numero": 20,
+     "formato": "CE",
+     "enunciado_extraido": "Para a variável aleatória T, se ���� ��� � 2� 0,5, então ��� � 2� 0,5.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-20-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_CG1_01-20-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g121",
+   "caderno": "803_TJ_ES_CG1_01.PDF",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "Cada um dos itens a seguir apresenta uma situação hipotética seguida de uma assertiva a ser julgada com base em análise combinatória, probabilidade, operações com conjuntos e problemas geométricos.",
+   "questoes": [
+    {
+     "id": "CEB-TJ_ES_23-803_TJ_ES_CG1_01-34",
+     "numero": 34,
+     "formato": "CE",
+     "enunciado_extraido": "Suponha que um arquivo contenha 12 pastas numeradas de 1 a 12, ordenadas de forma aleatória, e que uma advogada precise retirar desse arquivo as pastas 2, 3, 7 e 9. Nessa situação, a probabilidade de que a advogada retire exatamente duas pastas certas e duas pastas erradas, em uma única tentativa, é ���. ��",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-34-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TJ_ES_23-803_TJ_ES_CG1_01-34-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

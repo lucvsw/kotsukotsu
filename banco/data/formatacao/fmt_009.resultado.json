@@ -1,0 +1,244 @@
+{
+ "lote": "fmt_009",
+ "grupos": [
+  {
+   "grupo": "g106",
+   "contexto": "Julgue os itens a seguir, considerando que \\(E_1\\) e \\(E_2\\) sejam eventos mutuamente independentes e que \\(E_1\\) e \\(E_3\\) sejam eventos mutuamente excludentes, de maneira que \\(0 < P(E_k) < 1\\) para todo \\(k \\in \\{1, 2, 3, 4\\}\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-117",
+     "enunciado": "Se \\(P(E_3) = 0,4\\), então \\(P(E_1) \\leq 0,6\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-118",
+     "enunciado": "\\(E_1 \\subset E_2\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-119",
+     "enunciado": "Se \\(P(E_1) = P(E_2) = 0,5\\), então \\(P(E_1 \\cup E_2) = 0,75\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-120",
+     "enunciado": "Se \\(P(E_1) = P(E_3) = 0,1\\), então \\(P(E_1 \\cap E_3) = 0,01\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g107",
+   "contexto": "Figura: captura de tela de uma janela do Internet Explorer 8.0 (Windows XP) exibindo o sítio do Ministério Público da União, com endereço http://www.mpu.gov.br/ na barra de endereços e o título da guia \"MPU - Ministério Público da União ...\". Abaixo da barra de menus (Arquivo, Editar, Exibir, Favoritos, Ferramentas, Ajuda) e da barra de Favoritos, há, na barra da guia, os botões de comandos (entre eles \"Página\", \"Segurança\" e \"Ferramentas\"). Logo abaixo, uma barra de informações amarela, com o símbolo de um escudo à esquerda, traz a mensagem: \"Este site da web deseja executar o seguinte complemento: 'MSXML 5.0' de 'Microsoft Corporation'. Se você confia no site da web e no complemento e deseja permitir que seja executado, clique aqui...\". Na página, aparecem o título \"MPU Ministério Público da União\", a caixa de pesquisa com o rótulo \"Busca\", o menu \"Navegação\" (Institucional, Documentos e Publicações, Legislação), \"Concursos Servidores\" (5º Concurso, 4º Concurso, Remoção), \"Órgãos do MPU\" (AUDOR, ESMPU), o texto \"O Ministério Público da União\" (\"O Ministério Público da União é composto pelo Ministério Público Federal, o Ministério Público do Trabalho, o Ministério Público Militar e o Ministério Público do Distrito Federal e Territórios. Cada ramo do MPU, na respectiva área de atuação, defende os interesses da sociedade e zela pelo respeito à lei.\"), um aviso sobre e-mails falsos do MPF e a seção \"Últimas informações: concursos do MPU e MPF\".\n\nA figura acima mostra uma janela do IE 8.0 aberta em um computador com o Windows XP e conectado à Internet. Com base nessa figura, julgue os itens que se seguem, acerca da utilização de tecnologias, ferramentas, aplicativos e procedimentos associados à Internet.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-52",
+     "enunciado": "A mensagem de alerta exibida na figura, introduzida pelo símbolo [ícone de escudo], refere-se ao complemento MSXML 5.0 e solicita permissão do usuário para que esse complemento seja instalado no computador. Existem, no entanto, complementos que podem ser instalados sem o conhecimento do usuário, quando, por exemplo, for parte de outro programa instalado anteriormente.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Recorte cortado na margem direita; texto completado pelo PDF original. Item depende da figura (ícone de escudo)."
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-53",
+     "enunciado": "Antes de permitir a execução do complemento MSXML 5.0, recomenda-se que o usuário clique a opção clique <i>Ativar Filtragem InPrivate</i> para executar o antivírus do IE 8.0.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Recorte cortado na margem direita; trecho final completado pelo texto extraído. O nome da opção aparece em fonte diferente (botão de interface)."
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-54",
+     "enunciado": "Ao se clicar a opção [botão \"Página\"] e, em seguida, a opção Zoom, serão exibidas opções que permitem ampliar ou reduzir a exibição da página da Web mostrada na figura.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Recorte cortado na margem direita; trecho final completado pelo texto extraído. [botão \"Página\"] é o ícone/botão \"Página\" do IE 8."
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-55",
+     "enunciado": "Ao se digitar uma palavra na caixa de pesquisa [caixa \"Busca\"] [tecla Alt] e, na sequência, pressionar a tecla [Enter], serão exibidos, em nova guia, os resultados da pesquisa realizada em todos os sítios da Web em que essa palavra foi encontrada.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Recorte cortado na margem direita; trecho final completado pelo texto extraído. Na imagem aparecem a caixa \"Busca\", a tecla Alt e a tecla Enter como ícones; a ordem exata do Alt no texto original é incerta (texto extraído traz só dois símbolos)."
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-56",
+     "enunciado": "Ao se clicar o botão [botão \"Favoritos\"], será apresentada a opção Adicionar a Favoritos... Esta, por sua vez, ao ser clicada, permite adicionar o endereço www.mpu.gov.br na lista de favoritos.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Recorte cortado na margem direita; trecho final completado pelo texto extraído."
+    }
+   ]
+  },
+  {
+   "grupo": "g108",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-5",
+     "enunciado": "Considere os seguintes dados (em bilhões de reais):\n\n- Nível absoluto de preços = 1.000\n- Produto real = 500\n- Quantidade de moeda = 10.000\n\nA velocidade-renda da moeda (em bilhões de reais) é igual a",
+     "alternativas": {
+      "A": "50.",
+      "B": "500.",
+      "C": "1.000.",
+      "D": "10.000.",
+      "E": "20.000."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g109",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-27",
+     "enunciado": "Um sistema utiliza um contador que apresenta inicialmente o número 1. A cada comando executado, o número exibido é substituído por um dos seguintes valores:\n\n- o número exibido acrescido de uma unidade;\n- o dobro do número exibido.\n\nO menor número de comandos necessários para que o contador passe a exibir o número 100 é",
+     "alternativas": {
+      "A": "6.",
+      "B": "7.",
+      "C": "8.",
+      "D": "9.",
+      "E": "10."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g110",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-59",
+     "enunciado": "Uma entidade presta serviços de tecnologia a terceiros.\n\nNo primeiro semestre de 2026, a entidade decidiu elaborar um livro para distribuir a seus clientes.\n\nPara a elaboração, incorreu em custos unitários:\n\n- diretos fixos: R$ 20,00\n- diretos variáveis: R$ 30,00\n- indiretos fixos: R$ 15,00\n- indiretos variáveis: R$ 25,00\n\nConsiderando que a entidade utiliza o Custeio por Absorção, o custo de cada livro produzido foi de",
+     "alternativas": {
+      "A": "R$ 35,00.",
+      "B": "R$ 40,00.",
+      "C": "R$ 50,00.",
+      "D": "R$ 55,00.",
+      "E": "R$ 90,00."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g111",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-14",
+     "enunciado": "O \"grau\" do álcool doméstico indica a concentração de etanol presente na mistura com água. No Brasil, essa medida é expressa em <b>INPM.</b> Por exemplo, o álcool \\(46^\\circ\\) INPM possui, a cada 100 gramas de produto, 46 gramas de etanol e 54 gramas de água e outros componentes.\n\nMisturando-se 200g de álcool \\(46^\\circ\\) INPM com 300 gramas de álcool \\(70^\\circ\\) INPM, produz-se 500g de álcool com concentração INPM igual a",
+     "alternativas": {
+      "A": "\\(59,4^\\circ\\).",
+      "B": "\\(59,6^\\circ\\).",
+      "C": "\\(59,8^\\circ\\).",
+      "D": "\\(60,2^\\circ\\).",
+      "E": "\\(60,4^\\circ\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g112",
+   "contexto": "O modelo matemático a seguir revela o número \\(F\\) de usuários conectados a um provedor de Internet, a cada instante \\(t\\), em horas, por um período de 24 horas. Nesse modelo, \\(t \\in [0, 24)\\) e \\(F(t)\\) é dado em milhares.\n\n\\[ F(t) = \\frac{-1}{50}\\left(\\frac{t^3}{3} - 12t^2 + 63t\\right) + 22 \\]\n\nA partir dessas informações, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-93",
+     "enunciado": "No instante \\(t = 12\\) h, houve uma mudança na concavidade do gráfico de \\(F(t)\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-94",
+     "enunciado": "O menor número de usuários conectados ao provedor de Internet, durante o período de 24 horas, ocorreu em algum momento entre 4 h e 5 h.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-95",
+     "enunciado": "No instante \\(t = 6\\) h, existiam mais de 20 mil usuários conectados ao provedor de Internet.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g113",
+   "contexto": "Determinado equipamento está alocado em uma sala cuja temperatura ambiente é \\(20\\ ^\\circ\\mathrm{C}\\). A temperatura desse equipamento, em graus Celsius, é indicada pela função \\(\\theta(t)\\), para o instante \\(t\\), em minutos, tal que \\(\\theta(0) = 40\\ ^\\circ\\mathrm{C}\\) e \\(\\theta(10) = 30\\ ^\\circ\\mathrm{C}\\). Além disso, essa função satisfaz a equação diferencial a seguir, em que a constante \\(k > 0\\).\n\n\\[ \\frac{d\\theta}{dt} = k[\\theta(t) - 20] \\]\n\nTendo como referência a situação hipotética apresentada, julgue os itens a seguir, considerando que \\(\\ln(0,5) = -0,7\\) e \\(\\ln(0,24) = -1,4\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-99",
+     "enunciado": "No instante \\(t = 20\\) min, a temperatura do equipamento será inferior a \\(26\\ ^\\circ\\mathrm{C}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-100",
+     "enunciado": "\\(0 \\leq k \\leq 0,08\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O segundo recorte traz o início de outro item (\"Ao valor de compra e instalação de uma antena de\"), ignorado."
+    }
+   ]
+  },
+  {
+   "grupo": "g114",
+   "contexto": "Julgue os itens a seguir, considerando o par de variáveis aleatórias contínuas \\((U, V)\\), cuja função de densidade conjunta é dada por \\(f(u,v) = \\frac{12}{11}(u^2 + uv + v^2)\\), em que \\(c\\) é uma constante positiva, \\(0 < u < 1\\) e \\(0 < v < 1\\), e \\(u\\) e \\(v\\) representam, respectivamente, os suportes de \\(U\\) e \\(V\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-116",
+     "enunciado": "\\(P(U > 0,5) \\leq 0,50\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-117",
+     "enunciado": "A variância de \\(V\\) é igual ou superior a 0,1.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte traz também o início do item 118, ignorado."
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-118",
+     "enunciado": "Os valores esperados de \\(U\\) e de \\(V\\) são iguais a \\(\\frac{7}{11}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-119",
+     "enunciado": "A função de densidade de probabilidade de \\(U\\), para \\(0 < u < 1\\), é \\(f(u) = \\frac{12u^2 + 6u + 4}{11}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte corta a linha da fórmula; fórmula conferida no PDF original."
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-120",
+     "enunciado": "A covariância entre \\(U\\) e \\(V\\) é positiva.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

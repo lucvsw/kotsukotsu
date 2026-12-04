@@ -1,0 +1,492 @@
+{
+ "lote": "pt_045",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir.\n\n“Hoje é fácil iludirmo-nos, crendo ver nas revoluções e lutas do ocidente da Península no decurso dos séculos VIII a XII a anarquia feudal, confundindo esta com a anarquia aristocrática. Não era a hierarquia constituindo uma espécie de famílias militares, de clãs ou tribos artificiais, cujos membros estavam ligados por mútuos direitos e deveres, determinados por um certo modo de fruição de domínio territorial, em que se achava incorporada a soberania com exclusão do poder público. Em vez disto, era o individualismo rebelando-se contra esse poder, contra a unidade, contra o direito. Quando as mãos que retinham o cetro eram frouxas ou inabilmente violentas, as perturbações tornavam-se não só possíveis, mas, até, fáceis. A febre da anarquia podia ser ardente: o que não havia era a anarquia crônica, a anarquia organizada.” (Alexandre Herculano, O Bobo)\n\nAssinale a opção que mostra uma informação correta sobre aspectos da coesão nele realizada.",
+   "alternativas": {
+    "A": "O pronome demonstrativo “esta” se refere a “anarquia aristocrática”, em exemplo de catáfora.",
+    "B": "O pronome relativo “cujos” tem como referente de coesão o substantivo “membros”.",
+    "C": "O adjetivo “determinados” tem como referente os substantivos “direitos e deveres”.",
+    "D": "O demonstrativo “disto” se refere ao termo “individualismo”, citado a seguir.",
+    "E": "O demonstrativo “esse” se refere a “soberania”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todas as opções a seguir enumeram, respectivamente, um tema textual e uma frase pertinente a ele; todas da autoria de Machado de Assis.\n\nAssinale a opção em que a relação tema/frase está inadequada.",
+   "alternativas": {
+    "A": "Religião – Jesus disse: não se colhem figos dos abrolhos”.(Helena)",
+    "B": "Aparências – “As coisas boas são belas por si mesmas; por isso é comum vermos um rosto feio abrigando um elevado espírito.” (Contos)",
+    "C": "Amizade – “Quem não tem dinheiro não tem amigos.” (Crônicas)",
+    "D": "Ambientalismo – “Cumpre vencer o caminho a todo o custo; no fim há sempre uma tenda para descansar, e uma relva para dormir”. (Crônicas)",
+    "E": "Catolicismo – “Quem esperará que a Igreja reconheça nenhum outro matrimônio, além do católico? (A Semana)"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto abaixo, retirado do livro “Composições Infantis”, da autoria de Millôr Fernandes.\n\n“O leão é um animal que há muito tempo não vai ao barbeiro. Senão teria cortado o cabelo e ficaria muito igual à mulher dele. O leão tem a cabeça muito grande que é para não poder fugir da jaula. Agora na jaula quem põe ele lá é o guarda e aí está por que é o rei dos animais. O leão dizem que é feroz, mas deve ser quando a gente não está olhando porque quando a gente está olhando ele fica o tempo todo dormindo e não há jeito de enferocizá-lo e quem fica furioso com isso é o guarda. O leão também papai gosta muito de jogar nele, mas isso só quando sonha com elefante. E aí é que dá cobra.”\n\nA observação correta sobre esse segmento textual",
+   "alternativas": {
+    "A": "a linguagem empregada no texto mostra um desprezo geral pela gramática da língua, causando incompreensão.",
+    "B": "a descrição do leão é prejudicada pela limitação de conhecimento do observador.",
+    "C": "a descrição feita do leão concentra seu interesse no aspecto físico do animal.",
+    "D": "o final do texto marca traços de infantilidade em função da falta de coerência.",
+    "E": "o texto traz, indiretamente, um protesto contra o jogo do bicho, por sua ilegalidade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que apresenta uma oração reduzida de infinitivo, com valor concessivo",
+   "alternativas": {
+    "A": "Nos outros times, sem sairmos do futebol brasileiro, os técnicos são mais disc retos.",
+    "B": "Por desconhecerem os endereços, não enviam correspondência.",
+    "C": "Agradava-me conversar com o cronista no almoço.",
+    "D": "Vou sair já daqui para fazer as compras.",
+    "E": "O deputado queria a chefia sem ser especialista em Economia."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No trecho “daí os pedidos com que nos vemos assaltados os médicos” há uma particularidade de concordância, que é",
+   "alternativas": {
+    "A": "a silepse de número.",
+    "B": "a silepse de pessoa.",
+    "C": "a silepse de número e pessoa.",
+    "D": "a concordância por atração.",
+    "E": "a silepse de gênero."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Tendo em vista que as palavras a seguir aparecem, propositalmente, sem acento gráfico, assinale o conjunto desses vocábulos que apresenta a mesma classificação quanto à sílaba tônica.",
+   "alternativas": {
+    "A": "interim / decada / rubrica / alcoolatra",
+    "B": "gratuito / decano / prototipo / crisantemo",
+    "C": "exodo / alcool / epiteto / maquinaria",
+    "D": "novel / sutil / ruim / refem",
+    "E": "alibi / aziago / avaro / climax."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-10-0.png"
+   ]
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-11",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Numa redação de concurso público, um candidato escreveu o seguinte fragmento textual:\n\n“De fato, a televisão é um passatempo prejudicial, pois, além de propiciar distração às pessoas, reduz-lhes o tempo que poderia ser dedicado à família.”\n\nNesse caso, o erro detectado é",
+   "alternativas": {
+    "A": "a ausência de paralelismo sintático.",
+    "B": "a ambiguidade de termos.",
+    "C": "a incoerência no emprego do conectivo.",
+    "D": "o erro de regência verbal.",
+    "E": "a falta de concisão."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-12",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as seguintes frases, retiradas de obras de Machado de Assis, assinale aquela que não representa um exemplo de pleonasmo semântico.",
+   "alternativas": {
+    "A": "“Marcela juntava as joias todas dentro de uma caixinha de ferro, cuja chave ninguém nunca jamais soube onde ficava;” (Memórias Póstumas de Brás Cubas)",
+    "B": "“Os homens, esses ou não sentem ou abafam o que sentem.” (Ressurreição)",
+    "C": "“Então resolvia embarcar imediatamente para cortar a minha vida em duas metades.” (Memórias Póstumas de Brás Cubas)",
+    "D": "“Casos de estudo, incidentes de nada, um livro, um mote, toda a velha papelada saiu cá fora, e rimos juntos.” (Dom Casmurro)",
+    "E": "“Se alguma vez o reconheceste, não foi ontem; ontem cedeste a um mau preconceito contra as madrastas. (Iaiá Garcia)"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-13",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as frases abaixo, retiradas do livro O Mulato, de Aluísio Azevedo, aquela que mostra a expressão “é que” com valor sintático, ou seja, não tendo valor de ênfase, é a seguinte:",
+   "alternativas": {
+    "A": "“— Ah!... volveu terrível o Freitas, é que ela hoje é outra coisa!... Hoje não se compara! — há muito mais luxo, mas muito!”",
+    "B": "“— O que lhe posso afiançar, doutor, é que não há criança que, nessa tarde, não tenha a sua pratinha amarrada na ponta do lenço.”",
+    "C": "“Só depois de cinquenta e seis anos, é que o governador Joaquim de Melo e Póvoas mandou abrir uma boa estrada, a qual vem a ser hoje a nossa pitoresca Rua dos Remédios.”",
+    "D": "“— Meu caro senhor Mundico, hoj’em dia já não se acredita em coisa alguma!... por isso é que os tempos estão como estão — cheios de febres, de bexigas, de tísicas e de paralisias, que nem mesmo os doutores de carta sabem o que aquilo é!”",
+    "E": "“— Credo, minha Nossa Senhora! que inferno não irá por esse mundão de esconjurados! Por isso é que agora está se vendo o que se vê, benza-me Deus!”"
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-14",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Não, não direi que assisti às alvoradas do romantismo, que também eu fui fazer poesia efetiva no regaço da Itália; não direi coisa nenhuma.” (Memórias Póstumas de Brás Cubas)\n\nNessa frase há um aspecto diferente na estruturação, que é",
+   "alternativas": {
+    "A": "a falta de coerência, pois o narrador acaba dizendo o que afirma não dizer.",
+    "B": "a repetição desnecessária de termos, o que ocorre com a expressão “não direi”.",
+    "C": "o descaso com a norma gramatical, com erros de pontuação e concordância.",
+    "D": "a ausência de elementos de coesão, tornando as frases desconexas.",
+    "E": "A utilização excessiva de palavras, causando redundâncias."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-aleam25-analista-legislativo-economista-cns309-tipo-1-15",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Amazonas – ALE-AM",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as frases a seguir ocorre uma estratégia de evitar-se a repetição de termos idênticos.\n\nAssinale a frase em que a estratégia utilizada é a nominalização do termo anterior.",
+   "alternativas": {
+    "A": "Diego Souza foi eleito, em 2018, o melhor jogador do campeonato brasileiro; no ano seguinte, Diego se aposentou.",
+    "B": "Trabalhar é considerado um castigo por muitos, mas o trabalho também tem aspectos positivos.",
+    "C": "A Polícia Federal está encarregada de várias investigações, mas certamente outras chegarão à PF.",
+    "D": "A família acabou de comprar uma casa em Mato Grosso, mas a nova casa ainda demora a ficar reformada.",
+    "E": "Todos os candidatos devem apresentar declarações de renda, mas elas demoram a ficar prontas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-1",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em todas as opções abaixo há uma frase, da qual foi retirada uma informação implícita (uma inferência).\n\nAssinale a opção em que a inferência apontada está adequada à frase.",
+   "alternativas": {
+    "A": "Quando se é velho, é preciso ser mais ativo do que quando jovem / os velhos trabalham mais que os jovens, por isso precisam de energia.",
+    "B": "Uma criança mimada nunca ama sua mãe / é indispensável saber educar os filhos.",
+    "C": "Nunca faças hoje o que podes deixar para amanhã / a pressa é amiga da perfeição.",
+    "D": "Em toda iniciativa, pensa bem aonde queres chegar / em toda atividade, a disciplina financeira é indispensável.",
+    "E": "Morrer gloriosamente é melhor do que salvar-se / a disciplina militar ajuda bastante na trajetória da vida."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-2",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto a seguir.\n\n“Dvorak aproximou-se da entrada da caverna e procurou observar o seu interior. Havia alguns restos de fogueiras e ossos de animais espalhados. Nas paredes, alguns desenhos ininteligíveis, em cores pálidas. O teto mostrava alguns buracos por onde penetrava a luz do sol. Dvorak aprofundou-se na gruta e notou que ela era muito mais funda do que aparentava. Certamente o grupo que conduzia poderia proteger-se ali, já que havia uma só entrada e algumas saídas poderiam ser arranjadas”.\n\nSobre os diferentes gêneros textuais presentes nesse segmento, é correto afirmar que",
+   "alternativas": {
+    "A": "os segmentos do texto mostram estruturação narrativa, com sua básica evolução cronológica.",
+    "B": "o texto é integralmente descritivo, tendo por objeto os aspectos visuais do interior da caverna.",
+    "C": "o texto, após um início narrativo, desvia para a estruturação descritiva, terminando com uma reflexão do personagem.",
+    "D": "o texto, de caráter dissertativo-expositivo, tenta mostrar as dificuldades de encontrar-se um lugar seguro para morar, na época pré-histórica.",
+    "E": "o segmento final do texto mostra que sua finalidade é argumentativa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-3",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que exemplifica um gênero textual diferente dos demais.",
+   "alternativas": {
+    "A": "A ciência comete suicídio quando adota um credo.",
+    "B": "Não é possível que exista uma moral científica; mas também não é possível que haja uma ciência imoral.",
+    "C": "Conhecer é um ato. A ciência pertence, portanto, ao âmbito da moral.",
+    "D": "Não devemos acreditar em tudo que nos contam.",
+    "E": "Não há nenhum mal no átomo, apenas na alma dos homens."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-4",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Há frases interrogativas que são na verdade afirmações, pois a resposta já está contida implicitamente na pergunta, como no seguinte caso:",
+   "alternativas": {
+    "A": "Onde você acha que eu moro?",
+    "B": "Pode-me mostrar tua carteira, por favor?",
+    "C": "Gostaria de comer sobremesa?",
+    "D": "Quem pode dizer que dessa água eu não beberei?",
+    "E": "Onde está o meu celular?"
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-5",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a preposição para tem valor semântico diferente do das demais frases.",
+   "alternativas": {
+    "A": "Eu gosto do trabalho. Ele me fascina. Posso sentar e olhar para ele por horas.",
+    "B": "Os turistas caminharam para a catedral da cidade, famosa por suas pinturas.",
+    "C": "Para o ministro, a luta contra as injustiças sociais deve ser o principal do programa presidencial.",
+    "D": "A solução para resolver os problemas da pesquisa era ir para a biblioteca.",
+    "E": "Um casal deve caminhar sempre para a mesma meta."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-7",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que é expressa sem qualquer redundância, ou seja, emprego desnecessário de palavras.",
+   "alternativas": {
+    "A": "Existe um só sucesso: ser capaz de viver a sua vida do seu próprio jeito.",
+    "B": "A loja fora montada com esforço e sua primeira inauguração se daria brevemente.",
+    "C": "Entre todas as nações foram os gregos aqueles que de forma mais bela sonharam o sonho da vida.",
+    "D": "Quem é tão firme de caráter que não pode ser seduzido?",
+    "E": "Os caçadores, em função do perigo, tinham conseguido um abrigo protegido contra as feras."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-8",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase cujo tema é a própria linguagem.",
+   "alternativas": {
+    "A": "Uma casa é feita de tijolo e pedra. Um lar é feito apenas de amor.",
+    "B": "O destino normal das novas verdades é começar como heresias e terminar como superstições.",
+    "C": "Se um homem não descobriu nada pelo que morreria, não está pronto para viver.",
+    "D": "Tantas cabeças, quantas sentenças: cada um tem o seu modo de ver.",
+    "E": "O medo segue o crime e é seu castigo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-9",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O verbo ficar pode ser empregado como verbo de ligação, com o sentido de “mudança de estado”, equivalente a “tornar-se”.\n\nAssinale a frase que serve de exemplo para esse emprego.",
+   "alternativas": {
+    "A": "Nossos corpos são onde nós ficamos, nossos espíritos são o que nós somos.",
+    "B": "Os homens não podem ficar parados no mesmo lugar.",
+    "C": "Onde fica o bairro da Prainha nesta cidade?",
+    "D": "Os livros mais caros ficam nas prateleiras mais altas.",
+    "E": "A justiça pode ficar cega, mas tem dispositivos de escuta muito sofisticados."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-10",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre se não / senão.",
+   "alternativas": {
+    "A": "O único senão da prova era a presença de textos muito longos.",
+    "B": "Só ocorrerá a prova de ciclismo se não chover.",
+    "C": "Fará a prova senão ficará arrependido.",
+    "D": "Comprará um carro novo se não tiver problemas econômicos.",
+    "E": "Ninguém, se não ela, para fazer esse trabalho."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-11",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todas as frases abaixo são compostas de dois períodos.\n\nA ligação lógica entre eles que está corretamente identificada, é:",
+   "alternativas": {
+    "A": "Faz parte da natureza dos mortais pisar ainda mais em quem já caiu. / os dois períodos estão em comparação.",
+    "B": "Quando se tem tudo para temer, não se deve temer nada. / o segundo período é a causa do primeiro.",
+    "C": "Eu não podia esperar pelo sucesso. Assim eu fui em frente sem ele. / o segundo período é uma conclusão do primeiro.",
+    "D": "A vitória tem mil pais, mas a derrota é órfã. / o segundo período é cronologicamente posterior ao primeiro.",
+    "E": "É melhor reinar no inferno do que servir no céu. / os períodos mostram uma relação de alternância."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-12",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre os parônimos colocados entre parênteses.",
+   "alternativas": {
+    "A": "Durante a conversa, ele não pôde deixar de fazer alusão à sua vida difícil (alusão / ilusão).",
+    "B": "Ele evocou o heroísmo de seus comandados (evocou / invocou).",
+    "C": "Diante daquela proposta inepta ele se limitou a bocejar (inepta / inapta).",
+    "D": "A família perpetuava a memória do general, levando flores ao túmulo (perpetuava / perpetrava).",
+    "E": "Pensando no futuro, o presidente se perdia em toda espécie de conjecturas (conjecturas / conjunturas)."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-alema23-cns114-tecnico-de-gestao-administrativa-contador-financas-pu-13",
+   "banca": "FGV",
+   "orgao": "Assembleia Legislativa do Estado do Maranhão",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase em que a expressão “é que” não mostra valor enfático, fazendo parte da estrutura sintática da frase.",
+   "alternativas": {
+    "A": "É o uniforme que faz esquecer aquele que o veste.",
+    "B": "O hábito é que torna suportáveis até as coisas assustadoras.",
+    "C": "A resposta é que todos devem colaborar.",
+    "D": "A leitura é que nos torna mais cultos.",
+    "E": "Não sabemos quando é que custa a vida."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

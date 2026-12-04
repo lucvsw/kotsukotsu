@@ -1,0 +1,354 @@
+{
+ "lote": "fmt_004",
+ "grupos": [
+  {
+   "grupo": "g33",
+   "contexto": "Considerando uma sequência de variáveis aleatórias discretas \\(\\{X_k\\}\\), em que \\(P(X_k = -0{,}2^k) = P(X_k = 0{,}2^k) = 0{,}5\\), para \\(k \\in \\{1, 2, \\ldots\\}\\), julgue os itens a seguir, com relação à soma \\(S_n = \\sum_{k=1}^{n} X_k\\).",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-86",
+     "enunciado": "\\(X_k\\) segue distribuição uniforme discreta.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-87",
+     "enunciado": "O valor esperado de \\(S_n\\) é igual a zero.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-88",
+     "enunciado": "Com base no teorema central do limite, se \\(E[S_n]\\) e \\(Var[S_n]\\) representam, respectivamente, a média e a variância de \\(S_n\\), então \\(\\dfrac{S_n - E[S_n]}{\\sqrt{Var[S_n]}} \\xrightarrow{D} N(0,1)\\) à medida que \\(n \\to +\\infty\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte do item 85 (topo) foi ignorado; o contexto do grupo foi tirado do texto-base visível."
+    }
+   ]
+  },
+  {
+   "grupo": "g34",
+   "contexto": "Uma amostra aleatória simples de tamanho \\(n = 10\\), representada como \\(X_1, \\ldots, X_{10}\\), é retirada sem reposição de uma população de tamanho \\(N = 1000\\) com o objetivo de se estimar o total populacional (\\(\\tau\\)), a média populacional (\\(\\mu\\)) e variância populacional (\\(\\sigma^2\\)), que são definidas como\n\n\\[\\tau = \\sum_{i=1}^{1000} x_i,\\]\n\n\\[\\mu = \\frac{1}{1000} \\sum_{i=1}^{1000} x_i\\]\n\ne\n\n\\[\\sigma^2 = \\frac{1}{999} \\sum_{i=1}^{N} (x_i - \\mu)^2,\\]\n\nem que \\(x_i\\) denota a variável de interesse referente ao \\(i\\)-ésimo elemento da população.\n\nConsiderando que \\(\\bar{X} = \\frac{1}{10} \\sum_{k=1}^{10} X_k\\) denota a média amostral e que \\(s^2 = \\frac{1}{9} \\sum_{i=1}^{10} (X_i - \\bar{X})^2\\), julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-90",
+     "enunciado": "O estimador para o total populacional \\(\\tau\\) é \\(\\hat{\\tau} = 10 \\times \\bar{X}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O item 89 (\\(Var(\\bar{X}) = 0{,}011 \\sum_{i=1}^{10} (X_i - \\bar{X})^2\\)) aparece no recorte, mas não faz parte desta lista."
+    }
+   ]
+  },
+  {
+   "grupo": "g35",
+   "contexto": "Figura: janela do Microsoft Excel 2007 (arquivo Pasta1), guia Início ativa, com a caixa de nome mostrando F3 e a barra de fórmulas vazia. A planilha, na aba Plan1 (há também Plan2 e Plan3), contém a tabela a seguir, com as colunas A, B e C e as linhas numeradas de 1 a 11:\n\n| Linha | A | B | C |\n|---|---|---|---|\n| 1 | N.º Processo | Estado | Valor |\n| 2 | 23456 | SP | R$ 3.929.100,00 |\n| 3 | 45321 | DF | R$ 654.321,00 |\n| 4 | 98765 | SP | R$ 498.120,00 |\n| 5 | 76222 | DF | R$ 23.400,00 |\n| 6 | 13450 | RJ | R$ 987.600,00 |\n| 7 | 43210 | MG | R$ 876.000,00 |\n| 8 | Total | | |\n| 9 | Média | | |\n| 10 | | | |\n| 11 | | | |\n\nA figura acima ilustra uma planilha em edição no Microsoft Excel 2007 (MSExcel 2007), que apresenta valores hipotéticos de seis processos. Nessa planilha, o total e a média aritmética dos valores dos seis processos serão inseridos nas células C8 e C9, respectivamente. Com base nessas informações, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-47",
+     "enunciado": "O valor da média aritmética dos seis processos pode ser obtido com o seguinte procedimento: clicar a célula C9 e, em seguida, digitar a fórmula =MÉDIA(C2;C7).",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Valores da coluna C lidos de imagem de baixa resolução (separadores de milhar/decimal pouco nítidos; no recorte parecem pontos)."
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-48",
+     "enunciado": "Ao serem selecionados os cabeçalhos apresentados na primeira linha da planilha em edição e se clicar a ferramenta [ícone do botão \"Alinhamento\", pequeno botão cinza com um quadrado escuro centralizado], os cabeçalhos serão automaticamente centralizados tanto horizontal quanto verticalmente.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "O ícone da ferramenta é pequeno e pouco nítido; mantida a imagem."
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-49",
+     "enunciado": "Para formatar a fonte dos valores abaixo de R$ 500.000,00 com a cor vermelha e a dos valores acima de R$ 500.000,00 com a cor azul, é suficiente selecionar a coluna, clicar o <i>menu</i> Fórmulas, digitar =SE(C2<500000;\"vermelho\";\"azul\") e arrastar tudo, copiando a fórmula para as demais células dessa coluna.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-50",
+     "enunciado": "Para classificar os processos do menor valor para o maior, é suficiente selecionar as células de C2 até C7; clicar a ferramenta [ícone com as letras A sobre Z, seta para baixo e funil, com pequena seta de menu suspenso]; selecionar a opção Classificar do Menor para o Maior e, em seguida, clicar o botão Classificar.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "A ferramenta é um ícone (classificar e filtrar); mantida a imagem."
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-51",
+     "enunciado": "Para se obter o valor total desses processos, é suficiente clicar a célula C8; pressionar a ferramenta [ícone do somatório \\(\\Sigma\\)] e, em seguida, pressionar a tecla [Enter].",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g36",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-52",
+     "enunciado": "Uma empresa mediu o tempo (em minutos) para a realização de mesma tarefa para dois grupos de funcionários. Os resultados da média (\\(\\bar{X}\\)) e do desvio-padrão (S) de cada grupo foram os seguintes:\n\n- Grupo A: \\(\\bar{X} = 12\\) min e S = 3 min\n- Grupo B: \\(\\bar{X} = 10\\) min e S = 2,5 min\n\nCom esses resultados, é correto afirmar que",
+     "alternativas": {
+      "A": "o Grupo B apresentou maior dispersão absoluta.",
+      "B": "a dispersão absoluta do grupo A é maior do que a do grupo B, mas em termos relativos a dispersão do grupo B é maior.",
+      "C": "a dispersão absoluta do grupo A é maior do que o do grupo B, mas em termos relativos os dois grupos não diferem quanto aos graus de dispersão.",
+      "D": "tanto a dispersão absoluta quanto a relativa são maiores para o grupo B.",
+      "E": "tanto a dispersão absoluta quanto a relativa são maiores para o grupo A."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g37",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-58",
+     "enunciado": "Suponha que a variável aleatória W seja uniformemente distribuída no intervalo \\([0, \\Omega]\\). Uma amostra aleatória de tamanho 10 foi obtida e mostrou os seguintes resultados: 0,2; 1,0; 0,5; 1,3; 1,8; 2,0; 1,0; 0,7; 0,3 e 1,2. A estimativa de máxima verossimilhança de \\(\\Omega\\) é, então, igual a",
+     "alternativas": {
+      "A": "0,2.",
+      "B": "0,5.",
+      "C": "1,0.",
+      "D": "1,5.",
+      "E": "2,0."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g38",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-78",
+     "enunciado": "Considere o modelo de séries temporais: \\(Y_t = 1 + 0{,}5Y_{t-1} + \\varepsilon_t\\), em que \\(\\varepsilon_t\\) é um ruído branco com média zero e variância igual a 3. A variância de \\(Y_t\\), de acordo com o modelo proposto, vale:",
+     "alternativas": {
+      "A": "3;",
+      "B": "4;",
+      "C": "5;",
+      "D": "6;",
+      "E": "7."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g39",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-38",
+     "enunciado": "Suponha que uma amostra aleatória simples \\(X_1, X_2, \\ldots, X_{25}\\) de tamanho 25 seja observada para se testar \\(H_0: \\mu \\leq \\mu_0\\) <i>versus</i> \\(H_1: \\mu > \\mu_0\\) de uma variável populacional suposta normalmente distribuída com média \\(\\mu\\) e variância \\(\\sigma^2\\). Faça \\(\\bar{X} = \\sum_{i=1}^{25} X_i / 25\\) e \\(S^2 = \\sum_{i=1}^{25} (X_i - \\bar{X})^2 / 24\\).\n\nNesse caso, a estatística \\(T\\) de teste usual, que tem distribuição t-Student com 24 graus de liberdade sob \\(\\mu = \\mu_0\\), é dada por",
+     "alternativas": {
+      "A": "\\(T = (\\bar{X} - \\mu_0) / S^2\\)",
+      "B": "\\(T = 25(\\bar{X} - \\mu_0) / S\\)",
+      "C": "\\(T = 25(\\bar{X} - \\mu_0) / S^2\\)",
+      "D": "\\(T = 5(\\bar{X} - \\mu_0) / S^2\\)",
+      "E": "\\(T = 5(\\bar{X} - \\mu_0) / S\\)"
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g40",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-39",
+     "enunciado": "Suponha que uma amostra aleatória simples \\(X_1, X_2, \\ldots, X_n\\), de tamanho \\(n\\), será observada para se estimar a média \\(\\mu\\) de uma variável populacional suposta normalmente distribuída com média \\(\\mu\\) e variância \\(\\sigma^2\\).\n\nO pesquisador cogita usar a média amostral \\(\\bar{X}\\) como estimador de \\(\\mu\\). Avalie se, nessas condições, as seguintes afirmativas acerca das propriedades de \\(\\bar{X}\\) estão corretas:\n\nI. \\(\\bar{X}\\) é estimador não tendencioso de variância uniformemente mínima de \\(\\mu\\).\nII. \\(\\bar{X}\\) é estimador de máxima verossimilhança de \\(\\mu\\).\nIII. \\(\\bar{X}\\) é uma estatística suficiente.\n\nEstá correto o que se afirma em",
+     "alternativas": {
+      "A": "I, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g41",
+   "contexto": "Com relação aos ambientes e às ferramentas Windows e Linux, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-26",
+     "enunciado": "Em ambiente Windows, o acionamento simultâneo das teclas [Ctrl], [Alt] e [Delete] permite, entre outras ações, finalizar uma tarefa pendente no computador, por exemplo, encerrar um aplicativo que não esteja respondendo, como o Word ou o Internet Explorer.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "As teclas aparecem como ícones de teclado na imagem (Ctrl, Alt, Delete)."
+    }
+   ]
+  },
+  {
+   "grupo": "g42",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-53",
+     "enunciado": "Um analista calcula, mensalmente, os indicadores de liquidez da entidade em que trabalha, para acompanhamento da situação financeira.\n\nDeste modo, constatou que, em 31/03/2026, o indicador de liquidez imediata era de 0,70. Na data, o passivo circulante era de R$ 32.000 e o não circulante de R$ 18.000.\n\nEm abril, aconteceram os fatos a seguir.\n\n- Os sócios aumentaram o capital social da entidade em R$ 10.000, por meio de móveis para o escritório.\n- A entidade vendeu um computador, que não estava em uso, e cujo custo era de R$ 5.000, por R$ 7.000, com recebimento previsto para 60 dias.\n- A entidade pagou, antecipadamente, a despesa de aluguel dos 3 meses seguintes, que era de R$ 9.000.\n\nO analista calculou o indicador de liquidez imediata em 30/04/2026 e constatou que era de",
+     "alternativas": {
+      "A": "41,87%.",
+      "B": "60,80%.",
+      "C": "63,75%.",
+      "D": "81,25%.",
+      "E": "95,00%."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g43",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-54",
+     "enunciado": "Em 31/12/2025, a Cia. <i>Alfa</i> apresentava os seguintes saldos em seu Balanço Patrimonial:\n\n- Disponibilidades: R$ 80.000; e\n- Patrimônio Líquido: R$ 80.000.\n\nJá a Cia. <i>Beta</i> apresentava os seguintes saldos:\n\n- Disponibilidades: R$ 8.000;\n- Terreno: R$ 40.000;\n- Contas a pagar: R$ 5.000; e\n- Patrimônio Líquido: R$ 43.000.\n\nEm 01/01/2026, a Cia. <i>Alfa</i> adquiriu participação de 90% na Cia. <i>Beta</i> por R$ 40.000. Foi divulgado que foi pago um valor acima dos valores patrimoniais apresentados em função, exclusivamente, do valor de mercado do terreno.\n\nPode-se constatar que, na data da aquisição, o terreno da Cia. <i>Beta</i> apresentava valor de mercado de, aproximadamente,",
+     "alternativas": {
+      "A": "R$ 37.300.",
+      "B": "R$ 41.170.",
+      "C": "R$ 41.300.",
+      "D": "R$ 41.444.",
+      "E": "R$ 43.222."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g44",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-58",
+     "enunciado": "Um gestor de portfólio está analisando o risco de uma carteira de investimentos composta por diversas ações. Ele utiliza o método <i>Value at Risk</i> (VaR) para medir o risco de perdas potenciais.\n\nConsidere as seguintes informações:\n\n- A confiança adotada para o cálculo do VaR é de 95%.\n- O horizonte de tempo considerado é de 1 dia.\n- O VaR calculado para a carteira é de R$ 500.000.\n\nCom base nessas informações, o gestor concluiu que o VaR",
+     "alternativas": {
+      "A": "indica que a carteira tem 95% de chance de não perder mais do que R$ 500.000 em 1 dia.",
+      "B": "indica que a carteira tem 5% de chance de perder até R$ 500.000 em 1 dia.",
+      "C": "indica que a carteira tem 95% de chance de perder exatamente R$ 500.000 em 1 dia.",
+      "D": "indica que a carteira tem 5% de chance de perder mais do que R$ 500.000 em 1 dia.",
+      "E": "não pode ser utilizado para avaliar o risco em um horizonte de 1 dia."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g45",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeiracns101-tipo-1-50",
+     "enunciado": "Sobre a diversificação de carteiras, analise as afirmativas a seguir.\n\nI. Considere uma carteira formada por apenas dois ativos. Se a correlação entre esses ativos for 0, haverá sempre uma combinação desses ativos em que o risco da carteira é zero.\nII. Uma carteira possui retorno esperado R e desvio-padrão \\(\\sigma\\). Suponha que se acrescente à carteira um ativo que possui retorno esperado R, desvio-padrão \\(\\sigma\\) e correlação igual a 0,7 com a carteira. O desvio-padrão da nova carteira (a carteira inicial mais o ativo) é menor que \\(\\sigma\\).\nIII. Uma fronteira eficiente é um conjunto de carteiras que possuem risco mínimo para cada nível de retorno esperado.\n\nEstá correto apenas o que se afirma em",
+     "alternativas": {
+      "A": "I e II.",
+      "B": "III.",
+      "C": "I e III.",
+      "D": "II.",
+      "E": "I."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g46",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-26",
+     "enunciado": "O volume de água \\(V\\) a ser distribuído para as cidades de João Pessoa, Campina Grande e Patos é proporcional à população de cada cidade. Nesse caso, se a população de Campina Grande for metade da população de João Pessoa e a população de Patos for 4 vezes menor que a população de Campina Grande, então o volume de água que deverá ser destinado à cidade de Campina Grande será de",
+     "alternativas": {
+      "A": "\\(\\frac{1}{4} V\\).",
+      "B": "\\(\\frac{8}{13} V\\).",
+      "C": "\\(\\frac{1}{13} V\\).",
+      "D": "\\(\\frac{4}{13} V\\).",
+      "E": "\\(\\frac{1}{2} V\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g47",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--24",
+     "enunciado": "Contemporaneamente, é reconhecido que o exercício do controle sobre os serviços públicos tem potencial para incorporar mais ativamente a população, os usuários e os gestores das políticas nos processos de controle. A esse respeito, há o potencial de serem desenvolvidas ações como:\n\n- presença mais direta da população/segmentos sociais diversos na discussão sobre leis e sua aplicação;\n- controle social sobre as decisões no Parlamento e no Judiciário, facilitado, por exemplo, pelas TVs;\n- utilização de plataformas virtuais para operacionalização da participação cidadã;\n- monitoramento de informações, de processos administrativos e de execução de serviços por observatórios sociais;\n- participação dos usuários e representantes da sociedade na avaliação da qualidade da gestão e dos serviços.\n\nNesse contexto, entende-se que a função controle se expandiria por ações sustentadas no conceito de:",
+     "alternativas": {
+      "A": "auditoria;",
+      "B": "coprodução;",
+      "C": "eficiência;",
+      "D": "controladoria;",
+      "E": "ouvidoria."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g48",
+   "contexto": "A respeito dos diferentes tipos de taxas de juros, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-110",
+     "enunciado": "Um capital aplicado a uma taxa de juros compostos \\(i\\) ao mês levará exatamente o tempo \\(n = \\dfrac{1}{\\log_3 (1+i)}\\) para triplicar.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g49",
+   "contexto": "Julgue os itens a seguir, relacionados aos fluxos de caixa.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-115",
+     "enunciado": "Caso um investidor realize doze depósitos mensais sucessivos de valor \\(x\\) no início de cada um dos meses e faça tais depósitos de tal forma que, no início do 13.º mês, o valor acumulado na aplicação seja \\(y\\), então, se a taxa de juros mensal for \\(i\\), o valor de cada depósito que ele deverá fazer será \\(x = \\dfrac{y \\cdot i}{(1+i)^{14} - (1+i)}\\).",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Expoente 14 lido da imagem (pequeno); conferir com o gabarito oficial C se necessário."
+    }
+   ]
+  },
+  {
+   "grupo": "g50",
+   "contexto": "Pedro depositou R$ 10.000 em uma aplicação financeira que rende 10,8% ao ano, capitalizados mensalmente. Em referência a essa situação hipotética, julgue os itens a seguir, assumindo que \\(\\lfloor x \\rfloor\\) corresponde ao menor inteiro mais próximo de \\(x\\).",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-95",
+     "enunciado": "A aplicação financeira levará, pelo menos, \\(\\left( \\left\\lfloor \\dfrac{\\log 1{,}8}{\\log 1{,}009} \\right\\rfloor + 1 \\right)\\) meses para atingir o valor de R$ 18.000.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-96",
+     "enunciado": "A taxa de juros anual efetiva que Pedro receberá pode ser calculada corretamente por \\((1{,}009)^{12}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "lote": "fmt_005",
+ "grupos": [
+  {
+   "grupo": "g51",
+   "contexto": "Uma concessionária de serviço público está obrigada contratualmente a realizar um investimento de R$ 400 milhões no período da concessão. O valor será dividido em quatro desembolsos de R$ 100 milhões, que ocorrerão no ano 0 (início da concessão), no ano 5, no ano 10 e no ano 15. Como contrapartida, a concessionária espera receber, anualmente, R$ 60 milhões, do ano 1 até o ano 20. Os referidos valores são valores reais, ou seja, já descontados os efeitos esperados da inflação.\n\nConsiderando a situação hipotética precedente, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-100",
+     "enunciado": "A taxa interna de retorno é a taxa \\(x\\) que iguala desembolsos e recebimentos a valor presente, ou seja,\n\n\\[ \\sum_{t=1}^{20} 60(1+x)^{-t} = \\sum_{t=0}^{15} 100(1+x)^{-t}. \\]",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte do item 100 vem cortado; a fórmula foi lida no recorte do item 101, que mostra o item 100 completo."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-101",
+     "enunciado": "Se a taxa de desconto da concessionária for \\(r\\), o valor presente dos desembolsos será \\(\\sum_{t=0}^{3} 100(1+r)^{-5t}\\), em milhões de reais.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g52",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-46",
+     "enunciado": "No ano \\(\\alpha\\), dois países, \\(A\\) e \\(B\\), possuem o mesmo nível de consumo (\\(C\\)), investimento (\\(I\\)), gastos do governo (\\(G\\)), exportações (\\(X\\)) e importações (\\(M\\)), sendo que \\(M > X\\). Porém, a depreciação do capital é maior em \\(A\\) do que em \\(B\\).\n\nA partir da situação hipotética precedente, assinale a opção correta.",
+     "alternativas": {
+      "A": "No ano \\(\\alpha\\), o PIB do país \\(B\\) foi maior do que aquele do país \\(A\\).",
+      "B": "O país \\(A\\) crescerá a taxas mais lentas do que o país \\(B\\).",
+      "C": "Os dois países permanecerão com saldos deficitários no tempo.",
+      "D": "Um dos países terá níveis mais altos de poluição.",
+      "E": "O país \\(B\\) terá distribuição de renda bem mais desigual."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g53",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-57",
+     "enunciado": "Determinada economia é descrita pelo sistema de equações a seguir, em que: \\(C\\) representa os gastos de consumo, \\(Y\\), a renda agregada, \\(t\\), a alíquota de tributação, \\(I\\), o investimento, \\(r\\), a taxa de juros, \\(G\\), o gasto do governo, \\(M^d\\), a quantidade demandada de moeda, \\(M\\), a quantidade de moeda, e \\(P\\) é o índice de preços.\n\n\\[ \\begin{aligned} C &= 0{,}7(1-t)Y + 200 \\\\ t &= 0{,}2 \\\\ I &= 500 - 35r \\\\ G &= 650 \\\\ M^d &= 0{,}2Y - 65r \\\\ \\frac{M}{P} &= 300 \\end{aligned} \\]\n\nNessa situação hipotética, assinale a opção que apresenta os valores aproximados da renda agregada e da taxa de juros de equilíbrio.",
+     "alternativas": {
+      "A": "\\(Y = 3.219\\) e \\(r = 4{,}10\\)",
+      "B": "\\(Y = 2.500\\) e \\(r = 3{,}10\\)",
+      "C": "\\(Y = 3.125\\) e \\(r = 3{,}15\\)",
+      "D": "\\(Y = 2.759\\) e \\(r = 3{,}88\\)",
+      "E": "\\(Y = 2.895\\) e \\(r = 4{,}12\\)"
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g54",
+   "contexto": "\\[ \\begin{aligned} u_t - u_{t-1} &= -0{,}4\\,(g_{Yt} - 0{,}03) \\quad \\text{(lei de Okun)}, \\\\ \\pi_t - \\pi_{t-1} &= -(u_t - 0{,}06) \\quad \\text{(curva de Phillips) e} \\\\ g_{Yt} &= g_{mt} - \\pi_t \\quad \\text{(curva de demanda agregada)}, \\end{aligned} \\]\n\nem que \\(u\\) é a taxa de desemprego, \\(g_y\\) é a taxa de crescimento da economia, \\(g_m\\) é a taxa de crescimento da oferta de moeda, \\(\\pi\\) é a taxa de inflação e \\(t\\) é o indicativo de tempo.\n\nCom base na situação hipotética precedente, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-63",
+     "enunciado": "Nessa situação hipotética, se a inflação for de 4% e a economia estiver operando ao nível da taxa natural de desemprego, o crescimento da oferta de moeda será de 7%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-64",
+     "enunciado": "Nessa economia, a taxa natural de desemprego é de 3%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-65",
+     "enunciado": "Nesse caso, se a inflação for de 5% e a economia estiver operando ao nível da taxa natural de desemprego, o crescimento do produto será de 3%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g55",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-74",
+     "enunciado": "A curva de Phillips de determinada economia é dada pelas seguintes equações, em que \\(\\pi\\) representa a inflação (\\(\\pi > 0\\)), \\(u\\), o desemprego, \\(u^n\\), o desemprego natural e \\(t\\), o indicativo anual de tempo. Nessa economia, a taxa natural de desemprego é a média do desemprego nos dois últimos anos, e o banco central adota uma política econômica de redução em caráter permanente da taxa de inflação em 1%.\n\n\\[ \\begin{aligned} \\pi_t &= \\pi_{t-1} - 0{,}5\\,(u_t - u^n) \\\\ u^n &= 0{,}5\\,(u_{t-1} + u_{t-2}) \\end{aligned} \\]\n\nAcerca da economia hipotética em apreço, assinale a opção correta.",
+     "alternativas": {
+      "A": "No longo prazo, a inflação será igual à taxa de desemprego natural.",
+      "B": "No modelo em análise, não ocorre o fenômeno da histerese.",
+      "C": "No longo prazo, a redução permanente da taxa de inflação levará a um aumento da taxa natural de desemprego.",
+      "D": "Em termos de aumento do desemprego, a taxa de sacrifício para reduzir a inflação em 1% é menor que 1.",
+      "E": "No longo prazo, a inflação será igual a zero."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g56",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-57",
+     "enunciado": "Considere um financiamento com os seguintes parâmetros:\n\n- Principal = R$ 100,00\n- Prazo = 2 anos\n- Taxa de juros = 10% a.a.\n\nO pagamento deste financiamento é feito por meio de parcelas iguais no valor de R$ 57,62, ao final de cada ano.\n\nO valor da amortização no final do primeiro ano e o valor dos juros no final do segundo ano, serão iguais, respectivamente, a (em R$)",
+     "alternativas": {
+      "A": "52,38 e 10,00.",
+      "B": "50,00 e 5,00.",
+      "C": "50,00 e 10,00.",
+      "D": "47,62 e 10,00.",
+      "E": "47,62 e 5,24."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g57",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-58",
+     "enunciado": "Considere as seguintes siglas de um fluxo de caixa:\n\n- PV = investimento no valor presente\n- PMT = série uniforme de pagamentos\n- FV = valor futuro após os pagamentos\n- i = taxa de juros por período de capitalização\n- n = número de períodos a ser capitalizado\n\nO fator de formação de capital desse fluxo é dado por:",
+     "alternativas": {
+      "A": "\\((1+i)^n\\).",
+      "B": "\\(\\dfrac{(1+i)^n \\cdot i}{(1+i)^n - 1}\\).",
+      "C": "\\(\\dfrac{1}{(1+i)^n}\\).",
+      "D": "\\(\\dfrac{i}{(1+i)^n - 1}\\).",
+      "E": "\\(\\dfrac{(1+i)^n - 1}{i}\\)."
+     },
+     "precisa_imagem": false,
+     "obs": "O texto extraído trazia as alternativas embaralhadas; as alternativas foram lidas da imagem."
+    }
+   ]
+  },
+  {
+   "grupo": "g58",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-59",
+     "enunciado": "Considere um financiamento com os seguintes parâmetros:\n\n- Principal = R$ 3.000,00\n- Prazo = 3 anos\n- Taxa de juros = 1% a.a.\n\nO pagamento deste financiamento é feito, por meio do método SAC, ao final de cada ano.\n\nO valor da prestação no final do segundo ano e o valor dos juros no final do terceiro ano, serão, em R$, iguais, respectivamente, a",
+     "alternativas": {
+      "A": "1.020,07 e 10,10.",
+      "B": "1020,00 e 10,00.",
+      "C": "1030,00 e 20,00.",
+      "D": "1010,00 e 30,00.",
+      "E": "1.000,00 e 20,10."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g59",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-53",
+     "enunciado": "Considere uma economia fechada com os seguintes dados:\n\n- Propensão marginal a consumir (PMC): 0,8\n- Investimento autônomo (I): R$ 100\n- Gastos do governo (G): R$ 200\n\nCom base no modelo keynesiano, o nível de renda de equilíbrio (Y) será igual a",
+     "alternativas": {
+      "A": "500.",
+      "B": "750.",
+      "C": "1.000.",
+      "D": "1250.",
+      "E": "1.500."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g60",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-8",
+     "enunciado": "Considere os seguintes dados:\n\n- Papel-Moeda em Poder do Público = Depósitos à Vista.\n- Reservas Totais do Sistema Bancário / Papel-Moeda em Poder do Público = 0,6.\n\nO valor do multiplicador monetário será igual a",
+     "alternativas": {
+      "A": "0,9.",
+      "B": "1.",
+      "C": "1,1.",
+      "D": "1,25.",
+      "E": "1,43."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g61",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-28",
+     "enunciado": "Considere os seguintes dados em termos nominais:\n\n- Consumo do Governo = 100\n- Juros do Governo = 20\n- Poupança do Governo = 50\n- Receita Tributária = X\n- Déficit Fiscal = 0\n- Investimento do Governo = Y\n\nLogo, X e Y são, respectivamente, iguais a",
+     "alternativas": {
+      "A": "50 e 150.",
+      "B": "50 e 170.",
+      "C": "150 e 30.",
+      "D": "170 e 50.",
+      "E": "200 e 40."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g62",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-38",
+     "enunciado": "Considere uma economia fechada modelada pelas equações listadas a seguir:\n\n\\[ \\begin{aligned} C &= 5 + 0{,}5\\,Y \\\\ G &= 10 \\\\ I &= 5 - 0{,}3\\,Y \\end{aligned} \\]\n\nEm que:\n\n- Renda: Y.\n- Consumo agregada: C.\n- Gastos do governo: G.\n- Investimento privado.\n\nConsiderando todas as grandezas em unidades monetárias, assinale a opção que indica o valor da renda Y para a economia apresentada.",
+     "alternativas": {
+      "A": "20.",
+      "B": "25.",
+      "C": "30.",
+      "D": "35.",
+      "E": "40."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g63",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-21",
+     "enunciado": "Considere as seguintes nomenclaturas:\n\n- NFSP = Necessidade de Financiamento do Setor Público;\n- cn (subscrito) = conceito nominal;\n- co (subscrito) = conceito operacional;\n- G = Gastos públicos não financeiros;\n- T = Arrecadação não financeira;\n- B = Estoque da dívida pública;\n- i = taxa nominal de juros;\n- r = taxa real de juros = i – π;\n- π = inflação.\n\n\\(\\text{NFSP}_{co}\\) é igual a",
+     "alternativas": {
+      "A": "\\(\\text{NFSP}_{cn} - \\pi B\\).",
+      "B": "\\(G - T\\).",
+      "C": "\\(G - T + iB\\).",
+      "D": "\\(G - T + (r + \\pi)B\\).",
+      "E": "Déficit Primário – \\(\\text{NFSP}_{cn} - \\pi B\\)."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g64",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-30",
+     "enunciado": "Considere que um país realize as seguintes transações internacionais (em bilhões de sua moeda):\n\n- Exportações = 100\n- Importações = 50\n- Transferências unilaterais vindas do exterior = 10\n- Remessa de lucros ao exterior = 30\n- Despesas com fretes = 10\n- Receita com seguros = 10\n- Conta Capital e Financeira = 0\n\nOs saldos da balança comercial, da conta de serviços e do balanço de pagamentos são iguais, respectivamente, a",
+     "alternativas": {
+      "A": "- 50, 30 e -10.",
+      "B": "50, - 30 e 30.",
+      "C": "50, 30 e 90.",
+      "D": "20, -30 e 0.",
+      "E": "50, -30 e 10."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g65",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_economia_do_trabalho_renda_e_prev-64",
+     "enunciado": "Considere as seguintes siglas:\n\nNFSP = Necessidade de Financiamento do Setor Público\n\n- G = Gastos públicos não financeiros\n- T = Arrecadação não financeira\n- B = Estoque da dívida pública\n- i = taxa nominal de juros\n- r = taxa real de juros\n- π = inflação\n\nAlém disso, na frente da sigla NFSP podem vir os seguintes termos em subscritos:\n\n- cn = conceito nominal\n- co = conceito operacional\n- cp = conceito primário\n\nAssinale a opção que, do ponto de vista das Finanças Públicas, apresenta a expressão correta.",
+     "alternativas": {
+      "A": "\\(\\text{NFSP}_{cn} = G - T\\).",
+      "B": "\\(\\text{NFSP}_{co} = G - T + iB\\).",
+      "C": "\\(\\text{NFSP}_{cp} = \\text{NFSP}_{co}\\) – (Receitas e Despesas Não Financeiras).",
+      "D": "\\(\\text{NFSP}_{co}\\) = Variação de B + Emissão Monetária, se o BACEN adquire uma parcela da dívida.",
+      "E": "Déficit Primário + (Receitas e Despesas Financeiras) = \\(\\text{NFSP}_{co} - \\pi B\\)."
+     },
+     "precisa_imagem": false,
+     "obs": "Questão anulada, sem gabarito oficial."
+    }
+   ]
+  },
+  {
+   "grupo": "g66",
+   "contexto": "Com base nos elementos da matemática financeira, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-63",
+     "enunciado": "Para uma taxa nominal (linear) de 12% ao ano capitalizada semestralmente, a taxa efetiva anual é \\([(1{,}12)^2 - 1] \\times 100\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-64",
+     "enunciado": "A equação \\(30.000 = 12.000 \\times \\dfrac{1-(1+c)^{-3}}{c}\\) permite que se determine o custo efetivo (\\(c\\)) de um financiamento de R$ 30 mil cujo pagamento é feito por meio de 3 parcelas iguais e consecutivas de R$ 12 mil.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g67",
+   "contexto": "Julgue os itens subsecutivos, considerando os conceitos da matemática financeira.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-47",
+     "enunciado": "Considere um financiamento de 100 mil reais amortizado de acordo com o sistema de amortização constante (SAC). Se esse financiamento tiver prazo de 120 meses e estiver sujeito à taxa efetiva de juros de 5% ao ano, o valor da última prestação será dado por \\(\\dfrac{100.000}{120} \\times (1{,}05)\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte cortado antes da fórmula; fórmula conferida no PDF original."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-48",
+     "enunciado": "Para um empréstimo de R$ 10.000 com taxa de juros efetiva de 3% ao mês, a ser amortizado por meio de 10 prestações iguais e sucessivas, o valor da prestação é dado por \\(\\dfrac{0{,}03}{1-(1{,}03)^{-10}} \\times 10.000\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte cortado antes da fórmula; fórmula conferida no PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g68",
+   "contexto": "| parâmetro | pecuária | soja | integração |\n|---|---:|---:|---:|\n| área com pasto (ha) | 1.500 | 0 | 750 |\n| área com soja (ha) | 0 | 1.500 | 750 |\n| produtividade soja (kg/ha) | – | 2.880 | 2.880 |\n| produtividade pecuária (kg/ha) | 211 | – | 537 |\n| preço soja (R$/ saca) | – | 45,00 | 45,00 |\n| preço pecuária (R$ /@) | 92,25 | – | 92,25 |\n| dispêndio (R$ /ha) | 1.931,74 | 1.385,61 | 2.691,31 |\n| receita bruta (R$ /ha) | 1.901,71 | 2.160,00 | 3.409,73 |\n| renda líquida (R$ /ha) | −30,03 | 774,39 | 718,42 |\n| taxa de retorno (%) | −1,55 | 55,89 | 26,69 |\n\nMartha Jr <i>et al</i>. <b>Dimensão econômica de sistemas de integração lavoura-pecuária</b>. <i>Pesquisa Agropecuária Brasileira</i>, v.46, p.1.117-1.126, 2011.\n\nA partir dos dados da tabela precedente, relativos aos resultados econômicos projetados de produção pecuária extensiva, de soja e de integração lavoura-pecuária, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-80",
+     "enunciado": "A integração lavoura-pecuária-floresta é uma estratégia de produção em uma mesma propriedade, na qual se utilizam diferentes sistemas produtivos, agrícolas, pecuários e florestais, podendo ser feita em cultivo consorciado, em sucessão ou em rotação, de forma que haja benefício mútuo para todas as atividades.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-81",
+     "enunciado": "Não há evidência de economia de escopo nos resultados apresentados, em especial para a soja.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-82",
+     "enunciado": "Pela ótica econômica, ter renda líquida positiva na atividade é condição necessária e suficiente para escolher uma alternativa de uso da terra <i>vis-à-vis</i> outra atividade.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

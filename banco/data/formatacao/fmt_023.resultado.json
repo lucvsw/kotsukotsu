@@ -1,0 +1,336 @@
+{
+ "lote": "fmt_023",
+ "grupos": [
+  {
+   "grupo": "g314",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-67",
+     "enunciado": "Um carro zero km é vendido pelo valor de R$ 90.000 e será pago pelo Sistema Francês de amortização (Tabela Price) em 18 prestações mensais iguais, sendo a primeira paga 30 dias após a compra, à taxa composta de 2% ao mês.\n\nUtilizando a aproximação 15 para o fator de valor atual de uma série de 18 pagamentos a 2% de juros, o valor amortizado na primeira prestação será",
+     "alternativas": {
+      "A": "R$ 1800",
+      "B": "R$ 2200",
+      "C": "R$ 2900",
+      "D": "R$ 3600",
+      "E": "R$ 4200"
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g315",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-66",
+     "enunciado": "Um financiamento de R$ 136.500,00 será quitado em três prestações mensais, à taxa efetiva de 20% ao mês, pelo Sistema de Amortização Misto (SAM).\n\nA primeira prestação venceu um mês após a contratação. No SAM, a prestação de cada período é a média aritmética das prestações do SAC e da Tabela Price, calculadas para o mesmo valor financiado, taxa, prazo e datas de pagamento.\n\nA prestação da Tabela Price, previamente calculada para essas condições, é de R$ 64.800,00 em cada período. Desconsidere outros encargos.\n\nO valor da <u>terceira</u> prestação no SAM é igual a",
+     "alternativas": {
+      "A": "R$ 54.600,00.",
+      "B": "R$ 59.700,00.",
+      "C": "R$ 63.700,00.",
+      "D": "R$ 64.800,00.",
+      "E": "R$ 68.800,00."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g316",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-13",
+     "enunciado": "Considere um empréstimo de R$ 10.000,00, com taxa de juros de 2% ao mês, a ser pago em 10 parcelas mensais iguais, de acordo com a tabela Price.\n\nSabendo-se que a primeira parcela é de R$ 1.113,27, a parte da amortização nessa parcela é:",
+     "alternativas": {
+      "A": "R$ 800,00;",
+      "B": "R$ 815,73;",
+      "C": "R$ 886,73;",
+      "D": "R$ 913,27;",
+      "E": "R$ 1.000,00."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g317",
+   "contexto": "Figura: gráfico de colunas agrupadas. Eixo vertical: \"(kg de alimentos/kg CO2)\", com escala de 0 a 1000 (marcas em 0, 200, 400, 600, 800 e 1000). Eixo horizontal: dois anos, 1990 e 2020, cada um com cinco colunas, uma por país (legenda: Argentina, Brasil, França, Alemanha, EUA). Valores rotulados sobre as colunas:\n\n| País | 1990 | 2020 |\n|---|---:|---:|\n| Argentina | 217 | 441 |\n| Brasil | 243 | 774 |\n| França | 250 | 308 |\n| Alemanha | 83 | 121 |\n| EUA | 92 | 122 |\n\nJ.E.R. Vieira Filho. <b>Agricultura e pecuária, energia e o efeito poupa-florestas</b>: um comparativo internacional. Brasília: Ipea, 2022.\n\nCom base no gráfico precedente, que compara a produção de alimentos, em kg, por unidade de emissão de gás de efeito estufa, em kg de \\(\\mathrm{CO_2}\\), em 1990 e 2020 para diferentes países, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-74",
+     "enunciado": "Para todos os países analisados, 1 kg de alimento produzido em 2020 gerava menos emissão de gás de efeito estufa do que em 1990.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-75",
+     "enunciado": "Em termos absolutos e relativos, os EUA apresentaram o menor crescimento, enquanto, no mesmo comparativo, o Brasil exibiu o maior.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-76",
+     "enunciado": "Considerando-se que os agricultores franceses criticam o Brasil por apresentar uma produção não sustentável, é possível concluir, a partir dos dados do gráfico, que essa crítica seria infundada, já que a produção nacional teve maior crescimento relativo e absoluto do indicador, comparativamente à produção francesa.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g318",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-27",
+     "enunciado": "Analise a imagem a seguir.\n\nFigura: infográfico \"O BRASIL MAIS DEPENDENTE DAS TÉRMICAS\", com o subtítulo \"Fontes de geração elétrica, em % do total\" (Fontes: ONS e consultorias). São dois gráficos de pizza lado a lado, um para 2001 e outro para 2012, com as seguintes participações:\n\n| Fonte | 2001 | 2012 |\n|---|---:|---:|\n| Hidrelétrica | 89,7% | 77,6% |\n| Térmica | 6,0% | 13,9% |\n| Nuclear | 4,3% | 1,7% |\n| Eólica | não aparece | 1,7% |\n| Outros | não aparece | 5,1% |\n\n(http://planetasustentavel.abril.com.br/imagem/ as-termicas-a-todo-vapor-Meio2.jpg 2013)\n\nCom relação aos impactos socioambientais decorrentes da evolução da matriz energética brasileira desde 2001, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) O uso de usinas termelétricas pertence a um modelo elaborado após a crise energética de 2001, para diversificar as fontes de fornecimento de eletricidade.\n\n( ) As usinas termelétricas são alimentadas pela queima de combustíveis fósseis, o que gera a emissão de gases que contribuem para o aquecimento global.\n\n( ) A geração de energia elétrica brasileira assenta-se majoritariamente em fontes não renováveis, cuja exploração tem forte impacto ambiental.\n\nAs afirmativas são, respectivamente,",
+     "alternativas": {
+      "A": "F, V e F.",
+      "B": "F, V e V.",
+      "C": "V, F e F.",
+      "D": "V, V e F.",
+      "E": "F, F e V."
+     },
+     "precisa_imagem": false,
+     "obs": "Eólica e Outros não constam do gráfico de 2001 (o recorte mostra apenas Nuclear, Térmica e Hidrelétrica)."
+    }
+   ]
+  },
+  {
+   "grupo": "g319",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-34",
+     "enunciado": "Um empreendimento possui um modelo de indicadores de sustentabilidade energética quantificado pelo índice \\(E\\), que apresenta, na sua composição, os índices da tabela a seguir.\n\n| \\(E = \\dfrac{3A + 5B + 2C}{10}\\) | \\(A = \\dfrac{4A_1 + 5A_2 + A_3}{10}\\) | \\(A_1 = 3\\), \\(A_2 = 2\\), \\(A_3 = 1\\) |\n|---|---|---|\n| | \\(B = \\dfrac{6B_1 + 4B_2}{10}\\) | \\(B_1 = 2\\), \\(B_2 = 7\\) |\n| | \\(C = \\dfrac{5C_1 + 5C_2}{10}\\) | \\(C_1 = 4\\), \\(C_2 = 4\\) |\n\nDe acordo com esse modelo, o empreendimento é considerado de baixa sustentabilidade energética, tendo em vista que o valor do índice \\(E\\) é igual a",
+     "alternativas": {
+      "A": "2,90.",
+      "B": "3,49.",
+      "C": "4,22.",
+      "D": "4,54.",
+      "E": "5,06."
+     },
+     "precisa_imagem": false,
+     "obs": "A tabela tem a primeira coluna (fórmula de E) ocupando as três linhas; foi colocada na primeira linha."
+    }
+   ]
+  },
+  {
+   "grupo": "g320",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-29",
+     "enunciado": "Observe o mapa a seguir das Macrorregiões Hidrográficas (MRHs) do Estado do Pará.\n\nFigura: mapa do Estado do Pará dividido em sete macrorregiões hidrográficas numeradas de 1 a 7, com o título \"Macrorregiões Hidrográficas (MRHs)\". A região 1 ocupa o norte/noroeste; a região 2 fica ao norte-nordeste, a leste da região 1; a região 3 fica no nordeste, a leste da 2; a região 4 fica a leste/sudeste, abaixo da 3; a região 5 ocupa a parte central e sul; a região 6 é pequena e fica entre as regiões 1, 5 e 7; a região 7 ocupa o oeste/sudoeste.\n\nFonte: Pará. Secretaria de Estado de Meio Ambiente e Sustentabilidade Plano Estadual de Recursos Hídricos do Pará – Belém, SEMAS, 2021. Adaptado.\n\nEstabeleça a relação entre as MRHs listadas a seguir e os respectivos números assinalados no mapa.\n\n- ( ) Tapajós\n- ( ) Portel-Marajó\n- ( ) Calha Norte\n\nAssinale a opção que mostra a relação correta, na ordem apresentada.",
+     "alternativas": {
+      "A": "2 – 4 – 3.",
+      "B": "5 – 1 – 7.",
+      "C": "6 – 3 – 2.",
+      "D": "4 – 5 – 6.",
+      "E": "7 – 2 – 1."
+     },
+     "precisa_imagem": true,
+     "obs": "Mapa não substituível por texto; recorte mantido. A descrição das posições das regiões é aproximada."
+    }
+   ]
+  },
+  {
+   "grupo": "g321",
+   "contexto": "Os representantes de duas carreiras de servidores públicos (carreiras A e B) negociam reajustes salariais com o governo e devem decidir se aceitarão a primeira oferta ou se a rejeitarão e iniciarão um movimento grevista. As negociações ocorrem simultaneamente, de forma que os representantes de cada carreira deverão decidir que ação adotar no mesmo momento do tempo. Os reajustes de cada carreira, consideradas as diferentes decisões, são descritas na tabela a seguir: se os representantes de cada uma das carreiras optarem por aceitar a primeira oferta do governo, o reajuste será de 5% para todos; se os representantes de cada uma das carreiras decidirem rejeitar a oferta do governo, deflagrando uma greve, não haverá qualquer reajuste; por outro lado, se os representantes de uma carreira decidirem aceitar a oferta do governo e os da outra decidirem rejeitá-la, a carreira que rejeitá-la conseguirá o dobro do reajuste oferecido àquela que aceitar.\n\nNa tabela, as colunas correspondem às decisões da carreira B e as linhas, às da carreira A; cada célula traz o reajuste da carreira A e, depois, o da carreira B.\n\n| carreira A \\ carreira B | aceitar | rejeitar |\n|---|---|---|\n| aceitar | 5%; 5% | 5%; 10% |\n| rejeitar | 10%; 5% | 0%; 0% |\n\nConsiderando essa situação hipotética, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-63",
+     "enunciado": "No equilíbrio de Nash em estratégias mistas, há 50% de probabilidade de os representantes da carreira A aceitarem a primeira proposta do governo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-64",
+     "enunciado": "A combinação na qual os representantes das duas carreiras aceitam a primeira oferta do governo é um equilíbrio de Nash em estratégias puras.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g322",
+   "contexto": "A caixa de Edgeworth é um dispositivo útil para representar a forma como dois agentes, munidos de uma dotação inicial de dois bens, podem efetuar trocas de modo a obter uma alocação dos bens que seja melhor para os dois simultaneamente. No exemplo ilustrado na figura a seguir, dois agentes, A e B, vivem em um mercado em que existem apenas os bens X e Y, estando disponíveis 12 unidades do bem X e 11 unidades do bem Y; o ponto marcado representa a dotação inicial dos agentes para cada bem: o agente A dispõe de 7 unidades do bem X e 8 unidades do bem Y, enquanto o agente B dispõe de 5 unidades do bem X e 3 unidades do bem Y. O nível de satisfação de cada agente está representado pelas respectivas curvas de indiferença \\(u_A\\) e \\(u_B\\), enquanto a curva que liga as duas origens é a curva de contrato. As preferências de ambos os agentes pelos bens são racionais, monotônicas e contínuas.\n\nFigura: caixa de Edgeworth retangular. A origem do agente A (0) fica no canto inferior esquerdo, com o eixo \\(x_A\\) na base (para a direita) e o eixo \\(y_A\\) na lateral esquerda (para cima). A origem do agente B (0) fica no canto superior direito, com o eixo \\(x_B\\) no topo (para a esquerda) e o eixo \\(y_B\\) na lateral direita (para baixo). O ponto da dotação inicial é marcado por duas linhas tracejadas: uma vertical, que vai de 7 na base (\\(x_A = 7\\)) a 5 no topo (\\(x_B = 5\\)), e uma horizontal, que vai de 8 na lateral esquerda (\\(y_A = 8\\)) a 3 na lateral direita (\\(y_B = 3\\)). Duas curvas de indiferença, \\(u_B\\) e \\(u_A\\), passam por esse ponto e se cruzam nele, formando uma região em formato de lente abaixo e à direita do ponto (a curva \\(u_B\\) vem da esquerda, quase horizontal, e desce; a curva \\(u_A\\) desce a partir do ponto até a parte inferior direita). A curva de contrato, em forma de S, liga a origem de A (canto inferior esquerdo) à origem de B (canto superior direito); passa abaixo do ponto de dotação e atravessa a região em lente entre as duas curvas de indiferença.\n\nEm relação ao bem-estar do mercado em questão, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-25",
+     "enunciado": "De acordo com o segundo teorema do bem-estar social, no equilíbrio final, é possível que os agentes dividam igualitariamente as unidades do bem X, ou seja, cada um poderá ter 6 unidades do bem X.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Diagrama com curvas; recorte mantido. Descrição das curvas é aproximada."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-26",
+     "enunciado": "Mantidos os preços relativos livres, após efetuadas as trocas, o agente A será um ofertante líquido do bem Y, enquanto o agente B será um ofertante líquido do bem X.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Diagrama com curvas; recorte mantido."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-27",
+     "enunciado": "O primeiro teorema do bem-estar social garante que, a partir da dotação inicial dada, é possível chegar a um ótimo de Pareto para quaisquer preços relativos de X e Y.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Diagrama com curvas; recorte mantido."
+    }
+   ]
+  },
+  {
+   "grupo": "g323",
+   "contexto": "Um índice de preços é utilizado para mensurar uma típica cesta de produtos. No país A, consegue-se comprar 4 unidades de alimentos, 3 unidades de bens industriais e 5 unidades de serviços a cada ano. Os preços desses bens, nos anos de 2021, 2022 e 2023, são informados na tabela a seguir.\n\npreços ($)\n\n| ano | alimentos | bens industriais | serviços |\n|---|---:|---:|---:|\n| 2021 | 1 | 3 | 10 |\n| 2022 | 2 | 6 | 20 |\n| 2023 | 3 | 6 | 25 |\n\nCom base nas informações precedentes, julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-44",
+     "enunciado": "Se alguns preços sobem mais do que outros, a cesta típica de produtos poderá mudar as quantidades consumidas, aumentando a participação daqueles produtos que tiveram menor inflação, já que estes aparentam estar mais baratos relativamente, o que seria o caso dos bens industriais. Portanto, a taxa de inflação, de 2022 para 2023, poderia exagerar as mudanças no custo de vida, já que, na nova cesta de produtos, bens industriais teriam maior peso.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Questão anulada (sem gabarito oficial)."
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-45",
+     "enunciado": "No país A, a taxa de inflação entre 2022 e 2023 foi de 25%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-46",
+     "enunciado": "O índice percentual de preços de 2021, usando-se 2022 como base, seria igual a 50.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g324",
+   "contexto": "Durante o período do milagre econômico brasileiro, de 1968 a 1973, teóricos estruturalistas afirmavam que a oferta agrícola, nos países com baixo nível de renda, não respondia aos estímulos de preço e, consequentemente, um aumento da demanda resultava em uma inflação crônica. Nesse período, a economia crescia a taxas muito elevadas, o que puxava o crescimento da demanda por alimentos.\n\nEm obra publicada em 1971, Pastore provou que a oferta agrícola não era inelástica e, em geral, reagia aos preços, assim como o agricultor se comportava de modo racional.\n\nEm 2022, Vieira Filho, em sua proposta de discussão da modernização da agricultura no Brasil, mostrou a importância da construção do sistema nacional de inovação, no contexto da criação, em 1973, da Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA), para aumentar a oferta de alimentos no país.\n\nConsiderando as informações precedentes e os fundamentos microeconômicos, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-47",
+     "enunciado": "O gráfico a seguir apresenta a visão estruturalista da oferta e da demanda por alimentos no Brasil, uma vez que um crescimento da demanda (de \\(D_1\\) para \\(D_2\\)) resultaria em um aumento dos preços (de \\(p_1\\) para \\(p_2\\)).\n\nFigura: gráfico com preço \\(P\\) no eixo vertical e quantidade \\(Q\\) no eixo horizontal. Há duas curvas de demanda decrescentes, \\(D_1\\) e \\(D_2\\), com \\(D_2\\) à direita de \\(D_1\\) (seta apontando para a direita de \\(D_1\\) para \\(D_2\\)), e duas curvas de oferta crescentes, \\(S_1\\) e \\(S_2\\), com \\(S_2\\) à direita de \\(S_1\\) (seta apontando para a direita de \\(S_1\\) para \\(S_2\\)). O equilíbrio inicial é a interseção de \\(D_1\\) com \\(S_1\\), com preço \\(p_1\\) e quantidade \\(q_1\\); o novo equilíbrio é a interseção de \\(D_2\\) com \\(S_2\\), com preço \\(p_2\\) (maior que \\(p_1\\)) e quantidade \\(q_2\\) (maior que \\(q_1\\)). Linhas tracejadas ligam os pontos de equilíbrio aos eixos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-48",
+     "enunciado": "O gráfico que se segue representa a oferta e a demanda de alimentos no Brasil ao longo dos últimos 50 anos, observando-se, de um lado, um aumento da demanda (de \\(D_1\\) para \\(D_2\\)), em razão do alto crescimento populacional, de 90 milhões de habitantes para 203 milhões de habitantes, entre 1970 e 2022; de outro lado, o investimento em pesquisa, em decorrência da criação da EMBRAPA e da construção do ambiente institucional inovador, deslocou a curva de oferta para a direita (de \\(S_1\\) para \\(S_2\\)) mais do que o crescimento da demanda, o que resultou em uma queda dos preços de alimentos no tempo.\n\nFigura: gráfico com preço \\(P\\) no eixo vertical e quantidade \\(Q\\) no eixo horizontal. Duas curvas de demanda negativamente inclinadas, \\(D_1\\) e \\(D_2\\) (seta indicando o deslocamento de \\(D_1\\) para \\(D_2\\), à direita), e duas curvas de oferta positivamente inclinadas, \\(S_1\\) e \\(S_2\\) (seta indicando o deslocamento de \\(S_1\\) para \\(S_2\\), à direita, maior que o da demanda). O equilíbrio inicial, na interseção de \\(D_1\\) com \\(S_1\\), tem preço \\(p_1\\) e quantidade \\(q_1\\); o equilíbrio final, na interseção de \\(D_2\\) com \\(S_2\\), tem preço \\(p_2\\), menor que \\(p_1\\), e quantidade \\(q_2\\), maior que \\(q_1\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O gráfico não estava nos recortes; descrito a partir do PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g325",
+   "contexto": "Figura: gráfico da fronteira de possibilidades de produção. Eixo vertical: \"alimento\"; eixo horizontal: \"vestuário\". A fronteira é uma curva côncava (arqueada para fora) que parte do alto do eixo vertical e desce até o eixo horizontal. Pontos marcados: \\(a\\), acima da curva (fora da fronteira); \\(b\\), sobre a curva, com coordenadas \\(x_1\\) (vestuário) e \\(y_1\\) (alimento); \\(c\\), abaixo de \\(b\\), no interior da região, com coordenadas \\(x_1\\) e \\(y_2\\) (\\(y_2 < y_1\\)); \\(e\\), sobre a curva, com coordenadas \\(x_2\\) e \\(y_2\\) (\\(x_2 > x_1\\)); \\(d\\), abaixo de \\(c\\), no interior da região, na mesma vertical \\(x_1\\). Linhas tracejadas ligam \\(b\\) a \\(y_1\\) e a \\(x_1\\), \\(c\\) a \\(y_2\\) e a \\(x_1\\), e \\(e\\) a \\(y_2\\) e a \\(x_2\\).\n\nCom base na curva ou fronteira de possibilidades de produção em uma economia de dois produtos (alimento e vestuário), representada no gráfico precedente, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-49",
+     "enunciado": "O que explica o deslocamento do ponto \\(b\\) para o ponto \\(e\\) é o custo de oportunidade de se produzir mais vestuário em detrimento de alimentos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-BCB_24-959_BCB_CB1_01-50",
+     "enunciado": "O deslocamento do ponto \\(c\\) para o ponto \\(b\\) é explicado pelo avanço tecnológico.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g326",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-37",
+     "enunciado": "A caixa de Edgeworth é um mecanismo que permite analisar, em um mercado simplificado, como trocas envolvendo dois produtos podem ocorrer entre dois agentes, de modo a melhorar o bem-estar de ambos. Na caixa de Edgeworth representada pela figura a seguir, os agentes 1 e 2 detêm suas dotações iniciais dos bens \\(X\\) e \\(Y\\), como indicado: o agente 1 detém \\(c\\) unidades de \\(X\\) e \\(a\\) unidades de \\(Y\\), enquanto o agente 2 detém \\(d\\) unidades de \\(X\\) e \\(b\\) unidades de \\(Y\\). As curvas \\(u_1\\) e \\(u_2\\) são as curvas de indiferença dos agentes 1 e 2 que passam pelo ponto das respectivas dotações iniciais. Ambos os agentes têm preferências racionais, convexas, monotônicas e contínuas pelos dois bens. As linhas \\(ab\\) e \\(cd\\) e as curvas de indiferença dividem a caixa em cinco regiões disjuntas, enumeradas pelos algarismos romanos de I a V.\n\nFigura: caixa de Edgeworth retangular. A origem do agente 1 (0) fica no canto inferior esquerdo, com o eixo \\(x_1\\) na base e o eixo \\(y_1\\) na lateral esquerda. A origem do agente 2 (0) fica no canto superior direito, com o eixo \\(x_2\\) no topo (para a esquerda) e o eixo \\(y_2\\) na lateral direita (para baixo). Uma linha tracejada horizontal liga \\(a\\) (na lateral esquerda) a \\(b\\) (na lateral direita) e uma linha tracejada vertical liga \\(d\\) (no topo) a \\(c\\) (na base); elas se cruzam no ponto da dotação inicial. As curvas de indiferença \\(u_1\\) e \\(u_2\\) passam por esse ponto e formam uma região em formato de lente abaixo e à direita dele. Regiões: I no quadrante superior esquerdo (acima de \\(ab\\), à esquerda de \\(cd\\)); II no quadrante superior direito; III no quadrante inferior esquerdo; IV na lente entre as duas curvas de indiferença, à direita de \\(cd\\) e abaixo de \\(ab\\); V no quadrante inferior direito, abaixo da lente.\n\nNa situação hipotética precedente, se os agentes 1 e 2 executarem trocas com vistas a atingir o ótimo de Pareto, a nova distribuição dos bens \\(X\\) e \\(Y\\) será um ponto localizado na região",
+     "alternativas": {
+      "A": "I.",
+      "B": "II.",
+      "C": "III.",
+      "D": "IV.",
+      "E": "V."
+     },
+     "precisa_imagem": true,
+     "obs": "Diagrama com regiões numeradas; recorte mantido. A posição das regiões na descrição é aproximada."
+    }
+   ]
+  },
+  {
+   "grupo": "g327",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-33",
+     "enunciado": "O gráfico abaixo descreve diversas possibilidades de escolha do consumidor pelos produtos A e B, bem como suas curvas de indiferença (\\(C_1\\), \\(C_2\\), e \\(C_3\\)) e sua restrição orçamentária (linha em negrito).\n\nFigura: gráfico com \"quantidade produzida de A\" no eixo vertical e \"quantidade produzida de B\" no eixo horizontal. Há três curvas de indiferença convexas e decrescentes: \\(C_1\\) (a mais baixa, mais próxima da origem), \\(C_2\\) (intermediária) e \\(C_3\\) (a mais alta, mais afastada da origem). A restrição orçamentária é uma reta decrescente em negrito, que vai do alto do eixo vertical até um ponto do eixo horizontal. Três pontos marcados: o ponto 1 está sobre \\(C_1\\), na parte superior esquerda, junto à reta orçamentária; o ponto 2 está sobre \\(C_2\\) e sobre a reta orçamentária, no ponto de tangência; o ponto 3 está sobre \\(C_3\\), acima e à direita da reta orçamentária (fora do conjunto orçamentário).\n\nÀ luz dos dados acima apesentados e considerando a teoria de preferência do consumidor, assinale a opção correta.",
+     "alternativas": {
+      "A": "A combinação 2 representa a escolha de menor utilidade para o consumidor, dada sua restrição orçamentária.",
+      "B": "O consumidor é indiferente às combinações 1, 2 e 3.",
+      "C": "Todos os pontos de \\(C_1\\) são passíveis de escolha pelo consumidor, dada sua restrição orçamentária.",
+      "D": "A combinação 1 é preferível em relação às combinações 2 e 3.",
+      "E": "A combinação 3 é preferível em relação às combinações 1 e 2, mas é inacessível ao consumidor, dada sua restrição orçamentária."
+     },
+     "precisa_imagem": true,
+     "obs": "A posição exata dos pontos em relação às curvas e à reta é aproximada; recorte mantido."
+    }
+   ]
+  },
+  {
+   "grupo": "g328",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-40",
+     "enunciado": "O gráfico a seguir demonstra o equilíbrio competitivo da firma X no mercado competitivo, no qual se tem o custo marginal (CMg), o custo total médio (CTMe), o custo variável médio (CVMe), a receita marginal (RMg) e a demanda individual (D). Ademais, tem-se p como o preço ou valores monetários ($) dos custos e da receita, assim como q, as quantidades produzidas.\n\nFigura: gráfico com \\(p\\) no eixo vertical e \\(q\\) no eixo horizontal. A reta horizontal \"D = RMg\" está em \\(p = 110\\). A curva CMg é crescente e corta a reta D = RMg em \\(q = 10\\) (ponto \\((10; 110)\\)). A curva CTMe tem formato de U e seu mínimo ocorre em \\(q = 8\\), onde é cortada por CMg, com \\(p = 84\\) (ponto \\((8; 84)\\)); em \\(q = 10\\), a CTMe está em \\(p = 88\\) (ponto \\((10; 88)\\)). A curva CVMe, também em U e abaixo da CTMe, tem seu mínimo em \\(q = 4\\), onde é cortada por CMg, com \\(p = 35\\) (ponto \\((4; 35)\\)). Os valores 110, 88, 84 e 35 aparecem no eixo \\(p\\) e os valores 4, 8 e 10 no eixo \\(q\\), com linhas tracejadas até os pontos.\n\nCom base nas informações apresentadas, o lucro da firma X é de",
+     "alternativas": {
+      "A": "750.",
+      "B": "260.",
+      "C": "300.",
+      "D": "208.",
+      "E": "220."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g329",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-43",
+     "enunciado": "Na economia, os bens possuem ou não características de rivalidade e de exclusividade, conforme ilustrado na tabela a seguir para os bens A, B, C e D.\n\n| bens | exclusivo | |\n|---|---|---|\n| características | sim | não |\n| rival: sim | A | B |\n| rival: não | C | D |\n\nDe acordo com as informações acima, os bens A, B, C e D são, respectivamente,",
+     "alternativas": {
+      "A": "artificialmente escassos, públicos, recursos comuns e privados.",
+      "B": "públicos, artificialmente escassos, recursos comuns e privados.",
+      "C": "privados, recursos comuns, artificialmente escassos e públicos.",
+      "D": "privados, artificialmente escassos, recursos comuns e públicos.",
+      "E": "públicos, recursos comuns, artificialmente escassos e privados."
+     },
+     "precisa_imagem": false,
+     "obs": "Na tabela original, \"rival\" é um rótulo mesclado das duas linhas; foi escrito como \"rival: sim\" e \"rival: não\"."
+    }
+   ]
+  }
+ ]
+}

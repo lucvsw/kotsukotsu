@@ -1,0 +1,330 @@
+{
+  "Língua Portuguesa": [
+    "Compreensão e interpretação de texto",
+    "Tipologia e gêneros textuais",
+    "Reescrita de frases (correção e sentido)",
+    "Pontuação",
+    "Concordância verbal e nominal",
+    "Regência verbal e nominal",
+    "Crase",
+    "Colocação pronominal",
+    "Pronomes e coesão referencial",
+    "Conectivos e relações de sentido",
+    "Sintaxe do período (coordenação e subordinação)",
+    "Termos da oração",
+    "Classes de palavras e morfologia",
+    "Tempos e modos verbais",
+    "Semântica e significação das palavras",
+    "Ortografia e acentuação",
+    "Redação oficial",
+    "Coesão e coerência"
+  ],
+  "Língua Inglesa": [
+    "Compreensão de texto",
+    "Vocabulário e significado contextual",
+    "Gramática",
+    "Referência pronominal e conectivos"
+  ],
+  "Língua Espanhola": [
+    "Compreensão de texto",
+    "Vocabulário e significado contextual",
+    "Gramática"
+  ],
+  "Língua Francesa": [
+    "Compreensão de texto",
+    "Vocabulário e significado contextual",
+    "Gramática"
+  ],
+  "Raciocínio Lógico e Matemática": [
+    "Lógica proposicional (conectivos, tabelas-verdade)",
+    "Equivalências e negações",
+    "Argumentação e silogismos",
+    "Lógica de primeira ordem e quantificadores",
+    "Conjuntos e diagramas",
+    "Análise combinatória",
+    "Probabilidade",
+    "Porcentagem, razão e proporção",
+    "Sequências e progressões",
+    "Equações, funções e problemas aritméticos",
+    "Geometria",
+    "Raciocínio sequencial e problemas lógicos"
+  ],
+  "Matemática Financeira": [
+    "Juros simples",
+    "Juros compostos",
+    "Taxas (nominal, efetiva, equivalente, real)",
+    "Descontos",
+    "Séries de pagamentos e anuidades",
+    "Sistemas de amortização (SAC, Price)",
+    "VPL, TIR e análise de investimentos"
+  ],
+  "Estatística e Econometria": [
+    "Estatística descritiva",
+    "Probabilidade e variáveis aleatórias",
+    "Distribuições de probabilidade",
+    "Amostragem e inferência",
+    "Testes de hipóteses e intervalos de confiança",
+    "Regressão linear e MQO",
+    "Violações de hipóteses (heterocedasticidade, autocorrelação, multicolinearidade)",
+    "Endogeneidade e variáveis instrumentais",
+    "Dados em painel",
+    "Séries temporais",
+    "Modelos de escolha discreta",
+    "Avaliação de impacto (DiD, RDD, pareamento)"
+  ],
+  "Microeconomia": [
+    "Teoria do consumidor",
+    "Demanda, oferta e elasticidades",
+    "Teoria da firma: produção e custos",
+    "Concorrência perfeita",
+    "Monopólio e discriminação de preços",
+    "Oligopólio (Cournot, Bertrand, Stackelberg)",
+    "Concorrência monopolística",
+    "Teoria dos jogos",
+    "Equilíbrio geral e bem-estar",
+    "Externalidades e bens públicos",
+    "Informação assimétrica (seleção adversa, risco moral, sinalização)",
+    "Incerteza e escolha sob risco",
+    "Economia comportamental",
+    "Mercados de fatores",
+    "Regulação e organização industrial",
+    "Defesa da concorrência e antitruste"
+  ],
+  "Macroeconomia": [
+    "Contas nacionais",
+    "Agregados monetários e criação de moeda",
+    "Modelo keynesiano e multiplicador",
+    "Modelo IS-LM",
+    "Modelo IS-LM-BP / Mundell-Fleming",
+    "Oferta agregada e curva de Phillips",
+    "Inflação e expectativas",
+    "Política monetária e regime de metas",
+    "Política fiscal e dívida pública",
+    "Consumo e investimento",
+    "Crescimento econômico (Solow e endógeno)",
+    "Ciclos econômicos e escolas de pensamento",
+    "Mercado de trabalho e desemprego"
+  ],
+  "Economia do Setor Público": [
+    "Funções do governo e falhas de mercado",
+    "Bens públicos e externalidades",
+    "Teoria da tributação (incidência, eficiência, equidade)",
+    "Sistema tributário brasileiro e reforma tributária",
+    "Gasto público e escolha pública",
+    "Resultado fiscal (primário, nominal, operacional)",
+    "Dívida pública e sustentabilidade",
+    "Regras fiscais (LRF, arcabouço fiscal)",
+    "Federalismo fiscal e transferências",
+    "Previdência e seguridade social"
+  ],
+  "Economia Internacional": [
+    "Teorias do comércio (Ricardo, Heckscher-Ohlin, novas teorias)",
+    "Política comercial (tarifas, cotas, protecionismo)",
+    "Balanço de pagamentos",
+    "Taxa de câmbio e regimes cambiais",
+    "Paridades (PPC, juros coberta e descoberta)",
+    "Organismos e acordos internacionais",
+    "Integração econômica e blocos"
+  ],
+  "Economia Brasileira": [
+    "Brasil Colônia, Império e República Velha",
+    "Industrialização e substituição de importações",
+    "Plano de Metas e PAEG",
+    "Milagre econômico e II PND",
+    "Crise da dívida e anos 1980",
+    "Planos de estabilização e Plano Real",
+    "Economia brasileira recente",
+    "Distribuição de renda e desigualdade",
+    "Pensamento econômico brasileiro e CEPAL"
+  ],
+  "Desenvolvimento e Crescimento": [
+    "Teorias do desenvolvimento",
+    "Desenvolvimento regional e urbano",
+    "Indicadores de desenvolvimento",
+    "Inovação e mudança tecnológica",
+    "Capital humano"
+  ],
+  "Economia do Trabalho": [
+    "Oferta e demanda de trabalho",
+    "Salário mínimo e instituições do mercado de trabalho",
+    "Desemprego e informalidade",
+    "Capital humano e retornos à educação",
+    "Previdência e mercado de trabalho"
+  ],
+  "Finanças e Sistema Financeiro": [
+    "Sistema Financeiro Nacional (estrutura e órgãos)",
+    "Banco Central e política monetária operacional",
+    "Regulação prudencial e Basileia",
+    "Mercado de capitais e valores mobiliários",
+    "Títulos públicos e renda fixa",
+    "Ações e mercado acionário",
+    "Derivativos",
+    "Risco e retorno (CAPM, carteiras, Markowitz)",
+    "Finanças corporativas (custo de capital, estrutura de capital)",
+    "Avaliação de empresas e projetos",
+    "Instituições financeiras e produtos bancários",
+    "Prevenção à lavagem de dinheiro e compliance"
+  ],
+  "Seguros, Previdência e Atuária": [
+    "Mercado de seguros e resseguros",
+    "Previdência complementar",
+    "Matemática atuarial",
+    "Regulação de seguros (SUSEP)"
+  ],
+  "Contabilidade": [
+    "Princípios e estrutura conceitual",
+    "Patrimônio e equação patrimonial",
+    "Escrituração e lançamentos",
+    "Balanço patrimonial",
+    "DRE e demais demonstrações",
+    "Análise das demonstrações contábeis",
+    "Estoques",
+    "Ativo imobilizado, depreciação e intangível",
+    "Provisões e passivos contingentes",
+    "Investimentos societários",
+    "Contabilidade de custos",
+    "Contabilidade pública (MCASP, PCASP)",
+    "Contabilidade de instituições financeiras"
+  ],
+  "AFO e Orçamento Público": [
+    "Princípios orçamentários",
+    "Ciclo orçamentário e instrumentos (PPA, LDO, LOA)",
+    "Receita pública (classificação e estágios)",
+    "Despesa pública (classificação e estágios)",
+    "Créditos adicionais",
+    "Restos a pagar e despesas de exercícios anteriores",
+    "Lei de Responsabilidade Fiscal",
+    "Lei 4.320/1964",
+    "Execução orçamentária e financeira",
+    "Orçamento na Constituição"
+  ],
+  "Direito Constitucional": [
+    "Princípios fundamentais",
+    "Direitos e garantias fundamentais",
+    "Remédios constitucionais",
+    "Organização do Estado",
+    "Organização dos Poderes",
+    "Processo legislativo",
+    "Controle de constitucionalidade",
+    "Administração pública na Constituição",
+    "Ordem econômica e financeira",
+    "Tributação e orçamento na Constituição",
+    "Fiscalização e tribunais de contas"
+  ],
+  "Direito Administrativo": [
+    "Conceito, fontes e regime jurídico-administrativo",
+    "Princípios da administração pública",
+    "Organização administrativa (direta e indireta)",
+    "Atos administrativos",
+    "Poderes administrativos",
+    "Agentes públicos e Lei 8.112/1990",
+    "Licitações e contratos (Lei 14.133/2021)",
+    "Serviços públicos, concessões e PPPs",
+    "Responsabilidade civil do Estado",
+    "Improbidade administrativa",
+    "Processo administrativo (Lei 9.784/1999)",
+    "Controle da administração",
+    "Bens públicos e intervenção na propriedade",
+    "Agências reguladoras"
+  ],
+  "Direito Financeiro e Tributário": [
+    "Sistema tributário nacional",
+    "Competência tributária e imunidades",
+    "Tributos em espécie",
+    "Obrigação e crédito tributário",
+    "Reforma tributária (IBS/CBS)",
+    "Direito financeiro"
+  ],
+  "Direito Civil e Empresarial": [
+    "Parte geral do Direito Civil",
+    "Obrigações e contratos",
+    "Direito empresarial e sociedades",
+    "Falência e recuperação",
+    "Direito do consumidor",
+    "LINDB",
+    "Direito Processual Civil"
+  ],
+  "Direito Penal e Processual": [
+    "Direito penal",
+    "Processo penal",
+    "Crimes contra a administração pública",
+    "Legislação penal especial",
+    "Criminalística e perícia"
+  ],
+  "Auditoria e Controle": [
+    "Normas de auditoria",
+    "Planejamento e riscos de auditoria",
+    "Evidências, testes e amostragem",
+    "Relatórios e opinião",
+    "Auditoria governamental e controle externo",
+    "Controle interno e gestão de riscos (COSO)",
+    "Tribunal de Contas da União"
+  ],
+  "Administração Pública e Gestão": [
+    "Modelos de administração pública",
+    "Planejamento estratégico",
+    "Gestão de processos e projetos",
+    "Gestão de pessoas",
+    "Gestão de recursos materiais e patrimoniais",
+    "Governança pública",
+    "Gestão por resultados e indicadores",
+    "Inovação e governo digital",
+    "Comportamento organizacional"
+  ],
+  "Políticas Públicas": [
+    "Ciclo de políticas públicas",
+    "Formação de agenda e atores",
+    "Implementação",
+    "Avaliação e monitoramento",
+    "Análise de impacto regulatório"
+  ],
+  "Ciência Política": [
+    "Estado, poder e democracia",
+    "Sistemas de governo e eleitorais",
+    "Partidos e representação",
+    "Federalismo e relações intergovernamentais",
+    "Sociologia (classes, estratificação, métodos de pesquisa social)"
+  ],
+  "Ética e Legislação": [
+    "Ética no serviço público",
+    "Código de ética e conduta",
+    "Legislação específica do órgão",
+    "Acesso à informação e LGPD",
+    "Diversidade, inclusão e direitos humanos",
+    "Integridade e anticorrupção"
+  ],
+  "Tecnologia da Informação": [
+    "Informática básica e pacote Office",
+    "Banco de dados e SQL",
+    "Análise de dados e BI",
+    "Programação e Python",
+    "Engenharia de software e DevOps (UML, versionamento, CI/CD)",
+    "Ciência de dados e aprendizado de máquina",
+    "Redes e internet",
+    "Segurança da informação",
+    "Governança de TI"
+  ],
+  "História e Geografia": [
+    "História do Brasil",
+    "História mundial",
+    "Geografia do Brasil",
+    "Geografia mundial e regional"
+  ],
+  "Política Internacional": [
+    "Política externa brasileira",
+    "Relações internacionais contemporâneas",
+    "Organizações internacionais",
+    "Direito internacional público"
+  ],
+  "Meio Ambiente e Sustentabilidade": [
+    "Legislação ambiental",
+    "Mudanças climáticas e energia",
+    "Desenvolvimento sustentável e ESG",
+    "Economia ambiental e valoração"
+  ],
+  "Atualidades e Realidade Brasileira": [
+    "Realidade socioeconômica brasileira",
+    "Realidade regional/estadual",
+    "Temas contemporâneos"
+  ]
+}

@@ -1,0 +1,546 @@
+{
+ "lote": "fmt_029",
+ "grupos": [
+  {
+   "grupo": "g417",
+   "caderno": "201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-compesa2016-201605_Analista_de_Gestao_(Economista)_(NS011)_Tipo_1-21",
+     "numero": 21,
+     "formato": "ME",
+     "enunciado_extraido": "MESORREGIÕES DO ESTADO DE PERNAMBUCO “Mesorregião” é uma área geográfica que apresenta similaridades naturais, econômicas e sociais que contribuíram para criar uma identidade regional ao longo do tempo.\n\nCom base no mapa acima, identifique as cinco mesorregiões do Estado de Pernambuco.\n\n( ) Metropolitana do Recife ( ) São Francisco ( ) Sertão ( ) Zona da Mata ( ) Agreste Assinale a opção que indica a sequência correta, de cima para baixo.",
+     "alternativas_extraidas": {
+      "A": "1 – 2 – 4 – 3 – 5.",
+      "B": "3 – 5 – 1 – 2 – 4.",
+      "C": "5 – 1 – 2 – 4 – 3.",
+      "D": "3 – 1 – 2 – 5 – 4.",
+      "E": "5 – 3 – 4 – 1 – 2."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-compesa2016-201605_Analista_de_Gestao__Economista___NS011__Tipo_1-21-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g418",
+   "caderno": "analista-em-gestao-municipal-ciencias-economicascns102-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--19",
+     "numero": 19,
+     "formato": "ME",
+     "enunciado_extraido": "A base e a altura de um retângulo medem, respectivamente, 13 cm e 10 cm.\n\nDesse retângulo foram retirados dois quadrados de 4 cm de lado ficando formado o polígono P como mostra a figura abaixo.\n\nUm novo retângulo foi formado com 7 cm de altura e com a mesma área de P.\n\nA base desse novo retângulo mede",
+     "alternativas_extraidas": {
+      "A": "15.",
+      "B": "14.",
+      "C": "13.",
+      "D": "12.",
+      "E": "11."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--19-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g419",
+   "caderno": "analista-em-gestao-municipal-ciencias-economicascns102-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--21",
+     "numero": 21,
+     "formato": "ME",
+     "enunciado_extraido": "Nos seis quadradinhos da figura abaixo deverão ser colocadas quatro letras A e duas letras B, uma letra em cada quadradinho.\n\nSe as duas letras B não ficam juntas, o número de maneiras em que essas seis letras podem ficar dispostas é",
+     "alternativas_extraidas": {
+      "A": "25.",
+      "B": "20.",
+      "C": "15.",
+      "D": "12.",
+      "E": "10."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-concursoprefsjc2025ed1-analista-em-gestao-municipal-ciencias-economicascns102-tipo--21-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g420",
+   "caderno": "analista-area-de-apoio-especializado-economiaanaapoespeconomia-tipo-1_0.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-28",
+     "numero": 28,
+     "formato": "ME",
+     "enunciado_extraido": "O quadro abaixo mostra a sequência dos números naturais a partir de 𝑛= 1 e, em seguida, duas sequências aritméticas: A e B.\n\n<u>𝑛</u> 1 2 3 4 <u>...etc.</u> A 51 54 57 60 <u>...etc.</u> B 2 7 12 17 <u>...etc.</u> O valor de 𝑛, para o qual, pela primeira vez, um elemento da sequência B é maior que o elemento correspondente da sequência A é:",
+     "alternativas_extraidas": {
+      "A": "24;",
+      "B": "25;",
+      "C": "26;",
+      "D": "27;",
+      "E": "28."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-28-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g421",
+   "caderno": "ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns005-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-26",
+     "numero": 26,
+     "formato": "ME",
+     "enunciado_extraido": "Para monitorar a evolução da taxa de variação interanual do consumo mensal de eletricidade no Brasil, um analista decidiu construir um gráfico digiponto.\n\nNesse caso, é correto afirmar que o gráfico escolhido é formado pela combinação de",
+     "alternativas_extraidas": {
+      "A": "diagrama de ramos e folhas com o diagrama de caixa.",
+      "B": "gráfico de linhas com o diagrama de caixa.",
+      "C": "diagrama de ramos e folhas com o gráfico de séries temporais.",
+      "D": "gráfico de linhas com o gráfico de séries temporais.",
+      "E": "diagrama de ramos e folhas com o histograma."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe24-ape-meio-ambiente-desenvolvimento-regional-socioeconomiacns0-26-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g422",
+   "caderno": "cns304-agm-ciencias-economicascns304-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-19",
+     "numero": 19,
+     "formato": "ME",
+     "enunciado_extraido": "A figura abaixo mostra um polígono tal que dois lados consecutivos são sempre perpendiculares.\n\nAs medidas de três lados são conhecidas e aparecem na figura acima.\n\nO perímetro desse polígono é",
+     "alternativas_extraidas": {
+      "A": "44.",
+      "B": "45.",
+      "C": "46.",
+      "D": "47.",
+      "E": "48."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-19-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g423",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-14",
+     "numero": 14,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir mostra uma rede de canos de água em um plano vertical. Qualquer quantidade de água colocada na abertura X desce e divide-se em partes iguais em cada um dos pontos de divisão. Os pontos brancos no final de cada percurso são saídas.\n\nA fração da quantidade de água que, colocada em X, sai por Y é",
+     "alternativas_extraidas": {
+      "A": "1/3.",
+      "B": "3/8.",
+      "C": "5/12.",
+      "D": "5/24.",
+      "E": "7/24."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-14-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g424",
+   "caderno": "sudene_2013_ns_economista_tipo_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-16",
+     "numero": 16,
+     "formato": "ME",
+     "enunciado_extraido": "Observe a tabela a seguir:\n\n<u>S</u> <u>U</u> <u>U</u> D D D E E E E <u>N</u> <u>N</u> <u>N</u> <u>N</u> <u>N</u> E E E E E E Começando pela letra S na primeira linha e caminhando consecutivamente sempre para a linha de baixo em diagonal para a coluna imediatamente à esquerda ou para a coluna imediatamente à direita até chegar na última linha, forma‐se sempre a sigla SUDENE.\n\nA quantidade de caminhos possíveis é",
+     "alternativas_extraidas": {
+      "A": "20.",
+      "B": "21.",
+      "C": "32.",
+      "D": "64.",
+      "E": "720."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-16-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g425",
+   "caderno": "sudene_2013_ns_economista_tipo_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-27",
+     "numero": 27,
+     "formato": "ME",
+     "enunciado_extraido": "Ana alise a figura a seguir.\n\nA partir do m apa, assinale a alternativa a que aprese enta cor rretamente os s interesses geoestratégico os envolvidos na dis puta pelo Ártic o.",
+     "alternativas_extraidas": {
+      "A": "Estabelecimen nto de uma r rota mais curt ta e segura p para navegar entre e a Europa e a Á Ásia, trafegand do pela costa n orte da Sibéria e passando pe lo Estreito de e Bering rumo o ao Pacífico.",
+      "B": "Desenvolvime ento de progra amas de prese ervação do Árt tico, cujo ecossiste ema é ameaçad do pelos efeito os do aquecime ento global, da pes ca predatória e e da exploração o petrolífera.",
+      "C": "Consolidação e ampliação d das respectivas s zonas exclus sivas marítimas pel a Rússia, Groen nlândia, Canadá á, Estados Unid os e Noruega.",
+      "D": "Militarização da região com m a instalação o de sistemas s de defesa antim mísseis, bases de aviação e e de submar inos nucleares lanç çadores de míss seis balísticos.",
+      "E": "Exploração da as reservas de recursos natu rais, sobretudo o do petróleo e do o gás natural, c calculando‐se q que o Ártico po ossa conter 25% da as reservas mun ndiais de hidroc carbonetos."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-27-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g426",
+   "caderno": "sudene_2013_ns_economista_tipo_01.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-32",
+     "numero": 32,
+     "formato": "ME",
+     "enunciado_extraido": "A i magem acima reproduz um cartaz do mo ovimento femin nista fra ncês NPNS, fun ndado em 2003 .\n\nNo texto ao lado d da imagem, se l lê:\n\n“O véu é um instrumento de e opressão, de alienação, um m instrumento d de poder dos ho omens sobre as mulheres; não o é por acaso qu ue não são os h homens que usa am o véu”.\n\nCom m relação à mensagem ve eiculada pelo cartaz, analise e as afir rmativas a segu uir.\n\nI. O movimento o identifica o uso obrigató rio do véu co omo expressão de v valores patriarc cais e sexistas. II. O movimento considera o us so do véu um s símbolo identit tário da tradição m uçulmana. III. O movimento o acredita que e o uso do v véu exemplific ca a liberdade relig giosa garantida pelo Estado fra ancês.\n\nAss sinale:",
+     "alternativas_extraidas": {
+      "A": "se somente a afirmativa I est tiver correta.",
+      "B": "se somente a afirmativa II es tiver correta.",
+      "C": "se somente a afirmativa III es stiver correta.",
+      "D": "se somente as s afirmativas I e e II estiverem co orretas.",
+      "E": "se todas as afi irmativas estive erem corretas."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-32-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g427",
+   "caderno": "cns005-auditor-fiscal-de-controle-externo-economia-cns005-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-16",
+     "numero": 16,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir representa uma operação de adição entre dois números naturais: ABA e DCCD.\n\nCada letra representa um algarismo, letras diferentes representam algarismos diferentes, A ≠ 0 e D ≠ 0.\n\nA B A + D C C D 2 0 2 6 O valor de A + B + C é",
+     "alternativas_extraidas": {
+      "A": "13.",
+      "B": "14.",
+      "C": "15.",
+      "D": "16.",
+      "E": "17."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-16-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g428",
+   "caderno": "cns005-auditor-fiscal-de-controle-externo-economia-cns005-tipo-1.pdf",
+   "materia": "Raciocínio Lógico e Matemática",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-18",
+     "numero": 18,
+     "formato": "ME",
+     "enunciado_extraido": "A figura a seguir mostra 5 círculos cuja união é formada por 10 regiões disjuntas.\n\nCada região possui um número e a figura mostra os números de três regiões vizinhas.\n\nSabe-se que:\n\n• a soma dos três números contidos em cada círculo é 20; • os números das outras sete regiões são: 3, 4, 5, 6, 8, 9, 11, sendo um número em cada região. O número 𝑥 da figura acima é",
+     "alternativas_extraidas": {
+      "A": "2.",
+      "B": "3.",
+      "C": "4.",
+      "D": "6.",
+      "E": "11."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-18-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g429",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "31/12/2020 31/12/2021 conta/data em R$ em R$ clientes 18.000 25.000 seguros antecipados 14.000 7.500 aluguel antecipado 7.900 15.000 caixa 2.900 3.500 capital social 158.000 158.000 receita antecipada de vendas 12.000 16.000 despesa com seguros 10.500 aluguel a pagar 3.500 7.500 despesa com energia 2.900 receita de vendas 85.000 despesa com aluguel 4.900 veículos 80.000 150.000 dividendos a pagar 30.000 90.000 Considerando que as demonstrações contábeis possuem integração entre as informações apresentadas e que determinada empresa tenha apresentado o conjunto de contas da tabela precedente, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-86",
+     "numero": 86,
+     "formato": "CE",
+     "enunciado_extraido": "Em 2021, a empresa em questão firmou contratos de aluguel, na condição de locatária, no valor de R$ 8.000.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-86-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-87",
+     "numero": 87,
+     "formato": "CE",
+     "enunciado_extraido": "A referida empresa contratou R$ 4.000 de apólices de seguro em 2021.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-87-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-88",
+     "numero": 88,
+     "formato": "CE",
+     "enunciado_extraido": "O total de recebimentos de clientes da referida empresa no ano de 2021 foi de R$ 78.000.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-88-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-89",
+     "numero": 89,
+     "formato": "CE",
+     "enunciado_extraido": "O fluxo de caixa de financiamentos dessa empresa em 2021 corresponde a R$ 70.000.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-89-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-89-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g430",
+   "caderno": "106ANATEL14_009_21.pdf",
+   "materia": "Seguros, Previdência e Atuária",
+   "contexto_extraido": "Um investidor tem a função utilidade dada por U(W) = W1/2, em que W indica o nível de riqueza. Esse investidor deve escolher a loteria, A ou a B, cujos prêmios e probabilidades de ocorrência são apresentados na tabela abaixo.\n\nloteria A loteria B prêmio (R$) probabilidade prêmio (R$) probabilidade 4 1/2 1 2/3 9 1/2 16 1/3 Com base nessas informações, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-109",
+     "numero": 109,
+     "formato": "CE",
+     "enunciado_extraido": "Para o investidor em questão, a loteria B é preferível à loteria A.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-109-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-110",
+     "numero": 110,
+     "formato": "CE",
+     "enunciado_extraido": "O coeficiente de aversão relativa ao risco do referido investidor é igual a 1/2.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-110-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_ANATEL_14-106ANATEL14_009_21-110-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g431",
+   "caderno": "727_MPC_SC_SERVIDOR_002_01.PDF",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Julgue os próximos itens, relativos a otimização de consultas, ETL, modelo entidade-relacionamento e bancos de dados NoSQL.",
+   "questoes": [
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-83",
+     "numero": 83,
+     "formato": "CE",
+     "enunciado_extraido": "Em um diagrama entidade-relacionamento (DER), uma entidade, cuja definição é um conjunto de objetos da realidade modelada, é representada graficamente por meio de um retângulo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-83-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-83-1.png"
+     ]
+    },
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-84",
+     "numero": 84,
+     "formato": "CE",
+     "enunciado_extraido": "Entre os bancos de dados NoSQL, o banco de dados chave- valor é o mais fácil de se utilizar, a partir da perspectiva de uma API, devido ao fato de ser considerado uma tabela hash simples.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-84-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-84-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g432",
+   "caderno": "690_SECONT_ES_CB1_01.PDF",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Julgue os itens seguintes, no que diz respeito ao sistema operacional Windows 10, ao Microsoft Excel 2016, a redes de computadores e às noções de vírus, worms e pragas virtuais.",
+   "questoes": [
+    {
+     "id": "CEB-SECONT_ES_22-690_SECONT_ES_CB1_01-19",
+     "numero": 19,
+     "formato": "CE",
+     "enunciado_extraido": "Para recuperar uma planilha excluída por engano no Excel 2016, basta clicar no botão exclusão seja desfeita e a planilha, recuperada.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SECONT_ES_22-690_SECONT_ES_CB1_01-19-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SECONT_ES_22-690_SECONT_ES_CB1_01-19-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g433",
+   "caderno": "848_SEFIN_CE_ANALISTA_CG1_01.PDF",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Certo analista fazendário recebeu arquivo em formato pdf e deverá aproveitar parte das informações e dos dados constantes do arquivo para elaborar parecer técnico. Considerando essa situação hipotética, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-32",
+     "numero": 32,
+     "formato": "CE",
+     "enunciado_extraido": "Se o arquivo contiver tabelas, estas poderão ser copiadas e editadas no MS Excel, desde que a origem dos dados da tabela tenha sido um arquivo do MS Excel com extensão .xls.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-32-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-32-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g434",
+   "caderno": "CB_449_SLUDF_CB1_00_COM_JUST.PDF",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Com base nas disposições do Regime Jurídico dos Servidores Públicos Civis do DF, das Autarquias e das Fundações Públicas Distritais ― Lei Complementar n.º 840/2011 e suas alterações ―, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-42",
+     "numero": 42,
+     "formato": "CE",
+     "enunciado_extraido": "Embora a Presidência da República Federativa do Brasil tenha a prerrogativa de requisitar que determinado servidor estável do DF seja colocado à disposição de algum de seus órgãos, o afastamento do servidor do cargo efetivo somente poderá ocorrer se estipulados a finalidade e o prazo para tal.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-42-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-42-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g435",
+   "caderno": "065_SUSEP_004_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Acerca de inteligência artificial (IA), julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-60",
+     "numero": 60,
+     "formato": "CE",
+     "enunciado_extraido": "Nos modelos generativos baseados em difusão, como o stable diffusion, o processo de geração de imagens ocorre por meio da aplicação sequencial de ruído gaussiano em uma imagem inicial em branco, consoante o mesmo procedimento do treinamento, mas em escala reduzida, para otimizar o tempo de processamento.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-60-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-60-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g436",
+   "caderno": "065_SUSEP_004_01.pdf",
+   "materia": "Tecnologia da Informação",
+   "contexto_extraido": "Julgue os próximos itens, relativos à normalização de dados, à modelagem de dados NoSQL e ao DataMesh.",
+   "questoes": [
+    {
+     "id": "CEB-SUSEP_25-065_SUSEP_004_01-67",
+     "numero": 67,
+     "formato": "CE",
+     "enunciado_extraido": "Na quarta forma normal (4FN), as dependências parciais e transitivas por si só são eliminadas, ainda que a tabela não esteja previamente na FNBC.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-67-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SUSEP_25-065_SUSEP_004_01-67-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

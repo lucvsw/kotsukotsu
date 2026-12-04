@@ -1,0 +1,378 @@
+{
+ "lote": "fmt_018",
+ "grupos": [
+  {
+   "grupo": "g241",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "História e Geografia",
+   "contexto_extraido": "A figura a seguir apresenta o posicionamento no plano cartesiano xOy de algumas antenas de celulares localizadas na Esplanada dos Ministérios, em Brasília, nos seguintes prédios públicos: Senado Federal (SF) e ministérios do Trabalho e Emprego (MTE), da Defesa (MD), do Meio Ambiente e Mudança do Clima (MMA) e da Ciência, Tecnologia e Inovação (MCTI), em unidades arbitrárias de comprimento. A partir dessas informações, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-96",
+     "numero": 96,
+     "formato": "CE",
+     "enunciado_extraido": "A reta que passa pelos pontos identificados por MTE e MCTI é perpendicular à reta que passa pelos pontos identificados por MD e SF.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-96-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-97",
+     "numero": 97,
+     "formato": "CE",
+     "enunciado_extraido": "O coeficiente angular da equação da reta que passa pelos pontos identificados por MCTI e MD é inferior a 3.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-97-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-97-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-98",
+     "numero": 98,
+     "formato": "CE",
+     "enunciado_extraido": "A distância entre as antenas localizadas no MTE e no MMA é inferior a 11 unidades de comprimento.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-98-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-98-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g242",
+   "caderno": "101_IRBRCACDOBJ_001_01.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "Estruturas sociais e políticas criadas no período colonial e mantidas em grande parte pelo regime monárquico não foram combatidas pela elite oligárquica republicana que ajudou a derrubar a Monarquia, pois, em grande parte, ela mesma se beneficiava dessas estruturas arcaicas.\n\nMarcos Napolitano. História do Brasil República: da queda da Monarquia ao fim do Estado Novo. São Paulo: Contexto, 2017, p.8 (com adaptações). Tendo o fragmento de texto acima como referência inicial, julgue os itens subsequentes, acerca do processo histórico brasileiro relativo à colonização, ao Império e à República.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-49",
+     "numero": 49,
+     "formato": "CE",
+     "enunciado_extraido": "O último expressivo acontecimento do Império foi a abolição da escravidão, em 1888, decisão que não rompia com as estruturas coloniais de exploração do trabalho e de discriminação, uma vez que não foi acompanhada de medidas que efetivamente propiciassem a incorporação dos antigos escravos à cidadania, o que explica, em larga medida, a manutenção do quadro de exclusão e desigualdade que se arrastou no período republicano.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-49-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-49-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g243",
+   "caderno": "101_IRBRCACDOBJ_002_01.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "Julgue os itens seguintes, relativos à Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC), de 1992.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-231",
+     "numero": 231,
+     "formato": "CE",
+     "enunciado_extraido": "A UNFCCC prevê a obrigação de elaboração e atualização periódica de inventários nacionais de emissões de gases de efeito estufa.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-231-0.png"
+     ]
+    },
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-232",
+     "numero": 232,
+     "formato": "CE",
+     "enunciado_extraido": "A Conferência das Partes, da qual se extrai a sigla COP, é o órgão supremo criado pela UNFCCC.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-232-0.png"
+     ]
+    },
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-233",
+     "numero": 233,
+     "formato": "CE",
+     "enunciado_extraido": "O princípio de responsabilidades comuns, porém diferenciadas, consta tão somente no preâmbulo da UNFCCC e não gera obrigação interpartes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-233-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-233-1.png"
+     ]
+    },
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-234",
+     "numero": 234,
+     "formato": "CE",
+     "enunciado_extraido": "Pelo princípio clássico da precaução, invocado na UNFCCC, as partes se comprometem a adotar medidas protetivas em face de peremptórias provas científicas de danos sérios e irreversíveis ao meio ambiente.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-234-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_002_01-234-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g244",
+   "caderno": "9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "A crítica à política externa foi arma utilizada pela campanha republicana com o objetivo de desmoralizar o regime monárquico. As intervenções na região do rio da Prata e a Guerra do Paraguai foram temas atacados frequentemente por republicanos, a exemplo de Silva Jardim, Saldanha Marinho e Quintino Bocaiúva. Relativamente à queda do Império e à Primeira República (1889-1930), julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-46",
+     "numero": 46,
+     "formato": "CE",
+     "enunciado_extraido": "Entre as transformações da política externa brasileira na Primeira República, quando emergiu a figura central de Rio Branco, destacam-se a aproximação com Washington, a sistemática solução das questões fronteiriças e os primeiros movimentos da diplomacia multilateral (Sociedade das Nações e Pan-Americanismo).",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_26_DIPLOMACIA-9AFA463453FEF0A89EBB56387CCC39386F5B09A3A84D342A4112BB6B1339E891-46-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g245",
+   "caderno": "CB_449_SLUDF_CB1_00_COM_JUST.PDF",
+   "materia": "História e Geografia",
+   "contexto_extraido": "A tabela seguinte mostra dados de 2015 a respeito da realidade étnica e social do DF.\n\npopulação total população negra população não grupos de (habitantes) (habitantes) negra (habitantes) renda absoluto absoluto % absoluto % alta 375.002 123.024 32,81 251.978 67,19 média alta 917.646 484.560 52,80 433.086 47,20 média baixa 1.299.361 852.718 65,63 446.643 34,37 baixa 314.289 223.305 71,05 90.984 28,95 total 2.906.298 1.683.606 57,93 1.222.692 42,07 CODEPLAN. Pesquisa distrital por amostra de domicílios – PDAD-DF, 2015 (com adaptações). Considerando essa tabela, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-33",
+     "numero": 33,
+     "formato": "CE",
+     "enunciado_extraido": "Os dados referidos na tabela indicam que a população negra no DF concentra-se principalmente no estrato de renda média baixa.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-33-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-34",
+     "numero": 34,
+     "formato": "CE",
+     "enunciado_extraido": "Conforme os dados apresentados, a população não negra do DF é menor que a população negra e os padrões de distribuição das faixas de renda entre essas populações são considerados equivalentes.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-34-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-35",
+     "numero": 35,
+     "formato": "CE",
+     "enunciado_extraido": "A participação expressiva da população negra no DF é resultado dos fluxos migratórios internos no território brasileiro e reflexo da composição étnica da população brasileira como um todo, uma vez que o Brasil possui um dos maiores contingentes de negros fora da África.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-35-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g246",
+   "caderno": "FUB_009_9.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "B 100% % acumulada da renda 90% 80% 70% 60% 50% 40% C 30% 20% 10% 0% A 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% % acumulada da população Ciro Biderman. Paulo Arvate. Economia do setor público no Brasil. Rio de Janeiro: Elsevier, 2004, p. 354 (com adaptações). Com base na figura acima, que representa uma curva de Lorenz de determinado país hipotético e na teoria relativa à distribuição de renda, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_FUB2009-FUB_009_9-87",
+     "numero": 87,
+     "formato": "CE",
+     "enunciado_extraido": "A área hachurada \" da figura, situada entre a curva de Lorenz e a curva de perfeita desigualdade, pode ser denominada área de igualdade.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FUB2009-FUB_009_9-87-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANT_FUB2009-FUB_009_9-88",
+     "numero": 88,
+     "formato": "CE",
+     "enunciado_extraido": "Na figura apresentada, o ponto C mostra que aproximadamente 80% das pessoas detêm 50% da renda, ou seja, os 20% mais ricos detêm 64% da renda desse país. A reta AB representa uma situação hipotética de perfeita igualdade, ou seja, aquela em que a renda de cada indivíduo é igual à renda média da sociedade.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FUB2009-FUB_009_9-88-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANT_FUB2009-FUB_009_9-88-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g247",
+   "caderno": "analista-legislativo-economistae2cns04-tipo-1.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-27",
+     "numero": 27,
+     "formato": "ME",
+     "enunciado_extraido": "Texto:\n\nO Índice de Desenvolvimento Humano (IDH) compara indicadores de países nos itens riqueza, alfabetização, educação, esperança de vida, natalidade e outros, com o intuito de avaliar o bem-estar de uma população, especialmente das crianças. Varia de zero a um e é divulgado pelo Programa das Nações Unidas para o Desenvolvimento (Pnud) em seu relatório anual.\n\nDisponível em: https://www.ipea.gov.br/desafios/index.php?id =2144:catid=28&option=com_content Acesso: 21 jan. 2024 Figura 1 – Esperança de vida ao nascer (unidade: anos)\n\nDisponível em: https://cidades.ibge.gov.br/brasil/pr/ pesquisa/10086/76551?tipo=grafico&indicador=76559. Acesso: 21 jan. 2024 Figura 2 – Taxa de mortalidade (unidade: ‰)\n\nDisponível em: https://cidades.ibge.gov.br/brasil/pr/pesquisa /10086/76551?tipo=grafico&indicador=76559. Acesso: 21 jan. 2024 Com base no indicador apresentado no texto, julgue as variáveis socioeconômicas paranaenses listadas a seguir.\n\nI A evolução dos dados da figura 1, indica a necessidade de políticas públicas específicas nas áreas de saúde e previdenciária. II Os dados apresentados no espaço temporal em ambos os gráficos, contribuem para melhoria do IDH no Estado do Paraná. III A variação dos dados da figura 2, ocorre pela diminuição da taxa de natalidade em virtude da adoção de métodos anticoncepcionais.\n\nEstá correto o que se afirma em",
+     "alternativas_extraidas": {
+      "A": "II, apenas.",
+      "B": "I e II, apenas.",
+      "C": "I e III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-27-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g248",
+   "caderno": "DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Analista_em_Economia_(Analista_em_Economia)_Tipo_1.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-67",
+     "numero": 67,
+     "formato": "ME",
+     "enunciado_extraido": "A região Norte, em especial o Vale do Madeira, teve a sua economia baseada no extrativismo e, como decorrência da sua formação social, o trabalho indígena, escravo ou não, foi largamente utilizado. No entanto, no início do século XX, ocorreu uma alteração nesse quadro relativo à mão de obra, com a não utilização de indígenas.\n\nO fator que justificou tal alteração foi:",
+     "alternativas_extraidas": {
+      "A": "o fim da escravidão no Brasil no final do século XIX, atraindo a mão de obra imigrante para a região;",
+      "B": "a política oficial dos governos republicanos de forçar a migração do sul para o norte do país;",
+      "C": "a seca prolongada no nordeste, que forçou a migração deste contingente populacional para a região norte;",
+      "D": "a decadência do café do Vale do Paraíba levando a população camponesa dessa área para o norte do país;",
+      "E": "os investimentos do capital japonês na borracha da região norte, trazendo a mão de obra oriental para o Brasil."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-67-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g249",
+   "caderno": "DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-21",
+     "numero": 21,
+     "formato": "ME",
+     "enunciado_extraido": "Analise o mapa a seguir.\n\nO mapa acima ilustra a rota das monções do sul. A linha contínua entre São Paulo e a Vila Real de Cuiabá indica o caminho terrestre, ao passo que as linhas pontilhadas indicam as rotas monçoeiras percorridas no século XVIII.\n\nA respeito do impacto da rede monçoeira no oeste luso- americano no final do período colonial, analise as afirmativas a seguir.\n\nI. O movimento monçoeiro foi uma continuação do bandeirismo paulista que, nos séculos XVI e XVII, percorreram os territórios ocidentais e atravessaram a região onde se formariam os estados de Mato Grosso e Mato Grosso do Sul. II. O mapa ilustra os itinerários das monções do sul estabelecidas em função das descobertas auríferas do rio Cuiabá, no início do século XVIII, a cargo da expedição liderada por Artur de Sá e Menezes, então governador e capitão geral do Rio, São Paulo e Minas. III. No século XVIII, as monções do sul permitiram a efetivação do povoamento da região que hoje corresponde a Mato Grosso, contribuíram para a ampliação territorial da América Portuguesa e exerceram importante papel no desenvolvimento do mercado interno e no escoamento do ouro dos territórios a oeste.\n\nAssinale:",
+     "alternativas_extraidas": {
+      "A": "se somente a afirmativa I estiver correta.",
+      "B": "se somente a afirmativa II estiver correta.",
+      "C": "se somente as afirmativas I e III estiverem corretas.",
+      "D": "se somente as afirmativas II e III estiverem corretas.",
+      "E": "se todas as afirmativas estiverem corretas."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dpmt-DEF-MT_2015_Analista__Economista___NS007__Tipo_1-21-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g250",
+   "caderno": "TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-ECO)_Tipo_1.pdf",
+   "materia": "História e Geografia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-64",
+     "numero": 64,
+     "formato": "ME",
+     "enunciado_extraido": "A ideia de que “a Amaz nia é uma <u>grande planície</u>, ocupada por uma floresta tropical úmida, impenetrável” é um dos muitos mitos relacionados à região.\n\n(Disponível em http://historiacacoal.blogspot.com.br/2011/03/re levo-ro.html)\n\nEm Rondônia, o exemplo que contradiz a afirmativa é a existência das unidades geomorfológicas numeradas no mapa a seguir, que correspondem, respectivamente:",
+     "alternativas_extraidas": {
+      "A": "à Chapada dos Parecis e à Serra do Cachimbo;",
+      "B": "à Serra dos Pacaás Novos e ao Planalto Rebaixado da Amazônia;",
+      "C": "ao Planalto Residual do Guaporé e à Chapada dos Parecis;",
+      "D": "à Serra dos Pacaás Novos e à Chapada dos Parecis;",
+      "E": "à Serra do Cachimbo e à Serra dos Pacaás Novos."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista__AJ-E-64-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g251",
+   "caderno": "conder_2013_ns_economista_tipo_01.pdf",
+   "materia": "Língua Inglesa",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-39",
+     "numero": 39,
+     "formato": "ME",
+     "enunciado_extraido": "As três imagens a a seguir retrata am obras de M Mario Cravo Jún nior, art ista baiano que e, em 2013, foi i homenageado o por seus 90 a anos com m uma exposiçã ão no Palacete das Artes (Salv vador).\n\nFigura 1 Figu ura 2 Figura 3 Cruz Latina Fonte da Rampa do Exu Mola de Jipe (Sta a Cruz de Cabrália, 2 2000) Me rcado (São Paulo, 1953) ) (Salvad or, 1970)\n\nAs afirmativas a seguir aprese entam caracte erísticas forma is e poé éticas presente es nas obras de Mario Cravo Jú únior. Analise‐a s.\n\nI. As formas pu ras e despojad das são capazes s de oferecer u uma síntese visual do seu universo o social e cultu ral. II. A monumenta alidade define a escala da ob bra em relação o ao entorno urban nístico e lhe con nfere um sentid do de grandeza a. III. A sensualidad de geométrica a das formas germinantes, dos núcleos e óvu los indicam, po oeticamente, vi ida e crescimen nto. Ass sinale:",
+     "alternativas_extraidas": {
+      "A": "se somente a afirmativa I est tiver correta.",
+      "B": "se somente a afirmativa II es tiver correta.",
+      "C": "se somente a afirmativa III es stiver correta.",
+      "D": "se somente as s afirmativas I e e II estiverem co orretas.",
+      "E": "se todas as afi irmativas estive erem corretas."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-conder-conder_2013_ns_economista_tipo_01-39-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g252",
+   "caderno": "101_IRBRCACDOBJ_001_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Após as experiências históricas do século passado, na psicanálise, no estruturalismo lévi-straussiano, na semiologia e no pós-estruturalismo, não há mais plausibilidade para se pensar em um humano típico do século XIX. Um ser volitivo e racional, plenamente consciente de suas necessidades materiais e que age movido por suas decisões voluntariosas com a finalidade de atender a essas necessidades. Tudo muito coerente, porém ficcional. A pessoa que pensamos desde o final do século XX é bem diversa. Muito mais ambígua e inconsistente em seu agir no mundo, um agir reativo ao seu meio em confronto com suas vivências culturais. Atende a necessidades materiais e a “necessidades” simbólicas, isto é, a desejos. Pensamos a pessoa como um animal simbólico e desejante, uma estrutura movida por algo bem mais complexo do que aquela simples e plena consciência racional. Movimenta-se por algo que vai além de suas necessidades biológicas. O desejo abarca a necessidade.\n\nCada pessoa é uma entidade eminentemente simbólica, deseja por meio do simbólico. Movimenta-se por seus desejos, fala seus desejos, deseja mediante a expressão simbólica. Fala por significações desejantes. Trata-se de um ente constituído na e pela linguagem, enlaçado socialmente pela linguagem. Não uma linguagem como mera transmissão de ideias que já estariam na consciência individual. Não uma linguagem como um simples produto da mente racional e intencional que estaria meramente expressando e comunicando pensamentos que a antecedem, mas linguagem como produção, como processo de produção de ideias desejantes. Uma linguagem considerada como laço societário. Como aquilo que une um humano a outro, que os faz humanos e, assim, os torna pessoas simbólico-desejantes. São sujeitos sujeitados à linguagem. Cada pessoa fala seus desejos e se torna sujeito desses desejos que a sujeitam.\n\nCarlos Alvarez Maia. História, ciência e linguagem: o dilema do relativismo-realismo.\n\nRio de Janeiro: Mauad Editora, 2015, p. 11. Em relação às ideias e a aspectos linguísticos e textuais do texto precedente, julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-10",
+     "numero": 10,
+     "formato": "CE",
+     "enunciado_extraido": "Entende-se do texto que a imagem associada ao ser humano do século XIX é essencialmente diversa da imagem associada ao ser humano desde o final do século XX, período em que ele deixa de preocupar-se com o mundo material ao seu redor.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-10-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-IRBR_25_DIPLOMACIA-101_IRBRCACDOBJ_001_01-10-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

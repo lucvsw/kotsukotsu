@@ -1,0 +1,474 @@
+{
+ "lote": "pt_074",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "Texto 1 – Facebook Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta, em que são feitos altos investimentos. Mas, às vezes, uma simples ideia pode valer mais do que muita tecnologia. É o caso da maior rede social do mundo, o Facebook.\n\nSegundo o seu criador Mark Zuckerberg, em seu segundo ano da Universidade de Harvard (2004), ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem. Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria essa famosa rede social.\n\nMas há quem diga que a história inicial não foi tão sublime, mas que tudo começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita. Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou com a colaboração de mais colegas, entre eles o brasileiro Eduardo Saverin, reconhecido como o co-fundador do site.\n\nDe qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto/brincadeira em uma empresa extremamente lucrativa, com mais de 500 milhões de usuários, faturamento bilionário e um valor de 50 bilhões de dólares, estimado pelo Banco Sachs em janeiro de 2011, maior do que o da Time Warner. (Paulo Roberto Moraes, Urbanização e Metropolização, São Paulo, 2011)"
+ },
+ "questoes": [
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-32",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Acerca dos direitos e deveres individuais e coletivos, analise as afirmativas a seguir:\n\nI. É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal. II. Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente. III. É assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional.\n\nNesse cenário, considerando as disposições da Constituição Federal de 1988, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-37",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Vanessa pretende ingressar na esfera cível com uma ação fundada em direito pessoal em detrimento de Petrônio. Com esse intuito, Vanessa procurou o auxílio de um advogado, o qual lhe orientou sobre diversas temáticas jurídicas, inclusive no que se refere à competência para o processo e julgamento da ação que será proposta.\n\nDe acordo com a narrativa e considerando as disposições do Código de Processo Civil, analise as afirmativas a seguir:\n\nI. A ação fundada em direito pessoal será proposta, em regra, no foro de domicílio do réu. II. Sendo incerto ou desconhecido o domicílio do réu, ele poderá ser demandado onde for encontrado ou no foro de domicílio do autor. III. Quando o réu não tiver domicílio ou residência no Brasil, a ação será proposta no foro de domicílio do autor, e, se este também residir fora do Brasil, a ação deverá ser proposta no Distrito Federal.\n\nNesse cenário, considerando as disposições do Código de Processo Civil, está correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-1",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O objetivo mais importante do texto 1, segundo o que se pode depreender de sua estrutura, é:",
+   "alternativas": {
+    "A": "demonstrar a capacidade tecnológica da juventude moderna;",
+    "B": "mostrar o valor da criatividade num mundo tecnológico;",
+    "C": "indicar um novo caminho para o desenvolvimento da Informática;",
+    "D": "criticar o aprisionamento intelectual causado pela tecnologia;",
+    "E": "comprovar que a sociedade americana se fundamenta na meritocracia."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-2",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta, em que são feitos altos investimentos”.\n\nO comentário adequado sobre os componentes desse período inicial do texto 1 é:",
+   "alternativas": {
+    "A": "a forma verbal “vimos” mostra que se trata de um texto produzido anteriormente e que está sendo, agora, reproduzido;",
+    "B": "a falta de informações sobre o Vale do Silício, que aparece sem aposto explicativo, mostra que o autor do texto o considera de amplo conhecimento público;",
+    "C": "os elementos identificadores que caracterizam o Vale do Silício se localizam no terreno da paisagem física;",
+    "D": "com exceção de “altos investimentos”, as características do Vale do Silício exemplificam aspectos positivos;",
+    "E": "as marcas econômicas caracterizadoras do Vale do Silício se opõem semanticamente ao termo “tecnopolo”."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-3",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Em muitas passagens do texto 1, alguns termos são explicitados na progressão textual. Entre os termos sublinhados abaixo, aquele que NÃO recebe explicitação alguma é:",
+   "alternativas": {
+    "A": "“Vimos que o Vale do Silício é um tecnopolo <u>importante</u>, com indústria avançada, de ponta, em que são feitos altos investimentos”;",
+    "B": "“... ele e seus amigos tinham <u>muito</u> a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem”;",
+    "C": "“... o desenvolvimento do Facebook contou com a <u>colaboração</u> de mais colegas, entre eles o brasileiro Eduardo Saverin”;",
+    "D": "“...uma empresa extremamente <u>lucrativa</u>, com mais de 500 milhões de usuários, faturamento bilionário e um valor de 50 bilhões de dólares”;",
+    "E": "“... mas que <u>tudo</u> começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-4",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O significado do termo destacado que está corretamente indicado é:",
+   "alternativas": {
+    "A": "<b>“</b>Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, <u>de ponta</u>...” / apontada como a melhor;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, <u>à revelia</u>...” / revelando partes do corpo;",
+    "C": "“a primeira versão do que se tornaria essa famosa <u>rede</u> <u>social</u>”/ empresa de Informática;",
+    "D": "“a <u>primeira versão</u> do que se tornaria essa famosa rede social”. / primeira etapa de uma produção;",
+    "E": "“<u>estimado</u> pelo Banco Sachs em janeiro de 2011” / avaliado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-5",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“... ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem”.\n\nDa forma como está redigido, a expressão “de que gostavam” se refere a(ao):",
+   "alternativas": {
+    "A": "tudo o que antes foi referido;",
+    "B": "ato de estudar;",
+    "C": "todas as coisas que apreciavam;",
+    "D": "fotos aludidas anteriormente;",
+    "E": "lazer da época estudantil."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-6",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Na frase “...em que são feitos altos investimentos”, a forma verbal na voz passiva permite a:",
+   "alternativas": {
+    "A": "omissão do agente da ação;",
+    "B": "falta de indicações temporais;",
+    "C": "localização dos fatos no presente;",
+    "D": "indicação clara do término da ação;",
+    "E": "informação sobre o local da ação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-7",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O par de palavras do texto 1 em que a troca de posição entre substantivo e adjetivo gera possível mudança de sentido é:",
+   "alternativas": {
+    "A": "altos investimentos;",
+    "B": "indústria avançada;",
+    "C": "tecnopolo importante;",
+    "D": "simples ideia;",
+    "E": "famosa rede."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-8",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O texto 1 se utiliza de uma série de recursos gráficos na produção de seu sentido. A explicação <u>inadequada</u> para o recurso gráfico empregado é:",
+   "alternativas": {
+    "A": "Facebook em itálico / indicar um estrangeirismo;",
+    "B": "os parênteses em (2004) / acrescentar uma informação;",
+    "C": "os travessões no 2º parágrafo / destacar dado de impacto;",
+    "D": "barra inclinada em projeto/brincadeira / mostrar mudança de estado;",
+    "E": "emprego de iniciais maiúsculas em Facebook / marcar um nome próprio."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista__AJ-E-8-0.png",
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista__AJ-E-8-1.png"
+   ]
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-9",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe as seguintes frases do texto 1: “ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem” e “tudo começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”.\n\nSobre o emprego dos dois pontos (:) nesses segmentos, é correto afirmar que:",
+   "alternativas": {
+    "A": "nos dois casos há explicitação de termos anteriores;",
+    "B": "nos dois casos, os dois pontos precedem uma enumeração;",
+    "C": "apenas no segundo caso há uma enumeração;",
+    "D": "apenas no primeiro caso há uma explicitação;",
+    "E": "nos dois casos essa pontuação poderia ser substituída por vírgulas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-10",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O segmento do terceiro parágrafo do texto 1 que mostra um problema de incoerência é:",
+   "alternativas": {
+    "A": "“Mas há quem diga que a história inicial não foi tão sublime...”;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia...”;",
+    "C": "“Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou com a colaboração de mais colegas”;",
+    "D": "“entre eles o brasileiro Eduardo Saverin, reconhecido como o co-fundador do site”;",
+    "E": "“mas que tudo começou como uma brincadeira”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-11",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Segundo o <u>seu</u> criador Mark Zuckerberg, em seu segundo ano da Universidade de Harvard (2004) <u>ele</u> e seus amigos tinham muito a compartilhar: suas fotos, <u>o que</u> estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem. Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria <u>essa</u> famosa rede social”.\n\nO termo sublinhado que NÃO apresenta antecedente no texto é:",
+   "alternativas": {
+    "A": "seu;",
+    "B": "ele;",
+    "C": "o;",
+    "D": "que;",
+    "E": "essa."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-12",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“... a primeira versão do que se tornaria essa famosa rede social”.\n\nA forma verbal “tornaria” foi empregada com o seguinte valor:",
+   "alternativas": {
+    "A": "marcar um fato futuro, mas próximo;",
+    "B": "transportarmo-nos a uma época passada e descrevermos o que seria ação futura;",
+    "C": "designar fatos passados concebidos como contínuos ou permanentes;",
+    "D": "indicar ações posteriores à época em que se fala;",
+    "E": "exprimir a incerteza sobre fatos passados."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-13",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“De qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto/brincadeira”.\n\nA expressão “De qualquer forma” indica:",
+   "alternativas": {
+    "A": "resumo de elementos anteriores;",
+    "B": "retificação de erros cometidos;",
+    "C": "modificação de informações prestadas;",
+    "D": "tentativa de simplificação;",
+    "E": "desprezo de argumentos contrários."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-14",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "Observe o seguinte segmento do texto 1: “Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria essa famosa rede social”. Sobre as duas formas do demonstrativo esse/essa/esses/ essas/isso empregadas, é correto afirmar que:",
+   "alternativas": {
+    "A": "referem-se a termos anteriores, com certo distanciamento de tempo;",
+    "B": "prendem-se a elementos mais próximos dentro do contexto;",
+    "C": "ligam-se a fatos que ainda vão ser esclarecidos na progressão textual;",
+    "D": "substituem termos anteriores, construindo coesão entre segmentos;",
+    "E": "indicam proximidade dos elementos referidos em relação ao leitor."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-15",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "“Mas, às vezes, uma simples ideia pode valer mais do que muita tecnologia”.\n\nO emprego das vírgulas, nesse caso, se repete, pela mesma razão, em:",
+   "alternativas": {
+    "A": "<b>“</b>Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta,...”;",
+    "B": "“Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade...”;",
+    "C": "“... ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas...”;",
+    "D": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”;",
+    "E": "“faturamento bilionário e um valor de 50 bilhões de dólares, estimado pelo Banco Sachs em janeiro de 2011, maior do que o da Time Warner”."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-16",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "O segmento do texto 1 que NÃO expressa qualquer variação de grau de um adjetivo é:",
+   "alternativas": {
+    "A": "<b>“</b>transformaram esse pequeno projeto/brincadeira em uma empresa extremamente lucrativa”;",
+    "B": "“Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita”;",
+    "C": "“Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou...”;",
+    "D": "“a história inicial não foi tão sublime, mas que tudo começou como uma brincadeira”;",
+    "E": "“uma simples ideia pode valer mais do que muita tecnologia”."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-17",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A frase abaixo que apresenta uma relação de sentido com o termo “tecnopolo”:",
+   "alternativas": {
+    "A": "A revolução tecnocientífica que marcou o século XX, em especial a segunda metade, trouxe consequências também na organização espacial das cidades.",
+    "B": "A concentração da produção bélica em locais afastados obedeceria a preocupações com a segurança.",
+    "C": "Nas últimas décadas tem ocorrido um fenômeno importante: algumas universidades investiram tempo e dinheiro no aprimoramento técnico de seus alunos.",
+    "D": "A pesquisa e os institutos de tecnologia passaram a ser centros de interesse para a dinâmica capitalista em busca de produção mais barata.",
+    "E": "Algumas novas cidades se desenvolvem com base numa solidariedade social até então desconhecida."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-18",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A expressão “intrigas à parte”, presente no último parágrafo do texto 1, informa que:",
+   "alternativas": {
+    "A": "o Facebook despertou inveja nos concorrentes;",
+    "B": "alguns fatos não foram citados no texto;",
+    "C": "o autor do texto demonstra desconhecimento do tema;",
+    "D": "o texto despreza temas pouco elegantes;",
+    "E": "alguns técnicos não apóiam o Facebook."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-19",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "A estruturação do texto 1 pode ser definida como:",
+   "alternativas": {
+    "A": "didática, pois se dedica à organização de conhecimentos;",
+    "B": "informativa, pois reúne fatos atuais;",
+    "C": "publicitária, pois faz propaganda clara de um produto;",
+    "D": "argumentativa, pois apresenta uma tese e argumentos;",
+    "E": "narrativa, pois mostra uma sequência cronológica de ações."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-20",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": "T1",
+   "comando": null,
+   "enunciado": "As vozes presentes no texto 1 só NÃO incluem a voz:",
+   "alternativas": {
+    "A": "do autor do texto;",
+    "B": "do criador do Facebook;",
+    "C": "de pessoas não nominalizadas;",
+    "D": "do brasileiro Eduardo Savarin;",
+    "E": "do Banco Goldman Sachs."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

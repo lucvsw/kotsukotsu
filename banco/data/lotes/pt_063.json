@@ -1,0 +1,327 @@
+{
+ "lote": "pt_063",
+ "materia_esperada": "Língua Portuguesa",
+ "textos": {
+  "T1": "“Dicas para deixar sua vida mais divertida: escreva diariamente seu próprio horóscopo; pare de se levar tão a sério, principalmente porque quando você morrer, o tamanho do seu funeral vai depender do tempo que estiver fazendo. Diariamente, sorria e diga olá para cinco estranhos na rua.”",
+  "T2": "“Quando nada parece ajudar, eu vou e olho o cortador de pedras martelando sua rocha talvez cem vezes sem que nem uma só rachadura apareça. No entanto, na centésima primeira martelada, a pedra se abre em duas, e eu sei que não foi aquela que a conseguiu mas todas as outras que vieram antes.”"
+ },
+ "questoes": [
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-11",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As frases a seguir jogam com a polissemia intencional de algum vocábulo, tornando-as curiosas e interessantes.\n\nAssinale a frase em que está ausente essa estratégia.",
+   "alternativas": {
+    "A": "Tantos anos o país se descuidou do meio ambiente que, agora, se quiser salvar alguma coisa, vai ter que tratar do ambiente inteiro.",
+    "B": "De uma caverna nada se tira, a não ser fotos; nada se deixa, a não ser pegadas; e nada se mata, a não ser o tempo.",
+    "C": "Todo bom percussionista não bate bem.",
+    "D": "Um avião é lugar perfeito para fazer dieta.",
+    "E": "Eu cozinho com vinho, às vezes até mesmo acrescento comida a ele."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-12",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que não pode ser lida como a expressão de valorizar a ação de fazer sobre a ação de falar ou pensar.",
+   "alternativas": {
+    "A": "Quem fica olhando o vento jamais semeará, quem fica olhando as nuvens jamais colherá.",
+    "B": "Sabedoria é saber o que fazer; virtude é fazer.",
+    "C": "Ninguém se lembraria do Bom Samaritano se ele tivesse apenas boas intenções; ele também tinha dinheiro.",
+    "D": "Só come sapo a cobra que anda",
+    "E": "O tigre não sai por aí proclamando sua “tigreza”, mas mata sua presa e a come."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-13",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe a frase a seguir: “Você pronuncia essas palavras de forma tão diferente por quê?”\n\nNessa frase, o vocábulo “que” recebe acento gráfico porque",
+   "alternativas": {
+    "A": "estabelece diferença entre o interrogativo e a conjunção.",
+    "B": "está em posição final de uma frase interrogativa, que, por ter entonação ascendente, o torna tônico.",
+    "C": "dá ênfase ao espanto do enunciador.",
+    "D": "é um monossílabo tônico terminado em “e”; sua posição na frase não interfere na regra ortográfica.",
+    "E": "leva acento gráfico para indicar que a vogal U não deve ser pronunciada."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Library/Application Support/Claude/scratch-workspaces/5352f65a-3f50-4e69-b55e-85d69b508653/bceae408-16a8-4130-833f-c36d258d32c5/scratch-2026-11-22-1cb3a0/banco/data/img/FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-13-0.png"
+   ]
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-14",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Ao invés de aguardar por investimentos governamentais que montem escolas próximas a suas casas, residentes do Jardim Tasso da Silveira, no subúrbio do Rio, resolveram criar, eles mesmos, uma escola para seus filhos”; infere-se desse segmento que",
+   "alternativas": {
+    "A": "o dinheiro público tem investimentos com a finalidade de criar privilégios para os mais pobres.",
+    "B": "as escolas criadas pela população carente são melhores que as públicas.",
+    "C": "a iniciativa privada não se interessa por investimentos na área de educação",
+    "D": "os governos devem encarregar os próprios moradores da criação de escolas.",
+    "E": "um ponto positivo das escolas públicas é que elas sejam construídas perto das residências dos moradores."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-15",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a opção que mostra uma forma <u><b>inadequada</b></u> de substituir uma construção negativa por uma positiva.",
+   "alternativas": {
+    "A": "Nada é mais revolucionário que dinheiro sobrando / Tudo é menos revolucionário que dinheiro sobrando.",
+    "B": "A primeira condição de quem escreve é não aborrecer / A primeira condição de quem escreve é agradar.",
+    "C": "A Quinta Sinfonia de Beethoven é uma orgia de sons não comuns / invulgares.",
+    "D": "Não sei onde instalaram o novo hospital do bairro / Ignoro.",
+    "E": "Não vi os detalhes desse terrível acidente de trânsito / Desviei o olhar."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-1",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale o segmento descritivo que exemplifica a técnica cinematográfica da descrição, ou seja, com o objeto móvel e o observador imóvel.",
+   "alternativas": {
+    "A": "Sentado à porta da casa, o velhinho via passar as pessoas do bairro, algumas arrumadas para o trabalho, outros com uniformes escolares com as mães ao lado, outros ainda com roupas esportivas especiais.",
+    "B": "Caminhando pelo calçadão da praia, ele pôde observar os inúmeros ambulantes que ofereciam camisetas de clubes, pequenas estátuas do Cristo Redentor, lenços coloridos, que encantavam os turistas.",
+    "C": "O investigador observava a arma do crime: uma pequena faca com lâmina especialmente afiada, cabo de madeira com parafusos e arranhões por todo ele.",
+    "D": "A paisagem era calma, com árvores paradas pela falta de vento, os caminhos desertos de gente, mas, com o deslocamento do meu corpo para a direita, podia ver alguns animais pastando à beira da estrada.",
+    "E": "A estrada era estreita e ladeada de casas humildes, mas, ao seu final, podia-se observar novas construções de aparência mais moderna e luxuosa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-2",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o texto descritivo e assinale a opção em que a característica apontada se refere a um texto narrativo e não a um texto descritivo:\n\nNa praça havia um camponês com uma enxada, um lavrador, em todos os tipos de atitudes, duas vezes um semeador, duas vezes uma menina com uma vassoura. A seguir, uma mulher com uma roupa branca, descascando batatas, e um pastor apoiado em seu bastão, e enfim um velho camponês doente, sentado numa cadeira perto do fogão, a cabeça entre as mãos e os cotovelos sobre os joelhos.\n\n– Van Gogh",
+   "alternativas": {
+    "A": "Os elementos descritos no texto são apresentados num só momento temporal, sem sucessividade.",
+    "B": "Há predominância textual de substantivos designativos e adjetivos.",
+    "C": "Ordenação dos elementos no espaço como mostram as palavras “a seguir” e “enfim”.",
+    "D": "Predominância de orações coordenadas.",
+    "E": "Formas verbais no passado com evolução cronológica."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-3",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto descritivo de Van Gogh:\n\n“Estes troncos estavam num charco, em meio à lama preta. Alguns, pretos, encontravam-se sob a água na qual reverberavam, outros, descorados, sobre a campina preta. Um caminhozinho branco atravessa a planície, e atrás há ainda mais turfas, de um preto de fuligem. Por cima, um céu de tempestade”.\n\nAssinale a observação que <u><b>não</b></u> está adequada ao texto acima.",
+   "alternativas": {
+    "A": "As cores ganham destaque na observação das realidades descritas.",
+    "B": "A estratégia descritiva mostra uma aproximação progressiva do observador em relação aos elementos observados.",
+    "C": "A descrição é de caráter objetivo, dando destaque a características visuais do que é descrito.",
+    "D": "O texto tem por objeto aspectos de uma paisagem, sem a presença de humanos.",
+    "E": "Os elementos descritos estão apresentados de forma dispersa, sem relações lógicas entre eles."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-4",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase que mostra uma definição técnica, que poderia fazer parte de um dicionário.",
+   "alternativas": {
+    "A": "Informação é a moeda da democracia.",
+    "B": "Uma linguagem diferente é uma visão da vida diferente.",
+    "C": "O amor é mais precioso que a vida.",
+    "D": "O conto é uma pequena narrativa.",
+    "E": "Amor é fogo que arde sem se ver."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-5",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Observe o seguinte texto narrativo:\n\n“O mendigo aproximou-se do casal que estava sentado no banco da praça; pediu ajuda, argumentando que precisava de dinheiro, pois havia perdido o emprego e tinha dois filhos ainda menores para alimentar. O casal ficou penalizado e deu ao mendigo algum dinheiro”.\n\nAssinale a opção que indique quais são as duas formas verbais que mostram uma sequência cronológica.",
+   "alternativas": {
+    "A": "aproximou-se / estava sentado.",
+    "B": "pediu ajuda / argumentando.",
+    "C": "precisava / havia perdido.",
+    "D": "tinha / alimentar.",
+    "E": "ficou / deu."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-6",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Assinale a frase cujo adjetivo sublinhado <u><b>não</b></u> se mostra no grau superlativo, ou seja, <u><b>não</b></u> se mostra com valor de grande intensidade.",
+   "alternativas": {
+    "A": "Aquele sujeito é <u>arquimilionário</u>.",
+    "B": "A feijoada é <u>gostosa, gostosa, gostosa</u>!",
+    "C": "O atleta é <u>tão bonito quanto forte</u>.",
+    "D": "Com o prêmio, ficou <u>podre de rico</u>.",
+    "E": "O senador é <u>alto como um poste</u>."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-7",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as frases a seguir, assinale aquela em que a substituição proposta é adequada, por tratar-se do único caso de adjunto adnominal.",
+   "alternativas": {
+    "A": "Os grandes artistas não são os copistas do mundo (mundiais), são seus rivais.",
+    "B": "Toda arte é imitação da natureza (natural).",
+    "C": "A obra de arte é uma imitação do tempo (temporal).",
+    "D": "Aprender a ver é a mais longa aprendizagem de todas as artes (artística).",
+    "E": "Meus filmes são respostas a perguntas de meus filhos (filiais)."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-8",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Entre as frases a seguir, do livro A Cidade e as Serras, de Eça de Queiroz, assinale aquela em que a forma sublinhada está mal- empregada.",
+   "alternativas": {
+    "A": "“Chamados pôr uma grande voz, que se esganiçava no vento, avistamos num campo mais alto, à beira dum alpendre, o Silvério, <u>debaixo</u> dum guarda-chuva vermelho, que acenava, nos indicava o trilho mais curto para aquele abrigo”.",
+    "B": "“-É a tal mulher que está doente, a mulher do Esgueira, ali do casal da figueira. E ainda tem outro <u>abaixo</u> deste... Filharada não lhe falta”.",
+    "C": "“Caminhamos, com o Silvério no meio, pensativo, a fronte enrugada sob a vasta aba do chapéu, a barba imensa espalhada pelo peito, e a barraca exorbitante do guarda-chuva vermelho enrolada <u>abaixo</u> do braço”.",
+    "D": "“Elas replicavam, familiarizadas, numa crescente simpatia pelo meu Príncipe: -Ora o senhor fala bem, porque fica <u>debaixo</u> de telhas...”.",
+    "E": "“...e, como eu, encolheriam desdenhosamente os ombros ante a grande Ilusão que findara, agora para sempre inútil, arrumada como um lixo histórico, guardado <u>debaixo</u> da lona”."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-9",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em alguns vocábulos, o acento tônico pode ter valor distintivo, ou seja, mostra duas palavras diferentes.\n\nAssinale a opção em que isso <u><b>não</b></u> ocorre.",
+   "alternativas": {
+    "A": "périto e perito.",
+    "B": "dúvida e duvida.",
+    "C": "história e historia.",
+    "D": "crédito e credito.",
+    "E": "público e publico."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-10",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Todas as frases abaixo mostram comparações introduzidas por como.\n\nAssinale a opção em que a comparação <u><b>não</b></u> está explicada.",
+   "alternativas": {
+    "A": "Governo é como violino. Você o toma com a esquerda e toca com a direita.",
+    "B": "Política é como fotografia. Se você se mexer não sai.",
+    "C": "Político sem mandato é como mulher preguiçosa sem cama.",
+    "D": "Tomar posse para o político é como comprar um carro novo: o prazer dura pouco.",
+    "E": "A Constituição é como a Bíblia, todos citam, mas ninguém lê."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

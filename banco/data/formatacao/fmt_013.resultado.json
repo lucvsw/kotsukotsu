@@ -1,0 +1,342 @@
+{
+ "lote": "fmt_013",
+ "grupos": [
+  {
+   "grupo": "g158",
+   "contexto": "Acerca das normas relativas aos tribunais de contas, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_004_08-52",
+     "enunciado": "O tribunal de contas pode contratar consultores ou especialistas de procedência externa para executar trabalho limitado ao escopo definido pelo servidor do quadro do tribunal de contas responsável pelos trabalhos de auditoria governamental.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g159",
+   "contexto": "No que concerne ao planejamento da auditoria, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD2_002_06-186",
+     "enunciado": "Os auditores não podem examinar todas as possíveis evidências que eliminariam os riscos de um julgamento equivocado. Um desses possíveis riscos é o risco inerente, presente, por exemplo, na situação em que uma empresa competidora de licitação bilionária é levada a elaborar demonstrações contábeis que favorecem sua imagem quanto à sua real situação econômico-financeira.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g160",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-18",
+     "enunciado": "Em relação aos papéis de trabalho, analise os exemplos a seguir:\n\nI. organograma\nII. documentos do planejamento\nIII. relatos de visitas ou inspeções realizadas\nIV. fluxograma de procedimentos operacionais\nV. relatórios de auditoria de exercícios anteriores\nVI. solicitações de auditoria e as respectivas respostas\n\nAssinale a opção que indica apenas os papéis de trabalho classificados como correntes.",
+     "alternativas": {
+      "A": "I, IV e V.",
+      "B": "I, V e VI.",
+      "C": "II, III e IV.",
+      "D": "II, III e VI.",
+      "E": "II, V e VI."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g161",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-29",
+     "enunciado": "João, recém-empossado como servidor do Tribunal de Justiça do Estado Alfa, decidiu se inteirar a respeito das linhas de defesa a que estarão sujeitas as contratações públicas, conforme dispõe a Lei nº 14.133/2021. Ao final, concluiu que o controle interno integra a segunda linha de defesa e o Tribunal de Contas figura, isolado, na terceira linha de defesa.\n\nÀ luz do que dispõe o referido diploma normativo, é correto afirmar que a conclusão de João está:",
+     "alternativas": {
+      "A": "errada, pois as linhas de defesa não se apresentam de modo sequencial, mas simultâneo, congregando todos os agentes públicos, as unidades de assessoramento jurídico, o controle interno, o Tribunal de Contas e o Poder Judiciário;",
+      "B": "certa, pois a generalidade dos órgãos de controle interno integra a segunda linha, enquanto o Tribunal de Contas ocupa a última linha de defesa administrativa, imediatamente anterior ao controle jurisdicional;",
+      "C": "certa, ressaltando-se que a última linha de defesa é móvel, de modo que o Tribunal de Contas ali se encontra, de forma isolada, enquanto a questão não é judicializada;",
+      "D": "errada, pois o Tribunal de Contas não integra, isolado, a terceira linha de defesa, estando acompanhado do órgão central de controle interno da Administração;",
+      "E": "errada, pois a generalidade dos órgãos de controle interno não integra a segunda linha, mas, sim, a terceira linha, juntamente com o Tribunal de Contas."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g162",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-35",
+     "enunciado": "<i>No Brasil, o debate sobre o pacto federativo é recorrente em momentos de crise econômica e de governabilidade, estando associado ao desequilíbrio estrutural entre a descentralização de recursos, estabelecida pela Constituição de 1988, e a correspondente indefinição da redistribuição das responsabilidades sobre os serviços. Esse cenário teria se agravado nas últimas décadas, com o aumento das obrigações estaduais e municipais em relação a áreas como saúde, segurança e educação, por exemplo, sem o devido crescimento de arrecadação destinada a essas entidades federativas.</i>\n\nAdaptado de https://www12.senado.leg.br/noticias/entenda-o-assunto/pacto-federativo.\n\nSobre os conflitos de ordem fiscal, institucional e política associados ao pacto federativo vigente, analise as afirmativas a seguir.\n\nI. As reivindicações de governadores e prefeitos para revisão das dívidas destes com a União, e para receber compensações tributárias decorrentes de desonerações promovidas pela União em relação às exportações e aos produtos da cesta básica, entre outros, exemplificam como a concentração de competências tributárias e de recursos financeiros na União afeta criticamente o pacto federativo.\nII. As disputas sobre o orçamento público autorizativo ou impositivo, o peso das despesas com empregados celetistas e estatutários - e seus custos previdenciários - para estados-membros e municípios, e a revisão das regras dos Fundos Federais de Participação de estados e municípios, entre outros, exemplificam como o desequilíbrio institucional entre a União e os entes federados contribui para a crise do pacto federativo.\nIII. A exacerbação do multipartidarismo, a inexistência de fidelidade partidária e a dificuldade de o Executivo garantir uma maioria legislativa induzem à formação de coalizões, mediante alianças políticas, mas também por práticas de clientelismo, nepotismo e <i>rent-seeking</i>, o que exemplifica como o presidencialismo de coalização pode fomentar um quadro de corrupção e ineficiência na alocação de recursos públicos, sendo um elemento de instabilidade para o pacto federativo.\n\nEstá correto o que se afirma em",
+     "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "I e II, apenas.",
+      "D": "II e III, apenas",
+      "E": "I, II e III."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g163",
+   "contexto": "A tabela a seguir exibe as informações apresentadas no balanço patrimonial da empresa Alfa Ltda.\n\n| item | valor |\n|---|---:|\n| ativo circulante | R$ 4.000.000 |\n| ativo não circulante | R$ 10.000.000 |\n| passivo circulante | R$ 5.000.000 |\n| passivo não circulante | R$ 7.000.000 |\n| patrimônio líquido | R$ 2.000.000 |\n\nNo balanço patrimonial, a Alfa Ltda. também informou que não teve receitas diferidas registradas.\n\nCom base na situação hipotética precedente, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-57",
+     "enunciado": "O índice de garantia do capital de terceiros é igual a 6.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Questão anulada (sem gabarito oficial). A tabela não tem cabeçalho na prova; o cabeçalho 'item | valor' foi usado apenas para montar a tabela Markdown."
+    },
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-58",
+     "enunciado": "O <i>debt ratio</i> da empresa Alfa Ltda. é inferior a 0,8.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-59",
+     "enunciado": "O índice de solvência geral da empresa Alfa Ltda. é superior a 1, o que indica que não há passivo a descoberto.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g164",
+   "contexto": "A companhia ABC fabrica e vende um único produto. As receitas de vendas, os custos e as despesas no período estão presentes na tabela a seguir.\n\n| atividade | valor |\n|---|---:|\n| vendas | R$ 600.000 |\n| custos variáveis | R$ 220.000 |\n| custos fixos | R$ 130.000 |\n| despesas variáveis | R$ 80.000 |\n| despesas fixas | R$ 20.000 |\n\nConsiderando a situação hipotética precedente, e tendo em vista que a empresa fabricou 20.000 unidades do produto durante o período, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-104",
+     "enunciado": "O ponto de equilíbrio contábil do produto, calculado em termos de quantidades vendidas, é 10.000 unidades, o que equivale a uma receita de vendas no valor de R$ 300.000,00.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-DATAPREV_23-893_DATAPREV_015_01-105",
+     "enunciado": "O valor da margem de contribuição unitária do produto é R$ 19,00.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g165",
+   "contexto": "A tabela a seguir apresenta dados sobre as transações de certo país com o resto do mundo em determinado ano.\n\n| itens | US$ milhões |\n|---|---:|\n| exportação de bens | 700 |\n| importação de bens financiados pelo exterior | 500 |\n| doações ao exterior em dinheiro | 100 |\n| receitas de lucros recebidos do exterior | 20 |\n| remessas de lucros ao exterior | 600 |\n| pagamentos de serviços de seguros | 100 |\n| empréstimo de empresa brasileira ao exterior | 50 |\n| investimento direto recebido em equipamentos | 100 |\n\nCom base nessas informações, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-71",
+     "enunciado": "O passivo externo líquido desse país aumentou em US$ 680 milhões.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-72",
+     "enunciado": "As reservas internacionais desse país diminuíram em US$ 630 milhões.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-73",
+     "enunciado": "Se o produto interno bruto (PIB) a preços de mercado desse país foi de US$ 900 milhões e os impostos indiretos líquidos de subsídios somaram US$ 50 milhões, no mesmo ano, o produto nacional bruto (PNB) a custo de fatores no período totalizou US$ 170 milhões.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g166",
+   "contexto": "Figura: gráfico com o eixo horizontal \"risco (desvio padrão)\" e o eixo vertical \"retorno esperado\". Uma área sombreada, com o rótulo \"conjunto de oportunidades de investimento\", tem a borda esquerda curva (convexa para a esquerda), com o ponto M (de mínima variância) no extremo esquerdo da curva, e se estende para a direita até o ponto F, no topo direito da área. Dentro da área sombreada estão os pontos P, S, L e Q. O ponto R, sobre o eixo vertical, é a \"taxa livre de risco\". Uma reta, a \"linha de mercado de capitais\", parte de R, tangencia a borda superior da área sombreada no ponto T e segue adiante, acima e à direita do ponto F. Os pontos T, M, P, L, S, Q e F estão na área ou em sua borda; T está na borda superior, onde a reta é tangente.\n\nO diagrama acima ilustra um conjunto de oportunidades de investimento do mercado (área sombreada), formado por carteiras com diferentes padrões de risco e retorno. O ponto R representa o retorno do ativo livre de risco da economia.\n\nConsiderando essas informações, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-107",
+     "enunciado": "A carteira ótima de ativos de risco, representada pelo ponto T, maximiza a utilidade esperada dos investidores independentemente do nível de aversão ao risco.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Figura descrita em texto no contexto; posições relativas dos pontos P, S, L, Q, F são aproximadas, por isso mantém o recorte."
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_009_21-108",
+     "enunciado": "O segmento de reta RT representa a fronteira eficiente de investimentos e indica as carteiras com o maior retorno esperado para um dado nível de risco.",
+     "alternativas": null,
+     "precisa_imagem": true,
+     "obs": "Mesma figura do contexto."
+    }
+   ]
+  },
+  {
+   "grupo": "g167",
+   "contexto": "Acerca da elaboração e do controle dos orçamentos e balanços da União, dos estados, dos municípios e do Distrito Federal, julgue os itens de 126 a 137.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-133",
+     "enunciado": "O sumário geral da receita por fontes e das despesas por funções do governo deve seguir os princípios da unidade, universalidade e anualidade, integrando a Lei de Orçamento e o quadro demonstrativo do passivo orçamentário anual.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-137",
+     "enunciado": "Na elaboração da proposta orçamentária, o quadro de recursos e de aplicação de capital compreende as despesas, receitas, dotações orçamentárias e transferências de capital efetuadas, assim como as projeções contínuas dos períodos <i>sub judice</i>.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g168",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-85",
+     "enunciado": "Determinada empresa utilizou, no sistema de inventário permanente, o método PEPS e, durante o mês de janeiro de 2013, realizou as transações com mercadorias representadas na tabela abaixo. Na conta contábil de estoque de mercadorias, constava registrado, em 1.º de janeiro de 2013, um saldo de R$1.120,00 referente a 14 unidades. Incidiram sobre as transações realizadas alíquota de 10% de ICMS.\n\n| data | transações |\n|---|---|\n| 2/1/2013 | venda de 6 unidades pelo valor total de R$ 1.200,00 |\n| 5/1/2013 | aquisição de 25 unidades por R$ 100,00 cada |\n| 15/1/2013 | venda de 16 unidades pelo preço de 210,00 cada |\n| 22/1/2013 | compra de 38 unidades pelo valor total de R$ 4.560,00 |\n| 25/1/2013 | venda de 45 unidades pelo preço de R$ 220,00 |\n\nCom base nessa situação hipotética, assinale a opção correta a respeito das movimentações de estoque, apuração do custo das mercadorias vendidas e dos impostos incidentes.",
+     "alternativas": {
+      "A": "O ICMS apurado no final do período é de R$ 740,00 a recolher aos cofres públicos, considerando-se que não existe saldo do mês anterior.",
+      "B": "A receita líquida de vendas corresponde a R$ 14.460,00.",
+      "C": "O saldo final de estoque de mercadorias é igual a 10 unidades, ao custo unitário de R$ 120,00.",
+      "D": "O valor do custo de mercadorias vendidas apurado no período corresponde a R$ 6.980,00.",
+      "E": "As compras líquidas apuradas no período são iguais a R$ 7.060,00."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g169",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-62",
+     "enunciado": "Ficha de movimentação de estoque. Colunas: dia, nota fiscal, entradas (qtde., preço, total), saídas (qtde., preço, total), saldos (qtde., total).\n\n| dia | nota fiscal | entradas qtde. | entradas preço | entradas total | saídas qtde. | saídas preço | saídas total | saldos qtde. | saldos total |\n|---|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| 1/5 | 001 | 100 | 15 | 1.500 | | | | 100 | 1.500 |\n| 2/5 | 002 | 150 | 20 | 3.000 | | | | 250 | 4.500 |\n| 3/5 | | | | | 80 | 15 | 1.200 | 170 | 3.300 |\n| 5/5 | | | | | 20 | 15 | 300 | 150 | 3.000 |\n\nO quadro acima mostra a ficha de movimentação de determinado item em estoque. Com base nesse quadro, assinale o método de avaliação dos estoques ilustrado por essa ficha.",
+     "alternativas": {
+      "A": "partidas dobradas",
+      "B": "lote a lote",
+      "C": "PEPS (primeiro a entrar, primeiro a sair)",
+      "D": "UEPS (último a entrar, primeiro a sair)",
+      "E": "custo médio"
+     },
+     "precisa_imagem": false,
+     "obs": "Os cabeçalhos agrupados (entradas, saídas, saldos) foram achatados em colunas únicas na tabela Markdown."
+    }
+   ]
+  },
+  {
+   "grupo": "g170",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_PR_15_AUDITOR-220TCEPR_001_01-19",
+     "enunciado": "| | | |\n|---|---:|---:|\n| receita de vendas | | 5.000 |\n| variação do estoque de produtos acabados e em processos | 500 | |\n| consumo de matérias-primas e de materiais | 650 | |\n| salários e benefícios a empregados | 100 | |\n| depreciações e amortizações | 200 | |\n| comissões sobre vendas | 80 | |\n| outras despesas | 130 | |\n| total de despesas | | 1.660 |\n| resultado antes dos impostos | | 3.340 |\n\nA tabela mostrada acima, em que os valores estão em reais, exemplifica uma demonstração do resultado",
+     "alternativas": {
+      "A": "elaborada adotando-se o método da natureza da despesa, válida para fins societários.",
+      "B": "abrangente, conforme o CPCt.",
+      "C": "proposta no formato de contribuição.",
+      "D": "gerencial, sem valor societário.",
+      "E": "proposta no formato funcional, com aplicação societária."
+     },
+     "precisa_imagem": false,
+     "obs": "A tabela original não tem cabeçalho (cabeçalho Markdown vazio). Os recortes trazem códigos de marcação em vermelho (<<F1501347...>>) que foram ignorados."
+    }
+   ]
+  },
+  {
+   "grupo": "g171",
+   "contexto": "| dados do balanço patrimonial* | 2012 | 2011 |\n|---|---:|---:|\n| caixa e equivalentes de caixa | 7.000 | 7.000 |\n| clientes | 43.000 | 65.000 |\n| estoques | 82.000 | 59.000 |\n| investimento longo prazo | 10.000 | 8.000 |\n| imobilizado | 98.000 | 70.000 |\n| depreciação acumulada | (38.000) | (25.000) |\n| total do ativo | 202.000 | 184.000 |\n| fornecedores | 80.000 | 46.000 |\n| financiamentos longo prazo | 26.000 | 54.000 |\n| capital social | 90.000 | 80.000 |\n| reservas | 6.000 | 4.000 |\n| total passivo + patrimônio líquido | 202.000 | 184.000 |\n\n| dados da demonstração do resultado * | 2012 |\n|---|---:|\n| vendas | 240.000 |\n| custo da mercadoria vendida | (170.000) |\n| despesas de vendas | (20.000) |\n| despesas administrativas | (15.000) |\n| despesas financeiras | (10.000) |\n| despesas de depreciação | (13.000) |\n| imposto sobre a renda | (2.000) |\n| lucro líquido | 12.000 |\n\n* saldos em reais\n\nConsiderando os dados da tabela acima, julgue o item subsequente, relacionado à elaboração da demonstração do fluxo de caixa.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD2_002_06-130",
+     "enunciado": "O caixa líquido gerado pelas atividades operacionais é menor que R$ 35.000.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g172",
+   "contexto": "Julgue os itens subsequentes, que dizem respeito à estrutura e às características dos balanços orçamentário, financeiro e patrimonial e da demonstração das variações patrimoniais, previstos na Lei n.º 4.320/1964.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_001_01-168",
+     "enunciado": "<b>Situação hipotética:</b> No demonstrativo do resultado nominal do governo federal constante do Relatório Resumido da Execução Orçamentária de maio de 2015, constavam as informações mostradas na tabela a seguir, e os restos a pagar processados apresentavam o valor de R$ 45.446.936.\n\n| especificação | saldo (em R$) |\n|---|---:|\n| dívida consolidada | 3.610.068.016 |\n| deduções | |\n| ativo disponível | 720.847.465 |\n| haveres financeiros | 1.575.856.214 |\n\n<b>Assertiva:</b> Nesse caso, a dívida consolidada líquida será de R$ 1.358.811.273.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Os recortes cortam a tabela e a assertiva; conferidas no PDF original."
+    }
+   ]
+  },
+  {
+   "grupo": "g173",
+   "contexto": "Figura: mapa estratégico (figura 1) com quatro perspectivas em faixas horizontais, de cima para baixo, e seus objetivos, ligados por setas azuis que seguem de baixo para cima e para a direita.\n\n- Cidadão/Usuário: Aumentar Participação; Aumentar Satisfação; Reduzir Espera.\n- Financeira: Reduzir Custos; Melhorar Arrecadação.\n- Processos Internos: Otimizar Processos; Reduzir tempos dos Ciclos.\n- Aprendizagem e Crescimento: Capacitar Servidores; Ampliar capacidade de atuação em rede.",
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--22",
+     "enunciado": "Para a construção do mapa estratégico e dos projetos e planos de ação, os gestores dessa mesma organização (figura 1) deverão levar em consideração questões orientadoras que sempre remetam aos princípios e valores estratégicos compatíveis com cada perspectiva.\n\nÉ compatível com a perspectiva de aprendizagem e crescimento:",
+     "alternativas": {
+      "A": "maximizar capital social com cidadãos;",
+      "B": "aumentar as receitas e melhorar fluxo de caixa;",
+      "C": "melhorar continuamente as atividades dos setores;",
+      "D": "incorporar nos serviços a coprodução com usuários;",
+      "E": "ampliar a capacidade de integração com outros atores."
+     },
+     "precisa_imagem": false,
+     "obs": "A figura 1 está na questão 21; sua descrição foi copiada para o contexto."
+    }
+   ]
+  },
+  {
+   "grupo": "g174",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--71",
+     "enunciado": "O servidor recém-empossado em uma Secretaria Estadual de Saúde foi solicitado a apresentar uma planilha com informações sobre o custo mensal de materiais descartáveis distribuídos gratuitamente para exames laboratoriais realizados nas unidades de saúde do ente. Esses materiais são adquiridos pela Secretaria e mantidos em almoxarifado, com requisições periódicas por parte das unidades de saúde.\n\nAo consultar as orientações do Manual de Contabilidade Aplicada ao Setor Público (MCASP) e a legislação aplicável acerca dos estoques para preparar a planilha, o servidor constatou que materiais de almoxarifado devem ser mensurados pelo:",
+     "alternativas": {
+      "A": "custo médio de reposição das compras;",
+      "B": "preço médio ponderado das compras;",
+      "C": "preço presumido ou valor realizável;",
+      "D": "valor de mercado ou valor recuperável;",
+      "E": "valor justo ou custo corrente de reposição."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g175",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--83",
+     "enunciado": "Uma empresa apresentou cinco processos trabalhistas, da mesma natureza, julgados contra ela por juízes diferentes, em que há chances de pagamentos das indenizações reclamadas. A probabilidade de ocorrência dos desembolsos futuros é dada pela tabela a seguir.\n\n| Processos | Desembolso | Probabilidade de ocorrência |\n|---|---:|---:|\n| A | R$ 50.000 | 75% |\n| B | R$ 70.000 | 15% |\n| C | R$ 20.000 | 80% |\n| D | R$ 100.000 | 75% |\n| E | R$ 60.000 | 20% |\n\nConsiderando-se as informações apresentadas, será necessário o reconhecimento do(a):",
+     "alternativas": {
+      "A": "passivo contingente no valor de R$ 22.500;",
+      "B": "provisão no valor de R$ 30.200;",
+      "C": "passivo contingente no valor de R$ 60.000;",
+      "D": "provisão no valor de R$ 128.500;",
+      "E": "provisão no valor de R$ 151.000."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

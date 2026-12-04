@@ -1,0 +1,475 @@
+{
+ "lote": "fmt_001",
+ "grupos": [
+  {
+   "grupo": "g0",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Contabilidade",
+   "contexto_extraido": "O modelo de precificação de capital (CAPM) foi usado para compor um portfólio com dois ativos, A e B, distribuídos de forma tal que 60% do valor foi investido no ativo A e 40%, no ativo B. Os retornos esperados são calculados de acordo com uma equação que os compara ao retorno do ativo considerado livre de risco. Com isso, os rendimentos dos títulos apresentam variância . � e .! �, respectivamente. Com base nessa situação hipotética, julgue o item seguinte.\n\n� + 0,48? !. .! + 0,16.! �,",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-102",
+     "numero": 102,
+     "formato": "CE",
+     "enunciado_extraido": "A variância do portfólio é 0,36. em que ? ! é a correlação entre os retornos dos títulos A e B.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-102-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g1",
+   "caderno": "cns102-analista-economico-financeiro-gestao-contabilcns102-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-62",
+     "numero": 62,
+     "formato": "ME",
+     "enunciado_extraido": "Em janeiro de X0, uma loja de roupas reconheceu receita de vendas de R$500.000.\n\nO recebimento do montante aconteceu do seguinte modo: � 30% à vista � 50% a prazo, com recebimento previsto para fevereiro. � 20% a prazo, com recebimento previsto para março.\n\nO custo das mercadorias vendidas relacionado à venda foi de R$200.000. Além disso, a loja estimava um percentual de inadimplência de 2%.\n\nAssinale a opção que indica o montante contabilizado como “Despesa com perdas estimadas com crédito de liquidação duvidosa” da loja em 31/01/X0.",
+     "alternativas_extraidas": {
+      "A": "R$4.200.",
+      "B": "R$5.000.",
+      "C": "R$6.000.",
+      "D": "R$7.000.",
+      "E": "R$10.000."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-62-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g2",
+   "caderno": "cns102-analista-economico-financeiro-gestao-contabilcns102-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-71",
+     "numero": 71,
+     "formato": "ME",
+     "enunciado_extraido": "No ano de X0, uma sociedade empresária reconheceu os seguintes fatos em sua Demonstração das Mutações do Patrimônio Líquido: � Reconhecimento do lucro do período: R$800.000. � Reconhecimento de dividendos declarados: R$400.000. � Reconhecimento de juros sobre o capital próprio: R$100.000. � Integralização de capital social com a utilização de reserva: R$200.000. � Incorrência de gastos na emissão de ações: R$50.000.\n\nCom base nesses fatos, no ano de X0, o patrimônio líquido da sociedade empresária apresentou o seguinte aumento:",
+     "alternativas_extraidas": {
+      "A": "R$250.000.",
+      "B": "R$300.000.",
+      "C": "R$400.000.",
+      "D": "R$450.000.",
+      "E": "R$500.000."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-71-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g3",
+   "caderno": "cns102-analista-economico-financeiro-gestao-contabilcns102-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-72",
+     "numero": 72,
+     "formato": "ME",
+     "enunciado_extraido": "Uma sociedade empresária apresentava o seguinte balanço patrimonial em 31/12/X0:\n\nAtivo Circulante Patrimônio Líquido <u>Disponibilidades</u> <u>100.000 Capital Social</u> <u>100.000</u> <u>Total do Ativo</u> <u>100.000 Total do PL</u> <u>100.000</u> Em janeiro de X1, aconteceram os seguintes fatos, em ordem cronológica: � Compra à vista de estoque: R$50.000. � Pagamento de aluguel antecipado de um ano: R$24.000. � Contração de empréstimo bancário: R$80.000. � Venda à vista de estoque: R$120.000. � Reconhecimento da despesa de salários para pagamento no mês seguinte: R$10.000. � Reconhecimento e pagamento de despesas diversas: R$15.000.\n\nAssinale a opção que indica o caixa gerado pela atividade operacional e contabilizado na Demonstração dos Fluxos de Caixa da sociedade empresária em 31/01/X1.",
+     "alternativas_extraidas": {
+      "A": "R$31.000.",
+      "B": "R$45.000.",
+      "C": "R$55.000.",
+      "D": "R$101.000.",
+      "E": "R$111.000."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-banestes22-cns102-analista-economico-financeiro-gestao-contabilcns102-t-72-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g4",
+   "caderno": "cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e-financas-publicasauditorcontabilfinancas-tipo-1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--66",
+     "numero": 66,
+     "formato": "ME",
+     "enunciado_extraido": "Um pesquisador estava fazendo uma coleta de dados de uma pesquisa e precisa de informações comparativas acerca da aplicação de recursos orçamentários ao longo de 5 anos com os seguintes itens: � Pensões � Benefícios de prestação continuada � Benefícios eventuais � Políticas públicas de transferência de renda Considerando que o pesquisador deveria coletar as informações de cada ano em um mesmo documento, ele deve recorrer:",
+     "alternativas_extraidas": {
+      "A": "às notas explicativas apresentadas junto ao RCPG de cada exercício;",
+      "B": "ao plano plurianual, nos programas do governo relativos à área de assistência;",
+      "C": "ao balanço orçamentário, no detalhamento por grupo de natureza da despesa;",
+      "D": "à demonstração das variações patrimoniais, no subgrupo benefícios previdenciários e assistenciais;",
+      "E": "ao relatório resumido da execução orçamentária, no anexo relativo a despesas por função e subfunção."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--66-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g5",
+   "caderno": "TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-ECO)_Tipo_1.pdf",
+   "materia": "Contabilidade",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-35",
+     "numero": 35,
+     "formato": "ME",
+     "enunciado_extraido": "Uma empresa realizou e registrou as seguintes atividades, d<u>urante o exercício de 2014:</u> � Recebimento pela prestação de $ 300.000 <u>serviços, à vista;</u> � Recebimento de empréstimos $ 75.000 obtidos, via emissão de debêntures <u>de longo prazo;</u> � Pagamento à vista de fornecedores, $ 25.000 referente ao suprimento de <u>matérias-primas;</u> � Recebimento de equipamentos de $ 5.000 <u>informática em doação;</u> � Pagamento, no ato da compra, pela $ 200.000 aquisição de terreno para construção da nova sede da <u>empresa;</u> � Recebimento de dividendos pela $ 1.500 participação acionária em outra <u>empresa;</u> � Pagamento de bem do imobilizado, $ 2.500 <u>adquirido a prazo;</u> � Recebimento de rendimentos de $ 2.000 aplicações financeiras, que geraram ativos classificados como <u>equivalentes de caixa;</u> � Pagamento de juros sobre o capital $ 1.300 <u>próprio;</u> � Aquisição de veículo, via contrato $ 40.000 <u>de alienação fiduciária;</u> � Pagamento de duas parcelas do $ 7.500 principal do empréstimo, obtido em <u>exercício anterior;</u> � Pagamento de imposto municipal $ 15.000 sobre os serviços prestados pela <u>empresa.</u> Ao final do exercício de 2014, a Demonstração dos Fluxos de Caixa – DFC, pelo método direto, da empresa evidenciou como efeito das transações ocorridas no exercício:",
+     "alternativas_extraidas": {
+      "A": "um resultado positivo das atividades de financiamento, no valor de R$63.700;",
+      "B": "um resultado positivo das atividades operacionais, no valor de R$260.000;",
+      "C": "um resultado negativo das atividades de investimento, no valor de R$193.500;",
+      "D": "uma geração líquida de caixa positiva, no valor de R$132.200;",
+      "E": "uma geração líquida de caixa negativa, no valor de R$87.200."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia__NS-35-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g6",
+   "caderno": "961_ANATEL_004_01.PDF",
+   "materia": "Direito Civil e Empresarial",
+   "contexto_extraido": "Uma empresa de telecomunicação oferece dois produtos, alfa e delta, para utilização online, por meio da venda de horas de acesso ao consumidor. O lucro L obtido com a venda de x horas de acesso semanal do produto alfa e y horas de acesso semanal do produto delta é obtido pelo modelo matemático a seguir, levando em conta os custos operacionais e a capacidade computacional do sistema.\n\n���, �� = 1.600� + 2.000� −�� 2 −� 4 −� 2 A partir dessas informações, julgue os próximos itens, de acordo com o modelo apresentado.",
+   "questoes": [
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-104",
+     "numero": 104,
+     "formato": "CE",
+     "enunciado_extraido": "O valor do lucro será máximo quando o produto alfa for acessado durante 2.400 horas semanais e o produto delta, durante 800 horas semanais.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-104-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-105",
+     "numero": 105,
+     "formato": "CE",
+     "enunciado_extraido": "A matriz hessiana (matriz das derivadas parciais de segunda ordem) associada à função �(�, �) tem determinante igual a − �� � . ��� ���",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-105-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-105-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANATEL_24-961_ANATEL_004_01-106",
+     "numero": 106,
+     "formato": "CE",
+     "enunciado_extraido": "��� = . Em um modelo de regressão linear simples representado",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-106-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANATEL_24-961_ANATEL_004_01-106-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g7",
+   "caderno": "658_PETROBRAS_008_01.PDF",
+   "materia": "Economia Internacional",
+   "contexto_extraido": "A tabela abaixo apresenta o modelo clássico de vantagens comparativas aplicado a dois países.\n\ncusto unitário em termos de trabalho produto Inglaterra Portugal tecido 4 6 vinho 8 10 Considerando os dados na tabela, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-103",
+     "numero": 103,
+     "formato": "CE",
+     "enunciado_extraido": "É condição necessária e suficiente para a existência do comércio que cada país possua vantagem comparativa na produção de um dos bens.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-103-0.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-104",
+     "numero": 104,
+     "formato": "CE",
+     "enunciado_extraido": "Portugal possui custo de oportunidade na produção de vinho de 1,66 unidade de tecido. �",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-104-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-104-1.png"
+     ]
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-105",
+     "numero": 105,
+     "formato": "CE",
+     "enunciado_extraido": "Como os custos relativos são = 0,5 e �� = 0,6 na Inglaterra e em Portugal, respectivamente, então a Inglaterra possui vantagens comparativas na produção dos dois bens.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-105-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-105-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g8",
+   "caderno": "990_TCEPR_003_01.PDF",
+   "materia": "Economia Internacional",
+   "contexto_extraido": "Determinada economia é descrita pelo sistema de equações apresentado a seguir, em que C representa os gastos de consumo, G, o gasto do governo, I, o investimento, r, a taxa real de juros, X, o quantum exportado, M, o quantum importado, �, a taxa real de câmbio, Y, a renda doméstica, e Y*, a renda do resto do mundo.\n\n� � � � � � � � � � � � � 200 � 0,7� � � 600 � 3.200� � 0,1� � � 1.200 � � 150 � 0,2�∗� 70� � � 0,1� � 60� � � 1,8 �∗� 1.200",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-69",
+     "numero": 69,
+     "formato": "ME",
+     "enunciado_extraido": "Acerca da economia hipotética descrita no texto 3A4, é correto concluir que, se � 16%, então a renda de equilíbrio será igual a",
+     "alternativas_extraidas": {
+      "A": "5.040.",
+      "B": "6.040.",
+      "C": "7.040.",
+      "D": "8.040.",
+      "E": "9.040."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-69-0.png"
+     ]
+    },
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-70",
+     "numero": 70,
+     "formato": "ME",
+     "enunciado_extraido": "O saldo da balança comercial da economia descrita no texto 3A4 indica",
+     "alternativas_extraidas": {
+      "A": "déficit de 40 unidades monetárias.",
+      "B": "déficit de 80 unidades monetárias.",
+      "C": "superávit de 40 unidades monetárias.",
+      "D": "superávit de 80 unidades monetárias.",
+      "E": "equilíbrio na balança comercial."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-70-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-70-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g9",
+   "caderno": "059_SEFAZRJANALISTA_003_01.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "Certa economia é descrita pelo seguinte sistema de equações, no qual: (i) corresponde à função de produção; (ii), à função demanda de trabalho; (iii), à função de investimento; (iv), à função consumo; (v), à equação de consistência macroeconômica; e (vi), ao equilíbrio monetário. (i) � � ���, � , com �� \n 0, �� \n 0, ��� \n 0, ��� � 0, ��� 0, em que �� é a primeira derivada da função de produção com relação insumo \r e ��� é a segunda derivada da função de produção com relação ao insumo \r.\n\n� (ii) � � ��. (iii) � � �����, �, � � �, � � 1, com �´ � 0, em que �´ é a derivada do investimento em relação à taxa de juros. (iv) � � ��� � � , com 0 � �´ � 1, em que �´ é a derivada do consumo em relação à renda disponível. (v) � � � � � � � � ��.\n\n� (vi) � � ���, � .\n\nNesse sistema de equações, � é o produto, � é a quantidade de trabalho, � é o estoque de capital, � é o salário nominal, � é o nível geral de preços, � é o investimento, � é o Q de Tobin, � é a taxa nominal de juros, � é a taxa de inflação, � é o consumo, � é a tributação autônoma, � são os gastos autônomos do governo, � é a função demanda por moeda e � é o estoque de moeda.",
+   "questoes": [
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-31",
+     "numero": 31,
+     "formato": "ME",
+     "enunciado_extraido": "Com base no modelo descrito no texto 3A4, assinale a opção em que é apresentada a variável que determina diretamente o salário real (�/�) em equilíbrio.",
+     "alternativas_extraidas": {
+      "A": "tributação autônoma (�)",
+      "B": "produto total da economia (�)",
+      "C": "produtividade marginal do capital (��� D taxa real de juros ) E produtividade marginal do trabalho (���"
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-31-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-32",
+     "numero": 32,
+     "formato": "ME",
+     "enunciado_extraido": "De acordo com o modelo apresentado no texto 3A4, um aumento na oferta monetária nominal (M) provocará, a curto prazo,",
+     "alternativas_extraidas": {
+      "A": "a redução da demanda agregada.",
+      "B": "a redução da taxa nominal de juros e o estímulo ao investimento.",
+      "C": "a redução do investimento produtivo.",
+      "D": "a elevação da taxa nominal de juros.",
+      "E": "a queda imediata do consumo privado."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-32-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-33",
+     "numero": 33,
+     "formato": "ME",
+     "enunciado_extraido": "Se, na economia descrita no texto 3A4, o governo elevar a tributação autônoma (�), espera-se que haja, conforme o modelo apresentado,",
+     "alternativas_extraidas": {
+      "A": "aumento imediato do investimento produtivo.",
+      "B": "aumento imediato do consumo privado.",
+      "C": "queda da renda disponível e do consumo privado.",
+      "D": "elevação direta da taxa de juros nominal.",
+      "E": "aumento da demanda por moeda."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-33-0.png"
+     ]
+    },
+    {
+     "id": "CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-34",
+     "numero": 34,
+     "formato": "ME",
+     "enunciado_extraido": "De acordo com o modelo apresentado no texto 3A4, a função de demanda real por moeda",
+     "alternativas_extraidas": {
+      "A": "depende exclusivamente da taxa real de juros.",
+      "B": "diminui quando o produto aumenta e aumenta quando a taxa de juros sobe.",
+      "C": "aumenta apenas com elevação da inflação.",
+      "D": "não depende da taxa de juros nominal, mas, sim, do estoque de capital.",
+      "E": "aumenta com o produto e diminui com a taxa nominal de juros."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-34-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFAZ_RJ_25_ANALISTA-059_SEFAZRJANALISTA_003_01-34-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g10",
+   "caderno": "cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-2",
+     "numero": 2,
+     "formato": "ME",
+     "enunciado_extraido": "Considere os seguintes dados: � Impostos Diretos = 100 � Impostos Indiretos = 50 � Subsídios = 20 � Transferências = 10 � Consumo Pessoal = 200 � Poupança Pessoal = 20 Assim, a Renda Líquida do Governo e a Renda Total do país são, respectivamente, iguais a",
+     "alternativas_extraidas": {
+      "A": "100 e 300.",
+      "B": "120 e 330.",
+      "C": "120 e 340.",
+      "D": "150 e 370.",
+      "E": "190 e 410."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-2-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g11",
+   "caderno": "analista-de-tecnologia-da-informacao-gestao-economico-financeira-cns010-tipo-1.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-45",
+     "numero": 45,
+     "formato": "ME",
+     "enunciado_extraido": "Para o próximo ano, uma sociedade empresária projeta (em milhões de reais): � lucro operacional antes de juros e tributos de 50; depreciação de 10; � investimentos em imobilizado de 15; e � aumento da necessidade de capital de giro de 6. A alíquota de tributos sobre o lucro é 30%. Para fins de cálculo do WACC, a estrutura-alvo, a valores de mercado, é de 60% de capital próprio e 40% de dívida; seus custos anuais são 12% e 10%, respectivamente, sendo o custo da dívida informado antes dos tributos. O benefício fiscal dos juros é integralmente aproveitado. O fluxo de caixa livre da firma projetado para o próximo ano será o primeiro fluxo de uma perpetuidade crescente a 2% ao ano. Hoje, a dívida financeira vale R$ 90 milhões, o caixa excedente às operações é de R$ 20 milhões e há 10 milhões de ações. Não há outros ativos ou direitos a ajustar. Pelo método do fluxo de caixa descontado ao WACC, o valor estimado por ação é igual a",
+     "alternativas_extraidas": {
+      "A": "R$ 17,00.",
+      "B": "R$ 21,00.",
+      "C": "R$ 30,50.",
+      "D": "R$ 32,00.",
+      "E": "R$ 23,00."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-45-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g12",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_e_ciencias_contabeis_manhans001_tipo_1.pdf",
+   "materia": "Economia do Setor Público",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-50",
+     "numero": 50,
+     "formato": "ME",
+     "enunciado_extraido": "Uma entidade do setor público apresentava as seguintes contas aprovadas em seu balanço orçamentário: � Receitas: tributárias: R$ 80.000; alienação de bens: R$ 30.000; patrimoniais: R$ 30.000; operações de crédito: R$ 50.000; � Despesas: com pessoal: R$ 90.000; com investimentos: R$ 70.000.\n\nDe acordo com a Constituição Federal, assinale a opção que indica se a entidade cumpre a “regra de ouro” e o motivo para seu cumprimento/descumprimento.",
+     "alternativas_extraidas": {
+      "A": "Sim, porque o montante das operações de crédito é menor do que o das despesas totais.",
+      "B": "Sim, porque o montante das operações de crédito é menor do que o das despesas correntes.",
+      "C": "Sim, porque o montante das operações de crédito é menor do que o das despesas de capital.",
+      "D": "Não, porque o montante das receitas é maior do que o das despesas.",
+      "E": "Não, porque o montante das receitas de capital é maior do que o das despesas correntes."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-50-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g13",
+   "caderno": "992_CAGEPA_009_01.PDF",
+   "materia": "Economia do Trabalho",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-61",
+     "numero": 61,
+     "formato": "ME",
+     "enunciado_extraido": "Uma economia hipotética é descrita pelas seguintes equações matemáticas, em que as primeiras derivadas das funções são positivas. Nessas equações, p é o preço, w, o salário nominal, ��, a produtividade do trabalho, �, o mark-up, � representa o conjunto de instituições existentes no mercado de bens que afetam o preço dos produtos industriais, é a taxa de emprego, � representa as instituições do mercado de trabalho, incluindo seguro-desemprego e proporção dos trabalhadores cobertos por acordos coletivos. � � � !\", �# � � $ 0 � � $ 0 � � ∙'� , �� � � � $ 0 � � $ 0 Nessa economia hipotética,",
+     "alternativas_extraidas": {
+      "A": "a flexibilização das leis trabalhistas reduzirá a taxa natural de desemprego.",
+      "B": "no longo prazo, não haverá desemprego.",
+      "C": "a estrutura e o poder de barganha dos sindicatos não afetam a taxa de desemprego de equilíbrio.",
+      "D": "o aumento do seguro-desemprego reduz a taxa de desemprego de equilíbrio.",
+      "E": "o mercado de trabalho é concorrencial e as firmas sempre contratam trabalhadores no nível da produtividade marginal do trabalho."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAGEPA_24-992_CAGEPA_009_01-61-0.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

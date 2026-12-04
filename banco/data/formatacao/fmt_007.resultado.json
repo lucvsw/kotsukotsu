@@ -1,0 +1,263 @@
+{
+ "lote": "fmt_007",
+ "grupos": [
+  {
+   "grupo": "g79",
+   "contexto": "A matriz de insumo-produto <b>M</b> é constituída por elementos \\(m_{ij}\\), que representam a quantidade de produto \\(i\\) que é usada na produção de uma unidade do produto \\(j\\). Com isso, se a produção total de uma economia for um vetor <b>x</b> e a demanda final (ou seja, descontada a parcela da produção que se destina aos setores produtivos) for <b>d</b>, vale a equação <b>x</b> = <b>Mx</b> + <b>d</b>.\n\nA seguir, é apresentada a matriz de insumo-produto para uma economia que tem três produtos, cuja demanda final é dada por \\(d_1 = 1\\), \\(d_2 = 1\\), \\(d_3 = 2\\).\n\n\\[ \\mathbf{M} = \\begin{bmatrix} 0{,}5 & 0{,}5 & 0{,}1 \\\\ 0{,}1 & 0{,}35 & 0{,}4 \\\\ 0{,}1 & 0{,}1 & 0{,}3 \\end{bmatrix} \\]\n\nCom base nessas informações, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-83",
+     "enunciado": "Para atender a demanda final, a produção total do produto com demanda \\(d_1\\) deve ser o dobro da produção total do produto com demanda \\(d_3\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-84",
+     "enunciado": "O vetor de produção pode ser calculado por \\(\\mathbf{x} = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} = \\mathbf{M}^{-1}\\mathbf{d}\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g80",
+   "contexto": "Um consumidor distribui sua renda entre dois bens, \\(X\\) e \\(Y\\), consumindo \\(x\\) unidades do bem \\(X\\) e \\(y\\) unidades do bem \\(Y\\). O consumidor tem preferências racionais, monotônicas e contínuas dadas pela função utilidade \\(u(x, y) = x + \\sqrt{y}\\). Os bens \\(X\\) e \\(Y\\) são vendidos sob concorrência perfeita aos preços \\(p_X\\) e \\(p_Y\\), respectivamente.\n\nEm referência à situação hipotética anterior, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-85",
+     "enunciado": "O bem \\(Y\\) tem elasticidade-renda igual a 0.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-86",
+     "enunciado": "Os bens \\(X\\) e \\(Y\\) são bens substitutos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g81",
+   "contexto": "Uma firma produz \\(x\\) unidades de seu produto usando \\(K\\) unidades de capital e \\(L\\) unidades de mão de obra. A função de produção da firma é \\(x = \\sqrt{KL}\\). O custo unitário do capital é \\(r = 0{,}16\\), enquanto o custo unitário da mão de obra é \\(w = 100\\). O problema da firma, então, consiste em minimizar o custo total para produzir \\(x\\) unidades do produto.\n\nA partir dessa situação hipotética, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-90",
+     "enunciado": "Em uma análise de curto prazo com capital fixado em \\(K_0 = 2.025\\), o custo \\(C\\) é função quadrática da produção \\(x\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "O recorte do texto-base começa no meio da frase; o início (\"Uma firma produz x unidades de seu produto usando K\") foi conferido no PDF original."
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-91",
+     "enunciado": "Em uma análise de longo prazo, o custo \\(C\\) é função linear da produção \\(x\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-92",
+     "enunciado": "A função de produção é equivalente a uma função do tipo CES com elasticidade de substituição tendendo ao infinito.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g82",
+   "contexto": "Considerando um consumidor com preferências quase-lineares em relação aos bens X e Y, consumidos em \\(x\\) unidades e \\(y\\) unidades, respectivamente, sendo a função utilidade dada por \\(u(x, y) = x + \\ln y\\), em que ln indica o logaritmo natural, julgue o item seguinte.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_001_01-69",
+     "enunciado": "Mantidos fixos os preços, um aumento na renda do consumidor implica o consumo adicional do bem X.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g83",
+   "contexto": "Na microeconomia clássica, a teoria da firma envolve duas análises simultâneas: a firma deve escolher a quantidade a ser ofertada para maximizar o seu lucro ao mesmo tempo em que deve buscar a estrutura de custos mais eficiente para produzir essa quantidade, ou seja, que resulte no menor custo possível. A partir dessas informações, supondo que a função de produção de uma firma seja dada por \\(y = \\sqrt{KL}\\), em que \\(K\\) representa o montante de capital investido e \\(L\\), a quantidade de mão de obra contratada, e, ainda, que a firma seja tomadora de preços no mercado de fatores, julgue o item a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-BCB_24-959_BCB_001_01-70",
+     "enunciado": "A função custo de longo prazo dessa firma é uma função quadrática da quantidade produzida \\(y\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g84",
+   "contexto": "Para produzir \\(y\\) unidades de um bem por mês, uma firma detém uma tecnologia que usa \\(K\\) unidades de capital e \\(L\\) unidades de mão de obra, de modo que \\(y = 5K^{2/3}L^{1/3}\\). O custo unitário do capital é dado por \\(r = 0{,}02\\) e o custo unitário da mão de obra é dado por \\(w = 6\\). Os mercados relevantes na análise são todos de concorrência perfeita, e o preço de venda de equilíbrio do produto final é \\(p = 90\\) por unidade.",
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-35",
+     "enunciado": "Se a firma citada no texto 16A1 fixar o capital investido em \\(K = 1.000\\), considerando a análise de curto prazo correspondente e o preço de equilíbrio dado, a firma ofertará",
+     "alternativas": {
+      "A": "15.000 unidades do produto final.",
+      "B": "20.000 unidades do produto final.",
+      "C": "25.000 unidades do produto final.",
+      "D": "30.000 unidades do produto final.",
+      "E": "35.000 unidades do produto final."
+     },
+     "precisa_imagem": false,
+     "obs": "O id no arquivo de entrada tem 'COM JUSTIFICATIVAS' com espaços, mas os nomes das imagens usam sublinhados; id copiado do JSON de entrada."
+    }
+   ]
+  },
+  {
+   "grupo": "g85",
+   "contexto": "Um monopolista que tem um custo total de produção igual a \\(C(Q) = 70 + Q^2\\) se defrontou com uma curva de demanda igual a \\(P(Q) = 80 - Q\\), sendo Q a quantidade produzida e P o preço do produto.",
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-44",
+     "enunciado": "Com base nas informações apresentadas no texto 9A2, o valor de <i>markup</i> mais próximo daquele obtido pelo monopolista no mercado em apreço será de",
+     "alternativas": {
+      "A": "22%.",
+      "B": "50%.",
+      "C": "25%.",
+      "D": "20%.",
+      "E": "33%."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-45",
+     "enunciado": "Ainda com base na situação apresentada no texto 9A2, o valor do lucro do monopolista no mercado em questão será de",
+     "alternativas": {
+      "A": "800.",
+      "B": "1.600.",
+      "C": "730.",
+      "D": "470.",
+      "E": "1.200."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g86",
+   "contexto": "Em relação às curvas de indiferença, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-51",
+     "enunciado": "A curva de utilidade \\(u = -5 + x + y\\), em que \\(x\\) e \\(y\\) são dois bens quaisquer, representa bens complementares.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g87",
+   "contexto": "Supondo que um mercado monopolista seja representado por uma curva de demanda descrita por \\(p = 104 - 0{,}004q\\), em que \\(p\\) é o preço e \\(q\\) a quantidade, e assumindo que a curva de custo total inicial seja \\(CT = 0{,}02q^2 + 72q\\), julgue os seguintes itens.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-54",
+     "enunciado": "A quantidade produzida no mercado monopolista é \\(q = 604/3\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-55",
+     "enunciado": "O preço praticado no mercado monopolista é \\(p = 304/3\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g88",
+   "contexto": "Considerando a função de produção \\(Q = 5K^{1/3}L^{2/3}\\), em que \\(K\\) é estoque o capital e \\(L\\) é fator de produção trabalho; considerando, ainda, uma curva de demanda \\(Q = 100 - P\\), em que \\(Q\\) é a quantidade e \\(P\\) o preço do produto, e supondo que \\(r = 2\\) e \\(w = 4\\), em que \\(r\\) é o preço do capital e \\(w\\), o salário, e que a empresa está inserida no mercado de concorrência perfeita, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-56",
+     "enunciado": "A quantidade de equilíbrio será de 98,8.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-57",
+     "enunciado": "O custo marginal será igual a 1,2.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-58",
+     "enunciado": "A empresa possui rendimentos decrescentes à escala.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-59",
+     "enunciado": "O preço de equilíbrio é igual a 2.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g89",
+   "contexto": "À luz da teoria microeconômica, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-INPI_23-930_INPI_004_01-118",
+     "enunciado": "Considere-se um modelo de Cournot com cinco empresas, em que a função demanda inversa seja dada por \\(P(Q) = 185 - Q/2\\), em que \\(Q\\) representa a quantidade total consumida. Considere-se, também, que e as funções custos de cada empresa sejam idênticas e iguais a \\(c(q_i) = 5q_i\\), em que \\(q_i\\) representa a quantidade produzida pela empresa \\(i\\). Nessa situação hipotética, o preço de equilíbrio de mercado é igual a 35.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g90",
+   "contexto": "equação 1: \\(Y_i = a + bX_i + e\\)\n\nequação 2: \\(Y_i = a + b_1X_1 + b_2X_2 + b_3X_3 + e\\)\n\nCom base nos modelos de regressão linear simples (equação 1) e de regressão linear múltipla (equação 2), julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-59",
+     "enunciado": "Na equação 2, a multicolinearidade entre \\(X_2\\) e \\(X_3\\) é indiferente para a estimação não-viesada do coeficiente \\(b_1\\), desde que \\(X_1\\) não seja correlacionado com \\(X_2\\) ou com \\(X_3\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-60",
+     "enunciado": "Na ausência da variável explicativa “tempo”, a equação 2 será uma regressão espúria se \\(Y_i\\) e uma ou mais de suas variáveis explicativas apresentarem algum grau de tendência.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Questão anulada (sem gabarito oficial)."
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-61",
+     "enunciado": "O coeficiente \\(b\\) da equação 1 é o resultado da correlação entre os valores amostrais de \\(X\\) e \\(Y\\), dividida pela variância de \\(X\\).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-62",
+     "enunciado": "A homocedasticidade, conceito que implica que o erro não-observável “e” de uma regressão múltipla seja constante, é uma das condições para que os coeficientes \\(b_1\\), \\(b_2\\) e \\(b_3\\) da equação 2 sejam não-viesados e consistentes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

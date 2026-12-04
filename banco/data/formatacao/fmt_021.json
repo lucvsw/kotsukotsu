@@ -1,0 +1,472 @@
+{
+ "lote": "fmt_021",
+ "grupos": [
+  {
+   "grupo": "g276",
+   "caderno": "sudene_2013_ns_economista_tipo_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Texto Alternativa Envelhecer é chato, mas consolemo‐nos: a alternativa é pior. Ninguém que eu conheça morreu e voltou para contar como é estar morto, mas o consenso geral é que existir é muito melhor do que não existir. Há dúvidas, claro. Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá. Enquanto isso vamos envelhecendo com a dignidade possível, sem nenhuma vontade de experimentar a alternativa.\n\nMas há casos em que a alternativa para as coisas como estão é conhecida. Já passamos pela alternativa e sabemos muito bem como ela é. Por exemplo: a alternativa de um país sem políticos, ou com políticos cerceados por um poder mais alto e armado. Tivemos vinte anos desta alternativa e quem tem saudade dela precisa ser constantemente lembrado de como foi. Não havia corrupção? Havia, sim, não havia era investigação pra valer. Havia prepotência, havia censura à imprensa, havia a Presidência passando de general para general sem consulta popular, repressão criminosa à divergência, uma política econômica subserviente a um “milagre” econômico enganador. Quem viveu naquele tempo lembra que as ordens do dia nos quartéis eram lidas e divulgadas como éditos papais para orientar os fiéis sobre o “pensamento militar”, que decidia nossas vidas.\n\nAo contrário da morte, de uma ditadura se volta, preferencialmente com uma lição aprendida. E, para garantir‐se que a alternativa não se repita, é preciso cuidar para não desmoralizar demais a política e os políticos, que seja. Melhor uma democracia imperfeita do que uma ordem falsa, mas incontestável. Da próxima vez que desesperar dos nossos políticos, portanto, e que alguma notícia de Brasília lhe enojar, ou você concluir que o país estaria melhor sem esses dirigentes e representantes que só representam seus interesses, e seus bolsos, respire fundo e pense na alternativa.\n\nSequer pensar que a alternativa seria preferível – como tem gente pensando – equivale a um suicídio cívico. Para mudar isso aí, prefira a vida – e o voto.\n\n(Adaptado. <b>Veríssimo</b>, O Globo, 30/6/2013)",
+   "questoes": [
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-10",
+     "numero": 10,
+     "formato": "ME",
+     "enunciado_extraido": "A palavra <u>édito</u> é proparoxítona, como as duas escritas sem qualquer acento gráfico, propositalmente, na seguinte alternativa:",
+     "alternativas_extraidas": {
+      "A": "Interim – perito",
+      "B": "decano – exegese",
+      "C": "prototipo – democracia",
+      "D": "gratuito – tropico",
+      "E": "antitese – sequito"
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-10-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-10-1.png"
+     ]
+    },
+    {
+     "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-15",
+     "numero": 15,
+     "formato": "ME",
+     "enunciado_extraido": "Sobre a charge acima foram feitas várias afirmativas.\n\nI. A charge critica vários setores da sociedade, inclusive o cidadão comum. II. As vestimentas dos personagens da charge colaboram essencialmente para a sua identificação. III. Como a leitura da charge se processa da esquerda para a direita, a última fala ganha mais importância que as demais.\n\nAssinale:",
+     "alternativas_extraidas": {
+      "A": "se todas as afirmativa forem adequadas.",
+      "B": "se somente as afirmativas I e II forem adequadas.",
+      "C": "se somente as afirmativas I e III forem adequadas.",
+      "D": "se somente as afirmativas II e III forem adequadas.",
+      "E": "se somente a afirmativa II for adequada."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-15-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sudene-sudene_2013_ns_economista_tipo_01-15-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g277",
+   "caderno": "TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-ECO)_Tipo_1.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Texto 1 – Facebook Vimos que o Vale do Silício é um tecnopolo importante, com indústria avançada, de ponta, em que são feitos altos investimentos. Mas, às vezes, uma simples ideia pode valer mais do que muita tecnologia. É o caso da maior rede social do mundo, o Facebook.\n\nSegundo o seu criador Mark Zuckerberg, em seu segundo ano da Universidade de Harvard (2004), ele e seus amigos tinham muito a compartilhar: suas fotos, o que estudavam, de que gostavam, entre tantas outras coisas que os amigos curtem. Pensando nisso, Mark elaborou – em duas semanas e com apenas 19 anos de idade – a primeira versão do que se tornaria essa famosa rede social.\n\nMas há quem diga que a história inicial não foi tão sublime, mas que tudo começou como uma brincadeira: Mark teria colocado as fotos das garotas da Universidade na internet, à revelia, para que os colegas escolhessem qual a mais bonita. Outro detalhe não menos importante seria que o desenvolvimento do Facebook contou com a colaboração de mais colegas, entre eles o brasileiro Eduardo Saverin, reconhecido como o co-fundador do site.\n\nDe qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto/brincadeira em uma empresa extremamente lucrativa, com mais de 500 milhões de usuários, faturamento bilionário e um valor de 50 bilhões de dólares, estimado pelo Banco Sachs em janeiro de 2011, maior do que o da Time Warner. (Paulo Roberto Moraes, Urbanização e Metropolização, São Paulo, 2011)",
+   "questoes": [
+    {
+     "id": "FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista_(AJ-E-8",
+     "numero": 8,
+     "formato": "ME",
+     "enunciado_extraido": "O texto 1 se utiliza de uma série de recursos gráficos na produção de seu sentido. A explicação <u>inadequada</u> para o recurso gráfico empregado é:",
+     "alternativas_extraidas": {
+      "A": "Facebook em itálico / indicar um estrangeirismo;",
+      "B": "os parênteses em (2004) / acrescentar uma informação;",
+      "C": "os travessões no 2º parágrafo / destacar dado de impacto;",
+      "D": "barra inclinada em projeto/brincadeira / mostrar mudança de estado;",
+      "E": "emprego de iniciais maiúsculas em Facebook / marcar um nome próprio."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista__AJ-E-8-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tjro-TJ_RO_Analista_Judiciario_-_Especialidade_-_Economista__AJ-E-8-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g278",
+   "caderno": "813_AGER_MT_007_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-AGER_MT_23-813_AGER_MT_007_01-34",
+     "numero": 34,
+     "formato": "ME",
+     "enunciado_extraido": "valor agregados macroeconômicos (em milhões de dólares) consumo privado $ 500 investimento privado $ 145 consumo do governo $ 50 investimento do governo $ 13 exportações de bens e serviços $ 55 importações de bens e serviços $ 40 pagamento de juros sobre a dívida interna $ 22 recebimento de renda vinda do exterior por $ 20 agentes privados domésticos remessas de renda ao exterior por agentes $ 30 privados domésticos tributos $ 150 Com relação aos agregados macroeconômicos de uma determinada economia, apresentados na tabela precedente, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "Caso o imposto inflacionário seja nulo, a poupança privada será de $ 52.",
+      "B": "O Produto Interno Bruto (PIB) da determinada economia é igual a $ 723.",
+      "C": "O saldo do balanço de pagamento será negativo, caso a conta de movimento de capitais seja igual a zero.",
+      "D": "O saldo da balança comercial é equivalente a − $ 15.",
+      "E": "A poupança do setor público representa 5% do PIB."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-AGER_MT_23-813_AGER_MT_007_01-34-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g279",
+   "caderno": "038_ANM_016_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "No que se refere a análise de investimento, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-118",
+     "numero": 118,
+     "formato": "CE",
+     "enunciado_extraido": "Considere que uma empresa invista R$ 50.000 em uma campanha de marketing com o objetivo de melhorar sua imagem e aumentar suas vendas e que, após 4 meses, as vendas resultantes diretamente dessa campanha gerem uma receita de R$ 80.000. Nessa situação, caso o único custo associado seja o investimento inicial, então o ROI desse investimento é de 66%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-118-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g280",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "A tabela a seguir apresenta a quantidade dos bens finais (x, y e z) produzidos em determinado país entre os anos de 2020 e 2022. Os preços dos bens, em cada ano, são expressos em unidades monetárias ($) e as quantidades são expressas em unidades.\n\nquantidade ano bem final preço ($)\n\n(unidades)\n\nx 10 2 2020 y 15 4 z 20 1 x 15 2 2021 y 10 3 z 25 1 x 15 3 2022 y 15 5 z 35 2 Com base nessa situação hipotética e considerando que esses são os únicos bens finais produzidos no país em questão, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-33",
+     "numero": 33,
+     "formato": "CE",
+     "enunciado_extraido": "A preços de 2020, o deflator implícito do PIB, em 2021, foi maior que 0,9.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-33-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-34",
+     "numero": 34,
+     "formato": "CE",
+     "enunciado_extraido": "O PIB real, a preços de 2020, aumentou mais de 30% entre os anos de 2021 e 2022, ao passo que o PIB nominal, no mesmo período, aumentou mais de 100%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-34-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-34-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g281",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Um país realizou, em determinado ano, as transações com o exterior apresentadas na tabela a seguir.\n\nvalor (bilhões transação de dólares)\n\nimportações de mercadoria 5 exportações de mercadoria 15 recebimento de doações na forma de 1 mercadorias empréstimos e financiamentos recebidos no 10 exterior investimento estrangeiro direto recebido do exterior, sem cobertura cambial, na forma de 15 equipamentos juros de empréstimos pagos ao exterior 5 fretes pagos ao exterior 10 Com fulcro na situação hipotética precedente, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-35",
+     "numero": 35,
+     "formato": "CE",
+     "enunciado_extraido": "No período em apreço, o produto nacional bruto do país foi inferior ao produto interno bruto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-35-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-36",
+     "numero": 36,
+     "formato": "CE",
+     "enunciado_extraido": "As reservas internacionais do país apresentaram redução de 5 bilhões de dólares no ano em questão.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-36-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-36-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g282",
+   "caderno": "MATRIZ_039_CAESB_016_00_Com Justificativas_OK.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-45",
+     "numero": 45,
+     "formato": "ME",
+     "enunciado_extraido": "O produto interno bruto (PIB) per capita não é uma medida exata de bem-estar, mas pode ser um indicador útil para comparar o desenvolvimento entre países. PIB per capita valores países ranking (US$ corrente) 1960 2023 1960 2023 EUA 2.999,9 82.769,4 1 9 China 89,5 12.614,1 94 79 Alemanha 1.162,1 54.343,2 18 21 Japão 508,7 33.766,5 29 38 Índia 84,9 2.480,8 95 146 Reino Unido 1.397,6 49.463,9 13 26 França 1.302,5 44.690,9 15 30 Itália 836,9 39.003,3 22 32 Brasil 235,3 10.294,9 60 88 Canadá 2.264,9 53.431,2 3 22 Rússia - 13.817,0 - 73 México 355,1 13.790,0 41 74 Austrália 1.810,7 64.820,9 7 16 Coreia do Sul 158,3 33.121,4 72 41 Espanha 408,0 33.509,0 37 40 Fonte: Banco Mundial (2024). Com base nas informações da tabela precedente, em que são apresentados os valores de PIB per capita corrente entre diversos países em 1960 e em 2023, assinale a opção correta relativa a esse indicador.",
+     "alternativas_extraidas": {
+      "A": "Todos os países analisados apresentaram crescimento no valor do PIB per capita em termos reais.",
+      "B": "A queda no ranking da economia americana provavelmente levou em consideração o aumento da emissão de CO2 na atmosfera ao longo do tempo.",
+      "C": "Em 1960, o PIB per capita chinês era menos do que a metade do brasileiro; em 2023, há uma inversão, que é explicada pelo fato de a China ter reduzido drasticamente sua desigualdade de renda.",
+      "D": "A produção brasileira é uma das menores do mundo, conforme os dados dos países apresentados.",
+      "E": "Entre os países analisados, os EUA continuaram com o maior rendimento médio por pessoa."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM_JUSTIFICATIVAS_OK-45-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g283",
+   "caderno": "MATRIZ_039_CAESB_016_00_Com Justificativas_OK.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-48",
+     "numero": 48,
+     "formato": "ME",
+     "enunciado_extraido": "Em dezembro de 2024, a taxa de juros no Brasil subiu 1%, atingindo valor de 12,25% ao ano, e a expectativa inflacionária estava acima da meta. Em dezembro de 2023, as reservas internacionais se encontravam em US$ 355 bilhões, tendo chegado ao pico, em setembro de 2024, com um volume de US$ 372 bilhões. De setembro a dezembro de 2024, a taxa de câmbio nominal (R$ /US$ ) saltou de R$ 5,42 para R$ 6,20. Tabela – balanço de pagamentos1 do Brasil (em US$ milhões) em 2023 e 2024 2023 2024 contas dezembro ano dezembro ano exportações 28.946 343.819 25.117 339.847 importações 20.365 251.544 20.828 273.629 balança de serviços −3.585 −39.862 −4.562 −49.707 renda primária −10.608 −79.488 −9.144 −75.403 renda secundária 24 2.558 384 2.925 conta de capital −1.339 −11.366 −1.253 −16.270 investimento direto 759 25.148 3.123 24.319 no exterior investimento direto −1.992 62.442 2.765 71.070 no país investimento em −1.979 4.511 46 9.158 carteira – ativos investimento em −4.056 13.783 −7.896 9.746 carteira – passivos derivativos2 −2.228 −7.994 2.376 2.176 outros investimentos2 −8.183 −1.316 7.460 −9.361 ativos de reserva 1.060 21.372 −30.319 −26.392 erros e omissões 2.403 1.379 −1.897 −8.680 transações correntes / −1,1 −2,6 PIB (%) investimento direto 2,8 3,2 no país / PIB (%) Fonte: BCB (2025). (1) Na conta financeira, para contas de ativo e de passivo, valores positivos correspondem a aumento de estoque e valores negativos, a redução de estoque. Conta financeira = fluxos de investimentos ativos − fluxos de investimentos passivos (2) ativos e passivos Com base nessas informações precedentes, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "No período analisado, a conta de transações correntes foi superavitária, embora tenha sido observada uma redução do superávit comercial do Brasil de um ano para o outro.",
+      "B": "O saldo em conta financeira, em 2024, foi negativo em US$ 54,5 bilhões, o que inclui o fluxo de todos os investimentos feitos pelo Brasil.",
+      "C": "As transferências de qualquer espécie (moeda ou mercadoria) entre residentes e não residentes de uma economia, sem que haja contraprestação, financeira ou não, do beneficiário, foram incluídas na renda primária.",
+      "D": "Grande parte das reservas foi utilizada de forma ineficaz para reduzir a taxa de câmbio, tendo atingido patamar de US$ 329 bilhões ao final de 2024.",
+      "E": "O sinal negativo das reservas internacionais representa um aumento dos recursos, já que é necessário financiar parte do elevado gasto público do governo com o aumento da taxa de juros."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM_JUSTIFICATIVAS_OK-48-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g284",
+   "caderno": "989_CODEVASF_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "No intuito de aumentar a geração de emprego na economia, o governo de determinado país decidiu criar um programa de expansão de crédito para as famílias locais, o qual aumentaria o consumo. No gráfico apresentado, por meio do qual se avaliam o produto interno bruto real (PIB real) e os níveis de preços (P) na citada economia, Scp representa a curva de oferta de curto prazo, Slp, a curva de oferta de longo prazo, e DA e DA*, as curvas de demanda agregada em duas situações hipotéticas. Nessas circunstâncias, há duas conjunturas possíveis: I o equilíbrio está em pleno emprego (no ponto a); e II a economia não se encontra no pleno emprego (no ponto b). Considerando as informações precedentes, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-70",
+     "numero": 70,
+     "formato": "CE",
+     "enunciado_extraido": "Se a economia estiver no ponto a, o programa de crédito do governo contribuirá para o deslocamento da demanda agregada para a direita, aumentando, mesmo no longo prazo, o emprego e os níveis de preço, conjuntamente.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-70-0.png"
+     ]
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-71",
+     "numero": 71,
+     "formato": "CE",
+     "enunciado_extraido": "Na conjuntura I, relativa ao pleno emprego, o único impacto do programa, no longo prazo, será o aumento dos preços, sem alteração do nível de emprego.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-71-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-71-1.png"
+     ]
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-72",
+     "numero": 72,
+     "formato": "CE",
+     "enunciado_extraido": "Na conjuntura II, como a economia não está aquecida, há um deslocamento da curva de oferta de longo prazo para a esquerda, o que causa redução do nível de emprego e diminuição dos preços na economia.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-72-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-72-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g285",
+   "caderno": "989_CODEVASF_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "O gráfico anterior representa a curva de Philips de longo prazo (CPhlp) e de curto prazo (CPhcp) de um país hipotético. O hiato inflacionário que esse país está enfrentando é dado pelo ponto w, que representa o estado presente da sua economia. Com base nessas informações, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-76",
+     "numero": 76,
+     "formato": "CE",
+     "enunciado_extraido": "A taxa efetiva de desemprego no país em apreço é menor que a taxa natural de desemprego, e a inflação esperada é de 4%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-76-0.png"
+     ]
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-77",
+     "numero": 77,
+     "formato": "CE",
+     "enunciado_extraido": "A taxa natural de desemprego no país em questão é de 7%, enquanto a inflação é de 6%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-77-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-77-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g286",
+   "caderno": "989_CODEVASF_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "2022 2023 variáveis Fluxos % Fluxos % (R$ bilhões) PIB (R$ bilhões) PIB nominal 460,4 4,6 967,4 8,9 governo central 448,3 4,4 879,1 8,1 governos estaduais 35,1 0,3 66,3 0,6 governos municipais −21,5 −0,2 14,4 0,1 empresas estatais −1,5 0,0 7,7 0,1 juros nominais 586,4 5,8 718,3 6,6 governo central 503,2 5,0 614,5 5,7 governos estaduais 74,1 0,7 93,8 0,9 governos municipais 4,4 0,0 4,6 0,0 empresas estatais 4,6 0,0 5,4 0,0 primário −126,0 −1,2 249,1 2,3 governo central −54,9 −0,5 264,5 2,4 • INSS 261,3 2,6 306,2 2,8 governos estaduais −39,0 −0,4 −27,5 −0,3 governos municipais −25,9 −0,3 9,8 0,1 empresas estatais −6,1 −0,1 2,3 0,0 PIB 10.079,7 - 10.856,1 - Necessidades de financiamento do setor público no Brasil em 2022 e 2023.\n\nBanco Central do Brasil, 2024 (com adaptações). Considerando as informações apresentadas na tabela precedente, referentes à evolução do déficit público brasileiro nos anos de 2022 e 2023, bem como aspectos relativos à estrutura orçamentária do governo, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-96",
+     "numero": 96,
+     "formato": "CE",
+     "enunciado_extraido": "Em 2022, o resultado primário negativo sinaliza que o governo não conseguiu arcar com o pagamento de juros da dívida naquele ano em específico.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-96-0.png"
+     ]
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-97",
+     "numero": 97,
+     "formato": "CE",
+     "enunciado_extraido": "O resultado primário é composto pelo saldo entre as receitas e despesas, excluído o pagamento de juros da dívida.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-97-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-97-1.png"
+     ]
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-98",
+     "numero": 98,
+     "formato": "CE",
+     "enunciado_extraido": "Em 2022, observou-se um déficit primário de R$ 126 bilhões, o que foi compensado pelo bom desempenho das contas no ano seguinte, evidenciado pelo superávit primário de R$ 249,1 bilhões.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-98-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-98-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g287",
+   "caderno": "AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Uma pessoa comprou uma viagem de férias em um cruzeiro marítimo pelo valor de R$ 30.000, a ser pago em seis prestações mensais e consecutivas. Considerando essa situação hipotética e que , julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-80",
+     "numero": 80,
+     "formato": "CE",
+     "enunciado_extraido": "Se o valor for pago em seis prestações mensais pelo sistema francês (tabela price), a uma taxa de juros igual a 13% ao mês, com a primeira prestação vencendo um mês após a compra, então o valor da prestação será menor que R$ 7.000.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INFRASA_26_ANALISTA-AF60733C8307488BD4E379555C5436F05D8A5F681656156974FE9B5133271C58-80-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g288",
+   "caderno": "930_INPI_004_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Nas contas nacionais de determinada economia em certo ano, constam os dados mostrados na tabela a seguir, medidos em unidades monetárias (UM). impostos diretos 250 impostos indiretos 150 outras receitas correntes líquidas do governo 100 consumo do governo 450 subsídios 200 transferências 100 depreciação 50 déficit do balanço de pagamentos em transações correntes 150 produto interno bruto a custo de fatores 1.500 Com base nos dados apresentados na situação hipotética precedente, julgue os itens seguintes, relativos à economia descrita.",
+   "questoes": [
+    {
+     "id": "CEB-INPI_23-930_INPI_004_01-109",
+     "numero": 109,
+     "formato": "CE",
+     "enunciado_extraido": "Se a soma da balança comercial e de serviços for igual a 100 UM, o produto nacional líquido a preços de mercado será igual a 1.100 UM.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INPI_23-930_INPI_004_01-109-0.png"
+     ]
+    },
+    {
+     "id": "CEB-INPI_23-930_INPI_004_01-110",
+     "numero": 110,
+     "formato": "CE",
+     "enunciado_extraido": "Se o investimento do governo for igual a 100 UM, a necessidade de financiamento do setor público será de 350 UM.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INPI_23-930_INPI_004_01-110-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g289",
+   "caderno": "930_INPI_004_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Valor (em transações realizadas pelo país US$ bilhões) importação de mercadorias com pagamento à vista 200 (FOB) importação de máquinas e equipamentos 100 financiados pelo país importador (FOB) exportação de mercadorias com financiamento 400 concedido pelo país importador (FOB) recebimento de doações em mercadorias do exterior 50 pagamento de fretes internacionais 10 remessa de lucros de empresas multinacionais 50 sediadas no país para o exterior investimento estrangeiro direto realizado no país 200 Com base nas informações da tabela antecedente, na qual constam as transações internacionais realizadas por determinado país ao longo do período de um ano, medidas em bilhões de dólares, julgue os itens a seguir, relativos às referidas transações.",
+   "questoes": [
+    {
+     "id": "CEB-INPI_23-930_INPI_004_01-111",
+     "numero": 111,
+     "formato": "CE",
+     "enunciado_extraido": "O país utilizou poupança externa no financiamento dos seus gastos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INPI_23-930_INPI_004_01-111-0.png"
+     ]
+    },
+    {
+     "id": "CEB-INPI_23-930_INPI_004_01-112",
+     "numero": 112,
+     "formato": "CE",
+     "enunciado_extraido": "As reservas internacionais do país apresentaram redução de US$ 60 bilhões.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-INPI_23-930_INPI_004_01-112-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g290",
+   "caderno": "848_SEFIN_CE_ANALISTA_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Considerando o modelo macroeconômico IS-LM-BP, os principais agregados macroeconômicos e os instrumentos de política econômica, julgue os itens seguintes.",
+   "questoes": [
+    {
+     "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-65",
+     "numero": 65,
+     "formato": "CE",
+     "enunciado_extraido": "Em um gráfico representativo da função consumo, em que o eixo x corresponde à oferta agregada e o eixo y, à demanda agregada, ao se traçar uma reta com inclinação de 45°, existirá poupança agregada sempre que a função consumo estiver acima da referida reta.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-65-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_003_01-65-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "lote": "afo_014",
+ "materia_esperada": "AFO e Orçamento Público",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-60",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência – DATAPREV",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O orçamento governamental é uma área de estudo que interessa a várias disciplinas, o que garante ao orçamento suas diferentes naturezas: política econômica, administrativa, jurídica, contábil, financeira.\n\nA natureza econômica do orçamento governamental é",
+   "alternativas": {
+    "A": "ato-condição.",
+    "B": "produto de interação social.",
+    "C": "plano de gestão.",
+    "D": "resultado de consensos.",
+    "E": "alocação de recursos."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-55",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um analista verificou a Lei Orçamentária Anual do Estado do Rio de Janeiro, referente a 2025, e constatou que ela continha as previsões de receitas e as fixações das despesas do Estado. No entanto, percebeu que, entre estas despesas, não estavam incluídas as destinadas à área da saúde. Nesse contexto, assinale a opção que indica o princípio orçamentário que o analista descumpriu.",
+   "alternativas": {
+    "A": "Totalidade.",
+    "B": "Periodicidade.",
+    "C": "Universalidade.",
+    "D": "Orçamento bruto.",
+    "E": "Representação fidedigna."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-57",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em dezembro de 2024, uma entidade, que prestava serviços a terceiros, elaborou, internamente, o seu orçamento referente ao ano de 2025, de modo a estimar o seu resultado. A entidade estimava que a sua receita com a prestação de serviços seria de R$ 500.000, enquanto os custos com os serviços prestados seriam de R$ 200.000. Além disso, estimou que as despesas seriam de R$ 60.000 e que poderia vender um terreno que não estava ocupado, cujo custo era de R$ 80.000, por R$ 90.000. Após o exercício de 2025, a entidade constatou que o lucro bruto, efetivamente reconhecido, foi de R$ 320.000. Assinale a opção que indica a variação, aproximada, entre o resultado bruto orçado e o realizado em 2025.",
+   "alternativas": {
+    "A": "3,22%.",
+    "B": "6,67%.",
+    "C": "21,88%.",
+    "D": "28,00%.",
+    "E": "33,33%."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-58",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Constituição Federal, a Lei Orçamentária compreenderá os orçamentos fiscal, de investimento e da seguridade social. Com relação ao orçamento de investimento, analise as sociedades empresárias a seguir. I. Sociedade empresária A: a União detém 70% do capital social com direito a voto. II. Sociedade empresária B: a União detém 40% do capital social com direito a voto. III. Sociedade empresária C: a União detém 30% do capital social sem direito a voto. Considerando que as três sociedades desejam adquirir ativos imobilizados, de acordo com a Lei Orçamentária Anual, no Orçamento de Investimento está(ão)incluída(s)",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-42",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma característica do orçamento-programa, que se baseia em uma concepção moderna de orçamento, que o diferencia das práticas orçamentárias tradicionais é o(a):",
+   "alternativas": {
+    "A": "ênfase na função de controle;",
+    "B": "ênfase no aspecto jurídico do orçamento;",
+    "C": "foco nos insumos;",
+    "D": "posição secundária do aspecto econômico;",
+    "E": "vinculação entre orçamento e planejamento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-43",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com as disposições da Lei de Responsabilidade Fiscal, durante os processos de elaboração e discussão dos orçamentos, a realização de audiências públicas é:",
+   "alternativas": {
+    "A": "facultativa;",
+    "B": "obrigatória;",
+    "C": "recomendada;",
+    "D": "delegada ao Poder Legislativo;",
+    "E": "dispensada, se houver orçamento participativo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-44",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Dado que a última eleição para governadores dos Estados ocorreu em 2014, o PPA elaborado pelo governo eleito neste ano:",
+   "alternativas": {
+    "A": "terá vigência até o final de 2018;",
+    "B": "terá vigência a partir do início de 2015;",
+    "C": "orientará a elaboração de todos os orçamentos do mandato;",
+    "D": "deverá ser votado até o final de 2015;",
+    "E": "deverá manter os critérios de regionalização do PPA anterior."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-45",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ao final do exercício de 2014, o Estado de Rondônia apurou uma receita corrente líquida de R$ 5,5 bilhões. Em decorrência dos limites estabelecidos pela Lei de Responsabilidade Fiscal, a despesa total com pessoal do Poder Judiciário do Estado está limitada a:",
+   "alternativas": {
+    "A": "R$ 330 milhões;",
+    "B": "R$ 165 milhões;",
+    "C": "R$ 137,5 milhões;",
+    "D": "R$ 110 milhões;",
+    "E": "R$ 33 milhões."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-48",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Dentre as obrigações de publicação de relatórios fiscais, um anexo que o Poder Judiciário dos Estados deve publicar é o:",
+   "alternativas": {
+    "A": "Balanço Orçamentário, em todos os quadrimestres;",
+    "B": "Demonstrativo da Despesa com Pessoal, apenas no último quadrimestre;",
+    "C": "Demonstrativo da Receita Corrente Líquida, apenas no último quadrimestre;",
+    "D": "Demonstrativo dos Restos a Pagar, apenas no último quadrimestre;",
+    "E": "Demonstrativo Simplificado do Relatório de Gestão Fiscal, em todos os quadrimestres."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-63",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um analista de orçamento foi designado para examinar o texto da Lei Orçamentária Anual (LOA) e seus anexos de um ente público em um dado exercício financeiro. Após concluir o exame, o analista declarou que: “O orçamento foi aprovado sob a forma de lei, com os anexos indicados, e publicado no Diário Oficial. O texto da lei consignou todas as receitas e despesas pelos seus totais, sem quaisquer deduções, com vigência coincidindo com exercício financeiro de referência”. O primeiro dos princípios orçamentários contido na declaração do analista refere-se a:",
+   "alternativas": {
+    "A": "anualidade;",
+    "B": "legalidade;",
+    "C": "orçamento bruto;",
+    "D": "publicidade;",
+    "E": "universalidade."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-64",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Constituição da República de 1988 dispõe que a Lei Orçamentária Anual (LOA) seja organizada em orçamentos. Ao planejar o detalhamento das receitas e despesas do orçamento fiscal que integrará a LOA de um dado exercício, um ente estadual deve:",
+   "alternativas": {
+    "A": "incluir entidades que compõem o Poder Judiciário;",
+    "B": "apartar o respectivo tribunal de contas, que tem autonomia e orçamento próprio;",
+    "C": "considerar somente órgãos e entidades da administração direta subordinados ao Poder Executivo;",
+    "D": "abranger as entidades indicadas expressamente na Lei de Diretrizes Orçamentárias, que orienta a LOA;",
+    "E": "integrar os fundos previdenciários ligados a órgãos integrantes da administração direta."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-65",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No início do segundo semestre de um exercício financeiro, o gestor de um ente público solicitou orientação da Secretaria de Planejamento para proceder à abertura de um crédito adicional especial em conformidade com a legislação de referência. A Secretaria de Planejamento informou, corretamente, que deveria:",
+   "alternativas": {
+    "A": "apresentar justificativa e indicar a respectiva fonte de recurso;",
+    "B": "atender as prioridades definidas na Lei de Diretrizes Orçamentárias para realocação de recursos;",
+    "C": "obedecer ao limite previsto na Lei Orçamentária Anual;",
+    "D": "se destinar a um programa ou ação com dotação anteriormente consignada;",
+    "E": "verificar a existência de saldo utilizável na reserva de contingência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-rs2023-analista-area-de-apoio-especializado-economiaanaapoespeconom-66",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado do Rio Grande do Sul",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Durante o ciclo de execução orçamentária, para que um ente possa acionar o mecanismo de limitação de empenho e movimentação financeira previsto na Lei de Responsabilidade Fiscal e cujos critérios são definidos na Lei de Diretrizes Orçamentárias, é necessário que se verifique:",
+   "alternativas": {
+    "A": "a frustração na arrecadação ao final do exercício financeiro;",
+    "B": "que a despesa total com pessoal tenha ultrapassado o limite de alerta;",
+    "C": "que o ente esteja inadimplente com o serviço da dívida no período de referência;",
+    "D": "o recebimento de notificação expressa do respectivo tribunal de contas;",
+    "E": "o risco de não cumprimento das metas de resultado primário ou nominal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-64",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma das reformais mais importantes para o controle do déficit público foi a aprovação da Lei de Responsabilidade Fiscal (LRF).\n\nEm relação à LRF, assinale V para a afirmativa verdadeira e F para a falsa.\n\n( ) A LRF estabeleceu tetos diferentes para o gasto com pessoal no interior de cada uma das esferas do governo, definidos como percentual da receita corrente líquida. ( ) Os governos estadual e municipal poderiam gastar com funcionalismo público até 60% da receita corrente líquida. ( ) A lei permite que os governos ultrapassem, por um breve período, o limite de endividamento.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V, V e V.",
+    "B": "V, F e V.",
+    "C": "V, V e F.",
+    "D": "F, V e V.",
+    "E": "F, F e F."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-80",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sobre as ações de caráter social tomadas durante o governo Fernando Henrique Cardoso, em particular em seu segundo mandato, analise as afirmativas a seguir.\n\nI. Expandiu as medidas previstas na LOAS que garantiam um benefício para idosos e pessoas com deficiência que pertenciam a famílias cuja renda por morador não ultrapassasse 1/4 do salário mínimo. II. Instituiu o Bolsa-Escola, precursor do Bolsa-Família, que garantia um benefício às famílias, para cada criança na escola, até o limite de três crianças. III. Criou o Bolsa-Alimentação, a cargo do Ministério da Saúde, destinado às gestantes na fase de amamentação.\n\nAssinale:",
+   "alternativas": {
+    "A": "se somente a afirmativa II estiver correta.",
+    "B": "se somente a afirmativa III estiver correta.",
+    "C": "se somente as afirmativas I e II estiver correta.",
+    "D": "se somente as afirmativas I e III estiverem corretas.",
+    "E": "se todas as afirmativas estiverem corretas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-20",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No primeiro mês do exercício financeiro X, Inês, que atua em um setor de controle interno do Ministério Público do Estado do Espírito Santo (MPES), recebeu a informação de que a Instituição recebera recursos previstos na lei orçamentária anual (LOA) aprovada pela Assembleia Legislativa. Sobre a situação descrita, à luz da Lei Complementar Estadual nº 95/1997, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Os recursos foram postos à disposição em duodécimo.",
+    "B": "A LOA foi aprovada a partir de projeto de lei apresentado pelo MPES.",
+    "C": "Os recursos foram depositados no Fundo de Despesas Correntes do MPES.",
+    "D": "Os recursos recebidos estão vinculados a despesas e a cotas definidas na programação financeira.",
+    "E": "Os recursos foram solicitados à Secretaria de Estado de Fazenda mediante comprovação das despesas a serem realizadas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-34",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O ciclo orçamentário brasileiro é composto por instrumentos de planejamento e orçamento de médio e curto prazo. Nesse arranjo, a Lei de Diretrizes Orçamentárias (LDO) exerce a função de conectar o planejamento governamental à elaboração do orçamento anual. De acordo com a Constituição Federal e a Lei de Responsabilidade Fiscal (LRF), assinale a opção que apresenta uma matéria própria da LDO.",
+   "alternativas": {
+    "A": "Consolidar todas as receitas e despesas em um único documento contábil destinado ao controle externo pelo Tribunal de Contas.",
+    "B": "Compreender o orçamento fiscal, o orçamento de investimento das empresas estatais e o orçamento da seguridade social.",
+    "C": "Autorizar a abertura de créditos suplementares e especiais por decreto do Poder Executivo, independentemente de autorização legislativa específica.",
+    "D": "Estabelecer as metas fiscais, inclusive a de resultado primário, e dispor sobre alterações na legislação tributária e sobre a política de aplicação das agências financeiras oficiais de fomento.",
+    "E": "Estabelecer, de forma regionalizada, as diretrizes, os objetivos e as metas da administração pública para as despesas de capital e outras delas decorrentes, para um período de quatro anos."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-35",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Na execução da despesa pública, o empenho é o ato emanado de autoridade competente que cria para o Estado a obrigação de pagamento, pendente ou não de implemento de condição. Sobre os tipos de empenho previstos na Lei nº 4.320/1964, assinale a opção que descreve corretamente o empenho global.",
+   "alternativas": {
+    "A": "É utilizado para despesas cujo montante não possa ser previamente determinado, como gastos com energia elétrica ou telefone.",
+    "B": "É destinado a despesas contratuais ou outras de valor previamente determinado, sujeitas a parcelamento, como aluguéis e certos contratos de prestação de serviços.",
+    "C": "É o tipo de empenho obrigatório para todas as despesas de capital relacionadas a obras públicas com duração superior a um exercício financeiro.",
+    "D": "Refere-se a despesas de valor determinado e pagamento único, em que a obrigação é liquidada integralmente de uma só vez.",
+    "E": "Corresponde a uma reserva de contingência destinada exclusivamente a situações excepcionais, como calamidade pública ou guerra."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-47",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com base no Manual Técnico de Orçamento de 2023, relacione cada critério de classificação das receitas orçamentárias às suas respectivas características. 1. Natureza de receita. 2. Indicador de resultado primário. 3. Fonte/destinação de recursos. 4. Esfera orçamentária. ( ) É a classificação de nível mais analítico da receita e, por isso, auxilia na elaboração de análises econômico-financeiras sobre a atuação estatal. ( ) A Emenda Constitucional nº 93, de 2016, estabeleceu a desvinculação de determinados recursos agregados sob o código 000 – Recursos Livres da União. ( ) As receitas do Governo Federal podem ser definidas como financeiras (F), segundo esse critério. ( ) Tem por finalidade identificar se a receita pertence ao Orçamento Fiscal, da Seguridade Social ou de Investimento das Empresas Estatais. Assinale a opção que apresenta a relação correta, segundo a ordem apresentada.",
+   "alternativas": {
+    "A": "1, 2, 3 e 4.",
+    "B": "1, 3, 2 e 4.",
+    "C": "2, 3, 1 e 4.",
+    "D": "3, 4, 1 e 2.",
+    "E": "4, 2, 3 e 1."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-49",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "“Executar A Despesa Pública significa realizar as despesas previstas no orçamento público, seguindo os três estágios presentes na Lei nº 4.320/64: empenho, liquidação e pagamento.” Extraído do Portal da Transparência, <u>https://portaldatransparencia.gov.br/entenda-</u> <u>a-gestao-publica/execucao-despesa-publica,</u> acessado em 17/08/2024. A liquidação é a etapa em que",
+   "alternativas": {
+    "A": "se verifica que o governo recebeu aquilo que comprou.",
+    "B": "o governo reserva o dinheiro que será pago quando o bem for entregue ou o serviço concluído.",
+    "C": "o governo organiza os gastos pelas diferentes áreas do governo, evitando que se gaste mais do que foi planejado.",
+    "D": "o governo repassa o valor ao vendedor ou prestador de serviço contratado.",
+    "E": "o governo emite a ordem de pagamento, autorizando a liberação dos recursos para a realização da despesa."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-50",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A programação financeira é uma etapa crucial da execução orçamentária, que visa garantir a utilização eficiente dos recursos públicos ao longo do exercício fiscal. Assinale a opção que apresenta a função desempenhada por essa programação, que descreve corretamente alguns de seus principais objetivos.",
+   "alternativas": {
+    "A": "Compatibilizar as despesas fixas com as receitas previstas na Lei Orçamentária Anual (LOA) e distribuir o orçamento anual em cotas mensais (cronograma de desembolso).",
+    "B": "Ajustar a despesa pública fixa considerando novos cenários da conjuntura econômica que afetarão a arrecadação das receitas públicas e liberar todas as despesas no início do ano fiscal.",
+    "C": "Distribuir o orçamento anual em cotas mensais (cronograma de desembolso) e eliminar a necessidade de controle sobre a emissão de pré-empenhos e empenhos.",
+    "D": "Limitar a emissão de pré-empenhos e empenhos e ajustar a arrecadação de receitas de acordo com o crescimento do PIB.",
+    "E": "Compatibilizar as despesas fixas com as receitas previstas na LOA e autorizar despesas não previstas no orçamento anual em caso de emergência."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefsjc-administrativo23-cns304-agm-ciencias-economicascns304-tipo-1-60",
+   "banca": "FGV",
+   "orgao": "Prefeitura de São José dos Campos - Administrativo",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Relacione cada princípio orçamentário elencado abaixo com sua respectiva característica.\n\n1. Totalidade 2. Universalidade 3. Periodicidade 4. Especificação ( ) Possibilita a coexistência de vários orçamentos autônomos, mas que podem ser vistos de forma consolidada, permitindo- se assim uma visão ao mesmo tempo segregada e geral das finanças públicas. ( ) Possibilita conhecer a priori todas as receitas e despesas do governo e dar prévia autorização para respectiva arrecadação e realização. ( ) O orçamento deve ser elaborado e autorizado para um determinado exercício financeiro, e que corresponde ao civil. ( ) As receitas e as despesas devem ser evidenciadas na lei orçamentária de tal forma que se possa saber, pormenorizadamente, as origens dos recursos e sua aplicação.\n\nA relação correta, na ordem dada, é:",
+   "alternativas": {
+    "A": "1, 2, 3 e 4.",
+    "B": "1, 3, 2 e 4.",
+    "C": "2, 3, 1 e 4.",
+    "D": "2, 1, 4 e 3.",
+    "E": "3, 2, 4 e 3."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-37",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A exigência de que a estimativa da receita e a fixação da despesa para o próximo período não incluam elementos alheios ao orçamento, determinando que a lei orçamentária anual trate apenas de questões de natureza orçamentária, com exceção das aberturas de créditos suplementares e da contratação de operações de crédito, refere-se ao princípio da",
+   "alternativas": {
+    "A": "universalidade.",
+    "B": "anualidade.",
+    "C": "exclusividade.",
+    "D": "especificação.",
+    "E": "uniformidade."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-38",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os suprimentos de fundos são adiantamentos de numerários, na qual exigem ações imediatas que demandam a utilização de recursos públicos, tendo como finalidade situações que demandam pronto pagamento em espécie.\n\nAcerca desse procedimento, é correto afirmar que",
+   "alternativas": {
+    "A": "sendo de caráter emergencial, poderá ser feito sem prévio empenho.",
+    "B": "a prestação de contas será de sessenta dias após o período de sua aplicação.",
+    "C": "o suprimento deve ser concedido para o servidor declarado em alcance.",
+    "D": "no caso da utilização da importância do suprimento for até 31 de dezembro, a prestação de contas será de trinta dias.",
+    "E": "a despesa deve ser feita em caráter sigiloso, conforme sua classificação em regulamento."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-39",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os créditos adicionais cuja indicação da origem dos recursos é facultativa e independem de autorização legislativa prévia para serem abertos, podendo reforçar ou criar dotações orçamentárias, denominam-se",
+   "alternativas": {
+    "A": "ordinários.",
+    "B": "especiais.",
+    "C": "extraordinários.",
+    "D": "operacionais.",
+    "E": "suplementares."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

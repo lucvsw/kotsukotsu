@@ -1,0 +1,303 @@
+{
+ "lote": "afo_018",
+ "materia_esperada": "AFO e Orçamento Público",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-75",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um servidor em início de atuação na área de orçamento precisa compreender, à luz do Manual Técnico do Orçamento (MTO), como se relacionam o orçamento público, a receita pública e a despesa pública.\n\nConsiderando essas noções básicas, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Receita pública é todo ingresso de recursos nos cofres públicos, inclusive os que não pertencem ao Estado, como cauções e depósitos de terceiros.",
+    "B": "Despesa pública é todo gasto realizado pelo governo, independentemente de autorização orçamentária.",
+    "C": "O orçamento público é o instrumento que estima as receitas e fixa as despesas para determinado exercício financeiro.",
+    "D": "As despesas públicas só podem ser realizadas após o pagamento ao fornecedor.",
+    "E": "Receita pública e despesa pública são definidas apenas no momento da execução financeira, sem previsão na lei orçamentária."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-76",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com base no Manual Técnico do Orçamento (MTO), avalie se as afirmativas a seguir sobre a classificação das receitas e despesas públicas são verdadeiras (V) ou falsas (F).\n\n( ) A classificação da receita por natureza busca identificar a origem do recurso segundo seu fato gerador, ao passo que a fonte/destinação de recursos procura identificar a aplicação dos recursos arrecadados. ( ) Na classificação da despesa por natureza, o 1º dígito corresponde à categoria econômica, o 2º ao grupo de natureza da despesa, o 3º e o 4º à modalidade de aplicação, o 5º e o 6º ao elemento de despesa, e o 7º e o 8º ao subelemento. ( ) As receitas intraorçamentárias são ingressos oriundos de operações entre órgãos, fundos e entidades integrantes dos orçamentos fiscal e da seguridade social; por isso, sua contrapartida se relaciona à modalidade de aplicação 91, e sua identificação ajuda a evitar dupla contagem na consolidação das contas públicas.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – V – V.",
+    "B": "V – V – F.",
+    "C": "V – F – V.",
+    "D": "F – V – V.",
+    "E": "F – F – F."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-77",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Nos termos da Lei nº 4.320/1964, a execução da despesa orçamentária ocorre em três estágios: empenho, liquidação e pagamento. Com base nessas fases da execução orçamentária e financeira, analise as afirmativas a seguir.\n\nI. O empenho é o primeiro estágio da despesa e consiste no ato emanado de autoridade competente que cria para o Estado obrigação de pagamento, pendente ou não de implemento de condição. II. A liquidação da despesa consiste na verificação do direito adquirido pelo credor, com base nos títulos e documentos comprobatórios do respectivo crédito. III. O pagamento pode ser efetuado antes da liquidação, desde que a despesa tenha sido previamente empenhada e exista disponibilidade financeira.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "II, apenas.",
+    "C": "III, apenas.",
+    "D": "I e II, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-78",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Durante auditoria em um município catarinense, um Auditor Fiscal de Controle Externo do TCE-SC identificou as seguintes situações:\n\nI. Em dezembro de 2025, o município empenhou despesa relativa à aquisição de equipamentos de informática. Os bens foram entregues e atestados ainda em 2025, mas o pagamento somente ocorreu em janeiro de 2026. II. Em dezembro de 2024, o município celebrou contratação de serviço especializado, com dotação própria e saldo suficiente no respectivo orçamento. O serviço foi prestado no prazo, mas o empenho foi cancelado no encerramento do exercício. Em 2026, após requerimento do credor e reconhecimento administrativo da obrigação, a administração pretende efetuar o pagamento.\n\nCom base na legislação de finanças públicas, assinale a afirmativa correta a respeito do caso relatado.",
+   "alternativas": {
+    "A": "A situação I configura despesa de exercício anterior, e a situação II configura resto a pagar processado.",
+    "B": "A situação I configura resto a pagar não processado, e a situação II não pode mais ser paga por ausência de empenho vigente.",
+    "C": "A situação I configura resto a pagar processado, e a situação II pode ser paga à conta de dotação específica para despesas de exercícios anteriores.",
+    "D": "Ambas as situações configuram restos a pagar processados, pois em ambas o fato gerador ocorreu em exercício anterior ao pagamento.",
+    "E": "Ambas as situações devem ser pagas como despesas de exercícios anteriores, pois o pagamento ocorreu em exercício diverso daquele do fato gerador."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-79",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sobre os instrumentos de planejamento e orçamento previstos no ordenamento brasileiro – Plano Plurianual (PPA), Lei de Diretrizes Orçamentárias (LDO) e Lei Orçamentária Anual (LOA) – assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O PPA fixa, para cada exercício, a previsão da receita e a autorização da despesa, enquanto a LOA estabelece diretrizes e metas da administração pública para um período de quatro anos.",
+    "B": "A LOA compreende o orçamento fiscal, o orçamento de investimento das empresas estatais em que o poder público detenha a maioria do capital social com direito a voto e o orçamento da seguridade social.",
+    "C": "A LDO é o instrumento que institui, de forma regionalizada, as diretrizes, objetivos e metas da administração pública para as despesas de capital e outras delas decorrentes, abrangendo período de quatro anos.",
+    "D": "A LDO substitui o PPA quando aprovada no primeiro ano de mandato, passando a orientar diretamente a execução de investimentos plurianuais sem necessidade de compatibilidade com os demais instrumentos.",
+    "E": "O PPA, a LDO e a LOA possuem a mesma função: todos fixam receitas e despesas para o exercício financeiro seguinte."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-61",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O modelo orçamentário de referência para o planejamento das entidades públicas brasileiras é o orçamento-programa. A classificação programática da despesa está alinhada a esse modelo. Nesse contexto, um instrumento de programação que envolve um conjunto de operações que se realizam de modo contínuo e permanente e que contribuem para a manutenção da ação de governo, a exemplo de fiscalização e monitoramento da qualidade de combustíveis automotores, deve ser classificado como:",
+   "alternativas": {
+    "A": "aplicação direta;",
+    "B": "atividade;",
+    "C": "projeto;",
+    "D": "operação especial;",
+    "E": "encargo especial."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-36",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A concepção doutrinária do princípio da unidade é que o orçamento deve ser uno, ou seja, cada unidade orçamentária deve possuir apenas um orçamento. A análise desse princípio, quanto às disposições constitucionais e legais para a elaboração da Lei Orçamentária Anual, permite afirmar que:",
+   "alternativas": {
+    "A": "a divisão da LOA em múltiplos orçamentos – fiscal, de investimento das empresas e da seguridade social – fere diretamente o princípio da unidade;",
+    "B": "a existência do orçamento de investimento das estatais fere explicitamente o princípio da unidade, apesar de não constituir efetivamente um orçamento;",
+    "C": "a ocorrência de situações de urgência e calamidade pública são justificativas para permitir a existência de orçamentos paralelos;",
+    "D": "a consolidação dos múltiplos orçamentos não atenua o descumprimento do princípio da unidade;",
+    "E": "os múltiplos orçamentos – fiscal, de investimento das empresas e da seguridade social – seguem a concepção da totalidade orçamentária."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-37",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O ciclo de aprovação, execução, controle e prestação de contas do orçamento público apresenta uma série de etapas com suas competências. Associe os órgãos/poderes e suas respectivas competências no ciclo orçamentário.\n\n(1) Controle interno ( ) Elaboração do Projeto de Lei Orçamentária (2) Órgão central de ( ) Elaboração do quadro de contabilidade detalhamento da despesa (3) Órgão central de ( ) Elaboração da proposta de planejamento Programação Financeira (4) Unidade Orçamentária ( ) Execução do Orçamento ( ) Acompanhamento, avaliação e correção de rumos A associação correta é:",
+   "alternativas": {
+    "A": "3 - 3 - 2 - 4 - 1;",
+    "B": "3 - 2 - 1 - 4 - 2;",
+    "C": "4 - 3 - 2 - 3 - 1;",
+    "D": "4 - 3 - 2 - 2 - 1;",
+    "E": "2 - 1 - 3 - 4 - 2."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia__NS-37-0.png"
+   ]
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-38",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Plano Plurianual (PPA) é considerado uma inovação na Constituição Federal de 1988 em termos de orçamento, que estabeleceu seus objetivos e conteúdos. Acerca do PPA, avalie as afirmativas a seguir.\n\nI) O PPA deve estabelecer metas e prioridades da administração pública federal, incluindo as despesas de capital para o exercício financeiro subsequente.\n\nII) No PPA federal, como programas de duração continuada, têm sido considerados apenas ações de natureza finalística.\n\nIII) Os critérios de regionalização dos objetivos das políticas a serem definidas no PPA devem ser regulamentados em Lei Complementar.\n\nIV) A avaliação do cumprimento das metas previstas no Plano Plurianual é competência exclusiva do Poder Legislativo.\n\nÉ correto somente o que se afirma em:",
+   "alternativas": {
+    "A": "I e II;",
+    "B": "II e III;",
+    "C": "II e IV;",
+    "D": "I, II e III;",
+    "E": "II, III e IV."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-39",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei de Diretrizes Orçamentárias está prevista na Constituição Federal e deve ser elaborada a partir das definições do PPA e também orientar a elaboração da LOA. Acerca da LDO, é correto afirmar que:",
+   "alternativas": {
+    "A": "as metas de apuração da receita corrente líquida serão definidas na LDO;",
+    "B": "a realização de audiências públicas para discussão da LDO é facultativa;",
+    "C": "a LDO deverá conter demonstrativo regionalizado do efeito, sobre receitas e despesas, decorrentes de isenções e anistias;",
+    "D": "a LDO elaborada no primeiro ano de mandato não é baseada em PPA previamente aprovado;",
+    "E": "um dos conteúdos da LDO é a definição das políticas de aplicação das agências financeiras de investimento."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-40",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma descrição típica para uma Lei Orçamentária Anual do município de São Paulo seria: “Estima a receita e fixa a despesa do Município de São Paulo para o exercício financeiro de ____ e dá outras providências”. Uma providência que pode ser dada na LOA sem ferir o princípio da exclusividade é:",
+   "alternativas": {
+    "A": "autorização para contratação de operações de créditos;",
+    "B": "definição de critérios e forma de limitação de empenho;",
+    "C": "definição sobre forma de utilização da reserva de contingência;",
+    "D": "estimativa e compensação da renúncia de receita;",
+    "E": "estabelecimento de limite para abertura de créditos adicionais especiais."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-46",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Empresa Pública de Direitos Iguais, previamente ao encerramento do exercício financeiro, analisou seus contratos e identificou a realização de despesas sem prévio empenho, referente à aquisição de gêneros alimentícios para a festa de final do ano da empresa. O contador teve conhecimento desse fato e decidiu pelo registro patrimonial da despesa sem empenho, visando seu reflexo nas Demonstrações Contábeis do exercício. Sob a perspectiva da entidade pública, a realização desse registro no final do exercício teve por pressuposto a necessidade de atendimento dos seguintes princípios contábeis:",
+   "alternativas": {
+    "A": "prudência e transparência;",
+    "B": "registro pelo valor original e entidade;",
+    "C": "entidade e prudência;",
+    "D": "competência e equilíbrio;",
+    "E": "oportunidade e competência."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-57",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à Lei de Diretrizes Orçamentárias (LDO), considere V para a(s) afirmativa(s) verdadeira(s) e F para a(s) falsa(s):\n\n( ) Estabelece as metas relativas a resultados primário e nominal a serem cumpridas pelos governos.\n\n( ) Dispõe sobre normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados com recursos dos orçamentos.\n\n( ) Deve atender algumas das exigências colocadas pela Lei de Responsabilidade Fiscal.\n\nA sequência correta é:",
+   "alternativas": {
+    "A": "V, V e V;",
+    "B": "V, V e F;",
+    "C": "V, F e F;",
+    "D": "F, V e F;",
+    "E": "F, V, e V."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-68",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Relatório de Gestão Fiscal é composto de anexos, com informações específicas, cujos modelos de elaboração são apresentados pelo Manual de Demonstrativos Fiscais (MDF). De acordo com o MDF:",
+   "alternativas": {
+    "A": "no Demonstrativo da Despesa com Pessoal, o conceito de despesa com pessoal depende da natureza do vínculo empregatício;",
+    "B": "o limite prudencial da despesa com pessoal no Poder Judiciário Estadual é 5,4% da Receita Corrente Líquida;",
+    "C": "o Demonstrativo Simplificado do Relatório de Gestão Fiscal informa o montante de inscrição em restos a pagar não processados do exercício;",
+    "D": "os órgãos dos poder Judiciário publicarão o Demonstrativo Simplificado do Relatório de Gestão Fiscal em todos os quadrimestres;",
+    "E": "o Demonstrativo da Dívida Consolidada é anexo obrigatório para os Poderes Executivo e Legislativo."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

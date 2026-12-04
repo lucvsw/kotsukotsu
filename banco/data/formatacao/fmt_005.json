@@ -1,0 +1,534 @@
+{
+ "lote": "fmt_005",
+ "grupos": [
+  {
+   "grupo": "g51",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "Uma concessionária de serviço público está obrigada contratualmente a realizar um investimento de R$ 400 milhões no período da concessão. O valor será dividido em quatro desembolsos de R$ 100 milhões, que ocorrerão no ano 0 (início da concessão), no ano 5, no ano 10 e no ano 15. Como contrapartida, a concessionária espera receber, anualmente, R$ 60 milhões, do ano 1 até o ano 20. Os referidos valores são valores reais, ou seja, já descontados os efeitos esperados da inflação. Considerando a situação hipotética precedente, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-100",
+     "numero": 100,
+     "formato": "CE",
+     "enunciado_extraido": "A taxa interna de retorno é a taxa x que iguala desembolsos e recebimentos a valor presente, ou seja, �� �� �� ∑ 60<1 + �= = ∑ 100�1 + � �� . � � � �",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-100-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-101",
+     "numero": 101,
+     "formato": "CE",
+     "enunciado_extraido": "Se a taxa de desconto da concessionária for r, o valor presente dos desembolsos será ∑ � 100�1 + > ��� , em � � milhões de reais.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-101-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g52",
+   "caderno": "MATRIZ_039_CAESB_016_00_Com Justificativas_OK.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM JUSTIFICATIVAS_OK-46",
+     "numero": 46,
+     "formato": "ME",
+     "enunciado_extraido": "No ano �, dois países, A e B, possuem o mesmo nível de consumo (C), investimento (I), gastos do governo (G), exportações (X) e importações (M), sendo que M > X. Porém, a depreciação do capital é maior em A do que em B. A partir da situação hipotética precedente, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "No ano �� o PIB do país B foi maior do que aquele do país A.",
+      "B": "O país A crescerá a taxas mais lentas do que o país B.",
+      "C": "Os dois países permanecerão com saldos deficitários no tempo.",
+      "D": "Um dos países terá níveis mais altos de poluição.",
+      "E": "O país B terá distribuição de renda bem mais desigual."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAESB_24-MATRIZ_039_CAESB_016_00_COM_JUSTIFICATIVAS_OK-46-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g53",
+   "caderno": "992_CAGEPA_009_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-CAGEPA_24-992_CAGEPA_009_01-57",
+     "numero": 57,
+     "formato": "ME",
+     "enunciado_extraido": "Determinada economia é descrita pelo sistema de equações a seguir, em que: C representa os gastos de consumo, Y, a renda agregada, t, a alíquota de tributação, I, o investimento, r, a taxa de juros, G, o gasto do governo, �, a quantidade demandada de moeda, M, a quantidade de moeda, e P é o índice de preços. � � 0,7�1 ��� 200 � � 0,2 � � 500 35� � � 650 � � 0,2� 65� � 300 Nessa situação hipotética, assinale a opção que apresenta os valores aproximados da renda agregada e da taxa de juros de equilíbrio.",
+     "alternativas_extraidas": {
+      "A": "� � 3.219 e � � 4,10",
+      "B": "� � 2.500 e � � 3,10",
+      "C": "� � 3.125 e � � 3,15",
+      "D": "� � 2.759 e � � 3,88",
+      "E": "� � 2.895 e � � 4,12"
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CAGEPA_24-992_CAGEPA_009_01-57-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g54",
+   "caderno": "989_CODEVASF_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "�� � ���� � �0,4���� � 0,03 (lei de Okun), !� � !��� � ���� � 0,06 (curva de Phillips) e �� � � � � !� (curva de demanda agregada), em que � é a taxa de desemprego, �\n é a taxa de crescimento da economia, � é a taxa de crescimento da oferta de moeda, ! é a taxa de inflação e \" é o indicativo de tempo. Com base na situação hipotética precedente, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-63",
+     "numero": 63,
+     "formato": "CE",
+     "enunciado_extraido": "Nessa situação hipotética, se a inflação for de 4% e a economia estiver operando ao nível da taxa natural de desemprego, o crescimento da oferta de moeda será de 7%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-63-0.png"
+     ]
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-64",
+     "numero": 64,
+     "formato": "CE",
+     "enunciado_extraido": "Nessa economia, a taxa natural de desemprego é de 3%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-64-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-64-1.png"
+     ]
+    },
+    {
+     "id": "CEB-CODEVASF_24-989_CODEVASF_003_01-65",
+     "numero": 65,
+     "formato": "CE",
+     "enunciado_extraido": "Nesse caso, se a inflação for de 5% e a economia estiver operando ao nível da taxa natural de desemprego, o crescimento do produto será de 3%.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-65-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-CODEVASF_24-989_CODEVASF_003_01-65-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g55",
+   "caderno": "990_TCEPR_003_01.PDF",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-74",
+     "numero": 74,
+     "formato": "ME",
+     "enunciado_extraido": "A curva de Phillips de determinada economia é dada pelas seguintes equações, em que representa a inflação ( 0�, !, o desemprego, !�, o desemprego natural e \", o indicativo anual de tempo. Nessa economia, a taxa natural de desemprego é a média do desemprego nos dois últimos anos, e o banco central adota uma política econômica de redução em caráter permanente da taxa de inflação em 1%. � � ��� 0,5�!� !�� !� � 0,5�!��� � !�� � Acerca da economia hipotética em apreço, assinale a opção correta.",
+     "alternativas_extraidas": {
+      "A": "No longo prazo, a inflação será igual à taxa de desemprego natural.",
+      "B": "No modelo em análise, não ocorre o fenômeno da histerese.",
+      "C": "No longo prazo, a redução permanente da taxa de inflação levará a um aumento da taxa natural de desemprego.",
+      "D": "Em termos de aumento do desemprego, a taxa de sacrifício para reduzir a inflação em 1% é menor que 1.",
+      "E": "No longo prazo, a inflação será igual a zero."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-TCE_PR_24_AUDITOR-990_TCEPR_003_01-74-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g56",
+   "caderno": "cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-57",
+     "numero": 57,
+     "formato": "ME",
+     "enunciado_extraido": "Considere um financiamento com os seguintes parâmetros: � Principal = R$ 100,00 � Prazo = 2 anos � Taxa de juros = 10% a.a.\n\nO pagamento deste financiamento é feito por meio de parcelas iguais no valor de R$ 57,62, ao final de cada ano.\n\nO valor da amortização no final do primeiro ano e o valor dos juros no final do segundo ano, serão iguais, respectivamente, a (em R$)",
+     "alternativas_extraidas": {
+      "A": "52,38 e 10,00.",
+      "B": "50,00 e 5,00.",
+      "C": "50,00 e 10,00.",
+      "D": "47,62 e 10,00.",
+      "E": "47,62 e 5,24."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-57-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g57",
+   "caderno": "cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-58",
+     "numero": 58,
+     "formato": "ME",
+     "enunciado_extraido": "Considere as seguintes siglas de um fluxo de caixa: � PV = investimento no valor presente � PMT = série uniforme de pagamentos � FV = valor futuro após os pagamentos � i = taxa de juros por período de capitalização � n = número de períodos a ser capitalizado O fator de formação de capital desse fluxo é dado por:",
+     "alternativas_extraidas": {
+      "A": "(1 + 𝑖)𝑛. <u>(1+𝑖)</u>𝑛<u>∙𝑖</u> (1+𝑖)𝑛−1.",
+      "B": "(1+𝑖)𝑛.",
+      "C": "<u>𝑖</u> (1+𝑖)𝑛−1.",
+      "D": "<u>(1+𝑖)</u>𝑛<u>−1</u> .",
+      "E": "𝑖"
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-58-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g58",
+   "caderno": "cns118-tecnico-de-gestao-administrativa-economistacns118-tipo-1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-59",
+     "numero": 59,
+     "formato": "ME",
+     "enunciado_extraido": "Considere um financiamento com os seguintes parâmetros: � Principal = R$ 3.000,00 � Prazo = 3 anos � Taxa de juros = 1% a.a.\n\nO pagamento deste financiamento é feito, por meio do método SAC, ao final de cada ano.\n\nO valor da prestação no final do segundo ano e o valor dos juros no final do terceiro ano, serão, em R$, iguais, respectivamente, a",
+     "alternativas_extraidas": {
+      "A": "1.020,07 e 10,10.",
+      "B": "1020,00 e 10,00.",
+      "C": "1030,00 e 20,00.",
+      "D": "1010,00 e 30,00.",
+      "E": "1.000,00 e 20,10."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-alema23-cns118-tecnico-de-gestao-administrativa-economistacns118-tip-59-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g59",
+   "caderno": "analista-legislativo-ciencias-economicascns108-tipo-1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-53",
+     "numero": 53,
+     "formato": "ME",
+     "enunciado_extraido": "Considere uma economia fechada com os seguintes dados: � Propensão marginal a consumir (PMC): 0,8 � Investimento autônomo (I): R$ 100 � Gastos do governo (G): R$ 200 Com base no modelo keynesiano, o nível de renda de equilíbrio (Y) será igual a",
+     "alternativas_extraidas": {
+      "A": "500.",
+      "B": "750.",
+      "C": "1.000.",
+      "D": "1250.",
+      "E": "1.500."
+     },
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-aleto-analista-legislativo-ciencias-economicascns108-tipo-1-53-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g60",
+   "caderno": "cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-8",
+     "numero": 8,
+     "formato": "ME",
+     "enunciado_extraido": "Considere os seguintes dados: � Papel-Moeda em Poder do Público = Depósitos à Vista. � Reservas Totais do Sistema Bancário / Papel-Moeda em Poder do Público = 0,6.\n\nO valor do multiplicador monetário será igual a",
+     "alternativas_extraidas": {
+      "A": "0,9.",
+      "B": "1.",
+      "C": "1,1.",
+      "D": "1,25.",
+      "E": "1,43."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-8-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g61",
+   "caderno": "cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-28",
+     "numero": 28,
+     "formato": "ME",
+     "enunciado_extraido": "Considere os seguintes dados em termos nominais: � Consumo do Governo = 100 � Juros do Governo = 20 � Poupança do Governo = 50 � Receita Tributária = X � Déficit Fiscal = 0 � Investimento do Governo = Y Logo, X e Y são, respectivamente, iguais a",
+     "alternativas_extraidas": {
+      "A": "50 e 150.",
+      "B": "50 e 170.",
+      "C": "150 e 30.",
+      "D": "170 e 50.",
+      "E": "200 e 40."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-cgesc22-cns205_-_auditor_do_estado_-_economia_tardecns205_tipo_1_0-28-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g62",
+   "caderno": "analista_de_pesquisa_energetica_economia_de_energians110_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-38",
+     "numero": 38,
+     "formato": "ME",
+     "enunciado_extraido": "Considere uma economia fechada modelada pelas equações listadas a seguir:\n\nC = 5 + 0,5 Y G = 10 I = 5 – 0,3 Y Em que: � Renda: Y. � Consumo agregada: C. � Gastos do governo: G. � Investimento privado.\n\nConsiderando todas as grandezas em unidades monetárias. assinale a opção que indica o valor da renda Y para a economia apresentada.",
+     "alternativas_extraidas": {
+      "A": "20.",
+      "B": "25.",
+      "C": "30.",
+      "D": "35.",
+      "E": "40."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-38-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g63",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_tardens003_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-21",
+     "numero": 21,
+     "formato": "ME",
+     "enunciado_extraido": "Considere as seguintes nomenclaturas: � NFSP = Necessidade de Financiamento do Setor Público; � cn (subscrito) = conceito nominal; � co (subscrito) = conceito operacional; � G = Gastos públicos não financeiros; � T = Arrecadação não financeira; � B = Estoque da dívida pública; � i = taxa nominal de juros; � r = taxa real de juros = i – π; � π = inflação.\n\nNFSPco é igual a",
+     "alternativas_extraidas": {
+      "A": "NFSPcn – πB.",
+      "B": "G – T.",
+      "C": "G – T + iB.",
+      "D": "G – T + (r+ π)B.",
+      "E": "Déficit Primário – NFSPcn – πB."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-21-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g64",
+   "caderno": "consultor_do_tesouro_estadual_-_ciencias_economicas_tardens003_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-30",
+     "numero": 30,
+     "formato": "ME",
+     "enunciado_extraido": "Considere que um país realize as seguintes transações internacionais (em bilhões de sua moeda): � Exportações = 100 � Importações = 50 � Transferências unilaterais vindas do exterior = 10 � Remessa de lucros ao exterior = 30 � Despesas com fretes = 10 � Receita com seguros = 10 � Conta Capital e Financeira = 0 Os saldos da balança comercial, da conta de serviços e do balanço de pagamentos são iguais, respectivamente, a",
+     "alternativas_extraidas": {
+      "A": "- 50, 30 e -10.",
+      "B": "50, - 30 e 30.",
+      "C": "50, 30 e 90.",
+      "D": "20, -30 e 0.",
+      "E": "50, -30 e 10."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_tardens0-30-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g65",
+   "caderno": "assessoramento_legislativo_economia_do_trabalho_renda_e_previdenciae4cns14_tipo_1.pdf",
+   "materia": "Macroeconomia",
+   "contexto_extraido": "",
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_economia_do_trabalho_renda_e_prev-64",
+     "numero": 64,
+     "formato": "ME",
+     "enunciado_extraido": "Considere as seguintes siglas:\n\nNFSP = Necessidade de Financiamento do Setor Público � G = Gastos públicos não financeiros � T = Arrecadação não financeira � B = Estoque da dívida pública � i = taxa nominal de juros � r = taxa real de juros � π = inflação Além disso, na frente da sigla NFSP podem vir os seguintes termos em subscritos: � cn = conceito nominal � co = conceito operacional � cp = conceito primário Assinale a opção que, do ponto de vista das Finanças Públicas, apresenta a expressão correta.",
+     "alternativas_extraidas": {
+      "A": "NFSPcn = G – T.",
+      "B": "NFSPco = G – T + iB.",
+      "C": "NFSPcp = NFSPco – (Receitas e Despesas Não Financeiras).",
+      "D": "NFSPco = Variação de B + Emissão Monetária, se o BACEN adquire uma parcela da dívida.",
+      "E": "Déficit Primário + (Receitas e Despesas Financeiras) = NFSPco – πB."
+     },
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-senado22-assessoramento_legislativo_economia_do_trabalho_renda_e_prev-64-0.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g66",
+   "caderno": "038_ANM_016_01.PDF",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "Com base nos elementos da matemática financeira, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-63",
+     "numero": 63,
+     "formato": "CE",
+     "enunciado_extraido": "Para uma taxa nominal (linear) de 12% ao ano capitalizada semestralmente, a taxa efetiva anual é ��1,12�� −1� × 100. ���������",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-63-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-63-1.png"
+     ]
+    },
+    {
+     "id": "CEB-ANM_24-038_ANM_016_01-64",
+     "numero": 64,
+     "formato": "CE",
+     "enunciado_extraido": "A equação 30.000 = 12.000 × permite que se � determine o custo efetivo (�) de um financiamento de R$ 30 mil cujo pagamento é feito por meio de 3 parcelas iguais e consecutivas de R$ 12 mil.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-64-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANM_24-038_ANM_016_01-64-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g67",
+   "caderno": "951_ANTT_003_01.PDF",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "Julgue os itens subsecutivos, considerando os conceitos da matemática financeira.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-47",
+     "numero": 47,
+     "formato": "CE",
+     "enunciado_extraido": "Considere um financiamento de 100 mil reais amortizado de acordo com o sistema de amortização constante (SAC). Se esse financiamento tiver prazo de 120 meses e estiver sujeito à taxa efetiva de juros de 5% ao ano, o valor da última ���.��� × �1,05 . prestação será dado por ���",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-47-0.png"
+     ]
+    },
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-48",
+     "numero": 48,
+     "formato": "CE",
+     "enunciado_extraido": "Para um empréstimo de R$ 10.000 com taxa de juros efetiva de 3% ao mês, a ser amortizado por meio de 10 prestações iguais e sucessivas, o valor da prestação é dado por �,�� �� �,�� ��� × 10.000.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-48-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-ANTT_23-951_ANTT_003_01-48-1.png"
+     ]
+    }
+   ]
+  },
+  {
+   "grupo": "g68",
+   "caderno": "036_MCTIINSA_011_01.PDF",
+   "materia": "Matemática Financeira",
+   "contexto_extraido": "parâmetro pecuária soja integração área com pasto (ha) 1.500 0 750 área com soja (ha) 0 1.500 750 produtividade soja (kg/ha) � 2.880 2.880 produtividade pecuária (kg/ha) 211 � 537 preço soja (R$/ saca) � 45,00 45,00 preço pecuária (R$ /@) 92,25 � 92,25 dispêndio (R$ /ha) 1.931,74 1.385,61 2.691,31 receita bruta (R$ /ha) 1.901,71 2.160,00 3.409,73 renda líquida (R$ /ha) �30,03 774,39 718,42 taxa de retorno (%) �1,55 55,89 26,69 Martha Jr et al. Dimensão econômica de sistemas de integração lavoura-pecuária. Pesquisa Agropecuária Brasileira, v.46, p.1.117-1.126, 2011. A partir dos dados da tabela precedente, relativos aos resultados econômicos projetados de produção pecuária extensiva, de soja e de integração lavoura-pecuária, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-80",
+     "numero": 80,
+     "formato": "CE",
+     "enunciado_extraido": "A integração lavoura-pecuária-floresta é uma estratégia de produção em uma mesma propriedade, na qual se utilizam diferentes sistemas produtivos, agrícolas, pecuários e florestais, podendo ser feita em cultivo consorciado, em sucessão ou em rotação, de forma que haja benefício mútuo para todas as atividades.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-80-0.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-81",
+     "numero": 81,
+     "formato": "CE",
+     "enunciado_extraido": "Não há evidência de economia de escopo nos resultados apresentados, em especial para a soja.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-81-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-81-1.png"
+     ]
+    },
+    {
+     "id": "CEB-MCTI_INSA_24-036_MCTIINSA_011_01-82",
+     "numero": 82,
+     "formato": "CE",
+     "enunciado_extraido": "Pela ótica econômica, ter renda líquida positiva na atividade é condição necessária e suficiente para escolher uma alternativa de uso da terra vis-à-vis outra atividade.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": [
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-82-0.png",
+      "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/CEB-MCTI_INSA_24-036_MCTIINSA_011_01-82-1.png"
+     ]
+    }
+   ]
+  }
+ ]
+}

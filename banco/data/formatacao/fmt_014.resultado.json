@@ -1,0 +1,336 @@
+{
+ "lote": "fmt_014",
+ "grupos": [
+  {
+   "grupo": "g176",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-dataprev24-ati-gestao-economico-financeiracns010-tipo-1-45",
+     "enunciado": "No mundo real, não é razoável esperar que o ativo circulante atinja zero, pois o crescimento contínuo das vendas gera a necessidade de um investimento permanente em ativos circulantes. Uma empresa em expansão provavelmente terá uma demanda constante tanto por ativos circulantes quanto por ativos não circulantes. Essa necessidade total de ativos tende a apresentar variações ao longo do tempo, refletindo três principais fatores: (1) uma tendência geral de crescimento, (2) variações sazonais em torno dessa tendência e (3) flutuações imprevisíveis no curto prazo, tanto diárias quanto mensais.\n\nA figura a seguir ilustra as necessidades totais de ativos da empresa X ao longo do tempo.\n\nFigura: gráfico com eixo vertical \"Reais\" e eixo horizontal \"Tempo\". Uma reta ascendente representa o \"Crescimento contínuo nos ativos imobilizados e no investimento permanente em ativos circulantes\". Uma curva ondulada oscila em torno dessa reta, com picos e vales sucessivos (a distância vertical entre a curva e a reta é indicada por uma seta rotulada \"Variação sazonal\"). Uma chave à direita da figura indica que o conjunto (reta mais oscilações) corresponde às \"Necessidades de ativos totais\".\n\nFigura: Necessidades de ativos totais ao longo do tempo – Ross et al. (2022)\n\nCom base na figura e no texto, assinale a opção que apresenta a estratégia de investimento mais eficiente para a empresa X.",
+     "alternativas": {
+      "A": "Manter um grande estoque durante todo o ano para evitar flutuações, reduzindo a necessidade de capital de giro e aplicações financeiras.",
+      "B": "Realizar um financiamento de longo prazo constante para cobrir todas as necessidades sazonais, independentemente dos picos e vales de demanda ao longo do tempo.",
+      "C": "Aumentar o investimento em ativos imobilizados durante os picos sazonais e reduzir esses ativos durante os períodos de baixa demanda.",
+      "D": "Utilizar capital de giro de forma estratégica, mantendo aplicações financeiras durante os períodos de baixa demanda e resgatando-as durante os picos sazonais para financiar o aumento das necessidades de estoque.",
+      "E": "Manter o caixa em níveis constantes, sem realizar aplicações financeiras ou ajustes de estoque, de modo a evitar variações nos investimentos sazonais."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g177",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-41",
+     "enunciado": "Quadro I\n\nOs dados a seguir foram obtidos junto ao Sistema de Contabilidade em um município do Estado de São Paulo, relativo a um determinado exercício e estão expressos em milhares de reais.\n\n| Descrição | Valor |\n|---|---:|\n| Superávit financeiro do exercício anterior | 16.300,00 |\n| Excesso de arrecadação | 28.500,00 |\n| Créditos adicionais especiais reabertos no exercício | 5.400,00 |\n| Créditos adicionais extraordinários abertos no exercício | 11.200,00 |\n| Créditos adicionais suplementares abertos no exercício | 9.100,00 |\n| Operações de crédito por antecipação da receita | 7.800,00 |\n| Recursos de dotações para anulação | 9.500,00 |\n| Recursos de convênios não vinculados não previstos na LOA | 7.000,00 |\n| Recursos de reserva de contingência | 12.000,00 |\n| Recursos decorrentes de vetos na LOA | 4.900,00 |\n\nO objetivo da solicitação das informações do Quadro I foi verificar recursos disponíveis para a abertura de créditos adicionais. Considerando as disposições legais e os dados apresentados, o montante disponível é:",
+     "alternativas": {
+      "A": "86.000,00;",
+      "B": "78.500,00;",
+      "C": "78.200,00;",
+      "D": "69.400,00;",
+      "E": "61.600,00."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g178",
+   "contexto": "O Ministério do Desenvolvimento Agrário e Agricultura Familiar implementou dois programas de difusão tecnológica voltados para grupos específicos da agricultura familiar no Brasil. O programa A foi adotado no Nordeste; o programa B, no Sul. O objetivo de ambos os programas era aumentar a produção agrícola dos produtores beneficiados após 4 anos de programa. Os resultados foram os apresentados na tabela a seguir.\n\n| indicador | programa A | programa B |\n|---|---:|---:|\n| custo total (R$ milhões) | 200 | 100 |\n| produtores atendidos (mil) | 125 | 62,5 |\n| meta de aumento da produção (%) | 10 | 10 |\n| aumento médio observado da produção (%) | 8 | 12 |\n| aumento médio da renda (%) | 12 | 8 |\n\nCom base nas informações fornecidas na situação hipotética precedente, julgue os itens a seguir, quanto à avaliação econômica e à análise de custo-benefício.",
+   "questoes": [
+    {
+     "id": "CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-59",
+     "enunciado": "Os dois programas, A e B, tiveram a mesma eficiência.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-FAPEAL_26-81891879392B2149CA581B15DF376F4213027AE12BDC8B8CF158E1F384423A3B-60",
+     "enunciado": "O programa B apresentou maior eficácia e efetividade, o que não corresponde necessariamente a maior impacto causal, pois os programas foram executados em contextos regionais distintos.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g179",
+   "contexto": "Acerca do desenvolvimento econômico e social brasileiro, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MPU2010-MPU10_011_30-124",
+     "enunciado": "A falta de organização social e política do povo brasileiro impedem um quadro distributivo de melhor qualidade.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g180",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_001_01-32",
+     "enunciado": "Na elaboração de um mapa estratégico em que seja utilizado o modelo clássico proposto pelos criadores do <i>balanced scorecard</i>, deve-se encontrar, na base do mapa, quando do estabelecimento da relação de causa e efeito, a perspectiva",
+     "alternativas": {
+      "A": "processos internos.",
+      "B": "sociedade.",
+      "C": "cidadão.",
+      "D": "inovação e aprendizado.",
+      "E": "financeira."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g181",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-90",
+     "enunciado": "Em um período de vinte anos, entre 1996 e 2016, observou-se um quadro de estagnação e baixo crescimento da Produtividade Média do Trabalho (PMeT) da indústria brasileira. O indicador corresponde à divisão do valor da transformação industrial (VTI) pela população ocupada (PO).\n\nConsiderando a variação da PMeT da atividade industrial, segundo as grandes regiões brasileiras entre 1996 e 2016, e o agrupamento das indústrias segundo o fator competitivo predominante, a saber, indústrias a) baseadas em recursos naturais, b) intensivas em trabalho, c) intensivas em escala, d) baseadas em produtos diferenciados e, e) baseadas em ciência, analise as afirmativas a seguir.\n\nI. Na região Sudeste houve uma queda da produtividade no grupo de indústrias intensivas em trabalho.\nII. Na região Norte, houve uma expansão da produtividade no grupo de indústrias baseadas em recursos naturais.\nIII. Na região Centro-Oeste, houve um aumento da produtividade no grupo de indústria baseadas em produtos diferenciados.\n\nEstá correto o que se afirma em",
+     "alternativas": {
+      "A": "I, apenas.",
+      "B": "II, apenas.",
+      "C": "III, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II e III."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g182",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-senado22-assessoramento_legislativo_politicas_microeconomicase4cns21_-88",
+     "enunciado": "A Pesquisa Nacional de Inovação Tecnológica (PINTEC) 2015-2017, publicada pelo IBGE, aponta um decréscimo na taxa total de empresas inovadoras no total da amostra considerada. De uma taxa de inovação de 35,7%, no triênio 2009-2011, chegamos a 36% no triênio 2012-2014 e, recuamos para 33,6%, no triênio 2015-2017. Em todos estes períodos mencionados, predomina no Brasil a inovação de processo. As inovações, tanto em frequência como no tipo que se apresentam, são fruto da combinação de determinadas atividades inovativas.\n\nConsiderando a indústria de transformação, observe na tabela a frequência de empresas inovadoras que reportaram as atividades inovativas listadas como de alta relevância segundo os dados da Pintec.\n\nNúmero de empresas que relataram o emprego das atividades inovativas listadas consideradas de alta relevância por Período\n\n| Atividades inovativas consideradas de alta relevância pelas empresas inovadoras da indústria de tranformação | 2009-2011 | 2012-2014 | 2015-2017 |\n|---|---:|---:|---:|\n| Atividades internas de pesquisa e desenvolvimento | 4276 | 4356 | 3561 |\n| Aquisição externa de pesquisa e desenvolvimento | 1852 | 1279 | 1237 |\n| Aquisição de outros conhecimentos externos | 3047 | 3770 | 2245 |\n| Aquisição de software | 9431 | 9045 | 7524 |\n| Aquisição de máquinas e equipamentos | 23685 | 22374 | 14640 |\n| Treinamento | 17728 | 18137 | 13676 |\n| Introdução das inovações tecnológicas no mercado | 8126 | 7204 | 4935 |\n| Projeto industrial e outras preparações técnicas | 7685 | 7493 | 5885 |\n\nConsiderando a evolução da frequência de empresas inovadoras da indústria de transformação que utilizaram as atividades inovativas listadas e as consideraram de alta relevância, nos períodos considerados, é correto afirmar que, em 2017, há redução do número de empresas inovadoras na indústria de transformação que",
+     "alternativas": {
+      "A": "apontaram a aquisição de máquinas e equipamentos como uma atividade inovativa de alta relevância por elas realizada, o que aponta coerência com a queda da taxa de inovação de processo e, por conseguinte, da taxa de inovação geral.",
+      "B": "apontaram a aquisição de máquinas e equipamentos como uma atividade inovativa de alta relevância por elas realizada, impactando, assim, prioritariamente, a taxa de inovação de produto.",
+      "C": "reportaram o treinamento como uma atividade inovadora de alta relevância, indicando, em contraponto, a ampliação das inovações de mercado.",
+      "D": "reportaram alta relevância para atividades internas de Pesquisa e Desenvolvimento que realizaram indicando a necessidade de inovações organizacionais.",
+      "E": "reportaram alta relevância nas atividades de aquisição de software e de introdução de inovações tecnológicas no mercado que, combinadas, permitem indicar o aumento relativo das taxas de inovação de produto na indústria de transformação, em que pese a queda da taxa geral de inovação no período."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g183",
+   "contexto": "No que tange a agentes públicos, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_MS_13-MS13_006_13-103",
+     "enunciado": "O agente público, pessoa física, distingue-se da figura do órgão administrativo, centro de competência despersonalizado; nesse sentido, pode o Estado suprimir cargo, função ou órgão sem ofender direitos de seus agentes.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g184",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-36",
+     "enunciado": "O Poder Executivo Federal promoveu, de ofício, o deslocamento de cargo de provimento efetivo ocupado, no âmbito do quadro geral de pessoal, para outro órgão do mesmo Poder, com prévia apreciação do órgão central do Sistema de Pessoal Civil da Administração Federal (SIPEC). A medida foi adotada para ajustamento de lotação e da força de trabalho às necessidades dos serviços.\n\nNessa situação, é correto afirmar que ocorreu uma:",
+     "alternativas": {
+      "A": "redistribuição;",
+      "B": "remoção;",
+      "C": "readaptação;",
+      "D": "reversão;",
+      "E": "substituição."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g185",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "CEB-AGER_MT_23-813_AGER_MT_CB1_01-12",
+     "enunciado": "Figura: planilha do MS Excel com colunas A a E. A linha 1 contém o título mesclado \"Rodovias Pedagiadas\"; as linhas 3 a 7 contêm os dados; a linha 8 está vazia; na linha 9, a célula B9 contém \"Total de Contratos\" e a célula C9 está vazia.\n\n| A | B | C | D | E |\n|---|---|---|---|---|\n| | Rodovias Pedagiadas | | | |\n| N° | Contrato | Concessionária | Trecho / Objeto | Data de Assinatura |\n| 1 | 001/2010/00/00/ASJU | Rodovia da Mudança | MT-449/010/388 | 15/12/2010 |\n| 2 | 002/2010/00/00/ASJU | INTERVIAS | MT-242 | 15/12/2010 |\n| 3 | 003/2010/00/00/ASJU | APASI | MT-242/MT-491 | 15/12/2010 |\n| 4 | 004/2010/00/00/ASJU | SPS | MT-140/MT-235 | 15/12/2010 |\n| 5 | 001/2011/00/00/ASJU | Morro da Mesa | MT-130 | 15/07/2011 |\n| | Total de Contratos | | | |\n\nA figura precedente representa tabela editada no MS Excel, referente a contratos de rodovias com pedágio no estado de Mato Grosso.\n\nConsiderando a figura apresentada, é correto afirmar que, para que a quantidade de contratos que foram assinados no dia 15/12/2010 seja exibida na célula C9, o usuário deverá inserir, na célula, a fórmula",
+     "alternativas": {
+      "A": "=SOMA(E3:E7;\"15/12/2010\").",
+      "B": "=CONT.SE(E3:E7;\"15/12/2010\").",
+      "C": "=CONT(E3:E7=\"15/12/2010\").",
+      "D": "=CONT.VALORES(E3:E7; =\"*2010\").",
+      "E": "=TOTAL(E3:E7; =\"*2010\")."
+     },
+     "precisa_imagem": false,
+     "obs": "Na planilha, os dados ocupam as linhas 3 a 7 (a linha 2 é o cabeçalho) e a linha 9 traz o rótulo; a tabela acima mantém essa ordem de linhas, com o título na linha 1."
+    }
+   ]
+  },
+  {
+   "grupo": "g186",
+   "contexto": "Figura: gráfico de barras horizontais intitulado \"índice de satisfação comparativo - 2002 e 2012\", eixo \"índice\" de 0 a 80, com duas barras por serviço (2002 e 2012):\n\n| Serviço | 2002 | 2012 |\n|---|---:|---:|\n| TV a cabo | 68,2 | 51,6 |\n| TV por assinatura via micro-ondas (MMDS) | 72 | 57,9 |\n| TV por assinatura via satélite (DTH) | 71,6 | 72,1 |\n\nANATEL. Internet: <http://www.anatel.gov.br>.\n\nEm 2013, a ANATEL divulgou resultados comparativos de pesquisas de satisfação realizadas em 2002 e em 2012 e cujo objetivo era avaliar o índice de satisfação do consumidor brasileiro em relação aos serviços de telefonia, de Internet e de TV por assinatura. No gráfico acima, são apresentados os índices de satisfação do consumidor brasileiro em relação à TV por assinatura. Esses índices, em porcentagem, variam de 0 (consumidor insatisfeito com o serviço) a 100 (consumidor muito satisfeito com o serviço).\n\nCom base nas informações do texto e do gráfico acima, julgue os itens subsecutivos.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-18",
+     "enunciado": "A maior queda observada no que se refere ao índice de satisfação comparativo nos anos de 2002 e 2012 diz respeito à satisfação do consumidor brasileiro com o serviço de TV a cabo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-19",
+     "enunciado": "Os resultados comparativos entre os anos de 2002 e 2012 demonstram que o índice de satisfação do consumidor brasileiro em relação à TV por assinatura via satélite (DTH) registrou aumento.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-20",
+     "enunciado": "Em 2012, o consumidor brasileiro mostrou-se menos satisfeito com os serviços de TV a cabo e com a TV por assinatura via micro-ondas (MMDS).",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g187",
+   "contexto": "| indicador | período | valor |\n|---|---|---:|\n| exportações | ago./2012 | US$ 1.032 milhão |\n| importações | ago./2012 | US$ 673 milhões |\n| safra agrícola (toneladas) | 2012/2011 | −2,3% |\n| produção física industrial (estimativa) | jul./2011-jul./2012 | +2,7% |\n| nível de emprego industrial (estimativa) | jul./2011-jul./2012 | −1,6% |\n| índice de preços ao consumidor (IPC) acumulado nos últimos 12 meses na região metropolitana de Salvador | jul./2012 | +5,68% |\n| taxa de desemprego em Salvador | jul./2012 | 17,8% |\n\nA tabela acima mostra dados do Boletim de Conjuntura Econômica do Estado da Bahia de setembro de 2012. Com base nessa tabela, julgue os itens subsequentes.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-87",
+     "enunciado": "O IPC apontado na tabela indica aumento de 5,68% nos preços da cesta de consumo das populações assalariadas e com baixo rendimento.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte cortado na borda direita; valores da tabela conferidos no PDF original (\"US$ 1.032 milhão\", como na prova). O recorte também traz uma pirâmide etária de outra questão, ignorada."
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-88",
+     "enunciado": "De acordo com o indicador de desemprego, aproximadamente 18% da população de Salvador está desempregada.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte do enunciado cortado na borda direita (só aparece 'De acordo com o indicador de desemprego, aproximadamente'); texto completado pelo extraído."
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-89",
+     "enunciado": "Infere-se da tabela que o estado da Bahia apresenta um superávit comercial, o que significa que o saldo do seu balanço de pagamentos é positivo.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte cortado na borda direita; texto completado pelo extraído."
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-90",
+     "enunciado": "O setor industrial apresentou aumento de produtividade da mão de obra no período apontado na tabela.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": "Recorte cortado na borda direita; texto completado pelo extraído."
+    }
+   ]
+  },
+  {
+   "grupo": "g188",
+   "contexto": "Determinado órgão precisa conceder licenças ambientais para a construção de edifícios residenciais. No entanto, o local possui diversos aspectos ambientais a serem solucionados. A tabela abaixo apresenta a frequência de empresas que precisam satisfazer certa quantidade de obrigações antes da liberação da licença ambiental.\n\n| quantidade de obrigações | 1 | 2 | 3 | 4 | 5 |\n|---|---:|---:|---:|---:|---:|\n| frequência | 10 | 6 | 8 | 4 | 1 |\n\nCom base nessas informações, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-107",
+     "enunciado": "Se o desvio padrão amostral dos dados é 1,19, então o coeficiente de variação é menor que 50%.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-108",
+     "enunciado": "No total, mais de 15 empresas esperam licenças ambientais.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-109",
+     "enunciado": "A mediana dos dados é maior ou igual a 3.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    },
+    {
+     "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-110",
+     "enunciado": "Em média, menos de 3 obrigações são devidas pelas empresas.",
+     "alternativas": null,
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g189",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-50",
+     "enunciado": "As práticas ESG (<i>Environmental, Social and Governance</i>) e o fenômeno do <i>greenwashing</i> ganharam relevância no mercado financeiro, influenciando a alocação de recursos em finanças sustentáveis.\n\nSobre o tema, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) O termo <i>greenwashing</i> refere-se à prática de criar uma imagem falsa, exagerada ou enganosa de responsabilidade ambiental por parte de uma organização, com o objetivo de atrair consumidores, investidores ou melhorar sua reputação.\n( ) A adoção de critérios ESG está associada à filantropia corporativa, sem relação com a gestão de riscos, com a resiliência empresarial ou com a criação de valor no longo prazo.\n( ) Títulos Verdes (<i>Green Bonds</i>) são instrumentos de dívida cujos recursos devem ser destinados a projetos verdes elegíveis, com benefícios ambientais claros, os quais devem ser avaliados e, quando viável, quantificados.\n\nAs afirmativas são, respectivamente,",
+     "alternativas": {
+      "A": "V – V – V.",
+      "B": "V – V – F.",
+      "C": "V – F – V.",
+      "D": "F – V – F.",
+      "E": "F – F – V."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g190",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-alep24-analista-legislativo-economistae2cns04-tipo-1-23",
+     "enunciado": "O Tribunal de Contas, integrado por sete conselheiros, tem sede na Capital do Estado, quadro próprio de pessoal e jurisdição em todo o território estadual, exercendo, no que couber, as atribuições previstas na Constituição do Estado do Paraná.\n\nDiante do exposto, de acordo com a Constituição do Estado do Paraná e da República e a jurisprudência do Supremo Tribunal Federal, é correto afirmar que",
+     "alternativas": {
+      "A": "qualquer cidadão, partido político, associação ou entidade sindical é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado e as decisões fazendárias de última instância, contrárias ao erário, serão apreciadas pelo Tribunal de Contas em grau de recurso.",
+      "B": "os conselheiros do Tribunal de Contas do Estado serão nomeados dentre brasileiros que tenham mais de vinte e cinco e menos de cinquenta e cinco anos de idade, idoneidade moral e reputação ilibada, notórios conhecimentos jurídicos, econômicos, financeiros, contábeis ou de administração pública e mais de cinco anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados.",
+      "C": "os conselheiros do Tribunal de Contas do Estado serão escolhidos dois pelo Governador do Estado, com a aprovação da Assembleia Legislativa, alternadamente, entre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo mesmo Tribunal, segundo os critérios de antiguidade e merecimento.",
+      "D": "os conselheiros do Tribunal de Contas do Estado serão escolhidos dois pelo Governador do Estado, alternadamente, entre auditores, membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo mesmo Tribunal, segundo os critérios de antiguidade e merecimento e livre escolha e cinco pela Assembleia Legislativa.",
+      "E": "os conselheiros do Tribunal de Contas do Estado serão escolhidos quatro pela Assembleia Legislativa e três pelo chefe do Poder Executivo estadual, com a aprovação da Assembleia Legislativa, cabendo ao Governador indicar um dentre auditores e outro dentre membros do Ministério Público, e um terceiro a sua livre escolha."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  },
+  {
+   "grupo": "g191",
+   "contexto": null,
+   "questoes": [
+    {
+     "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-33",
+     "enunciado": "No âmbito do Estado Alfa, foi editada a Lei nº X, que dispôs sobre o exercício do poder de polícia por esse ente federativo e que cominou a sanção de multa àqueles que incorressem nas infrações ali previstas. Apesar desse diploma normativo estadual ter sido muito elogiado na perspectiva administrativa, era grande a resistência dos seus destinatários em observá-lo, tendo sido proferidos diversos provimentos judiciais, em sede de tutela individual e coletiva, reconhecendo a sua incompatibilidade com a Constituição da República.\n\nÀ luz desse quadro, a Mesa da Assembleia Legislativa do Estado Alfa solicitou que sua procuradoria se manifestasse sobre a possibilidade de a questão ser levada à apreciação do Supremo Tribunal Federal, em sede de controle concentrado de constitucionalidade, de modo que seja requerido o reconhecimento da conformidade constitucional da Lei nº X.\n\nFoi corretamente informado à Mesa que",
+     "alternativas": {
+      "A": "deve ser interposto recurso extraordinário.",
+      "B": "deve ser ajuizada reclamação constitucional.",
+      "C": "deve ser ajuizada ação declaratória de constitucionalidade.",
+      "D": "deve ser ajuizada arguição de descumprimento de preceito fundamental.",
+      "E": "a Mesa de Assembleia Legislativa não tem legitimidade para deflagrar o controle alvitrado."
+     },
+     "precisa_imagem": false,
+     "obs": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1481 @@
+{
+ "instrucoes": "Para cada questão, escreva `conteudo`: a matéria que a pessoa precisa saber para responder, mostrada num botão\nANTES da resposta. De 2 a 5 frases, no nível que a questão cobra (nem aula completa, nem só um rótulo): o conceito,\na regra ou o método, com o dispositivo legal quando houver. NÃO revele o gabarito nem julgue o item ou as\nalternativas: quem lê ainda vai responder. Use a `explicacao` (que já confere o gabarito) como base, sem copiá-la.\nSe houver `atualizada`, a questão é desatualizada e a `explicacao` descreve a regra ANTIGA: explique a regra vigente, com base em `observacao` e `atualizada.explicacao`. Fórmulas em LaTeX entre \\( e \\) (em destaque, entre \\[ e \\]); \"$\" não delimita fórmula, porque o app lê R$ como moeda.\nGrave ct_NNN.resultado.json como um objeto JSON {id: conteudo} com todos os ids da entrada.",
+ "questoes": [
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-13",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "A autora do texto busca evidenciar que a modernização das sociedades valoriza conhecimentos tecnológicos em detrimento de conhecimentos relativos às ciências naturais, o que, de acordo com o ponto de vista do gerente, desqualifica, na estrutura social e na organização profissional, as atividades laborais no comércio, como o de sapatos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto não trata de modernização nem de oposição entre conhecimento tecnológico e ciências naturais. Clarice descreve um homem que tinha 'apenas a erudição' histórica, mas a quem faltava 'a compreensão íntima' de que os fatos se deram 'neste mundo e com esses mesmos homens'. O texto também não diz que o trabalho no comércio seja desqualificado: afirma que 'não há grandes motivos a procurar no fato de alguém ser gerente numa loja de sapatos'."
+  },
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-14",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que a autora acredita que o cenário de conflitos ligado a profissões é irrelevante no que se refere à vida do gerente da loja de sapatos, vivida com singela nobreza.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A autora afirma que 'não há grandes motivos a procurar no fato de alguém ser gerente numa loja de sapatos'. A profissão em si, portanto, não é fonte de conflito nem desprestígio. O problema surge só porque esse homem se pergunta sobre seu destino e 'estende sapatos como se não pertencesse a esse mundo'. Daí a banca inferir que, para a autora, conflitos ligados à profissão são irrelevantes para a vida de um gerente de loja, que pode ser vivida com dignidade simples."
+  },
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-15",
+   "materia_topico": "Língua Portuguesa > Colocação pronominal",
+   "molde": "Julgar a justificativa apresentada para a colocação pronominal em trecho do texto",
+   "enunciado": "No trecho “Não porque escolheu, mas foi o que lhe restou” (R.1-2), o emprego da próclise relativa ao pronome “lhe” explica-se pela presença do pronome relativo.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'o que lhe restou', 'o' é pronome demonstrativo (= aquilo) e 'que' é pronome relativo que introduz a oração adjetiva. As orações subordinadas, introduzidas por pronome relativo ou conjunção subordinativa, atraem o pronome átono para antes do verbo. Por isso a próclise de 'lhe' se explica pela presença do relativo 'que'."
+  },
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-16",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "No segmento “mas foi o que lhe restou” (R.2), a referência do pronome “o” é a expressão nominal “uma loja de sapatos” (R.1), e a do pronome “lhe” é o substantivo “gerente” (R.1).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'mas foi o que lhe restou', o demonstrativo 'o' (= aquilo) retoma a situação de ser gerente de uma loja de sapatos, e não apenas a expressão 'uma loja de sapatos': o que restou foi o emprego, não a loja. O pronome 'lhe' retoma a pessoa designada por 'Ele', a quem o emprego restou, e não o substantivo 'gerente', que é predicativo. As duas referências do item estão erradas."
+  },
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-17",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "Sem prejuízo da correção gramatical do texto, a forma verbal “haviam” (R.12 e 14) poderia estar flexionada no singular.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Nas duas ocorrências, 'haviam' é auxiliar de tempo composto (= tinham), e não o 'haver' impessoal de existir. Em 'que haviam sucedido os fatos', o sujeito é 'os fatos' (posposto); em 'que se haviam transformado em anfíbios', o sujeito é o relativo 'que', que retoma 'os peixes'. Com sujeito plural, o auxiliar tem de ficar no plural, e o singular seria erro de concordância."
+  },
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-18",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar regra do MRPR sobre a forma de um elemento do documento oficial (data, local, numeração, identificação do signatário)",
+   "enunciado": "Em todos os expedientes oficiais, a autoridade signatária deve ser identificada por meio do nome, do cargo e da assinatura.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo MRPR, as comunicações oficiais trazem, abaixo da assinatura, o nome e o cargo da autoridade que as expede. A exceção são as comunicações assinadas pelo Presidente da República, que levam apenas a assinatura. Por causa dessa exceção, a regra não vale para 'todos' os expedientes."
+  },
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-19",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a estrutura e as partes obrigatórias de um tipo de documento oficial",
+   "enunciado": "A formalidade, entre outros aspectos, vincula-se à uniformidade das comunicações, o que implica o estabelecimento de um padrão de redação oficial. Nesse caso, no que se refere a documentos de tramitação interna, vale o preceito de se registrar o teor do documento, no expediente do texto, em “Assunto”, com a palavra escrita em fonte regular, em negrito, sem a necessidade, portanto, do desenvolvimento do texto em parágrafos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O campo 'Assunto' traz só um resumo do teor do documento e não substitui o corpo do texto. Mesmo nos expedientes internos, como o memorando, o texto deve ser desenvolvido em parágrafos (introdução, desenvolvimento e conclusão). O item ainda é contraditório ao falar em fonte 'regular, em negrito'."
+  },
+  {
+   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-20",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar o emprego de pronome de tratamento, vocativo, endereçamento e fecho adequados ao destinatário de documento oficial",
+   "enunciado": "Tendo em vista a correspondência oficial a ser dirigida a Chefes dos Poderes, serão empregadas as formas ‘A sua Excelência o Senhor’ — endereçamento; parte externa do envelope, e ‘Excelentíssimo Senhor’, no texto, propriamente dito, como vocativo, no que se refere especificamente, ao emprego de formas de tratamento indireto de pessoa.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Segundo o MRPR, o vocativo das comunicações dirigidas aos Chefes de Poder é 'Excelentíssimo Senhor' seguido do cargo, e o endereçamento no envelope é 'A Sua Excelência o Senhor', seguido do nome e do cargo. Os pronomes de tratamento são formas de tratamento indireto: dirigem-se ao interlocutor, mas levam o verbo para a terceira pessoa."
+  },
+  {
+   "id": "CEB-ANT_CD_14_AT-CAMARA14_004_07-131",
+   "materia_topico": "Direito Civil e Empresarial > Parte geral do Direito Civil",
+   "molde": "Julgar regra do Código Civil sobre personalidade, capacidade ou direitos da personalidade",
+   "enunciado": "Não se pode cogitar, no direito civil brasileiro, qualquer possibilidade de disposição sobre o próprio corpo, no todo ou em parte, seja tal disposição em vida, seja ela relacionada ao período pós-morte.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O Código Civil admite a disposição do próprio corpo. Em vida, o art. 13 a proíbe só quando importar diminuição permanente da integridade física ou contrariar os bons costumes, salvo exigência médica, e a permite para fins de transplante. Para depois da morte, o art. 14 permite a disposição gratuita do corpo, no todo ou em parte, com objetivo científico ou altruístico. Negar qualquer possibilidade é absolutização indevida."
+  },
+  {
+   "id": "CEB-ANT_CD_14_AT-CAMARA14_004_07-146",
+   "materia_topico": "Direito Administrativo > Atos administrativos",
+   "molde": "Julgar afirmação sobre conceito, espécies, atributos ou hierarquia dos atos administrativos",
+   "enunciado": "Devido ao princípio da especialidade, um decreto individual de efeitos concretos prevalece sobre um decreto geral ou regulamentar em vigor, se proveniente da mesma autoridade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O ato individual de efeitos concretos deve observar o regulamento geral em vigor editado pela mesma autoridade. Ela não pode, por decreto individual, abrir exceção à norma geral que ela própria fixou. É o princípio da inderrogabilidade singular dos regulamentos, que decorre da legalidade, da impessoalidade e da isonomia. O princípio da especialidade, usado para resolver conflitos de normas, não autoriza essa prevalência."
+  },
+  {
+   "id": "CEB-ANT_CD_14_AT-CAMARA14_004_07-208",
+   "materia_topico": "Direito Constitucional > Princípios fundamentais",
+   "molde": "Julgar a aplicação dos princípios fundamentais da Constituição (dignidade, Estado democrático de direito) a situação concreta",
+   "enunciado": "Interceptações telefônicas — comumente chamadas de grampos — e gravações ambientais realizadas por autoridade policial, sem autorização judicial, ainda que em situações emergenciais, constituem violações aos princípios estruturantes do estado democrático de direito e da dignidade da pessoa humana.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Constituição só admite a interceptação telefônica por ordem judicial, nas hipóteses e na forma da lei, para investigação criminal ou instrução processual penal (art. 5º, XII; Lei 9.296/1996). Interceptações e captações ambientais feitas pela polícia sem autorização judicial, mesmo em urgência, violam a intimidade e a reserva de jurisdição e, por consequência, os princípios do Estado democrático de direito e da dignidade da pessoa humana."
+  },
+  {
+   "id": "CEB-ANT_CD_14_AT-CAMARA14_010_19-163",
+   "materia_topico": "Direito Constitucional > Ordem econômica e financeira",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre a ordem econômica (princípios, livre iniciativa, intervenção do Estado)",
+   "enunciado": "O tratamento favorecido concedido às empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no Brasil encontra amparo no texto magno republicano e, salvo exceções legais, beneficia diversos tipos de atividade econômica.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 170, IX, da Constituição inclui entre os princípios da ordem econômica o 'tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no País'. O tratamento, regulado pela LC 123/2006, alcança atividades econômicas variadas, mas a lei exclui algumas delas, por exemplo do Simples Nacional. Por isso o item fala em 'salvo exceções legais'."
+  },
+  {
+   "id": "CEB-ANT_CD_14_AT-CAMARA14_010_19-166",
+   "materia_topico": "Direito Constitucional > Ordem econômica e financeira",
+   "molde": "Julgar a literalidade de dispositivo constitucional sobre a ordem econômica (princípios, livre iniciativa, intervenção do Estado)",
+   "enunciado": "É necessária a prévia autorização do órgão público competente para o desenvolvimento de atividade econômica no país.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O parágrafo único do art. 170 da Constituição assegura a todos o livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei. A regra é a dispensa de autorização prévia, e a exigência é exceção legal; o item inverte isso."
+  },
+  {
+   "id": "CEB-ANT_CD_14_AT-CAMARA14_010_19-206",
+   "materia_topico": "Direito Constitucional > Princípios fundamentais",
+   "molde": "Julgar a aplicação dos princípios fundamentais da Constituição (dignidade, Estado democrático de direito) a situação concreta",
+   "enunciado": "Interceptações telefônicas — comumente chamadas de grampos — e gravações ambientais realizadas por autoridade policial, sem autorização judicial, ainda que em situações emergenciais, constituem violações aos princípios estruturantes do estado democrático de direito e da dignidade da pessoa humana.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Constituição só admite a interceptação telefônica por ordem judicial, nas hipóteses e na forma da lei, para investigação criminal ou instrução processual penal (art. 5º, XII; Lei 9.296/1996). Interceptações e captações ambientais feitas pela polícia sem autorização judicial, mesmo em urgência, violam a intimidade e a reserva de jurisdição e, por consequência, os princípios do Estado democrático de direito e da dignidade da pessoa humana."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação fiel ao texto entre as alternativas",
+   "enunciado": "Com base nas informações apresentadas no texto, assinale a opção correta.",
+   "alternativas": {
+    "A": "No Brasil, a CF é elemento garantidor suficiente para asseverar o tratamento igualitário dos cidadãos pelo Estado.",
+    "B": "O Brasil não constitui, de fato, um governo de Estado democrático, uma vez que necessita de ações promotoras da redução do índice de desigualdades sociais.",
+    "C": "Constitui o escopo da defensoria pública o acesso integral à justiça, o que se traduz na elevação do indivíduo analfabeto e semianalfabeto à condição de cidadão.",
+    "D": "Como em todos os países em desenvolvimento, a população brasileira não tem acesso à informação.",
+    "E": "Regimes democráticos de governo estorvam condutas denotadoras de coação e de preconceito."
+   },
+   "gabarito": "E",
+   "explicacao": "O texto diz que a democracia é a melhor forma de governo 'visto que impede atos de violência e de intolerância'. A opção E diz o mesmo com outras palavras: 'estorvam' = impedem, 'coação' = violência, 'preconceito' = intolerância. A opção A contraria o texto, que diz que 'pouco, ou nada, valem direitos formalmente reconhecidos'. A opção D generaliza indevidamente ('todos os países', 'não tem acesso'). A opção C distorce o papel da defensoria, que é dar aos necessitados consciência de seus direitos para que 'se vejam' como cidadãos, e não elevá-los à cidadania."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-2",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Identificar a proposta de reescrita que preserva a correção gramatical e o sentido do texto",
+   "enunciado": "Considerando que as opções a seguir apresentam propostas de reescrita dos trechos do texto indicados entre aspas, assinale a opção que, além de estar gramaticalmente correta, mantém o sentido original do texto.",
+   "alternativas": {
+    "A": "“Apesar das (...) de governo” (R.10-13): O regime democrático de governo sempre foi considerado o mais adequado, não obstante as disparidades conceituais, doutrinárias e de teses.",
+    "B": "“Cumpre acrescentar (...) instituições democráticas” (R.14-17): Convém acrescentar que se evidencia claramente a imprescindibilidade de aprimoramento das instituições democráticas no confronto com a difícil busca da inclusão social.",
+    "C": "“A despeito (...) em desenvolvimento” (R.1-4): Em face à exaltação dos avanços econômicos do Brasil, este é ainda um país em desenvolvimento.",
+    "D": "“com significativa (...) vida digna” (R.6-8): mais de 50% da população brasileira nunca teve acesso a bons índices de qualidade de vida, saúde e educação, o que equivale a dizer que nunca fizeram jus a uma vida digna.",
+    "E": "“Ressalte-se (...) termo democracia” (R.9-10): Destaque-se a divergência doutrinária no que pertine ao conceito de democracia."
+   },
+   "gabarito": "B",
+   "explicacao": "A opção B reproduz o original com sinônimos adequados: 'cumpre acrescentar' = 'convém acrescentar', 'emerge cristalina a necessidade' = 'evidencia-se claramente a imprescindibilidade', 'no enfrentamento do desafio' = 'no confronto com a difícil busca'. A opção A acrescenta 'sempre', ideia que o texto não traz. A opção C usa 'em face à' (a regência é 'em face de') e troca a concessão de 'a despeito de' por uma circunstância. A opção D inventa o dado 'mais de 50%'. A opção E usa 'pertine', emprego condenado de 'pertinir' (que significa 'tinir') no lugar de 'concerne'."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-3",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Identificar a função sintática de um termo ou trecho do texto",
+   "enunciado": "A respeito de aspectos sintáticos do texto, assinale a opção correta.",
+   "alternativas": {
+    "A": "O pronome “lhe” (R.23) faz referência a “defensoria pública” (R.19).",
+    "B": "O termo “direitos formalmente reconhecidos” (R.25) exerce função de complemento de ambas as formas verbais “valem” (R.24) e “concretizem” (R.25).",
+    "C": "A forma verbal “compreende” (R.27) concorda com o respectivo sujeito: “um conjunto de atividades extrajudiciais e de informação” (R.27-28).",
+    "D": "Na linha 16, o deslocamento do vocábulo “cristalina” para imediatamente depois de “necessidade” não interfere no sentido nem na estrutura sintática do trecho.",
+    "E": "Na linha 18, o vocábulo “que” retoma “linha de pensamento” e pode, juntamente com a preposição que o antecede e sem prejuízo gramatical ou de sentido para o texto, receber artigo definido masculino e ser reescrito da seguinte forma: no qual."
+   },
+   "gabarito": "A",
+   "explicacao": "Em 'cabe-lhe não só a assistência judiciária', o 'lhe' retoma 'a defensoria pública', a quem cabe a tarefa (A). Em B, 'direitos formalmente reconhecidos' é sujeito de 'valem' e de 'concretizem', não complemento. Em C, o sujeito de 'compreende' é 'Aquilo de que se precisa'; 'um conjunto de atividades' é objeto. Em D, 'cristalina' é predicativo do sujeito ('emerge cristalina a necessidade'); depois de 'necessidade', viraria adjunto adnominal e mudaria a estrutura. Em E, 'em que' retoma 'linha', palavra feminina, e equivaleria a 'na qual', não a 'no qual'."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-4",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Identificar a afirmação correta sobre o emprego da pontuação em trechos do texto",
+   "enunciado": "Quanto à pontuação empregada no texto, assinale a opção correta.",
+   "alternativas": {
+    "A": "A supressão da vírgula logo após “pública” (R.19) manteria a correção gramatical e o sentido original do texto.",
+    "B": "As vírgulas que isolam o segmento “ou nada” (R.24) são obrigatórias.",
+    "C": "O emprego de vírgula logo após o vocábulo “Brasil” (R.3) manteria a correção gramatical do texto.",
+    "D": "Caso se desejasse intensificar a ênfase ao que se destaca no texto, seria correto empregar vírgula logo após o termo “Ressalte-se” (R.9).",
+    "E": "A vírgula empregada logo após o vocábulo “que” (R.15) é obrigatória."
+   },
+   "gabarito": "E",
+   "explicacao": "Em 'Cumpre acrescentar que, no enfrentamento do desafio de inclusão social, emerge...', o adjunto adverbial está intercalado entre a conjunção e a oração. A vírgula de abertura forma par com a de fechamento após 'social' e, mantida esta, é obrigatória (E). Suprimir a vírgula após 'pública' (A) desfaria o par que isola o aposto 'erigida na CF...'. As vírgulas de 'pouco, ou nada, valem' (B) são facultativas. Vírgula após 'Brasil' (C) separaria sujeito e verbo, e após 'Ressalte-se' (D) separaria o verbo de sua oração subjetiva."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-5",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação fiel ao texto entre as alternativas",
+   "enunciado": "Com relação às ideias e à estrutura do texto, assinale a opção correta.",
+   "alternativas": {
+    "A": "O texto, por defender uma tese — a de que a cidadania só pode ser exercida de forma plena quando os indivíduos têm conhecimento de seus direitos e deveres —, é predominantemente dissertativo-argumentativo.",
+    "B": "Não exercer os direitos que se tem por desconhecê-los é bastante grave, segundo o texto, porque esse é um caso muito difícil de ser resolvido.",
+    "C": "De acordo com o texto, a parcela da população brasileira que não exerce seus direitos não tem acesso à defensoria pública.",
+    "D": "De acordo com o texto, justiça e Poder Judiciário são matérias complementares.",
+    "E": "O texto é imparcial com relação ao tema tratado, limitando-se a descrever os conceitos de direito e justiça; é, por isso, essencialmente descritivo."
+   },
+   "gabarito": "A",
+   "explicacao": "O texto defende que 'não se pode exercer [...] um direito de que não se sabe titular' e que cabe à defensoria acabar com essa ignorância. É uma tese sustentada com argumentos, o que o torna predominantemente dissertativo-argumentativo (A). B inventa a causa da gravidade, C atribui ao texto algo que ele não diz sobre o acesso à defensoria, D distorce a relação entre justiça e Judiciário (o texto diz que justiça não se reduz ao acesso ao Judiciário) e E contraria o caráter opinativo do texto."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-6",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Identificar o sentido de uma palavra no contexto",
+   "enunciado": "Com relação ao vocabulário e à estrutura gramatical do texto, assinale a opção correta.",
+   "alternativas": {
+    "A": "O trecho “pacífica ou contenciosamente” (R.9) apresenta ideias opostas.",
+    "B": "O vocábulo desigualdades pode substituir “mazelas” (R.13) no texto, mantendo seu sentido original e sua correção gramatical.",
+    "C": "Na linha 1, a palavra “ideal” é um adjetivo que caracteriza “direito”.",
+    "D": "Na linha 7, a expressão “o qual” retoma “acesso ao Poder Judiciário”.",
+    "E": "O pronome “a” em “não a promove sozinho” (R.8) retoma a expressão “verdadeira cidadania” (R.4)."
+   },
+   "gabarito": "A",
+   "explicacao": "'Pacífica ou contenciosamente' opõe o exercício do direito sem litígio ao exercício por meio de disputa judicial: são ideias opostas (A). 'Mazelas' (males, chagas) não equivale a 'desigualdades' (B). Em 'é o ideal', 'ideal' é substantivo com função de predicativo, não adjetivo de 'direito' (C). 'O qual' retoma 'Poder Judiciário' (D), e o pronome 'a' em 'não a promove' retoma 'Justiça' (E)."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-7",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação fiel ao texto entre as alternativas",
+   "enunciado": "Assinale a opção correta de acordo com as ideias apresentadas no texto.",
+   "alternativas": {
+    "A": "A escolha de representantes no sistema de governo democrático garante o atendimento às necessidades de toda a população.",
+    "B": "O “lado sombrio” (R.27) do governo democrático é assim denominado porque, nesse regime, os interesses dos cidadãos podem estar sob a responsabilidade de indivíduos detentores de poder excepcional.",
+    "C": "Da argumentação do texto, conclui-se que a realização de eleições periódicas garante que os representantes escolhidos cumpram os compromissos assumidos com os seus representados.",
+    "D": "Nos dias de hoje, fatores como contingente populacional e extensão territorial não obstam a participação direta dos cidadãos nas decisões governamentais.",
+    "E": "A democracia representativa derivou da negligência de certos grupos da sociedade nas decisões do Estado."
+   },
+   "gabarito": "B",
+   "explicacao": "Segundo a citação de Robert Dahl, o 'lado sombrio' está em que os cidadãos muitas vezes 'delegam imensa autoridade arbitrária para decisões de importância extraordinária'. Ou seja, seus interesses ficam nas mãos de representantes com poder excepcional (B). A e C trocam 'nem sempre' e 'certo compromisso' por garantia plena. D contraria o texto, que aponta população e território como fatores que inviabilizam a participação direta. E inventa a origem da representação, que o texto atribui à impossibilidade de reunir todos os envolvidos."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-8",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Identificar a função de um sinal de pontuação em trecho do texto",
+   "enunciado": "Com relação à estrutura do texto e ao vocabulário nele empregado, assinale a opção correta.",
+   "alternativas": {
+    "A": "A palavra indivíduos está implícita logo após o vocábulo “alguns” no trecho “ficando alguns alijados do processo decisório” (R.23-24).",
+    "B": "A substituição de “sobre” (R.34) por sob alteraria o sentido original do texto, mas manteria sua coerência e sua correção gramatical.",
+    "C": "O trecho entre travessões nas linhas 12 e 13 explica a expressão “todos os envolvidos” (R.11-12).",
+    "D": "O vocábulo “recorde” (R.14) também poderia ser corretamente grafado com acento — récorde.",
+    "E": "A substituição de “composta de” (R.17) por constituída de acarretaria prejuízo de sentido ao texto."
+   },
+   "gabarito": "C",
+   "explicacao": "Os travessões isolam 'aqueles que, de alguma forma, sentem os reflexos das decisões tomadas', que explica quem são 'todos os envolvidos' (C). Em A, o termo implícito após 'alguns' é 'interesses', não 'indivíduos'. Em B, 'alicerçada sob o pilar' tornaria a frase incoerente. Em D, 'recorde' é paroxítona e não leva acento ('récorde' é forma não abonada). Em E, 'composta de' e 'constituída de' são equivalentes."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-9",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Identificar a afirmação correta sobre a concordância verbal e nominal em trechos do texto",
+   "enunciado": "Considerando as estruturas do texto, assinale a opção correta no que diz respeito à concordância.",
+   "alternativas": {
+    "A": "A alteração de “sejam garantidas” (R.25) para seja garantido não interfere na correção gramatical do período.",
+    "B": "As formas verbais “garantem” (R.31) e “obrigam” (R.32) concordam com “eleições periódicas” (R.31).",
+    "C": "A inserção da forma verbal manterem no lugar de “manter”, em “manter um olho na opinião do povo” (R.33), acarretaria prejuízo sintático ao texto.",
+    "D": "A oração existia alguns fatores inviabilizadores parafraseia de modo gramaticalmente correto o trecho “alguns fatores se apresentaram como inviabilizadores” (R.7-8).",
+    "E": "Ainda que o vocábulo “necessidade” (R.15) estivesse flexionado no plural, a forma verbal “identificou” (R.14) deveria permanecer no singular."
+   },
+   "gabarito": "B",
+   "explicacao": "Em 'as eleições periódicas garantem certo compromisso [...], obrigam as elites...', os dois verbos têm o mesmo sujeito, 'eleições periódicas' (B). Em A, o sujeito de 'sejam garantidas' é 'as possibilidades', e o singular masculino seria erro. Em C, o infinitivo com sujeito próprio ('as elites') admite a flexão 'manterem'. Em D, 'existir' é pessoal e exigiria 'existiam'. Em E, 'identificou-se' está na voz passiva sintética: com 'necessidades' o verbo iria para o plural ('identificaram-se')."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-10",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar afirmação sobre os atributos da linguagem da redação oficial (clareza, concisão, formalidade, impessoalidade, norma padrão) segundo o MRPR",
+   "enunciado": "Considerando as normas de redação oficial, assinale a opção correta.",
+   "alternativas": {
+    "A": "Todos os expedientes oficiais devem seguir a mesma diagramação.",
+    "B": "O uso do padrão culto da língua deve ser evitado nas redações oficiais, pois dificulta o entendimento dos textos por parte da população em geral.",
+    "C": "A redação de um documento oficial deve visar primordialmente o entendimento da mensagem pelo seu remetente, para quem, de fato, ela é importante.",
+    "D": "O registro de impressões pessoais nas comunicações oficiais não deve ocorrer, ainda que o expediente apresente signatário e destinatário identificados nominalmente.",
+    "E": "Como forma de uniformizar as comunicações oficiais, emprega-se o mesmo vocativo em todas elas, independentemente de seu destinatário."
+   },
+   "gabarito": "D",
+   "explicacao": "A impessoalidade da redação oficial exclui impressões individuais de quem comunica. Mesmo com signatário e destinatário identificados, o documento fala em nome do serviço público (D). A diagramação varia conforme o expediente (A); o padrão culto é obrigatório (B); a mensagem deve ser compreendida pelo destinatário, não pelo remetente (C); e o vocativo varia conforme a autoridade destinatária (E)."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-12",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "Assinale a opção correta a respeito da edição de textos, planilhas e apresentações em ambiente Linux.",
+   "alternativas": {
+    "A": "Um arquivo editado pelo BROffice em formato nativo pode ser aberto por qualquer outro aplicativo do mercado, pois ele foi feito para ser aberto e compatível com todos os ambientes, no entanto o contrário não é verdadeiro.",
+    "B": "O Calc é uma ferramenta útil na construção de fórmulas matemáticas para cálculo, possui as mesmas funcionalidades do Excel da Microsoft, mas possui sintaxe de fórmulas diferente das utilizadas por este.",
+    "C": "O BROffice é uma suíte de aplicativos que possui versões específicas para Linux e para Windows; no entanto, para executá-lo no Windows, é necessário fazer logoff e acessar o Linux para utilizá-lo.",
+    "D": "No Impress, é possível criar uma nova apresentação de slides e salvá-la no formato padrão nativo de arquivos para esse aplicativo.",
+    "E": "Atualmente, o formato padrão dos arquivos do Writer é o SXW, em substituição ao ODT, que apresentava diversas limitações de compatibilidade."
+   },
+   "gabarito": "D",
+   "explicacao": "O Impress cria apresentações e as salva em seu formato nativo (ODP, do padrão OpenDocument) (D). Em A, nem todo aplicativo abre o formato nativo, e o BrOffice também abre arquivos de outras suítes. Em B, o Calc não tem funcionalidades idênticas às do Excel, e a sintaxe das fórmulas é em geral semelhante. Em C, há versão nativa para Windows, sem necessidade de acessar o Linux. Em E, houve o inverso: o ODT substituiu o antigo SXW."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-14",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "Com relação aos aplicativos para edição de textos, planilhas e apresentações em ambiente Windows, assinale a opção correta.",
+   "alternativas": {
+    "A": "No modo de apresentação de slides do MSPowerPoint, que pode ser acionado por meio da tecla � ou do botão , é possível visualizar os slides de uma apresentação em conjuntos de quatro slides por tela.",
+    "B": "Ao se inserir em um documento do Word um índice analítico, é necessário que todas as entradas do índice estejam marcadas por meio de um estilo específico.",
+    "C": "O comando Fórmula de uma tabela do Word permite acionar o Excel para que possa ser incluída, dentro do documento, uma tabela do Excel com campos pré-formatados para cálculos numéricos.",
+    "D": "A extensão de arquivos .DOCX do Windows é uma alternativa para que sejam salvos textos que possam ser abertos em outros ambientes operacionais, como o Linux, por exemplo.",
+    "E": "No Word, pode-se inserir uma quebra de página após a última linha digitada teclando-se simultaneamente � e �."
+   },
+   "gabarito": "B",
+   "explicacao": "Para o Word gerar automaticamente o índice analítico (sumário), as entradas precisam estar marcadas por estilos de título (Título 1, Título 2 etc.) ou marcação equivalente (B). Em A, o modo de apresentação (F5) mostra um slide por tela; ver vários slides é próprio do classificador de slides. Em C, o comando Fórmula calcula dentro da própria tabela do Word, sem acionar o Excel. Em D, o .DOCX é o formato nativo do Word, não uma alternativa voltada a outros sistemas. Em E, a quebra de página é Ctrl+Enter, não Ctrl+Page Down."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-15",
+   "materia_topico": "Tecnologia da Informação > Redes e internet",
+   "molde": "Julgar conceito ou funcionamento de protocolo, serviço ou equipamento de redes e internet",
+   "enunciado": "Assinale a opção correta a respeito de conceitos básicos, ferramentas, aplicativos e procedimentos de Internet.",
+   "alternativas": {
+    "A": "Usando a ferramenta Telnet, pode-se verificar se uma máquina está ou não no ar, e até mesmo obter o endereço IP dessa máquina.",
+    "B": "O uso do modelo OSI permite uma melhor interconexão entre os diversos protocolos de redes, que são estruturados em sete camadas, divididas em três grupos: entrada, processamento e saída.",
+    "C": "O correio eletrônico é um serviço de troca de mensagens de texto, que podem conter arquivo anexado. Esse serviço utiliza um protocolo específico denominado FTP.",
+    "D": "Um modem ADSL é um equipamento que permite que uma linha telefônica seja compartilhada simultaneamente por tráfego analógico de voz e outro digital de dados.",
+    "E": "Se a conta de e-mail está localizada em um servidor do tipo Exchange Server, quando o usuário acessar as suas mensagens, elas são automaticamente baixadas para a máquina usada pelo usuário para fazer o acesso à conta, não ficando cópia das mensagens acessadas nos servidor."
+   },
+   "gabarito": "D",
+   "explicacao": "A tecnologia ADSL usa faixas de frequência distintas na linha telefônica, o que permite tráfego de voz analógico e de dados digital ao mesmo tempo (D). O Telnet serve para acesso remoto a terminal, e o 'ping' é que verifica se a máquina responde (A). O modelo OSI tem sete camadas, sem divisão em 'entrada, processamento e saída' (B). O correio eletrônico usa SMTP, POP e IMAP, não FTP (C). O Exchange mantém as mensagens no servidor (E)."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-19",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Identificar garantias e prerrogativas dos membros da carreira previstas na lei orgânica do órgão",
+   "enunciado": "As prerrogativas e garantias deferidas aos defensores públicos (DPs) da União incluem",
+   "alternativas": {
+    "A": "a inamovibilidade, salvo se apenados com remoção compulsória.",
+    "B": "o direito de recolhimento a prisão especial ou a sala de Estado Maior, mesmo após sentença condenatória transitada em julgado.",
+    "C": "a autoridade para requisitar força policial para assegurar a incolumidade física dos membros da DPU, quando estes se encontrarem ameaçados em razão do desempenho de suas atribuições institucionais.",
+    "D": "o poder para determinar correições extraordinárias.",
+    "E": "a autoridade para convocar o Conselho Superior da DPU."
+   },
+   "gabarito": "A",
+   "explicacao": "A LC 80/1994 assegura aos membros da DPU a inamovibilidade, ressalvada a remoção compulsória aplicada como sanção, na forma da própria lei (A). A prisão especial ou sala de Estado-Maior vale até o trânsito em julgado; depois, o defensor fica em dependência separada no estabelecimento prisional (B). Requisitar força policial para proteger membros ameaçados, determinar correições extraordinárias e convocar o Conselho Superior (C, D, E) são atribuições do Defensor Público-Geral, não prerrogativas de cada defensor."
+  },
+  {
+   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-21",
+   "materia_topico": "Direito Constitucional > Princípios fundamentais",
+   "molde": "Julgar afirmação sobre conceito, classificação, hierarquia ou interpretação das normas constitucionais",
+   "enunciado": "Com relação à classificação das normas constitucionais, assinale a opção correta.",
+   "alternativas": {
+    "A": "A eficácia da norma contida pode ser restringida ou suspensa pela incidência de outras normas constitucionais, a exemplo da liberdade de reunião, que, mesmo consagrada no art. 5.º da Constituição Federal de 1988 (CF), está sujeita a restrição ou suspensão em períodos de estado de defesa ou de sítio.",
+    "B": "Muitas vezes, uma regra prevista na Constituição utiliza expressões como nos termos da lei e na forma da lei, evidenciando não ter aplicabilidade imediata. São as chamadas normas constitucionais de eficácia contida.",
+    "C": "Normas constitucionais de eficácia limitada são aquelas por meio das quais o legislador constituinte regulou suficientemente os interesses relativos a determinada matéria, mas deixou margem à atuação restritiva por parte da competência discricionária do poder público, nos termos em que a lei estabelecer ou nos termos dos conceitos gerais por ele enunciados.",
+    "D": "As normas constitucionais de eficácia plena são completas, não necessitando de qualquer outra disciplina legislativa para terem total aplicabilidade. Entre elas, encontram-se, por exemplo, as declaratórias de princípios organizativos (ou orgânicos), que contêm esquemas gerais e iniciais de estruturação de instituições, órgãos ou entidades.",
+    "E": "Normas constitucionais de eficácia contida têm aplicação direta e imediata, mas possivelmente não integral, pois, embora tenham condições de produzir todos os seus efeitos, podem ter sua abrangência reduzida por norma infraconstitucional. Como regra geral, elas criam órgãos ou atribuem competências aos entes federativos."
+   },
+   "gabarito": "A",
+   "explicacao": "A norma de eficácia contida tem aplicabilidade imediata, mas pode ser restringida por lei ou por outras normas constitucionais. É o caso da liberdade de reunião, que pode ser restringida no estado de defesa e no de sítio (A). Expressões como 'nos termos da lei' sem aplicabilidade imediata indicam eficácia limitada, não contida (B). C dá à eficácia limitada a definição da contida. As normas de princípio institutivo ou organizativo são de eficácia limitada (D). Criar órgãos e atribuir competências é típico das normas de eficácia plena (E)."
+  },
+  {
+   "id": "CEB-ANT_FINEP2009-FINEP09_012_12-49",
+   "materia_topico": "Desenvolvimento e Crescimento > Inovação e mudança tecnológica",
+   "molde": "Identificar diretrizes, prioridades ou linhas de ação de plano ou política nacional de ciência, tecnologia e inovação",
+   "enunciado": "No Plano de Ação 2007-2010, algumas linhas de ação estão claramente explicadas, enquanto outras estão subentendidas ou são implícitas. Acerca desse assunto, assinale a opção correta.",
+   "alternativas": {
+    "A": "Ciência e tecnologia para inclusão social encontram-se explícitas nos objetivos do referido plano de ação.",
+    "B": "Inovação é tratada como uma categoria incluída nas atividades de extensão tecnológica.",
+    "C": "Biotecnologia, nanotecnologia e tecnologia da informação são áreas explicitadas entre as principais linhas de ação para o período.",
+    "D": "Energia nuclear está implícita no desenvolvimento das tecnologia de defesa.",
+    "E": "O desenvolvimento sustentável da Amazônia é a única linha de ação orientada à redução das desigualdades regionais."
+   },
+   "gabarito": "C",
+   "explicacao": "O Plano de Ação 2007-2010 de C,T&I do MCT lista explicitamente, entre as áreas estratégicas de P,D&I, as tecnologias da informação e comunicação, a biotecnologia e a nanotecnologia (C). A inovação nas empresas é prioridade própria do plano, não uma subcategoria da extensão tecnológica (B). O programa nuclear é linha explícita, não implícita na defesa (D), e a redução das desigualdades regionais inclui também o semiárido, além da Amazônia (E)."
+  },
+  {
+   "id": "CEB-ANT_FINEP2009-FINEP09_012_12-50",
+   "materia_topico": "Raciocínio Lógico e Matemática > Porcentagem, razão e proporção",
+   "molde": "Calcular razões e porcentagens a partir de dados numéricos de um texto e julgar proporções derivadas",
+   "enunciado": "Em outubro de 2008, foi divulgada pela FINEP a lista dos projetos selecionados na Chamada Pública de Subvenção Econômica à Inovação, submetidos ao edital daquele ano. Ao todo, foram 2.664 projetos inscritos, dos quais 825 foram pré-selecionados e, finalmente, 209 foram apoiados com recursos não reembolsáveis, no total de R$ 450 milhões. Desse valor, 70% foram destinados a micro e pequenas empresas com faturamento de até R$ 10,5 milhões. Internet: <www.finep.gov.br> (com adaptações). A partir do texto acima, é correto inferir que, em 2008, de cada",
+   "alternativas": {
+    "A": "25 projetos inscritos, menos de 5 foram pré- selecionados.",
+    "B": "20 projetos pré-selecionados, mais de 4 receberam recursos não reembolsáveis.",
+    "C": "10 projetos submetidos ao edital, mais de 2 receberam recursos não reembolsáveis.",
+    "D": "R$ 10 milhões dos recursos não reembolsáveis, menos da metade foram destinados a micro e pequenas empresas com faturamento de até R$ 10,5 milhões.",
+    "E": "20% dos recursos não reembolsáveis, mais de R$ 70 milhões foram destinados a micro e pequenas empresas com faturamento de até R$ 10,5 milhões."
+   },
+   "gabarito": "B",
+   "explicacao": "Dos 825 pré-selecionados, 209 foram apoiados: 209/825 ≈ 0,253, ou seja, cerca de 5,07 em cada 20, mais de 4 (B). Nas demais: pré-selecionados/inscritos = 825/2.664 ≈ 31%, cerca de 7,7 em 25, não menos de 5 (A); apoiados/inscritos ≈ 7,8%, cerca de 0,8 em 10, não mais de 2 (C); 70% de R$ 10 milhões são R$ 7 milhões, mais da metade (D); 20% de R$ 450 milhões são R$ 90 milhões, dos quais 70% dão R$ 63 milhões, menos de R$ 70 milhões (E)."
+  },
+  {
+   "id": "CEB-ANT_FUB2009-FUB_009_9-78",
+   "materia_topico": "Economia Brasileira > Milagre econômico e II PND",
+   "molde": "Julgar afirmação sobre as políticas econômicas e os resultados de um período da história econômica brasileira",
+   "enunciado": "Durante o período conhecido como milagre econômico, tanto as minidesvalorizações cambiais como incentivos fiscais contribuíram para o elevado crescimento das exportações, que caracterizou esse período.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A partir de 1968, o governo adotou a política de minidesvalorizações cambiais, que evitava a sobrevalorização do câmbio sem desvalorizações bruscas. Ao mesmo tempo, concedeu incentivos fiscais e creditícios às exportações, sobretudo de manufaturados. Com a expansão do comércio mundial, essas medidas contribuíram para o forte crescimento e a diversificação das exportações no milagre econômico."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-22",
+   "materia_topico": "Direito Constitucional > Processo legislativo",
+   "molde": "Julgar limites e rito do poder de reforma constitucional (cláusulas pétreas, iniciativa, votação e promulgação de emendas)",
+   "enunciado": "Diferentemente do § 3.º, o § 1.º do artigo em apreço é uma cláusula pétrea.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "As cláusulas pétreas são as do art. 60, § 4º: forma federativa de Estado; voto direto, secreto, universal e periódico; separação dos Poderes; e direitos e garantias individuais. A prioridade à pesquisa científica básica (§ 1º do art. 218) não se enquadra em nenhuma delas, assim como o § 3º. Os dois parágrafos podem ser alterados por emenda."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-23",
+   "materia_topico": "Direito Constitucional > Processo legislativo",
+   "molde": "Julgar a espécie normativa (lei ordinária ou complementar) exigida pela Constituição para disciplinar uma matéria",
+   "enunciado": "Os estímulos previstos no § 4.º do artigo em questão deverão ser criados por leis complementares.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A lei complementar só é exigida quando a Constituição a menciona expressamente. Quando o texto diz apenas 'a lei', como no § 4º do art. 218 ('A lei apoiará e estimulará as empresas...'), a matéria é de lei ordinária."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-24",
+   "materia_topico": "Direito Constitucional > Processo legislativo",
+   "molde": "Julgar limites e rito do poder de reforma constitucional (cláusulas pétreas, iniciativa, votação e promulgação de emendas)",
+   "enunciado": "Caso o Congresso Nacional aprovasse uma proposta de emenda à Constituição excluindo do texto constitucional o § 4.º do referido artigo, essa proposta deveria, conforme previsão constante da própria CF, ser enviada à sanção da presidenta da República.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A proposta de emenda é discutida e votada em cada Casa do Congresso, em dois turnos, com aprovação por três quintos dos votos. Aprovada, é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal (art. 60, § 3º). Não há sanção nem veto do Presidente da República."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-25",
+   "materia_topico": "Direito Constitucional > Princípios fundamentais",
+   "molde": "Julgar se determinado conteúdo constitucional integra os princípios fundamentais (arts. 1º a 4º da Constituição)",
+   "enunciado": "Apesar de estar prevista no texto constitucional, a promoção do desenvolvimento científico e tecnológico não pode ser considerada um princípio fundamental.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os princípios fundamentais estão no Título I da Constituição (arts. 1º a 4º): fundamentos, separação dos Poderes, objetivos fundamentais e princípios das relações internacionais. A promoção do desenvolvimento científico e tecnológico está no art. 218, no Título VIII (Ordem Social). É norma constitucional, mas não princípio fundamental nesse sentido técnico."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-47",
+   "materia_topico": "Administração Pública e Gestão > Comportamento organizacional",
+   "molde": "Julgar as características, os autores ou a cronologia das escolas e abordagens da teoria geral da administração",
+   "enunciado": "Com o advento da abordagem sistêmica, que priorizou aspectos formais de autoridade e hierarquia, surgiu a preocupação com a racionalidade das leis. Tal abordagem pressupõe a existência de um sistema dinâmico, com processos que interligam seus componentes, transformando-os em saídas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A ênfase em autoridade formal, hierarquia e racionalidade das normas é própria das abordagens clássica e burocrática (Fayol, Weber), não da sistêmica. A abordagem sistêmica vê a organização como sistema aberto, que troca com o ambiente e transforma entradas em saídas por processos inter-relacionados. O item atribui a ela as características de outra escola."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P01_01-61",
+   "materia_topico": "Administração Pública e Gestão > Comportamento organizacional",
+   "molde": "Julgar a autoria e o conteúdo de teorias motivacionais (Maslow, Herzberg, McClelland, expectância)",
+   "enunciado": "O psicólogo Abraham Maslow é autor da teoria que pressupõe a existência de três necessidades específicas, dispostas de maneira separada, sem hierarquização, quais sejam: realização, filiação e poder.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A teoria das três necessidades adquiridas (realização, afiliação e poder), sem hierarquia entre elas, é de David McClelland. Maslow propôs a hierarquia de necessidades em cinco níveis (fisiológicas, segurança, sociais, estima e autorrealização), justamente baseada na ideia de hierarquização. O item troca os autores."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P02_04-21",
+   "materia_topico": "Direito Constitucional > Processo legislativo",
+   "molde": "Julgar limites e rito do poder de reforma constitucional (cláusulas pétreas, iniciativa, votação e promulgação de emendas)",
+   "enunciado": "Diferentemente do § 3.º, o § 1.º do artigo em apreço é uma cláusula pétrea.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "As cláusulas pétreas são as do art. 60, § 4º: forma federativa de Estado; voto direto, secreto, universal e periódico; separação dos Poderes; e direitos e garantias individuais. A prioridade à pesquisa científica básica (§ 1º do art. 218) não se enquadra em nenhuma delas, assim como o § 3º. Os dois parágrafos podem ser alterados por emenda."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P02_04-22",
+   "materia_topico": "Direito Constitucional > Processo legislativo",
+   "molde": "Julgar a espécie normativa (lei ordinária ou complementar) exigida pela Constituição para disciplinar uma matéria",
+   "enunciado": "Os estímulos previstos no § 4.º do artigo em questão deverão ser criados por leis complementares.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A lei complementar só é exigida quando a Constituição a menciona expressamente. Quando o texto diz apenas 'a lei', como no § 4º do art. 218 ('A lei apoiará e estimulará as empresas...'), a matéria é de lei ordinária."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P02_04-23",
+   "materia_topico": "Direito Constitucional > Processo legislativo",
+   "molde": "Julgar limites e rito do poder de reforma constitucional (cláusulas pétreas, iniciativa, votação e promulgação de emendas)",
+   "enunciado": "Caso o Congresso Nacional aprovasse uma proposta de emenda à Constituição excluindo do texto constitucional o § 4.º do referido artigo, essa proposta deveria, conforme previsão constante da própria CF, ser enviada à sanção da presidenta da República.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A proposta de emenda é discutida e votada em cada Casa do Congresso, em dois turnos, com aprovação por três quintos dos votos. Aprovada, é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal (art. 60, § 3º). Não há sanção nem veto do Presidente da República."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P02_04-24",
+   "materia_topico": "Direito Constitucional > Princípios fundamentais",
+   "molde": "Julgar se determinado conteúdo constitucional integra os princípios fundamentais (arts. 1º a 4º da Constituição)",
+   "enunciado": "Apesar de estar prevista no texto constitucional, a promoção do desenvolvimento científico e tecnológico não pode ser considerada um princípio fundamental.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os princípios fundamentais estão no Título I da Constituição (arts. 1º a 4º): fundamentos, separação dos Poderes, objetivos fundamentais e princípios das relações internacionais. A promoção do desenvolvimento científico e tecnológico está no art. 218, no Título VIII (Ordem Social). É norma constitucional, mas não princípio fundamental nesse sentido técnico."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P02_04-47",
+   "materia_topico": "Administração Pública e Gestão > Comportamento organizacional",
+   "molde": "Julgar as características, os autores ou a cronologia das escolas e abordagens da teoria geral da administração",
+   "enunciado": "Com o advento da abordagem sistêmica, que priorizou aspectos formais de autoridade e hierarquia, surgiu a preocupação com a racionalidade das leis. Tal abordagem pressupõe a existência de um sistema dinâmico, com processos que interligam seus componentes, transformando-os em saídas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A ênfase em autoridade formal, hierarquia e racionalidade das normas é própria das abordagens clássica e burocrática (Fayol, Weber), não da sistêmica. A abordagem sistêmica vê a organização como sistema aberto, que troca com o ambiente e transforma entradas em saídas por processos inter-relacionados. O item atribui a ela as características de outra escola."
+  },
+  {
+   "id": "CEB-ANT_MCTI_12-MCTI12_P02_04-61",
+   "materia_topico": "Administração Pública e Gestão > Comportamento organizacional",
+   "molde": "Julgar a autoria e o conteúdo de teorias motivacionais (Maslow, Herzberg, McClelland, expectância)",
+   "enunciado": "O psicólogo Abraham Maslow é autor da teoria que pressupõe a existência de três necessidades específicas, dispostas de maneira separada, sem hierarquização, quais sejam: realização, filiação e poder.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A teoria das três necessidades adquiridas (realização, afiliação e poder), sem hierarquia entre elas, é de David McClelland. Maslow propôs a hierarquia de necessidades em cinco níveis (fisiológicas, segurança, sociais, estima e autorrealização), justamente baseada na ideia de hierarquização. O item troca os autores."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_003_05-117",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar competência ou atribuição prevista na lei de criação do órgão ou agência",
+   "enunciado": "O Conselho Nacional de Educação (CNE) exerce função recursal em matéria de autorização para credenciamento e recredenciamento.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na regulação da educação superior, cabe ao Conselho Nacional de Educação, por sua Câmara de Educação Superior, deliberar sobre credenciamento e recredenciamento de instituições e julgar recursos contra decisões das secretarias do MEC nos processos regulatórios. Por isso a banca considerou correto que o CNE exerce função recursal nessa matéria."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-1",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se uma palavra do texto tem o sentido indicado no item",
+   "enunciado": "O termo “prescindir”, no primeiro período do texto, tem acepção de abster-se, abdicar.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Nenhuma ação educativa pode prescindir de uma reflexão sobre o homem', 'prescindir de' significa dispensar, passar sem, abster-se de, renunciar a. O sentido de 'abster-se, abdicar' atribuído no item é compatível: nenhuma ação educativa pode abrir mão dessa reflexão."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-2",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "No último período do texto, o pronome relativo preposicionado “na qual” completa o sentido de “intervir” e retoma o termo “sua realidade”.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em '...compromisso com sua realidade, da qual [...] não deve ser simples espectador, mas na qual deve intervir cada vez mais', o verbo 'intervir' rege a preposição 'em' (intervir em algo). Por isso o relativo vem preposicionado: 'na qual' funciona como complemento de 'intervir' e retoma 'sua realidade'."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-3",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a substituição do verbo haver impessoal por verbo pessoal mantém a concordância e a correção",
+   "enunciado": "No segundo período do texto, a forma verbal “há”, em suas duas ocorrências (R.3 e 4), tem sentido de existir e poderia ser substituída por existe, sem prejuízo da correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Não há educação [...] e não há homens isolados', 'haver' significa existir e é impessoal, ficando no singular. 'Existir' é pessoal e concorda com o sujeito: 'não existe educação', mas 'não existem homens isolados'. Trocar as duas ocorrências por 'existe' geraria erro de concordância na segunda."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-4",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a substituição de um sinal de pontuação por outro mantém a correção do texto",
+   "enunciado": "No primeiro parágrafo, a substituição dos travessões por parênteses (R.7 e 9) manteria a correção gramatical e o sentido original do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os travessões isolam o comentário intercalado 'algo mais que a simples preparação de quadros técnicos [...]', que explica o que se entende por instrumentação da educação. Parênteses também servem para isolar intercalações explicativas, então a troca mantém a correção e o sentido, mudando apenas o grau de destaque."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-5",
+   "materia_topico": "Língua Portuguesa > Ortografia e acentuação",
+   "molde": "Julgar o emprego das formas por que, porque, por quê e porquê em trecho do texto",
+   "enunciado": "O termo “porque” (R.19) poderia, sem prejuízo para a correção gramatical e o sentido do texto, ser substituído por por que.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'da qual, porque é sujeito, não deve ser simples espectador', 'porque' é conjunção causal (= pois, uma vez que) e se escreve junto. 'Por que' separado é preposição + pronome interrogativo ou relativo (= por qual motivo, pelo qual), o que não cabe aqui. A troca seria incorreta."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Segundo o texto, a educação deve considerar não apenas o homem, mas também o contexto em que ele vive, levando-o a refletir sobre sua realidade e atuar sobre ela na condição de sujeito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que a ação educativa exige 'uma reflexão sobre o homem e uma análise sobre suas condições culturais', pois o homem é 'situado e temporalizado'. Afirma também que ele, refletindo sobre suas condições, deve introduzir-se nelas criticamente e nelas 'intervir cada vez mais', porque 'é sujeito' e não 'simples espectador'. O item resume fielmente essas ideias."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-7",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "O termo “para” (R.8) introduz ideia de finalidade e poderia ser substituído, sem prejuízo para a correção gramatical e o sentido original do texto, por afim de.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'criado pelo Ministério da Educação para incentivar as secretarias', 'para' indica finalidade e poderia ser trocado pela locução 'a fim de', escrita separada. 'Afim', junto, é adjetivo que significa semelhante, próximo ou relacionado ('áreas afins'). A forma proposta no item é incorreta."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-8",
+   "materia_topico": "Língua Portuguesa > Semântica e significação das palavras",
+   "molde": "Julgar se a substituição de uma palavra ou expressão do texto por outra preserva a correção e a coerência",
+   "enunciado": "O termo ‘factível’ (R.18), que equivale, no texto, a algo que pode acontecer ou ser feito, poderia ser substituído por exequível, sem provocar alterações semânticas no texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'A meta [...] é factível se continuarmos com esse esforço', 'factível' significa que pode ser feito ou realizado. 'Exequível' tem o mesmo sentido (que pode ser executado), de modo que a substituição não altera o significado nem a correção."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-9",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar a justificativa apresentada para o emprego do acento grave em trecho do texto",
+   "enunciado": "Na linha 22, o emprego do acento grave em “à ampliação” justifica-se em razão de o termo “dedicados” exigir complemento regido pela preposição a e o termo “ampliação” estar precedido de artigo definido feminino.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'programas governamentais dedicados à ampliação da oferta educacional', o particípio 'dedicados' rege complemento com a preposição 'a' (dedicar-se a algo). O substantivo feminino 'ampliação', determinado, vem com o artigo 'a'. A fusão da preposição com o artigo justifica o acento grave."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-10",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Infere-se do texto que a oferta universal da educação integral é um objetivo a ser atingido no sistema público de educação por meio do Programa Mais Educação.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto informa que a meta do Plano Nacional de Educação é ter '25% dos alunos' no ensino integral e que o Programa Mais Educação incentiva estados e municípios a oferecê-lo. Não há menção a oferta universal de educação integral; inferi-la é generalização indevida."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-11",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "Mantendo-se o sentido original e a correção gramatical do texto, a expressão “é atribuído” (R.6-7) poderia ser substituída por atribuem-se.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'O aumento do número de alunos no ensino integral é atribuído ao Programa', o sujeito paciente é 'O aumento', no singular. Na voz passiva sintética, o verbo concordaria com ele: 'O aumento [...] atribui-se ao Programa'. A forma plural 'atribuem-se' cria erro de concordância."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-12",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar o emprego de pronome de tratamento, vocativo, endereçamento e fecho adequados ao destinatário de documento oficial",
+   "enunciado": "Nas comunicações endereçadas ao ministro da Educação, a forma de tratamento empregada deve ser Vossa Excelência, e o vocativo utilizado deve ser Excelentíssimo Senhor.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Ministro de Estado recebe o tratamento 'Vossa Excelência', mas o vocativo 'Excelentíssimo Senhor' é reservado aos Chefes de Poder (Presidente da República, Presidente do Congresso Nacional, Presidente do STF). Para as demais autoridades tratadas por Vossa Excelência, o vocativo é 'Senhor' seguido do cargo: 'Senhor Ministro'."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-13",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a definição e a finalidade de um tipo de documento ou ato oficial",
+   "enunciado": "O ministro da Educação, caso precise submeter projeto de ato normativo à consideração do presidente da República, deverá redigir uma exposição de motivos.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo MRPR, a exposição de motivos é o expediente dirigido ao Presidente da República ou ao Vice-Presidente por Ministro de Estado. Serve para informá-lo de determinado assunto, propor alguma medida ou submeter à sua consideração projeto de ato normativo. É exatamente o instrumento indicado no item."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-14",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a estrutura e as partes obrigatórias de um tipo de documento oficial",
+   "enunciado": "Em comunicações de mero encaminhamento de documento, só deverá haver parágrafos de desenvolvimento se o autor desejar fazer observações a respeito do documento encaminhado.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O MRPR prevê estrutura própria para comunicações de mero encaminhamento de documentos. A introdução menciona o expediente que motivou a comunicação ou informa o envio do documento. Se o autor quiser fazer comentários sobre o documento encaminhado, acrescenta parágrafos de desenvolvimento; caso contrário, eles não existem e o texto passa ao fecho."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-15",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar afirmação sobre os atributos da linguagem da redação oficial (clareza, concisão, formalidade, impessoalidade, norma padrão) segundo o MRPR",
+   "enunciado": "Caso a autoridade competente do MEC pretenda enviar aviso ao ministro de Estado da Ciência, Tecnologia e Informação, sua comunicação deverá obedecer aos princípios de impessoalidade, clareza, uniformidade, concisão e formalidade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Todo expediente oficial, inclusive o aviso, que é expedido por Ministro de Estado para autoridade de mesma hierarquia, deve observar os atributos da redação oficial previstos no MRPR. São eles impessoalidade, clareza, uniformidade, concisão, formalidade e uso do padrão culto da língua. O item aplica corretamente essa regra."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-37",
+   "materia_topico": "Direito Administrativo > Agentes públicos e Lei 8.112/1990",
+   "molde": "Julgar regra da Lei 8.745/1993 sobre contratação temporária por excepcional interesse público (hipóteses, recrutamento, prazos, vedações)",
+   "enunciado": "Na referida forma de contratação, o recrutamento de pessoal prescinde de concurso público.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A contratação temporária para necessidade de excepcional interesse público (art. 37, IX, da Constituição) é regulada no âmbito federal pela Lei 8.745/1993. O recrutamento é feito por processo seletivo simplificado, com ampla divulgação, prescindindo de concurso público. Em algumas hipóteses, como calamidade pública, a lei dispensa até o processo seletivo."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-45",
+   "materia_topico": "Direito Administrativo > Organização administrativa (direta e indireta)",
+   "molde": "Julgar regra da Lei 11.107/2005 sobre constituição, natureza, atribuições ou controle de consórcios públicos",
+   "enunciado": "Ao consórcio público — é vedado firmar convênios, contratos e acordos de qualquer natureza, receber auxílios, contribuições e subvenções sociais ou econômicas de outras entidades e órgãos do governo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A Lei 11.107/2005 diz que, para cumprir seus objetivos, o consórcio público poderá firmar convênios, contratos e acordos de qualquer natureza e receber auxílios, contribuições e subvenções sociais ou econômicas de outras entidades e órgãos do governo. O item transforma essa faculdade em vedação, por isso está errado."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-47",
+   "materia_topico": "AFO e Orçamento Público > Execução orçamentária e financeira",
+   "molde": "Julgar regra sobre a natureza, a aplicação e a prestação de contas de recursos transferidos por convênio",
+   "enunciado": "Em convênio em que haja repasse de recursos financeiros ao conveniado, os valores repassados só podem ser utilizados na realização do objeto do convênio e não perdem a natureza de dinheiro público, ficando o conveniado obrigado a prestar contas ao ente público repassador e aos órgãos de controle competente, como os tribunais de contas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No convênio há interesses comuns e mútua colaboração, e os recursos repassados ficam vinculados ao objeto pactuado. Eles não se incorporam ao patrimônio do conveniado como pagamento e continuam sendo dinheiro público. Por isso o conveniado deve prestar contas ao ente repassador e se sujeita à fiscalização dos órgãos de controle, como os tribunais de contas (art. 70, parágrafo único, da Constituição)."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-56",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de ferramenta ou recurso do sistema operacional Linux",
+   "enunciado": "Em um computador com o sistema operacional Linux, é possível criar várias contas de usuários e armazenar os dados de configuração referentes a essas contas em um único diretório — /home/users.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O Linux é multiusuário e permite criar várias contas, mas os arquivos e as configurações pessoais de cada conta ficam no diretório pessoal do respectivo usuário, em regra /home/nome_do_usuário, e não num diretório único /home/users. As informações das contas em si ficam em arquivos do sistema como /etc/passwd. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-57",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de ferramenta ou recurso do sistema operacional Windows",
+   "enunciado": "Em um computador com o sistema Windows 8, se o usuário, por meio da funcionalidade Explorador de Arquivos, tentar abrir um arquivo que já esteja aberto, ele receberá uma mensagem informando que não poderá abri-lo, pois está em execução.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O Explorador de Arquivos do Windows 8 apenas aciona o programa associado ao arquivo; ele não emite aviso de que o arquivo não pode ser aberto por já estar em execução. O que acontece depende do aplicativo: ele pode trazer a janela já aberta para a frente, abrir outra instância ou oferecer a abertura somente leitura. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-58",
+   "materia_topico": "Tecnologia da Informação > Redes e internet",
+   "molde": "Julgar a configuração ou o funcionamento de recurso de navegador de internet",
+   "enunciado": "Se a funcionalidade Proteção contra Rastreamento, do Internet Explorer 10, estiver habilitada, ela ajudará a impedir que os sítios visitados pelo usuário enviem informações de sua visita a outros provedores.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A Proteção contra Rastreamento, introduzida no Internet Explorer 9 e mantida no 10, usa listas de proteção para bloquear conteúdo de terceiros incorporado às páginas. Com isso, ajuda a impedir que os sítios visitados enviem a outros provedores informações sobre a visita do usuário. O item descreve corretamente o recurso."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-59",
+   "materia_topico": "Tecnologia da Informação > Redes e internet",
+   "molde": "Julgar a função ou a configuração de recurso de programa de correio eletrônico",
+   "enunciado": "Versões recentes do Mozilla Thunderbird permitem ao usuário configurar e personalizar esse programa, mantendo, por exemplo, características das versões anteriores. Para tanto, deve-se adotar o seguinte procedimento: clicar o menu Ajuda e, em seguida, clicar a opção Assistente de Migração.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Nas versões do Thunderbird a partir da 3, o menu Ajuda traz a opção Assistente de Migração, que permite ajustar o programa e manter características de versões anteriores (por exemplo, a disposição das mensagens e a forma de exibição). O procedimento descrito no item corresponde ao caminho real do recurso, por isso o item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-7",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "Na linha 16, na concordância com “cada uma das ideologias”, a flexão de plural em “fundamentam” reforça a ideia de pluralidade de “ideologias”; mas estaria gramaticalmente correto e textualmente coerente enfatizar “cada uma”, empregando-se o referido verbo no singular.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'cada uma das ideologias em que se fundamentam essas teorias políticas e econômicas', o verbo 'fundamentam' está na oração adjetiva e concorda com seu próprio sujeito, 'essas teorias políticas e econômicas' (as teorias se fundamentam nas ideologias). Ele não concorda com 'cada uma das ideologias', que é retomada pelo relativo 'que' como adjunto ('em que'). Logo, o plural não tem relação com 'ideologias', e passar o verbo ao singular quebraria a concordância com 'teorias'."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-8",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a inserção de um conectivo preserva a correção e o sentido do texto",
+   "enunciado": "A inserção de termo como antes de “seres humanos” (R.4) preservaria a coerência entre os argumentos bem como a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Ao mesmo tempo, seres humanos, somos indivíduos', o termo 'seres humanos' indica a condição em que nos consideramos indivíduos, em paralelo com 'Nós, seres humanos, somos seres sociais'. Inserir 'como' ('Ao mesmo tempo, como seres humanos, somos indivíduos') apenas explicita esse valor de 'na qualidade de', sem ferir a correção nem a articulação dos argumentos. Por isso o item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-9",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a substituição de um sinal de pontuação por conjunção mantém a correção e o sentido do texto",
+   "enunciado": "Na linha 4, o sinal de dois-pontos tem a função de introduzir uma explicação para as orações anteriores; por isso, em seu lugar, poderia ser escrito porque, sem prejuízo para a correção gramatical do texto ou para sua coerência.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na linha 4, os dois-pontos em 'somos indivíduos: vivemos nosso ser cotidiano como um contínuo devir de experiências individuais intransferíveis' introduzem a explicação, o fundamento da afirmação anterior. Esse valor explicativo pode ser explicitado pela conjunção 'porque' ('somos indivíduos porque vivemos...'), sem prejuízo da correção ou da coerência. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-10",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a substituição de um conectivo por outro preserva o sentido e a correção do texto",
+   "enunciado": "Preservam-se as relações argumentativas do texto bem como sua correção gramatical, caso se inicie o último período por Ainda, em lugar de “Mesmo” (R.20).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O último período começa com a locução concessiva 'Mesmo que', seguida do subjuntivo ('possamos pensar'). 'Ainda que' é locução de mesmo valor concessivo e também exige o subjuntivo, de modo que 'Ainda que possamos pensar que estereótipos são resultado de matrizes, a cultura é dinâmica' mantém a relação argumentativa e a correção. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-11",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com a argumentação do texto, a diferenciação das classes em “dois níveis polares” (R.1-2), como dois extremos, não atende à complexidade de classes da sociedade brasileira, mas é comum ao “mundo das estatísticas” (R.8-9) e ao “mundo do imaginário social” (R.9-10).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma que 'classificar por extremos não reflete a complexidade de classes da sociedade brasileira' e que a autora prefere 'alçar a dicotomia maior que tanto habita o mundo das estatísticas quanto, e principalmente, o mundo do imaginário social'. O item reproduz fielmente as duas ideias: a divisão em dois polos não atende à complexidade, mas é comum às estatísticas e ao imaginário. Por isso está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-12",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "O uso da forma verbal “se trata” (R.3), no singular, atende às regras de concordância com o termo “um corte epistemológico” (R.4) e seriam mantidas a coerência entre os argumentos e a correção gramatical do texto se fosse usado o termo no plural, cortes epistemológicos, desde que o verbo fosse flexionado no plural: se tratam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'se trata de um corte epistemológico', o verbo 'tratar' é transitivo indireto e o 'se' é índice de indeterminação do sujeito; 'de um corte epistemológico' é objeto indireto, não sujeito. Por isso o verbo permanece no singular, e o correto seria 'se trata de cortes epistemológicos', nunca 'se tratam'. O item erra ao dizer que o singular decorre da concordância com 'um corte epistemológico' e ao admitir o plural."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-13",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Na linha 4, para se evitar a repetição de “que”, seria adequado substituir o trecho “que classificar” (R.4-5) por ao classificar, preservando-se tanto a coerência textual quanto a correção gramatical do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'fica óbvio que classificar por extremos não reflete a complexidade...', a oração iniciada por 'que' é o sujeito de 'fica óbvio' (o que fica óbvio é que classificar por extremos não reflete...). Trocar 'que classificar' por 'ao classificar' elimina essa oração subjetiva: 'fica óbvio ao classificar por extremos não reflete' deixa 'não reflete' sem sujeito e torna o período agramatical e incoerente. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-14",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Julgar se palavras ou expressões do texto retomam o mesmo referente",
+   "enunciado": "Subentende-se da argumentação do texto que “os picos” (R.6) correspondem aos mais salientes indicadores de classes — a privilegiada e a não privilegiada —, referidos no texto também como “extremos” (R.5) e “polos” (R.7).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto divide as classes em 'dois níveis polares: classe privilegiada e classe não privilegiada' e diz que classificar 'por extremos' não reflete a complexidade social, 'apesar de indicar os picos'; em seguida fala em 'cada um dos polos'. Assim, 'picos', 'extremos' e 'polos' designam as mesmas duas classes situadas nas pontas da escala, que são os indicadores mais salientes. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-15",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar a justificativa apresentada para o emprego do acento grave em trecho do texto",
+   "enunciado": "Na linha 11, a ausência de sinal indicativo de crase no segmento “a classes” indica que foi empregada apenas a preposição a, exigida pelo verbo dar, sem haver emprego do artigo feminino.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'ora dão quitação a classes', o verbo 'dar' pede objeto indireto introduzido pela preposição 'a' (dar quitação a alguém). Como 'classes' está no plural e o 'a' está no singular, ali só há a preposição, sem o artigo 'as'; se houvesse artigo, a forma seria 'às classes'. Por isso não ocorre crase, e o item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-16",
+   "materia_topico": "Língua Portuguesa > Tempos e modos verbais",
+   "molde": "Julgar a justificativa apresentada para o emprego de um tempo ou modo verbal",
+   "enunciado": "Na linha 19, é obrigatório o uso do verbo trazer no modo subjuntivo — “traga” — porque essa forma verbal integra uma oração iniciada pelo vocábulo “embora” (R.17).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A oração iniciada por 'embora' é subordinada adverbial concessiva, e essa conjunção exige o verbo no modo subjuntivo. Por isso a forma 'traga' (presente do subjuntivo de 'trazer') é obrigatória em 'embora a formação de novos sujeitos... traga as marcas de nossa trajetória histórica'; 'traz' seria incorreto. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-17",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "A coerência entre os argumentos apresentados no texto mostra que o pronome “seu” (R.3) refere-se a “universalismo” (R.2).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No trecho 'a institucionalização do universalismo — e seu duplo, a igualdade —', o possessivo 'seu' indica que a igualdade é o duplo do universalismo, princípio que a autora vincula à modernidade. Retomar 'modernidade' ou 'institucionalização' não faria sentido, pois o texto associa a igualdade ao universalismo. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-18",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a substituição de um sinal de pontuação por outro mantém a correção do texto",
+   "enunciado": "De acordo com as normas de pontuação, seria correto empregar, nas linhas 2 e 3, vírgulas no lugar dos travessões; entretanto, nesse caso, a leitura e a compreensão do trecho poderiam ser prejudicadas, dada a existência da vírgula empregada após “duplo”, no interior do trecho destacado entre travessões.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os travessões isolam a intercalação 'e seu duplo, a igualdade', e um termo intercalado pode, gramaticalmente, ser isolado por vírgulas. Contudo, como já existe uma vírgula dentro da intercalação (após 'duplo', separando o aposto 'a igualdade'), o uso de vírgulas no lugar dos travessões deixaria o período com vírgulas em sequência e tornaria mais difícil perceber onde a intercalação começa e termina. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-19",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a inserção ou supressão de preposição após um verbo ou nome mantém a correção conforme sua regência",
+   "enunciado": "Na estrutura sintática em que ocorre, a preposição “em” (R.7) poderia ser omitida, o que não prejudicaria a coerência nem a correção gramatical do texto, pois a preposição ficaria subentendida.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'se reforçam e se articulam em diversas arenas e situações', a preposição 'em' introduz o adjunto adverbial que indica onde os particularismos se articulam. Sem ela ('se articulam diversas arenas e situações'), 'diversas arenas e situações' passaria a ser lido como sujeito de 'se articulam', o que altera o sentido e compromete a coerência; não há como a preposição ficar subentendida. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-20",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a substituição de oração reduzida por desenvolvida preserva a correção e a coerência",
+   "enunciado": "As relações entre as ideias do texto mostram que a forma verbal “dificultando” (R.10) está ligada a “diferenças” (R.9); por isso, seriam respeitadas as relações entre os argumentos dessa estrutura, como também a correção gramatical, caso se tornasse explícita essa relação, por meio da substituição dessa forma verbal por e dificultam.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'O particularismo das diferenças produz exclusão social e simbólica, dificultando os sentimentos...', quem dificulta é o núcleo do sujeito, 'O particularismo' (ou a exclusão que ele produz), e não 'diferenças', que é apenas complemento do nome. A oração desenvolvida correta seria 'e dificulta', no singular; 'e dificultam' estabeleceria concordância indevida com 'diferenças'. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-21",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Julgar a função sintática ou o papel de um termo ou trecho no período",
+   "enunciado": "Por meio da conjunção “e”, empregada duas vezes na linha 17 e uma vez na linha 18, é estabelecida a seguinte organização de ideias: a primeira ocorrência liga duas características de “novos sujeitos” (R.17); a segunda liga dois complementos de “formação” (R.17); a terceira, dois complementos de “arenas de participação da sociedade” (R.18).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No trecho 'a formação de novos sujeitos sociais e políticos e de arenas de participação da sociedade na formulação e gestão das políticas públicas', o primeiro 'e' coordena os adjetivos 'sociais' e 'políticos', que caracterizam 'novos sujeitos'. O segundo 'e' coordena os dois complementos de 'formação' ('de novos sujeitos...' e 'de arenas...'). O terceiro coordena 'formulação' e 'gestão', núcleos do complemento ligado a 'arenas de participação da sociedade' (participação na formulação e na gestão). A descrição do item está correta."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-22",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a inserção ou supressão de preposição após um verbo ou nome mantém a correção conforme sua regência",
+   "enunciado": "O uso da preposição “em”, na linha 16, é obrigatório para marcar a relação estabelecida com a forma verbal “vivencia” (R.15); por isso, a omissão dessa preposição provocaria erro gramatical e impossibilitaria a retomada do referente do pronome “que” (R.16).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A preposição 'em' da linha 16 integra a locução 'ao mesmo tempo em que', de valor temporal/proporcional, e se relaciona a 'tempo', não ao verbo 'vivencia', que é transitivo direto ('vivencia uma situação paradoxal'). A forma 'ao mesmo tempo que', sem a preposição, também é aceita pela norma-padrão, de modo que a omissão não gera erro nem afeta a leitura do 'que'. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-23",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Entende-se da leitura do texto que a “realidade contemporânea” (R.2) caracteriza-se pela velocidade vertiginosa e pelo acúmulo de bens materiais, assim como pela ausência de integração existencial e falta de tempo para usufruir “as dádivas materiais da vida” (R.17).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto define a realidade contemporânea pela 'cultura do excesso, do acréscimo sempre quantitativo de bens materiais', pela 'velocidade vertiginosa', pela 'doença crônica da falta de tempo disponível e da ausência de autêntica integração existencial' e pela 'impossibilidade de se desfrutar plenamente' dos recursos oferecidos para gozar 'as dádivas materiais da vida'. O item reúne essas características sem distorção, por isso está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-24",
+   "materia_topico": "Língua Portuguesa > Sintaxe do período (coordenação e subordinação)",
+   "molde": "Julgar se uma oração adjetiva do texto é restritiva ou explicativa",
+   "enunciado": "A ausência de vírgula depois de “vertiginosa” (R.12) indica que a oração iniciada por “que marca” (R.12) restringe a ideia de “velocidade vertiginosa” (R.11-12).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'essa velocidade vertiginosa que marca o processo de constituição da sociedade hipermoderna', a oração adjetiva 'que marca...' não vem separada por vírgula, o que a caracteriza como restritiva: ela delimita de que velocidade se fala. Se houvesse vírgula, a oração seria explicativa. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-25",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar a justificativa apresentada para a concordância nominal ou verbal de um termo do texto",
+   "enunciado": "A forma verbal “surge” (R.13) está flexionada no singular porque estabelece relação de concordância com o conjunto das ideias que compõem a oração anterior.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O sujeito de 'surge' é composto e vem depois do verbo: 'a flexibilidade do mundo do trabalho e a fluidez das relações interpessoais'. Com sujeito composto posposto, a norma admite o verbo no plural ou em concordância com o núcleo mais próximo ('a flexibilidade'), que é o caso do singular 'surge'. O verbo não concorda com as ideias da oração anterior, por isso a justificativa do item está errada."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-32",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar regra da lei orgânica do órgão sobre a carreira, as garantias ou as prerrogativas de seus membros",
+   "enunciado": "A promoção de membros do MPU ocorre por antiguidade ou merecimento, independentemente de solicitação, interesse público ou autorização do órgão colegiado.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Pelo Estatuto do Ministério Público da União (Lei Complementar 75/1993), a promoção dos membros é voluntária e se faz, alternadamente, por antiguidade e merecimento. Por ser voluntária, depende da manifestação de interesse do membro, e o procedimento passa pelo órgão colegiado do ramo; logo, não ocorre 'independentemente de solicitação', e o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-55",
+   "materia_topico": "Tecnologia da Informação > Redes e internet",
+   "molde": "Julgar a configuração ou o funcionamento de recurso de navegador de internet",
+   "enunciado": "Ao se digitar uma palavra na caixa de pesquisa � e, na sequência, pressionar a tecla �, serão exibidos, em nova guia, os resultados da pesquisa realizada em todos os sítios da Web em que essa palavra foi encontrada.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No Internet Explorer 8, a caixa de pesquisa envia o termo ao provedor de pesquisa configurado (por exemplo, Bing ou Google), e a combinação Alt+Enter faz os resultados abrirem em nova guia. O erro do item é afirmar que os resultados abrangem todos os sítios da Web em que a palavra aparece: o buscador mostra apenas as páginas que constam de seu índice. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-57",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "O texto em edição pode ser afastado para a direita usando-se a régua ou a ferramenta .",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O ícone mostrado no item é o botão Aumentar Recuo, do grupo Parágrafo da guia Início do Word 2007, que desloca o parágrafo selecionado para a direita. O mesmo efeito pode ser obtido arrastando os marcadores de recuo na régua. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-58",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "Considerando-se que os itens dos parágrafos foram autoformatados pelo MSWord 2007, é possível substituir as letras correspondentes à ordenação por numerais romanos com a utilização da ferramenta .",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O ícone do item é o botão Numeração, com a seta de lista suspensa, do grupo Parágrafo. Se os itens a), b), c) foram numerados automaticamente pelo Word, a seta desse botão abre a Biblioteca de Numeração, onde se pode trocar as letras por algarismos romanos (I, II, III). O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-59",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "Considere que o último parágrafo do texto mostrado na figura seja copiado do MSWord 2007 para uma célula de uma planilha do Microsoft Excel 2007. Nesse caso, é possível tornar todo o conteúdo visível nessa célula, com exibição em várias linhas, formatando-a com a opção Quebrar Texto Automaticamente.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No Excel 2007, a opção Quebrar Texto Automaticamente (grupo Alinhamento da guia Início ou caixa Formatar Células) faz o conteúdo longo de uma célula ser exibido em várias linhas dentro dela, com ajuste da altura da linha. Assim, um parágrafo colado numa célula pode ficar inteiramente visível. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-60",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "Ao se clicar o botão , são apresentadas opções que permitem alterar o design geral do documento, incluindo-se cores, fontes, efeitos e o plano de fundo da página.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O botão mostrado (ícone de binóculo, rotulado Edição) abre os comandos Localizar, Substituir e Selecionar. As opções que alteram o design geral do documento (cores, fontes e efeitos de tema) ficam no grupo Temas, e o plano de fundo da página, no grupo Plano de Fundo da Página, ambos da guia Layout da Página no Word 2007. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_006_13-76",
+   "materia_topico": "Economia do Setor Público > Funções do governo e falhas de mercado",
+   "molde": "Julgar a caracterização das funções alocativa, distributiva e estabilizadora do governo e seus exemplos",
+   "enunciado": "A promoção de ajustamentos na alocação de recursos é tradicionalmente classificada como uma das categorias de atribuições econômicas governamentais. Nesse sentido, programas como o de modernização dos portos podem contribuir para melhorar a eficiência na utilização dos recursos da economia, com resultados superiores aos de empreendimentos privados.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na classificação clássica de Musgrave, as atribuições econômicas do governo são as funções alocativa, distributiva e estabilizadora; a alocativa consiste em promover ajustamentos na alocação de recursos quando o mercado não o faz de forma eficiente. Investimentos em infraestrutura, como a modernização dos portos, envolvem grande escala, longa maturação e externalidades positivas, de modo que a ação pública pode elevar a eficiência da economia mais do que a iniciativa privada isolada. Por isso o item está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_006_13-86",
+   "materia_topico": "Economia Brasileira > Industrialização e substituição de importações",
+   "molde": "Julgar afirmação sobre as políticas econômicas e os resultados de um período da história econômica brasileira",
+   "enunciado": "Nesse período, o processo brasileiro de industrialização substitutiva de importações pode ser dividido em duas fases. Na primeira fase (1950-62), ocorreu industrialização diversificada, mas com ênfase na substituição de importação de bens de capital e de bens intermediários, ao passo que, na segunda fase (1968-81), o foco recaiu na industrialização substitutiva de importação de bens de consumo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O item inverte as ênfases das fases. Na fase de 1950-62, marcada pelo Plano de Metas, o destaque foi a implantação das indústrias de bens de consumo duráveis (com a automobilística à frente), ao lado de infraestrutura e de alguns setores de base. Já na fase de 1968-81, sobretudo com o II PND (1974-79), o foco recaiu na substituição de importações de bens de capital e insumos básicos (intermediários). Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_006_13-112",
+   "materia_topico": "Direito Constitucional > Princípios fundamentais",
+   "molde": "Julgar se determinado conteúdo constitucional integra os princípios fundamentais (arts. 1º a 4º da Constituição)",
+   "enunciado": "Promover o bem de todos, erradicar a pobreza e garantir o desenvolvimento nacional são objetivos fundamentais da República Federativa do Brasil expressos no texto da Constituição Federal de 1988.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O art. 3º da Constituição Federal lista como objetivos fundamentais da República: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; e promover o bem de todos, sem preconceitos. Os três objetivos citados no item estão expressos nesse artigo, por isso ele está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com o texto, um dos desafios do Brasil é o de construir, de fato, um sistema público universal de saúde, de qualidade, como é o pretendido pelo SUS, que recebe financiamento derivado de recursos fiscais.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A entrevistada afirma que um SUS 'de qualidade e com oferta universal de serviços' aumentaria a disposição da classe média em pagar os 'impostos que financiam o sistema' e reconhece que hoje 'os serviços não são completamente universalizados'. Daí se conclui que construir de fato o sistema universal e de qualidade pretendido pelo SUS, financiado por recursos fiscais, é um desafio do país. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Segundo o texto, o Brasil investe pouco em saúde; assim, para evitar um colapso no sistema público de saúde, é necessário ampliar a cobertura dos programas assistenciais e aumentar investimentos no setor.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "A entrevista parte da constatação de que o Brasil investe pouco em saúde e, diante da pergunta sobre o que fazer para evitar um colapso do sistema público, a entrevistada aponta o aumento do investimento e, como 'outro desafio', a ampliação sustentada da cobertura da atenção básica (de 50% para 80% da população). O item resume corretamente essas medidas, por isso está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Depreende-se do texto que o sistema público de saúde brasileiro corre risco de, em curto prazo, experimentar definitiva ruína quanto às suas funções assistenciais, dada a limitação das políticas econômicas e a abundância de impostos cobrados das classes alta e média para atendê-lo.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A entrevistada declara: 'Não acredito que haja risco iminente de colapso do SUS'. Além disso, o texto não fala em abundância de impostos, mas em baixa disposição da classe média de contribuir com eles. O item contraria o texto nos dois pontos e está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Conforme o texto, o SUS é autossuficiente, visto que tem capacidade de gerenciar as necessidades de atendimento de novas demandas e expectativas; por isso, prescinde de recursos financeiros do poder público.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O texto diz o contrário do item: o SUS é financiado por impostos, o país investe pouco no sistema e é preciso aumentar o investimento; além disso, 'O SUS terá de responder às mudanças sociais', o que é apresentado como desafio, e não como capacidade já existente. Não há base para dizer que o SUS é autossuficiente ou prescinde de recursos públicos. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-5",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar o valor semântico de um conectivo no texto",
+   "enunciado": "O vocábulo “mas” (R.14) exerce função de termo aditivo em relação à asserção da oração que o antecede.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Não acredito que haja risco iminente de colapso do SUS, mas as escolhas que fizermos a partir de agora podem levar à construção de diferentes tipos de sistema', o 'mas' introduz uma ressalva que se contrapõe à afirmação anterior (não há risco de colapso, porém há o risco de o sistema mudar de natureza). Trata-se de conjunção adversativa, não aditiva, e o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-6",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se o emprego do acento grave é obrigatório, facultativo ou proibido em trecho do texto",
+   "enunciado": "Na oração “podem levar à construção de diferentes tipos de sistema” (R.14-15), o emprego de acento indicativo de crase é facultativo, razão pela qual o acento grave poderia ser retirado, sem que isso causasse alterações sintáticas ou semânticas no trecho em que se insere.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'podem levar à construção', o verbo 'levar' (no sentido de conduzir a um resultado) exige a preposição 'a', e o substantivo feminino 'construção' vem determinado pelo artigo 'a'; a fusão das duas torna a crase obrigatória. Sem o acento, 'a construção' passaria a ser lido como objeto direto de 'levar' (carregar a construção), alterando a sintaxe e o sentido. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-7",
+   "materia_topico": "Língua Portuguesa > Termos da oração",
+   "molde": "Identificar o sujeito de uma oração do texto, inclusive elíptico",
+   "enunciado": "No trecho “precisará atender a expectativas da nova classe média baixa” (R.19-20), subentende-se que o sujeito da ação de “precisará atender” é o mesmo que o da ação verbal de “terá de responder” (R.17).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No período 'O SUS terá de responder às mudanças sociais', o sujeito é 'O SUS'. No período seguinte, 'Com a melhoria da situação econômica de uma parcela da sociedade, precisará atender a expectativas da nova classe média baixa', o sujeito está elíptico e é recuperado do contexto: o mesmo 'SUS'. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-8",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a inserção ou supressão de preposição após um verbo ou nome mantém a correção conforme sua regência",
+   "enunciado": "Na oração “precisará atender a expectativas” (R.19), a eliminação da preposição “a” não acarretaria erro gramatical ao texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O verbo 'atender', no sentido de dar resposta a pedidos ou necessidades, admite complemento com ou sem preposição: 'atender a expectativas' ou 'atender expectativas'. Por isso a eliminação da preposição 'a' não gera erro gramatical, e o item está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-9",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "Desconsiderados o sentido original e a tipologia do texto, caso se quisesse transformar a última pergunta em parte da fala da entrevistada, juntando-a ao início da última resposta, seria gramaticalmente correta a seguinte proposta: Um dos desafios é aumentar o investimento; outro é estabelecer prioridades para o modelo assistencial.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O item pede apenas a correção gramatical, desconsiderando sentido e tipologia. Em 'Um dos desafios é aumentar o investimento; outro é estabelecer prioridades para o modelo assistencial', o verbo 'é' concorda com 'Um', o ponto e vírgula separa corretamente as duas orações coordenadas, e 'outro' retoma 'desafio' por elipse. A proposta é gramaticalmente correta, e o item está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-10",
+   "materia_topico": "Língua Portuguesa > Pontuação",
+   "molde": "Julgar se a retirada ou inserção de vírgulas mantém a correção e o sentido",
+   "enunciado": "A introdução de vírgula imediatamente antes da oração “que atrapalham a discussão sobre a quantidade de recursos” (R.3-4) alteraria o sentido original do texto e as relações sintáticas nele estabelecidas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Sem vírgula, a oração 'que atrapalham a discussão sobre a quantidade de recursos' é adjetiva restritiva: especifica, entre as disputas sociais e políticas, aquelas que atrapalham a discussão. Com a vírgula, ela passaria a explicativa, generalizando a ideia para todas as disputas, o que altera o sentido e a relação sintática. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-11",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar afirmação sobre o propósito ou a postura do autor em trecho do texto",
+   "enunciado": "O emprego de “Temos” (R.2) e “Sabemos” (R.4) indica que a pessoa entrevistada se inclui na multiplicidade de habitantes do Brasil e que ela detém conhecimentos a respeito dos questionamentos propostos pela entrevistadora.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Ao empregar a primeira pessoa do plural em 'Temos limites nas nossas políticas econômicas' e 'Sabemos que um Sistema Único de Saúde...', a entrevistada se inclui no conjunto dos brasileiros afetados pelas políticas e se apresenta como alguém que domina o assunto em discussão. O item descreve corretamente esse efeito, por isso está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-12",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar a justificativa apresentada para a concordância nominal ou verbal de um termo do texto",
+   "enunciado": "A flexão no plural da forma verbal “atrapalham” (R.3) deve-se ao emprego de “limites” (R.2).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'disputas sociais e políticas que atrapalham a discussão', o sujeito de 'atrapalham' é o pronome relativo 'que', cujo antecedente é 'disputas sociais e políticas'. É com esse antecedente que o verbo concorda no plural, e não com 'limites', que está em outra parte do período. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-13",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "Sem provocar erro gramatical, a forma verbal “aumentaria” (R.6) poderia ser flexionada no plural, passando a concordar com o antecedente “serviços” (R.5).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'Sabemos que um Sistema Único de Saúde (SUS) de qualidade e com oferta universal de serviços aumentaria a disposição...', o sujeito de 'aumentaria' tem como núcleo 'Sistema Único de Saúde'; 'serviços' é apenas complemento de 'oferta universal'. Flexionar o verbo no plural para concordar com 'serviços' geraria erro de concordância, e o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-14",
+   "materia_topico": "Língua Portuguesa > Coesão e coerência",
+   "molde": "Julgar a identificação de termo elíptico (verbo, sujeito, complemento) em trecho do texto",
+   "enunciado": "No fragmento “há baixa disposição porque a classe média não utiliza o serviço” (R.7-9), caberia, entre os termos “disposição” e “porque”, o emprego da expressão com o pagamento de impostos, sem que isso alterasse as relações sintáticas e o sentido original do texto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em 'há baixa disposição porque...', fica subentendido o complemento já expresso antes: 'disposição [...] em contribuir com o pagamento de impostos'. Inserir apenas 'com o pagamento de impostos' produziria 'disposição com o pagamento de impostos', ligando o termo diretamente a 'disposição', o que altera a relação sintática (o termo completava 'contribuir') e o sentido. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-15",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar a relação de sentido (causa, finalidade, consequência etc.) expressa por um trecho do texto",
+   "enunciado": "À oração “para que não ocorra um colapso no sistema público” (R.11-12) é atribuída a ideia de consequência.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A locução 'para que' introduz oração subordinada adverbial final: em 'O que precisa ser feito para que não ocorra um colapso no sistema público?', a oração indica o objetivo das medidas. Não exprime consequência, que seria marcada por estruturas como 'de modo que' ou 'tanto... que'. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-16",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar o emprego de pronome de tratamento, vocativo, endereçamento e fecho adequados ao destinatário de documento oficial",
+   "enunciado": "O texto abaixo comporia adequadamente o envelope de uma comunicação oficial enviada a cidadão que ocupe cargo de ministro de Estado. A Sua Excelência o Senhor João Nascimento Ministro de Estado da Saúde 74.000-000 – Brasília. DF",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O Manual de Redação da Presidência da República (2ª edição) prevê, para autoridades tratadas por Vossa Excelência, como os ministros de Estado, o endereçamento no envelope na forma 'A Sua Excelência o Senhor', seguido do nome, do cargo e do CEP com a cidade e a sigla da unidade da Federação. O modelo do item segue exatamente esse padrão, por isso está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-17",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a estrutura e as partes obrigatórias de um tipo de documento oficial",
+   "enunciado": "O texto de expedientes de mero encaminhamento de documentos é constituído de introdução e desenvolvimento.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o Manual de Redação da Presidência da República (2ª edição), os expedientes de mero encaminhamento de documentos têm introdução, que faz referência ao expediente que solicitou o encaminhamento ou informa o que se encaminha, e fecho. Parágrafos de desenvolvimento só aparecem se o remetente quiser comentar o documento encaminhado; no mero encaminhamento, não há desenvolvimento. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-20",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a definição e a finalidade de um tipo de documento ou ato oficial",
+   "enunciado": "Os avisos são expedientes oficiais emitidos por ministros de Estado para autoridades de mesma hierarquia.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Pelo Manual de Redação da Presidência da República (2ª edição), o aviso é expedido exclusivamente por ministros de Estado para autoridades de mesma hierarquia, ao passo que o ofício se destina às demais autoridades e a particulares. O item reproduz essa definição e está certo."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-27",
+   "materia_topico": "Ética e Legislação > Legislação específica do órgão",
+   "molde": "Julgar a literalidade de dispositivo de lei setorial aplicada pelo órgão sobre organização, direitos dos usuários ou atribuições",
+   "enunciado": "Os serviços de saúde do SUS, da rede própria ou conveniada, são obrigados a permitir a presença, junto à parturiente, de um acompanhante durante todo o período de trabalho de parto, parto e pós-parto imediato, devendo esse acompanhante ser escolhido pelo chefe do serviço de obstetrícia da unidade de saúde onde a parturiente estiver internada.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A Lei 8.080/1990, com a redação dada pela Lei 11.108/2005 (art. 19-J), obriga os serviços do SUS, da rede própria ou conveniada, a permitir a presença de um acompanhante junto à parturiente durante todo o trabalho de parto, o parto e o pós-parto imediato. Porém, o acompanhante é indicado pela própria parturiente, e não escolhido pelo chefe do serviço de obstetrícia. Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MS_13-MS13_CBNS_01-37",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "Para aplicar negrito à primeira linha do texto do documento do Word, é suficiente aplicar um clique triplo em alguma palavra dessa linha e, em seguida, clicar o botão . Se, após essa ação, for clicado novamente o botão , a formatação em negrito será desfeita.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "No Word 2010, o clique triplo seleciona o parágrafo inteiro; na figura, a primeira linha ('1 DAS DISPOSIÇÕES PRELIMINARES') termina com a marca de parágrafo, ou seja, é um parágrafo de uma só linha, e o clique triplo a seleciona por completo. O botão Negrito (N) aplica a formatação à seleção e funciona como alternância: clicado de novo, desfaz o negrito. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-93",
+   "materia_topico": "Ciência Política > Sociologia (classes, estratificação, métodos de pesquisa social)",
+   "molde": "Julgar afirmação sobre conceitos clássicos da sociologia (classe, estamento, estratificação, métodos de pesquisa social)",
+   "enunciado": "O termo classe social foi definido com o advento das sociedades capitalistas.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na teoria clássica da estratificação, distinguem-se castas, estamentos e classes. As castas e os estamentos correspondem a sociedades tradicionais, com posições fixadas pelo nascimento, pela religião ou pela tradição, enquanto a classe social, definida pela posição econômica e com mobilidade em tese aberta, é conceito formulado para as sociedades capitalistas industriais (Marx, Weber). O item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_001_01-119",
+   "materia_topico": "Ciência Política > Sociologia (classes, estratificação, métodos de pesquisa social)",
+   "molde": "Julgar afirmação sobre conceitos clássicos da sociologia (classe, estamento, estratificação, métodos de pesquisa social)",
+   "enunciado": "Para se descrever a morfologia social de um grupo indígena, devem ser utilizados métodos quantitativos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A morfologia social de um grupo (sua base material: volume, distribuição e organização da população no espaço) pode ser descrita por diferentes procedimentos, inclusive qualitativos e etnográficos, como a observação participante, comuns no estudo de grupos indígenas. A escolha do método depende do problema de pesquisa, e não há regra que imponha o uso exclusivo de métodos quantitativos. O erro do item está no 'devem'."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-1",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "De acordo com os resultados da pesquisa, as mulheres brasileiras entrevistadas, mesmo não tendo ainda alcançado os homens, demonstrou interesse pela política.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "Quanto ao conteúdo, o item é fiel ao texto, que diz que 'os homens são os mais interessados, embora as mulheres os sigam de perto'. A provável causa da anulação é a redação do próprio item: 'as mulheres brasileiras entrevistadas [...] demonstrou' tem erro de concordância (o correto seria 'demonstraram'), o que pode ter confundido o candidato num caderno que também avalia aspectos gramaticais."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-2",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma paráfrase de ideia do texto é fiel ao original",
+   "enunciado": "Os dados da pesquisa revelam o impacto das denúncias de irregularidades: elas despertam o interesse dos cidadãos, sim, mas a política só começa a ser priorizada por eles a partir de sua percepção de que as decisões tomadas influenciam sua vida.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto afirma: 'Denúncias e desvios envolvendo políticos revelam interesse, mas apenas a partir do momento em que decisões são tomadas e as pessoas começam a perceber que essas decisões influenciam seu cotidiano é que a política passa a ser priorizada'. O item reproduz essa ideia com outras palavras: as denúncias despertam interesse, mas a priorização só vem quando o cidadão percebe que as decisões afetam sua vida. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma inferência sobre ideia implícita é autorizada pelo texto",
+   "enunciado": "Pelas informações do texto infere-se que a pesquisa foi feita por amostragem e que foram entrevistados brasileiros de ambos os sexos e de diferentes faixas etárias, rendas e níveis de escolaridade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto diz 'Foi o que revelou a amostragem', o que indica pesquisa por amostra, e apresenta resultados comparando homens e mulheres e relacionando o interesse por política à idade, à renda e à escolaridade. Para chegar a essas comparações, a amostra precisava incluir pessoas de ambos os sexos e de diferentes faixas etárias, rendas e escolaridades. A inferência é autorizada, e o item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-4",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma afirmação sobre o texto é fiel a ele ou distorce ou extrapola um detalhe",
+   "enunciado": "Segundo o autor, as conclusões da pesquisa realizada pelo DataSenado surpreenderam por contrariar a ideia largamente aceita de que os brasileiros, em sua maioria, não são politicamente ativos.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O autor considera a pesquisa 'intrigante' por concluir que 85% dos brasileiros se interessam por política, mas logo ressalva: 'Isso não significa ativismo político'. Assim, o texto não diz que os resultados contrariam a ideia de que os brasileiros não são politicamente ativos; ao contrário, separa interesse de ativismo. O item extrapola o texto e está errado."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-5",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "O pronome “Isso” (R.3) retoma e resume a ideia expressa no primeiro período do texto.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Em 'Isso não significa ativismo político', o demonstrativo 'Isso' retoma e resume a informação do primeiro período, a conclusão da pesquisa de que 85% dos brasileiros se interessam por política. O autor ressalva que esse interesse não equivale a ativismo. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-6",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de uma expressão nominal ou termo anafórico no texto",
+   "enunciado": "Em “Outra constatação” (R.10), “Outra” remete ao fato de que os dados da pesquisa não significam que tem havido ativismo político.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "'Outra constatação' acrescenta um novo resultado da pesquisa ao que acabou de ser apresentado: que os homens são os mais interessados, seguidos de perto pelas mulheres. A afirmação de que o interesse 'não significa ativismo político' é comentário do autor, não constatação da pesquisa, e não é a ela que 'Outra' remete. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-7",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar se a reescrita de um trecho mantém a correção quanto à concordância verbal e nominal",
+   "enunciado": "A forma verbal “se interessam” (R.3) poderia ser corretamente empregada também no singular.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Com expressões de porcentagem, o verbo concorda com o numeral ou com o termo especificador. Em '85% dos brasileiros se interessam', tanto o numeral (85) quanto o especificador ('dos brasileiros') pedem o plural, de modo que não há como empregar 'se interessa' no singular. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-8",
+   "materia_topico": "Língua Portuguesa > Reescrita de frases (correção e sentido)",
+   "molde": "Julgar se a reescrita de um trecho preserva a correção gramatical e o sentido original",
+   "enunciado": "“mas, apenas a partir do momento (...) passa a ser priorizada.” (R.15-18): mas a política passa a ser priorizada somente a partir do momento que decisões são tomadas e as pessoas começam a perceber que essas decisões influenciam seu cotidiano.",
+   "alternativas": null,
+   "gabarito": null,
+   "explicacao": "A reescrita reorganiza o período e substitui 'a partir do momento em que' por 'a partir do momento que'. A omissão da preposição antes do relativo em expressões de tempo é condenada por parte dos gramáticos e aceita por outros, o que torna o julgamento de correção controverso; esse é o provável motivo da anulação."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-9",
+   "materia_topico": "Língua Portuguesa > Colocação pronominal",
+   "molde": "Julgar se o deslocamento de pronome átono (próclise, ênclise) mantém a correção gramatical",
+   "enunciado": "“No período de campanha eleitoral, (...) por meio do voto.” (R.4-6): Como no período de campanha eleitoral as atenções são maiores, exige-se, do cidadão, que manifeste-se por meio do voto.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Na reescrita 'exige-se, do cidadão, que manifeste-se por meio do voto', a conjunção subordinativa 'que' é fator de próclise, de modo que a forma correta seria 'que se manifeste'; a ênclise torna a proposta gramaticalmente incorreta. Além disso, a reescrita inverte a relação do original, em que as atenções são maiores porque se exige do cidadão o voto. O item está errado."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-10",
+   "materia_topico": "Língua Portuguesa > Crase",
+   "molde": "Julgar se a supressão do acento grave mantém a correção gramatical e o sentido do texto",
+   "enunciado": "“Outra constatação (...) e à escolaridade.” (R.10-11): Constatou-se, ainda, que a importância da política também está ligada a idade, a renda e a escolaridade.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Na reescrita 'Constatou-se, ainda, que a importância da política também está ligada a idade, a renda e a escolaridade', os substantivos são tomados em sentido genérico, sem o artigo definido, e o 'a' é apenas a preposição exigida por 'ligada'. Sem artigo não há crase, e a construção é gramaticalmente correta, assim como a substituição de 'Outra constatação é a de que' por 'Constatou-se, ainda, que'. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-11",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar o emprego de pronome de tratamento, vocativo, endereçamento e fecho adequados ao destinatário de documento oficial",
+   "enunciado": "O fecho a ser empregado em correspondências oficiais destinadas a autoridades de mesma hierarquia é Respeitosamente.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O Manual de Redação da Presidência da República (2ª edição) prevê dois fechos: 'Respeitosamente', para autoridades superiores, inclusive o Presidente da República, e 'Atenciosamente', para autoridades de mesma hierarquia ou de hierarquia inferior. Assim, para autoridades de mesma hierarquia o fecho correto é 'Atenciosamente', e o item está errado."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-12",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a estrutura e as partes obrigatórias de um tipo de documento oficial",
+   "enunciado": "Na redação de ofício e aviso, documentos que diferem quanto ao remetente e ao destinatário, adota-se o padrão ofício.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O Manual de Redação da Presidência da República (2ª edição) explica que ofício, aviso e memorando se diferenciam mais pela finalidade (remetente e destinatário) do que pela forma, e por isso adota para eles uma diagramação única, chamada padrão ofício. O aviso vai de ministro a ministro, e o ofício, às demais autoridades e a particulares, mas ambos seguem esse padrão. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-13",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar a estrutura e as partes obrigatórias de um tipo de documento oficial",
+   "enunciado": "Na ausência de espaço para despachos no próprio memorando, deve-se lavrá-los em folha de continuação.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Conforme o Manual de Redação da Presidência da República (2ª edição), para dar agilidade à tramitação, os despachos ao memorando devem ser dados no próprio documento e, na falta de espaço, em folha de continuação. O item reproduz essa regra e está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-14",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar o emprego de pronome de tratamento, vocativo, endereçamento e fecho adequados ao destinatário de documento oficial",
+   "enunciado": "Emprega-se o pronome de tratamento Ilustríssimo em documentos encaminhados a particulares e a autoridades que recebam o tratamento de Vossa Senhoria.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O Manual de Redação da Presidência da República (2ª edição) dispensa o superlativo 'Ilustríssimo' para as autoridades que recebem o tratamento de Vossa Senhoria e para particulares, bastando o uso de 'Senhor'. Logo, não se emprega 'Ilustríssimo' nesses documentos, e o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MEC_14_TEMPORARIO-MEC14_CBNS01_01-55",
+   "materia_topico": "Tecnologia da Informação > Informática básica e pacote Office",
+   "molde": "Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação",
+   "enunciado": "Ao se pressionar, simultaneamente, as teclas � + �, no BrOffice Writer, serão mostrados os caracteres não imprimíveis.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "No BrOffice/LibreOffice Writer, o atalho que liga e desliga a exibição das marcas de formatação (caracteres não imprimíveis, como marcas de parágrafo e espaços) é Ctrl + F10, que equivale ao menu Exibir > Marcas de formatação. O item troca a tecla de função por F11, que no Writer está ligada a estilos (F11 abre a janela Estilos e formatação). Por isso o item está errado."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-1",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Julgar se a substituição de um pronome relativo por outro (onde, em que, o qual, cujo) mantém a correção",
+   "enunciado": "Na linha 8, o segmento “as quais” remete a “situações” e, por isso, admite a substituição pelo pronome que; no entanto, nesse contexto, tal substituição provocaria ambiguidade.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em “situações com as quais ele se defronta”, o relativo “as quais” retoma “situações” e pode ser trocado por “que”, mantendo-se a preposição: “situações com que ele se defronta”. Essa troca não cria ambiguidade, pois o único antecedente possível, logo antes da preposição, continua sendo “situações”. O erro do item está em afirmar que a substituição provocaria ambiguidade."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-2",
+   "materia_topico": "Língua Portuguesa > Conectivos e relações de sentido",
+   "molde": "Julgar se a inserção de um conectivo preserva a correção e o sentido do texto",
+   "enunciado": "O período sintático iniciado por “Inovar significa” (R.12) estabelece, com o período anterior, relação semântica que admite ser explicitada pela expressão Por conseguinte, escrevendo-se: Por conseguinte, inovar significa (...).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "“Por conseguinte” introduz uma conclusão ou consequência do que foi dito antes. O período anterior afirma que o caminho da inovação é de difícil travessia para a maioria das instituições; o período “Inovar significa transformar os pontos frágeis...” não é consequência dessa dificuldade, mas uma nova definição do que é inovar. A inserção do conectivo criaria uma relação de consequência que o texto não estabelece."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-3",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Identificar o referente de um pronome no texto",
+   "enunciado": "Subentende-se da argumentação do texto que o pronome demonstrativo, no trecho “desse tipo de investimento” (R.20-21), refere-se à ideia de “fermento do crescimento econômico e social de um país” (R.4).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Em “os resultados desse tipo de investimento”, o demonstrativo retoma o período imediatamente anterior: “É necessário investir em pesquisa para devolver resultados satisfatórios à sociedade”. O investimento em questão é, portanto, o investimento em pesquisa, e não a ideia de “fermento do crescimento econômico e social”, que aparece no início do texto e se refere à inovação."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-4",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Julgar a justificativa apresentada para a concordância nominal ou verbal de um termo do texto",
+   "enunciado": "A forma verbal “é” (R.4) está flexionada no singular porque, na oração em que ocorre, subentende-se “Inovar” (R.1) como sujeito.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "O texto começa com “Inovar é recriar...” e continua: “Ou seja, é o fermento do crescimento econômico e social de um país”. O sujeito de “é”, elíptico, é o mesmo do período anterior, o verbo no infinitivo “Inovar”, que funciona como núcleo do sujeito e exige o verbo na 3ª pessoa do singular. A justificativa do item está correta."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-5",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Julgar se uma relação de causa e consequência atribuída ao texto é fiel a ele",
+   "enunciado": "Depreende-se do texto que as “condições contraditórias” mencionadas na linha 7 decorrem da dificuldade que o ser humano tem em admitir que suas experiências são intransferíveis porque surgem de “um contínuo devir” (R.5).",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Para o autor, as “condições contraditórias” são o ser social e o ser individual: vivemos imbricados com os outros e, ao mesmo tempo, temos experiências individuais intransferíveis. O texto diz que ambas as coisas são admitidas sem dificuldade (“admitimos sem reservas”, “admitimos como algo indubitável”), de modo que a contradição não decorre de alguma dificuldade em admitir que as experiências são intransferíveis. O item inventa uma causa que o texto não apresenta."
+  },
+  {
+   "id": "CEB-ANT_MPU2010-MPU10_011_30-6",
+   "materia_topico": "Língua Portuguesa > Pronomes e coesão referencial",
+   "molde": "Julgar se palavras ou expressões do texto retomam o mesmo referente",
+   "enunciado": "Nas relações de coesão do texto, as expressões “esse dilema” (R.10) e “dessa dualidade” (R.12-13) remetem à condição do ser humano: unitário em “sua experiência cotidiana” (R.15), mas imbricado “com o ser de outros” (R.2).",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "“Esse dilema” e “dessa dualidade” retomam a mesma ideia: o ser humano é, ao mesmo tempo, social (vive “em contínua imbricação com o ser de outros”) e individual (vive experiências próprias, a “unidade de sua experiência cotidiana”). As duas expressões nominais condensam essa condição dupla, que o texto chama de “condições contraditórias da existência”. Por isso o item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-15",
+   "materia_topico": "Língua Portuguesa > Redação oficial",
+   "molde": "Julgar o emprego de pronome de tratamento, vocativo, endereçamento e fecho adequados ao destinatário de documento oficial",
+   "enunciado": "No envelope de endereçamento de correspondência oficial dirigida ao governador de estado, devem constar, além da expressão A Sua Excelência o Senhor, o nome do destinatário e o seu endereço completo, que pode ser substituído pelo CEP.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Segundo o Manual de Redação da Presidência da República, o envelope dirigido a autoridade tratada por Vossa Excelência traz “A Sua Excelência o Senhor”, o nome, o cargo do destinatário e o endereço (com CEP, cidade e UF). O item omite o cargo e ainda cria uma regra que o manual não prevê, a de que o endereço completo pode ser substituído pelo CEP. Por isso está errado."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-31",
+   "materia_topico": "Atualidades e Realidade Brasileira > Temas contemporâneos",
+   "molde": "Julgar afirmação sobre fato, causa ou desdobramento de tema da atualidade nacional ou internacional",
+   "enunciado": "Os EUA são um importante parceiro comercial do Brasil, ainda que atualmente a China seja o principal destino das exportações brasileiras.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "Os EUA são, historicamente, um dos principais parceiros comerciais do Brasil, sobretudo como destino de manufaturados. Desde 2009, porém, a China ultrapassou os EUA e passou a ser o principal destino das exportações brasileiras, puxada pela demanda por commodities como soja e minério de ferro. O item descreve corretamente a situação em 2012."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-33",
+   "materia_topico": "Atualidades e Realidade Brasileira > Temas contemporâneos",
+   "molde": "Julgar afirmação sobre fato, causa ou desdobramento de tema da atualidade nacional ou internacional",
+   "enunciado": "A recente reeleição de Barack Obama para o cargo de presidente dos EUA deve-se, em parte, ao sucesso da estratégia econômica do Partido Republicano, que comanda o país desde 2009.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "Barack Obama é do Partido Democrata, e foi ele, não o Partido Republicano, que governou os EUA a partir de 2009. O Partido Republicano era o da oposição, cujo candidato em 2012 foi Mitt Romney. A reeleição de Obama não pode, portanto, ser atribuída ao sucesso da estratégia econômica republicana."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-34",
+   "materia_topico": "Atualidades e Realidade Brasileira > Temas contemporâneos",
+   "molde": "Julgar afirmação sobre fato, causa ou desdobramento de tema da atualidade nacional ou internacional",
+   "enunciado": "A vitória eleitoral de Obama decorreu, em larga medida, do voto de eleitores afro-americanos, hispânicos e do sexo feminino.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "As análises da eleição de 2012 mostraram que Obama venceu graças a uma coalizão formada sobretudo por eleitores afro-americanos, hispânicos e mulheres (além de jovens), grupos nos quais teve ampla vantagem sobre Mitt Romney. O item está de acordo com essas análises."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-35",
+   "materia_topico": "Meio Ambiente e Sustentabilidade > Mudanças climáticas e energia",
+   "molde": "Julgar conceito técnico ou característica de fonte, setor ou processo de produção de energia",
+   "enunciado": "Como a instalação e a operação das centrais hidrelétricas não causam danos ambientais significativos, o modelo energético brasileiro é certificado por órgãos de controle ambiental como limpo, ou seja, não poluidor.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "A hidroeletricidade é fonte renovável e de baixa emissão na operação, mas a construção de usinas causa impactos significativos: alagamento de áreas, perda de biodiversidade, deslocamento de populações e emissão de metano nos reservatórios. Não existe certificação do modelo energético brasileiro como “não poluidor”. O item erra ao negar os danos ambientais e ao inventar essa certificação."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-36",
+   "materia_topico": "Meio Ambiente e Sustentabilidade > Mudanças climáticas e energia",
+   "molde": "Julgar conceito técnico ou característica de fonte, setor ou processo de produção de energia",
+   "enunciado": "Situadas no Rio São Francisco, as usinas de Xingó e de Paulo Afonso IV são as principais centrais de produção de hidroeletricidade do Nordeste brasileiro.",
+   "alternativas": null,
+   "gabarito": "C",
+   "explicacao": "As usinas de Xingó (entre Alagoas e Sergipe) e de Paulo Afonso IV (na Bahia) ficam no rio São Francisco, são operadas pela Chesf e são as maiores geradoras hidrelétricas do Nordeste. O item está certo."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-37",
+   "materia_topico": "Atualidades e Realidade Brasileira > Temas contemporâneos",
+   "molde": "Julgar afirmação sobre fato, causa ou desdobramento de tema da atualidade nacional ou internacional",
+   "enunciado": "As recentes interrupções no fornecimento de energia, ocorridas no Brasil em 2012, são eventos sem precedentes nas últimas décadas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "As interrupções de 2012 não foram inéditas: o país teve o grande apagão de 1999, a crise e o racionamento de energia de 2001 e o apagão de novembro de 2009, que atingiu vários estados após o desligamento de Itaipu. Por isso é errado dizer que os eventos de 2012 não têm precedentes nas últimas décadas."
+  },
+  {
+   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-38",
+   "materia_topico": "Atualidades e Realidade Brasileira > Temas contemporâneos",
+   "molde": "Julgar afirmação sobre fato, causa ou desdobramento de tema da atualidade nacional ou internacional",
+   "enunciado": "Para fazer frente ao problema das interrupções de energia elétrica no país, o governo federal brasileiro tem incentivado a diversificação da matriz energética, com estímulo à construção de usinas termelétricas e com a interrupção da expansão das centrais hidrelétricas.",
+   "alternativas": null,
+   "gabarito": "E",
+   "explicacao": "O governo federal nunca interrompeu a expansão hidrelétrica: em 2012 estavam em construção grandes usinas como Belo Monte, Jirau e Santo Antônio. As termelétricas foram usadas como complemento e reserva, e a diversificação ocorreu também com a energia eólica. O item erra ao falar em interrupção da expansão das hidrelétricas."
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-3",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação fiel ao texto entre as alternativas",
+   "enunciado": "De acordo com o texto, é correto afirmar que",
+   "alternativas": {
+    "A": "é obrigação dos estados ajudar os municípios na elaboração do PAR.",
+    "B": "a elaboração do PAR não deve prescindir da participação de gestores, de professores e da comunidade local.",
+    "C": "os municípios brasileiros cujo IDEB é alto não são considerados prioritários, portanto não participam do PDE.",
+    "D": "o plano de metas Compromisso Todos pela Educação foi criado com o objetivo de aumentar a participação do Distrito Federal, dos estados e dos municípios no PDE.",
+    "E": "o MEC considera a formação de professores uma de suas maiores prioridades."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto diz que o PAR “deve ser elaborado com a participação de gestores, de professores e da comunidade local”, ou seja, a elaboração não pode prescindir (dispensar) dessa participação, como afirma B. A é falsa porque apenas “alguns estados assumiram o compromisso” de ajudar, sem obrigação; E é falsa porque são os municípios que dão prioridade à formação de professores em seus planos, não o MEC. C e D não têm apoio no texto: todos os municípios aderiram ao Compromisso, e não se diz que ele foi criado para aumentar a participação no PDE."
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-4",
+   "materia_topico": "Língua Portuguesa > Regência verbal e nominal",
+   "molde": "Julgar se a troca da preposição exigida por um termo preserva a correção e o sentido",
+   "enunciado": "Em relação aos aspectos linguísticos do texto, assinale a opção certa.",
+   "alternativas": {
+    "A": "Mantendo-se a correção e o sentido original do texto, o período “O termo (...) financeira.” (R.45-48) poderia ser reescrito da seguinte maneira: O termo de cooperação detalha a participação do MEC: que pode ser com assistência técnica, por um período ou pelos quatro anos, do PAR e assistência financeira.",
+    "B": "A supressão do artigo “a” em “da comunidade local” (R.13) não prejudicaria a correção gramatical do texto e garantiria o paralelismo na enumeração, tomada em sentido genérico: de gestores, de professores e de comunidade local.",
+    "C": "O emprego da vírgula logo após a sigla “PAR” (R.27) é facultativo, razão por que poderia essa vírgula ser suprimida, sem prejuízo da correção do texto.",
+    "D": "Na linha 31, dada a regência da forma verbal “auxiliem”, poderia ser corretamente empregado o acento indicativo de crase no trecho “as prefeituras”.",
+    "E": "A substituição da expressão “do qual” (R.44) por no qual manteria a correção gramatical e a coerência do texto."
+   },
+   "gabarito": "E",
+   "explicacao": "O verbo “constar”, no sentido de estar incluído ou registrado, admite as preposições “de” e “em”: “termo de cooperação, do qual constam os programas” pode passar a “no qual constam os programas” sem prejuízo da correção ou do sentido (E). Em A, os dois-pontos antes de “que” e as novas vírgulas desfazem a estrutura do período e alteram o sentido; em B, retirar o artigo de “da comunidade local” torna genérica uma comunidade que é determinada (a do município); em D, “auxiliar”, no sentido de ajudar, é transitivo direto (“auxiliem as prefeituras”), e “as” é só artigo, sem crase."
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-5",
+   "materia_topico": "Língua Portuguesa > Concordância verbal e nominal",
+   "molde": "Identificar forma verbal que pode substituir outra mantendo a correção e a coerência",
+   "enunciado": "As ideias originais e a correção gramatical do texto seriam mantidas caso se substituísse",
+   "alternativas": {
+    "A": "“Para” (R.14) por Afim de.",
+    "B": "“tem” (R.23) por têm.",
+    "C": "“que” (R.24) por onde.",
+    "D": "“condicionou” (R.2) por sujeitou.",
+    "E": "“devem elaborar” (R.6) por elaborarão."
+   },
+   "gabarito": "B",
+   "explicacao": "Em “A maior parte dos municípios com PAR pronto tem interesse”, o sujeito é uma expressão partitiva seguida de nome no plural, caso em que o verbo pode ficar no singular (concordando com “parte”) ou ir ao plural (concordando com “municípios”); por isso “têm” é correto (B). A é errada porque a locução é “a fim de”, e não “afim de”; C, porque “onde” só retoma lugar e “ações” não é lugar. Em D, “sujeitou” tem o sentido de submeter, subjugar, que não equivale a “condicionou” (tornar dependente de); em E, “elaborarão” troca a ideia de obrigação de “devem elaborar” por simples futuro."
+  },
+  {
+   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-6",
+   "materia_topico": "Língua Portuguesa > Compreensão e interpretação de texto",
+   "molde": "Identificar a afirmação fiel ao texto entre as alternativas",
+   "enunciado": "Com base nas informações do texto acima, é correto afirmar que",
+   "alternativas": {
+    "A": "as compras públicas sustentáveis representaram, em 2010, 61% do total comprado e, em 2011, 83%.",
+    "B": "a política de contratações públicas sustentáveis iniciou-se no Brasil em 2010, após a edição da Instrução Normativa n.º 1.",
+    "C": "o governo federal, ao fazer compras sustentáveis, incentiva a produção de mercadorias que não prejudicam o meio ambiente, na medida em que incentiva a sociedade a fazer o mesmo, o que aumenta a demanda por esse tipo de produto.",
+    "D": "a aquisição de bens e a contratação serviços e obras pelos órgãos e entidades da administração pública federal direta, autárquica e fundacional são todas realizadas, atualmente, por meio de licitações sustentáveis.",
+    "E": "os valores gastos com contratações públicas sustentáveis aumentam a cada ano."
+   },
+   "gabarito": "B",
+   "explicacao": "O texto diz que a política começou em 2010 e que isso “foi motivado pela entrada em vigor da Instrução Normativa n.º 1”, o que confirma B. A distorce os percentuais: 83% e 61% comparam o valor do primeiro trimestre de 2012 com os totais de 2011 e de 2010. C inventa um incentivo à sociedade; D generaliza o “podem adquirir” do decreto para “todas”; E extrapola, pois o texto não informa crescimento anual contínuo (2012 tem só o primeiro trimestre)."
+  }
+ ]
+}

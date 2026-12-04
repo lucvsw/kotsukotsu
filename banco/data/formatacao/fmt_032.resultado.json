@@ -1,0 +1,119 @@
+{
+ "lote": "fmt_032",
+ "grupos": [
+  {
+   "grupo": "g0",
+   "contexto": "Com relação a probabilidade e variáveis aleatórias, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-65",
+     "enunciado": "Considere que \\(X\\) seja uma variável aleatória contínua com a função densidade de probabilidade apresentada a seguir.\n\n\\[ f(x) = \\begin{cases} \\dfrac{5}{2}x^4, & x \\in [-1, 1] \\\\ 0, & x \\in \\mathbb{R} \\mid [-1, 1] \\end{cases} \\]\n\nNessa situação, a probabilidade \\(P\\left(-\\dfrac{1}{2} \\leq X < \\dfrac{1}{4}\\right) = \\dfrac{33}{2.048}\\).",
+     "precisa_imagem": false,
+     "obs": "transcrita do PDF (extrator corrigido em 03/12)"
+    }
+   ]
+  },
+  {
+   "grupo": "g1",
+   "contexto": "| | \\(Y = 2\\) | \\(Y = 3\\) | \\(Y = 4\\) |\n|---|---:|---:|---:|\n| \\(X = 0\\) | \\(\\dfrac{1}{16}\\) | \\(\\dfrac{1}{6}\\) | \\(\\dfrac{1}{8}\\) |\n| \\(X = 1\\) | \\(\\dfrac{1}{16}\\) | \\(\\dfrac{1}{16}\\) | \\(\\dfrac{1}{8}\\) |\n| \\(X = 2\\) | \\(\\dfrac{1}{6}\\) | \\(\\dfrac{1}{6}\\) | \\(\\dfrac{1}{16}\\) |\n\nConsiderando a tabela precedente, que apresenta a função massa de probabilidade conjunta de duas variáveis aleatórias discretas, \\(X\\) e \\(Y\\), julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-70",
+     "enunciado": "\\(P(X = 2) = \\dfrac{19}{48}\\).",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12); transcrito do PDF"
+    }
+   ]
+  },
+  {
+   "grupo": "g2",
+   "contexto": "Julgue os itens seguintes, referentes a regressão linear e séries temporais.",
+   "questoes": [
+    {
+     "id": "CEB-ANTT_23-951_ANTT_003_01-82",
+     "enunciado": "Considere que \\(\\{(x_1, y_1), (x_2, y_2), \\ldots, (x_n, y_n)\\}\\) seja um conjunto de dados que pode ser modelado pelo modelo de regressão linear simples \\(Y = \\beta_0 + \\beta_1 X^2 + \\varepsilon\\), com \\(\\varepsilon \\sim N(0, \\sigma^2)\\). Nesse caso, se \\(e_i = y_i - (\\hat{\\beta}_0 + \\hat{\\beta}_1 x_i^2)\\) é o resíduo para os coeficientes estimados \\(\\hat{\\beta}_0\\) e \\(\\hat{\\beta}_1\\), então \\(\\sum_{i=1}^{n} e_i x_i^2 = 0\\).",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12); transcrito do PDF"
+    }
+   ]
+  },
+  {
+   "grupo": "g3",
+   "contexto": "Em relação a uma variável aleatória \\(Y\\) que segue uma distribuição binomial com parâmetros \\(n\\) e \\(p = 0{,}4\\), julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-118",
+     "enunciado": "A partir de um valor \\(n\\) suficientemente grande, com base no teorema central do limite, é correto afirmar que a variável padronizada \\(\\dfrac{Y - 0{,}4n}{0{,}4n}\\) segue, aproximadamente, a distribuição normal padrão.",
+     "precisa_imagem": false,
+     "obs": "transcrita do PDF (03/12)"
+    },
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-119",
+     "enunciado": "A variância de \\(Y\\) é igual a \\(0{,}24 \\times n\\).",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12)"
+    },
+    {
+     "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_002_01-120",
+     "enunciado": "\\(P(Y = n) < P(Y = 0)\\).",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12)"
+    }
+   ]
+  },
+  {
+   "grupo": "g4",
+   "contexto": "Suponha que uma amostra de tamanho \\(n = 1\\) seja retirada de uma população \\(X \\sim \\text{Binomial}(m, p)\\), em que \\(m\\) e \\(p\\) são parâmetros desconhecidos. Sabendo que \\(m \\in \\{1, 2\\}\\) e que \\(p \\in \\left\\{\\frac{1}{5}, \\frac{1}{4}\\right\\}\\), se a amostra aleatória simples for representada por \\(X_1\\), considere a seguinte estatística para a estimação do par \\((m, p)\\).\n\n\\[\\tau(X_1) = \\begin{cases} m = 1 \\text{ e } p = \\dfrac{1}{5}, & \\text{se } X_1 = 0; \\\\ m = 2 \\text{ e } p = \\dfrac{1}{4}, & \\text{se } X_1 = 1 \\text{ ou } 2. \\end{cases}\\]\n\nCom base nessas informações, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-83",
+     "enunciado": "\\(\\tau(X_1)\\) é estimador de máxima verossimilhança para o par de parâmetros \\((m, p)\\).",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12)"
+    },
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-85",
+     "enunciado": "\\(\\tau(X_1)\\) é uma estatística suficiente para a estimação do par de parâmetros \\((m, p)\\).",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12)"
+    }
+   ]
+  },
+  {
+   "grupo": "g5",
+   "contexto": "Uma amostra aleatória simples de tamanho \\(n = 10\\), representada como \\(X_1, \\ldots, X_{10}\\), é retirada sem reposição de uma população de tamanho \\(N = 1000\\) com o objetivo de se estimar o total populacional (\\(\\tau\\)), a média populacional (\\(\\mu\\)) e variância populacional (\\(\\sigma^2\\)), que são definidas como\n\n\\[\\tau = \\sum_{i=1}^{1000} x_i,\\]\n\n\\[\\mu = \\frac{1}{1000} \\sum_{i=1}^{1000} x_i\\]\n\ne\n\n\\[\\sigma^2 = \\frac{1}{999} \\sum_{i=1}^{N} (x_i - \\mu)^2,\\]\n\nem que \\(x_i\\) denota a variável de interesse referente ao \\(i\\)-ésimo elemento da população.\n\nConsiderando que \\(\\bar{X} = \\frac{1}{10} \\sum_{k=1}^{10} X_k\\) denota a média amostral e que \\(s^2 = \\frac{1}{9} \\sum_{i=1}^{10} (X_i - \\bar{X})^2\\), julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-TCE_SC_21_AUDITOR-660_TCESC_004_01-89",
+     "enunciado": "\\(Var(\\bar{X}) = 0{,}011 \\sum_{i=1}^{10} (X_i - \\bar{X})^2\\).",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12)"
+    }
+   ]
+  },
+  {
+   "grupo": "g6",
+   "contexto": "Figura: janela do Excel 2010 com a pasta \"Pasta1\" aberta, guia \"Página Inicial\" e a célula F4 selecionada. A planilha Plan1 tem os seguintes dados:\n\n| | A | B | C | D | E |\n|---|---|---:|---:|---:|---|\n| 1 | | coluna 1 | coluna 2 | coluna 3 | |\n| 2 | linha 1 | 1 | 2 | 3 | |\n| 3 | linha 2 | 2 | 4 | 6 | |\n| 4 | | | | | |\n\nCom base na figura acima, que ilustra uma planilha do Excel 2010, julgue o item seguinte.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-20",
+     "enunciado": "O conteúdo da célula E3 da planilha em edição será igual a 8, após a realização do seguinte procedimento: clicar a célula E3, digitar =B3+C3+D3/3 e teclar [tecla Enter].",
+     "precisa_imagem": false,
+     "obs": "o extrator tinha posto texto de outro item no lugar desta (corrigido em 03/12); figura descrita a partir do PDF"
+    }
+   ]
+  },
+  {
+   "grupo": "g7",
+   "contexto": "Figura: parte de uma janela do Windows Explorer no Windows 7, na pasta kit TCE_RO ▸ Exemplos, com dois arquivos:\n\n| Nome | Tipo | Tamanho |\n|---|---|---:|\n| Resumo | Documento do Microsoft Word | 517 KB |\n| Planejamento | Apresentação do Microsoft PowerPoint | 506 KB |\n\nConsiderando a figura acima, que ilustra parte de uma janela do ambiente Windows 7, julgue o item que se segue.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCE_RO_13-TCERO13_CBNS01_01-19",
+     "enunciado": "Os arquivos [ícone do Word] Resumo e [ícone do PowerPoint] Planejamento possuem, cada um, mais de 500 milhões de <i>bytes</i>.",
+     "precisa_imagem": false,
+     "obs": "item recuperado pelo extrator (03/12); figura descrita a partir do PDF"
+    }
+   ]
+  }
+ ]
+}
