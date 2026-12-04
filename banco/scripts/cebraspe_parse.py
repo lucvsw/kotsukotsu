@@ -217,6 +217,31 @@ def recuo_tipico(lines):
 INSTR = re.compile(r'^.*?(único documento válido para a correção d[aeo]s? (suas )?(provas|respostas)( objetivas)?\.|para rascunho\.|anotações, rascunhos etc\.)\s*', re.S | re.I)
 
 
+def _visivel(linha):
+    return re.sub(r'</?[ubi]>|\[ℓ\d+\]\s*', '', linha or '').strip()
+
+
+def e_cabecalho(linha, prox):
+    """Linha que, sozinha no começo do texto-base, é rótulo ou título ("Texto CB1A1-I", "Texto 1 – Facebook",
+    "Valores democráticos"): sem pontuação no fim, seguida de linha que começa com maiúscula, e bem mais curta
+    que ela (as linhas comuns do texto quebram perto da largura da coluna)."""
+    s, p = _visivel(linha), _visivel(prox)
+    if not (0 < len(s) < 70 and p) or re.search(r'[.,;:!?…\-–—(“"/]$', s):
+        return False
+    if not (s[0].isupper() or s[0] in '“"') or not (p[0].isupper() or p[0] in '“"'):
+        return False
+    if len(s) < 3 or s.count('“') > s.count('”') or s.count('"') % 2:
+        return False  # palavra solta ("A") ou citação aberta que continua na linha seguinte
+    rotulo = re.fullmatch(r'Texto(\s+[A-Z0-9][\w-]*)?(\s*[–-]\s*[^“"]{1,45})?|Texto para (os itens|as questões|a questão)[^.]{0,30}', s)
+    return bool(rotulo) or len(s) < 0.7 * len(p)
+
+
+def titulo_aberto(linhas, prox):
+    """O último parágrafo do buffer é uma linha só, de cabeçalho, entre as duas primeiras do texto: fecha-o."""
+    ls = [x for x in linhas if x != '\n\n']
+    return 1 <= len(ls) <= 2 and linhas[-1] != '\n\n' and (len(linhas) == 1 or linhas[-2] == '\n\n') and e_cabecalho(linhas[-1], prox)
+
+
 def limpa_paragrafos(t):
     t = t or ''
     while INSTR.match(t) and len(INSTR.match(t).group(0)) < 1500:
@@ -380,7 +405,7 @@ def parse_prova(path):
                 mm = re.match(r'^(\d{1,3})\s+(.*)$', text)
                 if mm and x0 < xt - 2:
                     marca, text = mm.group(1), mm.group(2)
-                if novo_par and len(ctx_lines) > 1 and FIM_FRASE.search(ctx_lines[-1]):
+                if (novo_par and len(ctx_lines) > 1 and FIM_FRASE.search(ctx_lines[-1])) or (ctx_lines and titulo_aberto(ctx_lines, text)):
                     ctx_lines.append('\n\n')
                 ctx_lines.append((f'[ℓ{marca}] ' if marca else '') + text); marca = None
                 ctx_reg = [ctx_reg[0] if ctx_reg else pos, pos]

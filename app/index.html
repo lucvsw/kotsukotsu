@@ -125,7 +125,7 @@ label.f select, label.f input { border: 1px solid var(--line); background: var(-
 @media (min-width: 1001px) { .qwrap.two > details.tb { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow: auto; overscroll-behavior: contain } }
 .qwrap.two > :first-child { border-right: 1px solid var(--line); padding-right: 28px }
 @media (max-width: 1000px) { .qwrap.two > :first-child { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 24px } }
-.texto p { margin: 0 0 .8em } .texto p:last-child { margin: 0 }
+.texto p { margin: 0 0 .8em } .texto p.tcab { font-weight: 600; margin-bottom: .5em } .texto p.tcab.rot { font: 500 13px/1.5 var(--f-ui); color: var(--muted); letter-spacing: .02em; margin-bottom: .3em } .texto p:last-child { margin: 0 }
 .ln, .kbd, .sgrid button { font-variant-numeric: tabular-nums }
 .ln { font: 500 10px var(--f-mono); color: var(--muted); margin-right: 4px; vertical-align: 2px; user-select: none }
 details.tb > summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 10px }
@@ -516,6 +516,14 @@ const TEX = (() => {
 
 // texto da prova: escapa tudo e devolve só os destaques <u>/<b>, marcadores de linha [ℓN], fórmulas \( \) e \[ \],
 // tabelas em Markdown (linhas | a | b | com a linha de traços embaixo do cabeçalho) e parágrafos
+// texto-base: rótulo ("Texto CB1A1-I") e título ("Facebook") que abrem o texto, cada um em parágrafo próprio
+// (curto e sem pontuação no fim), aparecem como cabeçalho, e não como um parágrafo comum do texto.
+function textoBase(s) {
+  const ps = String(s ?? "").split(/\n\n+/), cab = [];
+  const limpo = p => p.replace(/<\/?(u|b|i)>|\[ℓ\d+\]\s*/g, "").trim();
+  while (cab.length < 2 && ps.length > 1 && limpo(ps[0]).length < 80 && !/[.?!:;…,”"]$/.test(limpo(ps[0])) && !/^\|/.test(ps[0])) cab.push(ps.shift());
+  return cab.map(c => `<p class="tcab${/^Texto\b/.test(limpo(c)) ? " rot" : ""}">${richText(c).replace(/^<p>|<\/p>$/g, "")}</p>`).join("") + richText(ps.join("\n\n"));
+}
 function richText(s) {
   const math = [];
   let t = String(s ?? "").replace(/\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)/g, (m, b, i) => { math.push(TEX(b ?? i, b != null)); return "" + (math.length - 1) + ""; });
@@ -1259,7 +1267,7 @@ async function renderQuestion() {
   const long = (d?.texto || "").length > 900;
   const two = d?.texto && long && !ss.sim;
   const showAns = st.done && !ss.sim;
-  const textoHtml = d?.texto ? `<details class="tb panel" ${sameText && !st.done ? "" : "open"}><summary>Texto-base${sameText ? '<span class="muted small" style="font-weight:400"> · o mesmo da questão anterior</span>' : ""}</summary><div class="texto" data-hl="${q.id}:t">${richText(d.texto)}</div></details>` : "";
+  const textoHtml = d?.texto ? `<details class="tb panel" ${sameText && !st.done ? "" : "open"}><summary>Texto-base${sameText ? '<span class="muted small" style="font-weight:400"> · o mesmo da questão anterior</span>' : ""}</summary><div class="texto" data-hl="${q.id}:t">${textoBase(d.texto)}</div></details>` : "";
   const right = (k) => showAns && (ce ? k === q.g : k === q.g);
   app().innerHTML = `
   <div class="fade" style="display:grid;gap:14px">

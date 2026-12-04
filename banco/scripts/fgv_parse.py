@@ -9,7 +9,7 @@ import json
 import fitz
 
 sys.path.insert(0, __import__('os').path.dirname(__file__))
-from cebraspe_parse import CTRL, regioes, juntar_regioes, limpa_paragrafos  # noqa: E402
+from cebraspe_parse import CTRL, regioes, juntar_regioes, limpa_paragrafos, titulo_aberto  # noqa: E402
 
 FOOT = re.compile(r'Tipo\s+\w+\s*[–-]\s*Página|Página\s+\d+|^FGV$|^Realização$|EDITAL\s+\d+|^\d+$', re.I)
 ALT = re.compile(r'^\(([A-E])\)\s*(.*)$')
@@ -215,7 +215,7 @@ def parse_prova(path):
                 continue
             if cur is None:
                 # texto-base (ou instruções) antes da próxima questão
-                if buf and (gap > 3.2 or x0 - m > 8) and re.search(r'[.!?:;”"»)…]\s*$', buf[-1]):
+                if buf and (((gap > 3.2 or x0 - m > 8) and re.search(r'[.!?:;”"»)…]\s*$', buf[-1])) or titulo_aberto(buf, text)):
                     buf.append('\n\n')
                 buf.append(text)
                 buf_reg = [buf_reg[0] if buf_reg else pos, pos]

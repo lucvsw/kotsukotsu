@@ -15,6 +15,9 @@ import re
 import sqlite3
 import unicodedata
 from collections import Counter, defaultdict
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from uma_questao import adapta  # noqa: E402
 
 from PIL import Image
 
@@ -86,6 +89,7 @@ for r in rows:
             r['alternativas'] = f[2]
         if not f[3]:
             r['imagens'] = '[]'
+    r['contexto'], r['enunciado'] = adapta(r['contexto']), adapta(r['enunciado'])  # cada tela é uma questão só (uma_questao.py)
     a = ia.get(r['id'])
     materia, topico = r['materia'] or 'Não classificada', r['topico'] or ''
     if a and ' > ' in (a.get('materia_topico') or ''):
