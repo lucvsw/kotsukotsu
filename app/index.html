@@ -1246,6 +1246,7 @@ async function renderQuestion() {
   clearTimeout(espera);
   if (S.session !== ss) return;
   for (const nq of ss.list.slice(ss.i + 1, ss.i + 4)) getContent(S.byId.get(nq)).catch(() => { });
+  if (HL.q !== q.id) { HL.r.clear(); HL.q = q.id; }
   const st = ss.ans[q.id] || (ss.ans[q.id] = { pick: null, conf: null, done: false, t0: Date.now() });
   const prevQ = ss.i > 0 ? S.byId.get(ss.list[ss.i - 1]) : null;
   const prevD = prevQ ? await getContent(prevQ).catch(() => null) : null;
@@ -1258,7 +1259,7 @@ async function renderQuestion() {
   const long = (d?.texto || "").length > 900;
   const two = d?.texto && long && !ss.sim;
   const showAns = st.done && !ss.sim;
-  const textoHtml = d?.texto ? `<details class="tb panel" ${sameText && !st.done ? "" : "open"}><summary>Texto-base${sameText ? '<span class="muted small" style="font-weight:400"> · o mesmo da questão anterior</span>' : ""}</summary><div class="texto" data-hl="t:${hlHash(d.texto)}">${richText(d.texto)}</div></details>` : "";
+  const textoHtml = d?.texto ? `<details class="tb panel" ${sameText && !st.done ? "" : "open"}><summary>Texto-base${sameText ? '<span class="muted small" style="font-weight:400"> · o mesmo da questão anterior</span>' : ""}</summary><div class="texto" data-hl="${q.id}:t">${richText(d.texto)}</div></details>` : "";
   const right = (k) => showAns && (ce ? k === q.g : k === q.g);
   app().innerHTML = `
   <div class="fade" style="display:grid;gap:14px">
@@ -1357,9 +1358,8 @@ function maisDoPadrao(q, n) {
 }
 // Realce (marca-texto): selecionar um trecho do texto-base, do enunciado ou de uma alternativa o realça;
 // selecionar de novo um trecho já realçado (ou tocar nele, fora das alternativas) tira o realce.
-// Guardado por questão (o texto-base, pelo próprio texto, vale para todas as questões que o usam) enquanto o app está aberto.
-const HL = { r: new Map(), at: 0, down: false, timer: 0 };
-function hlHash(s) { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33 + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
+// Vale só enquanto se responde a questão: ao passar para outra (ou quando ela reaparece), começa sem realce.
+const HL = { r: new Map(), q: null, at: 0, down: false, timer: 0 };
 function hlNodes(z) { const w = document.createTreeWalker(z, NodeFilter.SHOW_TEXT); const l = []; for (let n; (n = w.nextNode());) l.push(n); return l; }
 function hlOff(z, node, off) { const r = document.createRange(); r.setStart(z, 0); r.setEnd(node, off); return r.toString().length; }
 function hlMerge(l) { l.sort((a, b) => a[0] - b[0]); const o = []; for (const [s, e] of l) { if (o.length && s <= o[o.length - 1][1]) o[o.length - 1][1] = Math.max(o[o.length - 1][1], e); else o.push([s, e]); } return o; }
