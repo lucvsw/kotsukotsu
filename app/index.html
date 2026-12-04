@@ -141,6 +141,9 @@ u { text-decoration-thickness: 1.5px; text-underline-offset: 2px }
 .imgs { display: grid; gap: 10px; margin-top: 12px }
 .imgs img { border: 1px solid var(--line); border-radius: 6px; background: #fff; width: 100%; height: auto }
 .alts { display: grid; gap: 8px; margin-top: 16px }
+mark.hl { background: #f1dc8c; color: inherit; border-radius: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone }
+.texto mark.hl, .enun mark.hl { cursor: pointer }
+.alt [data-hl] { -webkit-user-select: text; user-select: text }
 .alt { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 10px; align-items: start; text-align: left; border: 1px solid transparent; background: transparent; border-radius: var(--r); padding: 10px 12px; font: 16px/1.5 var(--f-read) }
 .alt:hover:not([disabled]) { background: var(--sheet) }
 .bub { width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--muted); display: grid; place-items: center; font: 600 13px var(--f-ui); color: var(--muted) }
@@ -1255,7 +1258,7 @@ async function renderQuestion() {
   const long = (d?.texto || "").length > 900;
   const two = d?.texto && long && !ss.sim;
   const showAns = st.done && !ss.sim;
-  const textoHtml = d?.texto ? `<details class="tb panel" ${sameText && !st.done ? "" : "open"}><summary>Texto-base${sameText ? '<span class="muted small" style="font-weight:400"> · o mesmo da questão anterior</span>' : ""}</summary><div class="texto">${richText(d.texto)}</div></details>` : "";
+  const textoHtml = d?.texto ? `<details class="tb panel" ${sameText && !st.done ? "" : "open"}><summary>Texto-base${sameText ? '<span class="muted small" style="font-weight:400"> · o mesmo da questão anterior</span>' : ""}</summary><div class="texto" data-hl="t:${hlHash(d.texto)}">${richText(d.texto)}</div></details>` : "";
   const right = (k) => showAns && (ce ? k === q.g : k === q.g);
   app().innerHTML = `
   <div class="fade" style="display:grid;gap:14px">
@@ -1268,7 +1271,7 @@ async function renderQuestion() {
         <div class="qmeta"><span>${esc(bancaName(q))} ${q.ano} · ${isRA(q) ? "a partir da Q" : "Q"}${q.num} · ${esc(topicLabel(topicKey(q)).split(" › ").pop())}</span>${d?.ra ? '<span class="chip warn" title="Questão nova: cobra que uma regra antiga deixou de valer">regra que não vale mais</span>' : ""}${d?.upd ? '<span class="chip warn" title="A questão original dependia de norma que mudou; esta versão segue a regra vigente">atualizada à norma vigente</span>' : ""}
           ${ss.via[q.id] && !st.done ? "<span>revisão de um padrão que você já viu, com outra questão</span>" : card && !ss.sim ? `<span>${card.ok === 1 ? "acertou" : card.ok === 0 ? "errou" : "em branco"} em ${fmtD(card.last)}</span>` : ""}</div>
         ${two ? "" : textoHtml ? `<div style="margin-top:8px">${textoHtml}</div>` : ""}
-        <div class="enun" style="margin-top:10px">${richText(d?.e || "")}</div>
+        <div class="enun" style="margin-top:10px" data-hl="${q.id}:e">${richText(d?.e || "")}</div>
         ${d?.i?.length ? `<details ${hasFig ? "open" : ""} style="margin-top:10px"><summary class="small muted" style="cursor:pointer">Recorte da prova original</summary><div class="imgs" id="imgs"></div></details>` : ""}
         ${q.an ? '<p class="note">Questão anulada pela banca.</p>' : ""}
         ${x.n && !ss.sim ? `<details class="materia" style="margin-top:10px"><summary class="btn ghost small" style="display:inline-flex">Entender a matéria</summary><div class="expl small" style="margin-top:8px">${linkVerbetes(x.n, q)}</div></details>` : ""}
@@ -1276,7 +1279,7 @@ async function renderQuestion() {
             ${["C", "E"].map(k => `<button class="ce ${st.pick === k ? "sel" : ""} ${showAns && q.g === k ? "right" : ""} ${showAns && st.pick === k && q.g !== k ? "wrong" : ""}" data-pick="${k}" ${st.done && !ss.sim ? "disabled" : ""}><span class="bub">${k}</span>${k === "C" ? "Certo" : "Errado"}<span class="kbd">${k.toLowerCase()}</span></button>`).join("")}
             <button class="ce blank ${st.pick === "-" ? "sel" : ""}" data-pick="-" ${st.done && !ss.sim ? "disabled" : ""}>Deixar em branco<span class="kbd">b</span></button>
           </div>`
-      : `<div class="alts">${Object.entries(d?.a || {}).map(([k, v]) => `<button class="alt ${st.pick === k ? "sel" : ""} ${showAns && q.g === k ? "right" : ""} ${showAns && st.pick === k && q.g !== k ? "wrong" : ""}" data-pick="${k}" ${st.done && !ss.sim ? "disabled" : ""}><span class="bub">${k}</span><span>${richText(v)}</span></button>`).join("")}
+      : `<div class="alts">${Object.entries(d?.a || {}).map(([k, v]) => `<button class="alt ${st.pick === k ? "sel" : ""} ${showAns && q.g === k ? "right" : ""} ${showAns && st.pick === k && q.g !== k ? "wrong" : ""}" data-pick="${k}" ${st.done && !ss.sim ? "disabled" : ""}><span class="bub">${k}</span><span data-hl="${q.id}:a${k}">${richText(v)}</span></button>`).join("")}
             <button class="ce blank ${st.pick === "-" ? "sel" : ""}" data-pick="-" style="justify-self:start" ${st.done && !ss.sim ? "disabled" : ""}>Não sei / pular<span class="kbd">b</span></button></div>`}
         ${!st.done && st.pick && st.pick !== "-" && !ss.sim ? `<div class="conf" id="conf"><strong>Antes de ver o gabarito: quanta certeza você tem?</strong>
             <div class="row"><button class="btn" data-conf="0">Chute<span class="kbd">1</span></button><button class="btn" data-conf="1">Acho que sim<span class="kbd">2</span></button><button class="btn" data-conf="2">Tenho certeza<span class="kbd">3</span></button></div></div>` : ""}
@@ -1291,7 +1294,8 @@ async function renderQuestion() {
   </div>`;
   // imagens
   if (d?.i?.length) { const box = $("#imgs"); for (const [pack, key] of d.i) { const img = new Image(); img.alt = "Recorte da questão na prova original"; img.loading = "lazy"; box.append(img); getImg(pack, key).then(u => img.src = u).catch(() => img.alt = "Imagem indisponível"); } }
-  app().querySelectorAll("[data-pick]").forEach(b => b.addEventListener("click", () => pick(b.dataset.pick)));
+  app().querySelectorAll("[data-pick]").forEach(b => b.addEventListener("click", () => { if (Date.now() - HL.at < 250 || !getSelection().isCollapsed) return; pick(b.dataset.pick); }));
+  hlPaintAll();
   app().querySelectorAll("[data-conf]").forEach(b => b.addEventListener("click", () => confirmAns(+b.dataset.conf)));
   $("#next")?.addEventListener("click", next);
   // atualizada e regra antiga: uma leva à outra, inserida logo a seguir na sessão
@@ -1351,6 +1355,59 @@ function maisDoPadrao(q, n) {
   const nov = shuffle(c.filter(v => !S.cards[v.id] && !twinSeen(v))), vis = shuffle(c.filter(v => S.cards[v.id]));
   return [...nov.filter(v => v.cad !== q.cad), ...nov.filter(v => v.cad === q.cad), ...vis].slice(0, n);
 }
+// Realce (marca-texto): selecionar um trecho do texto-base, do enunciado ou de uma alternativa o realça;
+// selecionar de novo um trecho já realçado (ou tocar nele, fora das alternativas) tira o realce.
+// Guardado por questão (o texto-base, pelo próprio texto, vale para todas as questões que o usam) enquanto o app está aberto.
+const HL = { r: new Map(), at: 0, down: false, timer: 0 };
+function hlHash(s) { let h = 5381; for (let i = 0; i < s.length; i++) h = (h * 33 + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
+function hlNodes(z) { const w = document.createTreeWalker(z, NodeFilter.SHOW_TEXT); const l = []; for (let n; (n = w.nextNode());) l.push(n); return l; }
+function hlOff(z, node, off) { const r = document.createRange(); r.setStart(z, 0); r.setEnd(node, off); return r.toString().length; }
+function hlMerge(l) { l.sort((a, b) => a[0] - b[0]); const o = []; for (const [s, e] of l) { if (o.length && s <= o[o.length - 1][1]) o[o.length - 1][1] = Math.max(o[o.length - 1][1], e); else o.push([s, e]); } return o; }
+function hlSub(l, s, e) { const o = []; for (const [a, b] of l) { if (b <= s || a >= e) o.push([a, b]); else { if (a < s) o.push([a, s]); if (b > e) o.push([e, b]); } } return o; }
+function hlPaint(z) {
+  z.querySelectorAll("mark.hl").forEach(m => m.replaceWith(...m.childNodes)); z.normalize();
+  const l = HL.r.get(z.dataset.hl) || []; if (!l.length) return;
+  let pos = 0;
+  for (const n of hlNodes(z)) {
+    const a = pos, b = pos + n.length; pos = b;
+    if (n.parentElement.closest("math, .ln")) continue;
+    for (const [s, e] of l.slice().reverse()) {
+      const x = Math.max(s, a), y = Math.min(e, b); if (x >= y) continue;
+      const r = document.createRange(); r.setStart(n, x - a); r.setEnd(n, y - a);
+      const m = document.createElement("mark"); m.className = "hl"; r.surroundContents(m);
+    }
+  }
+}
+function hlPaintAll() { app().querySelectorAll("[data-hl]").forEach(hlPaint); }
+function hlFromSelection() {
+  const sel = getSelection(); if (!sel.rangeCount || sel.isCollapsed) return;
+  const rg = sel.getRangeAt(0); const parts = [];
+  app().querySelectorAll("[data-hl]").forEach(z => {
+    if (!rg.intersectsNode(z)) return;
+    const s = z.contains(rg.startContainer) ? hlOff(z, rg.startContainer, rg.startOffset) : 0;
+    const e = z.contains(rg.endContainer) ? hlOff(z, rg.endContainer, rg.endOffset) : z.textContent.length;
+    let x = s, y = e; const tx = z.textContent, w = /[\p{L}\p{N}]/u; // estende até a palavra inteira, como um marca-texto
+    while (x > 0 && w.test(tx[x - 1]) && w.test(tx[x])) x--;
+    while (y < tx.length && w.test(tx[y]) && w.test(tx[y - 1])) y++;
+    while (x < y && /\s/.test(tx[x])) x++;
+    while (y > x && /\s/.test(tx[y - 1])) y--;
+    if (y - x > 0) parts.push([z, x, y]);
+  });
+  if (!parts.length) return;
+  const covered = parts.every(([z, s, e]) => (HL.r.get(z.dataset.hl) || []).some(([a, b]) => a <= s && b >= e));
+  for (const [z, s, e] of parts) { const l = HL.r.get(z.dataset.hl) || []; HL.r.set(z.dataset.hl, covered ? hlSub(l, s, e) : hlMerge([...l, [s, e]])); hlPaint(z); }
+  sel.removeAllRanges(); HL.at = Date.now();
+}
+document.addEventListener("pointerdown", () => { HL.down = true; clearTimeout(HL.timer); });
+document.addEventListener("pointerup", () => { HL.down = false; hlFromSelection(); });
+// no celular a seleção se ajusta pelas alças, sem pointerup: realça quando ela para de mudar
+document.addEventListener("selectionchange", () => { clearTimeout(HL.timer); if (!HL.down) HL.timer = setTimeout(hlFromSelection, 900); });
+document.addEventListener("click", ev => {
+  const m = ev.target.closest?.("mark.hl"); if (!m || m.closest(".alt") || !getSelection().isCollapsed || Date.now() - HL.at < 250) return;
+  const z = m.closest("[data-hl]"); if (!z) return;
+  const s = hlOff(z, m, 0), e = s + m.textContent.length;
+  HL.r.set(z.dataset.hl, hlSub(HL.r.get(z.dataset.hl) || [], s, e)); hlPaint(z);
+});
 function pick(k) {
   const ss = S.session; const q = S.byId.get(ss.list[ss.i]); const st = ss.ans[q.id];
   if (st.done && !ss.sim) return;
