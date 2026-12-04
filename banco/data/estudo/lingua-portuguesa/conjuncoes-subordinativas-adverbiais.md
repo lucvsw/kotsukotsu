@@ -80,8 +80,8 @@ A conjunção determina o modo. O **indicativo** apresenta o fato como real; o *
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “**Embora** haja riscos, o projeto avança.” → correto. “**Embora** há riscos…” → errado.
-- “**Se** chover, não saímos.” → correto. “**Caso** chover, não saímos.” → errado. “**Caso** chova, não saímos.” → correto.
+- “**Embora** haja riscos, o projeto avança.” está correta, e “**Embora** há riscos…” está errada, porque “embora” pede o subjuntivo.
+- “**Se** chover, não saímos.” está correta. “**Caso** chover, não saímos.” está errada, porque “caso” não aceita o futuro do subjuntivo, e “**Caso** chova, não saímos.” está correta, porque usa o presente do subjuntivo.
 
 ?? Em “Embora o diretor ____ (concordar), o plano seguiu”, qual a forma de “concordar”?
 => “Concorde” (ou “concordasse”, se o fato é passado). “Concorda” estaria errado.
@@ -165,9 +165,9 @@ A posição da adverbial decide a vírgula, como em qualquer adjunto adverbial (
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “**Quando** chegou, ligou.” → certo (anteposta, vírgula).
-- “Ligou **quando** chegou.” → certo (posposta, sem vírgula).
-- “Ligou, **quando** chegou ao chefe.” → errado (vírgula sozinha).
+- “**Quando** chegou, ligou.” está certa: a oração vem antes da principal e leva vírgula.
+- “Ligou **quando** chegou.” está certa: a oração vem depois da principal e dispensa a vírgula.
+- “Ligou, **quando** chegou ao chefe.” está errada, porque há uma vírgula sozinha.
 
 ?? Em “Embora o prazo tenha terminado o sistema segue aberto”, falta alguma vírgula?
 => Sim, depois de “terminado”: a concessiva está anteposta e a vírgula marca onde ela acaba.
@@ -184,7 +184,7 @@ A **reduzida** tem verbo no **infinitivo, gerúndio** ou **particípio** e não 
 | Condição | Chovendo, não saímos. / **Sem** estudar, não passa. | Se chover, não saímos. |
 | Finalidade | **Para** chegar cedo, acordou. / **A fim de** chegar cedo… | Para que chegasse cedo, acordou. |
 
-Comparativa, conformativa e proporcional, em regra, **não têm** reduzida. Desfazer a reduzida pede o conectivo certo e o modo certo (passo 2): “para chegar” → “para que **cheguem**” (FGV 2024); “julgando-se ofendidos” → “**dado que** se julgaram ofendidos” (FGV 2015); “limitando suas oportunidades” → “**porque limita** suas oportunidades” (Cebraspe 2024).
+Comparativa, conformativa e proporcional, em regra, **não têm** reduzida. Desfazer a reduzida pede o conectivo certo e o modo certo (passo 2). Em 2024, a FGV desfez “para chegar” em “para que **cheguem**”. Em 2015, a FGV desfez “julgando-se ofendidos” em “**dado que** se julgaram ofendidos”. Em 2024, o Cebraspe desfez “limitando suas oportunidades” em “**porque limita** suas oportunidades”.
 
 **O sentido decide o valor.** “Sem” + infinitivo pode ser condição (“sem sairmos do futebol brasileiro” = *desde que não saiamos*), concessão (“sem ser especialista” = *embora não fosse*; FGV 2025) ou modo. “Mesmo acordado” é concessão (Cebraspe 2026). “Para” + infinitivo é finalidade (Cebraspe 2017) ou complemento (“pretexto para obrigar os povos nativos ao trabalho”, Cebraspe 2023).
 

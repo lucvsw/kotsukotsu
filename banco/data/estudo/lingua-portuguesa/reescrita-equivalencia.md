@@ -154,11 +154,11 @@ Veja **Concordância verbal**, **Verbos impessoais (haver, fazer, existir)** e *
 | passiva sintética | **Adotaram-se** dispositivos legais. | verbo transitivo direto + *se*; verbo concorda com o sujeito **paciente** |
 
 Os erros que a banca explora:
-- **Concordância na sintética.** (Cebraspe 2018) “foram adotados” → *adotou-se*: **errado**; o certo é *adotaram-se*. (Cebraspe 2014) “é atribuído” (o aumento) → *atribuem-se*: **errado**; o certo é *atribui-se*.
-- **Tempo e particípio.** (FGV 2024) “A flecha dignifica o alvo” → “O alvo é dignificado pela flecha” é correta; trocar o presente por pretérito (“foram criadas”) não é, e o particípio de *prover* é *provido*, não “provindo”.
+- **Concordância na sintética.** Em 2018, o Cebraspe julgou errado passar “foram adotados” para *adotou-se*, porque o certo é *adotaram-se*. Em 2014, julgou errado passar “é atribuído” (o aumento) para *atribuem-se*, porque o certo é *atribui-se*.
+- **Tempo e particípio.** Em 2024, a FGV considerou correta a passagem de “A flecha dignifica o alvo” para “O alvo é dignificado pela flecha”. Já trocar o presente por pretérito (“foram criadas”) não é correto, e o particípio de *prover* é *provido*, não “provindo”.
 - **“Se” com verbo que não é transitivo direto.** *Tratar-se de* é impessoal e não aceita sujeito: (Cebraspe 2017) “tratam-se do que…” e (Cebraspe 2024) “o racismo institucional não se trata…” (ambos **errados**).
 
-Equivalências aceitas: (Cebraspe 2022) “o que é postado ou compartilhado” = *o que se posta ou se compartilha*; (FGV 2026) “sejam exercidos” = *se exerçam*. A ativa pode explicitar o agente: (Cebraspe 2024) “Reconhecem-se as diferentes circunstâncias… e respeita-se o desejo” → “A Conferência reconhece… e respeita…” (**certo**). Veja **Vozes verbais**.
+Equivalências aceitas: (Cebraspe 2022) “o que é postado ou compartilhado” = *o que se posta ou se compartilha*; (FGV 2026) “sejam exercidos” = *se exerçam*. A ativa pode explicitar o agente: em 2024, o Cebraspe julgou certo reescrever “Reconhecem-se as diferentes circunstâncias… e respeita-se o desejo” como “A Conferência reconhece… e respeita…”. Veja **Vozes verbais**.
 
 ?? (Cebraspe 2018) “Foram adotados dispositivos legais” pode virar *adotou-se dispositivos legais* sem prejuízo da correção?
 => **Não.** O sujeito paciente “dispositivos legais” é plural e o verbo da sintética concorda com ele: *adotaram-se dispositivos legais*.
@@ -177,12 +177,12 @@ A **reduzida** tem verbo no infinitivo, gerúndio ou particípio; a **desenvolvi
 | “limitando suas oportunidades” | causa | “porque limita suas oportunidades” | (Cebraspe 2024) (**certo**) |
 
 Cuidados:
-- **Nominalizar não é desenvolver.** (FGV 2024) “até você receber a conta” → “até o recebimento da conta” troca a oração por substantivo; a questão pedia oração desenvolvida e esta era a opção inadequada.
+- **Nominalizar não é desenvolver.** Em 2024, a FGV trouxe a troca de “até você receber a conta” por “até o recebimento da conta”, que substitui a oração por um substantivo. A questão pedia oração desenvolvida, e essa era a opção inadequada.
 - **Oração subjetiva não vira adjunto.** (Cebraspe 2010) Trocar “que classificar” (sujeito de “fica óbvio”) por *ao classificar* deixa “não reflete” sem sujeito: **errado**.
 
 ### Nominalização
 
-O substantivo precisa **dizer o mesmo** que o verbo: (FGV 2014) “defender-se” → *autodefesa* é adequado; “limitar” → *limite* não (é *limitação*); “promover” → *provocação* não. (FGV 2026) “para eleger representantes” = *para a eleição de representantes*.
+O substantivo precisa **dizer o mesmo** que o verbo. Em 2014, a FGV considerou adequado trocar “defender-se” por *autodefesa*, mas não “limitar” por *limite* (o certo é *limitação*) nem “promover” por *provocação*. (FGV 2026) “para eleger representantes” = *para a eleição de representantes*.
 
 ### Juntar e desdobrar
 
@@ -193,15 +193,15 @@ O substantivo precisa **dizer o mesmo** que o verbo: (FGV 2014) “defender-se�
 
 Veja **Orações reduzidas**.
 
-?? (FGV 2016) “É melhor acender uma vela do que amaldiçoar a escuridão.” Trocar “acender uma vela” por *o acendimento de uma vela* é desenvolver a oração?
-=> Não: é **nominalizar**. A desenvolvida teria conjunção e verbo flexionado: “É melhor que se acenda uma vela do que…”.
+?? (FGV 2016) Na frase “É melhor acender uma vela do que amaldiçoar a escuridão.”, trocar “acender uma vela” por *o acendimento de uma vela* é desenvolver a oração?
+=> Não, é **nominalizar**. A desenvolvida teria conjunção e verbo flexionado: “É melhor que se acenda uma vela do que…”.
 
 ## 一歩 8 · Troca de palavra, pronome, regência e registro
 
 ### Palavra por sinônimo
 
 Sinônimo de dicionário não é sinônimo **no contexto**. Releia a frase: sentido, regência e concordância continuam servindo?
-- Mantém: (Cebraspe 2018) “ileso” → *incólume*.
+- Mantém: em 2018, o Cebraspe aceitou trocar “ileso” por *incólume*.
 - Não mantém: (Cebraspe 2014) “discutir” não equivale a “negociar”; (FGV 2026) “de qualquer órgão” não é *de um órgão qualquer*; (FGV 2024) “Não vi os detalhes” não é *Desviei o olhar*.
 
 Veja **Sentido da palavra no contexto**.
@@ -209,32 +209,32 @@ Veja **Sentido da palavra no contexto**.
 ### Regência, crase e pronome
 
 Trocar a palavra troca também **o que ela rege**.
-- (Cebraspe 2018) “complementar à renda” e “privilegiar aos homens”: verbos transitivos diretos, sem preposição (**errado**). Já “satisfaz a voracidade” → *atende à avidez* é correto: *atender* aceita “a” (**certo**).
-- (Cebraspe 2022) “Em relação a quem” → *Relativamente àqueles que*: a crase soma a preposição de “relativamente” e “aqueles” (**certo**).
-- (Cebraspe 2014) “no que refere-se” (**errado**): o relativo “que” atrai o átono, *no que se refere*. (Cebraspe 2022) “que produz-se” erra igual e ainda deveria concordar: *que se produzem*.
-- (Cebraspe 2024) “virando-lhes as costas” → *descuidando deles* é a única das cinco que mantém sentido e regência; “ignorando-lhes” erra o pronome e “à eles” erra a crase.
+- Em 2018, o Cebraspe julgou errados “complementar à renda” e “privilegiar aos homens”, porque são verbos transitivos diretos e não levam preposição. Julgou certo trocar “satisfaz a voracidade” por *atende à avidez*, porque *atender* aceita “a”.
+- Em 2022, o Cebraspe julgou certo trocar “Em relação a quem” por *Relativamente àqueles que*, porque a crase soma a preposição de “relativamente” e “aqueles”.
+- Em 2014, o Cebraspe julgou errado “no que refere-se”, porque o relativo “que” atrai o átono e o certo é *no que se refere*. Em 2022, “que produz-se” errou do mesmo modo e ainda deveria concordar: *que se produzem*.
+- Em 2024, o Cebraspe trouxe cinco substituições para “virando-lhes as costas”, e só *descuidando deles* mantém sentido e regência. “Ignorando-lhes” erra o pronome e “à eles” erra a crase.
 
 Regras em **Regência verbal**, **Regência nominal**, **Crase**, **Colocação pronominal** e **Pronomes relativos**.
 
 ### Registro
 
-(Cebraspe 2023) “a gente vai ter” → *será divulgada* confere mais formalidade (**certo**). Veja **Variação linguística e registro**.
+Em 2023, o Cebraspe julgou certo que trocar “a gente vai ter” por *será divulgada* confere mais formalidade. Veja **Variação linguística e registro**.
 
 ?? (Cebraspe 2018) Trocar “a fim de” por *afim de* mantém a correção?
 => Não. “A fim de” é locução de finalidade, em três palavras; *afim* é adjetivo (semelhante).
 
 ## 手本 · Um item resolvido passo a passo
 
-(Cebraspe 2017) Original: “Após quatro anos de trabalho, Turing conseguiu quebrar a Enigma, ao perceber que as mensagens alemãs criptografadas continham palavras previsíveis, como nomes e títulos dos militares.” Item: *A correção gramatical e o sentido seriam preservados caso o período fosse reescrito assim: “Turing conseguiu quebrar a Enigma, depois de quatro anos de trabalho, quando notou que haviam, nas mensagens alemãs criptografadas, palavras previsíveis, tais como, nomes e títulos dos militares.”*
+Em 2017, o Cebraspe partiu do original: “Após quatro anos de trabalho, Turing conseguiu quebrar a Enigma, ao perceber que as mensagens alemãs criptografadas continham palavras previsíveis, como nomes e títulos dos militares.” O item afirmava: *A correção gramatical e o sentido seriam preservados caso o período fosse reescrito assim: “Turing conseguiu quebrar a Enigma, depois de quatro anos de trabalho, quando notou que haviam, nas mensagens alemãs criptografadas, palavras previsíveis, tais como, nomes e títulos dos militares.”*
 
-**Passo 1. Quais operações a reescrita fez?** Deslocou o adjunto inicial (“Após quatro anos” → “depois de quatro anos”, no meio), trocou “ao perceber” por “quando notou”, “continham” por “haviam” e “como” por “tais como,”. Cada operação tem o seu teste.
+**Passo 1. Quais operações a reescrita fez?** Deslocou o adjunto inicial para o meio da frase e o trocou de “Após quatro anos” por “depois de quatro anos”, trocou “ao perceber” por “quando notou”, “continham” por “haviam” e “como” por “tais como,”. Cada operação tem o seu teste.
 
 **Passo 2. Teste de sentido.** “Após” e “depois de” equivalem; “ao perceber” e “quando notou” mantêm a simultaneidade; “haviam” (= existiam) conserva a informação; “como” e “tais como” introduzem exemplos. O sentido resiste.
 
 **Passo 3. Teste de correção.** Aqui o item cai duas vezes. Primeiro, “haviam”: *haver* com sentido de existir é impessoal e fica no singular (*havia*). Segundo, a vírgula depois de “tais como” separa a expressão dos exemplos que ela introduz.
 
 ?? **Passo 4 (sua vez).** O item afirma que correção **e** sentido seriam preservados. Qual o gabarito, e por que o sentido preservado não salva o item?
-=> **Errado.** O comando exige os dois testes, e basta um falhar. A correção falha em dois pontos (“haviam” em vez de *havia*; vírgula depois de “tais como”), então a afirmação de que a correção seria preservada é falsa, mesmo que o sentido se mantivesse.
+=> O gabarito é **Errado**. O comando exige os dois testes, e basta um falhar. A correção falha em dois pontos (“haviam” em vez de *havia*; vírgula depois de “tais como”), então a afirmação de que a correção seria preservada é falsa, mesmo que o sentido se mantivesse.
 
 ## 誤解 · Mito e fato
 
@@ -254,7 +254,7 @@ Regras em **Regência verbal**, **Regência nominal**, **Crase**, **Colocação 
 ?? Que dois testes valem para toda reescrita?
 => Correção gramatical (concordância, regência, crase, pontuação, colocação, ortografia) e manutenção do sentido. São independentes: um pode passar e o outro falhar.
 
-?? “Há problemas graves” → *Existem problemas graves*. A troca mantém correção e sentido?
+?? Trocar “Há problemas graves” por *Existem problemas graves* mantém correção e sentido?
 => Sim. *Haver* (= existir) fica no singular; *existir* concorda com “problemas”, daí *existem*. O sentido é o mesmo.
 
 ?? Passe para a voz passiva analítica: “A banca anulou a questão.”

@@ -128,10 +128,10 @@ Presença ou ausência de artigo também muda o **sentido**, não só a correç�
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “Obedeço **à** lei.” → preposição + artigo: crase.
-- “Obedeço **a** leis rigorosas.” → plural sem artigo: sem crase.
-- “Obedeço **às** leis rigorosas.” → com artigo plural: crase.
-- “Refiro-me **àquela** proposta.” → com crase (a + aquela).
+- Em “Obedeço **à** lei.”, há crase, porque se juntam a preposição e o artigo.
+- Em “Obedeço **a** leis rigorosas.”, não há crase, porque o plural vem sem artigo.
+- Em “Obedeço **às** leis rigorosas.”, há crase, porque o plural vem com artigo.
+- Em “Refiro-me **àquela** proposta.”, há crase, pela junção de “a” com “aquela”.
 
 ?? “Chegamos à essa conclusão.” Está correto?
 => Não. “Essa” (como *esta*, *este*, *esse*) não admite artigo: “Chegamos **a** essa conclusão”.
@@ -176,10 +176,10 @@ Locução **adverbial**, **prepositiva** ou **conjuntiva** formada por palavra *
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “Falou **à** vontade.” → locução adverbial: crase.
-- “Falou **a** vontade dele.” → só o artigo de “a vontade”: sem acento.
-- “Ficou **à** frente do grupo.” → locução: crase.
-- “Ficaram **frente a frente**.” → palavras repetidas: sem acento.
+- Em “Falou **à** vontade.”, há crase, porque “à vontade” é locução adverbial.
+- Em “Falou **a** vontade dele.”, não há acento, porque o “a” é só o artigo de “a vontade”.
+- Em “Ficou **à** frente do grupo.”, há crase, porque “à frente de” é locução.
+- Em “Ficaram **frente a frente**.”, não há acento, porque as palavras se repetem.
 
 ?? “Chegou às pressas” ou “a pressas”?
 => **Às pressas.** Locução adverbial de modo formada por palavra feminina; crase obrigatória.
@@ -279,7 +279,7 @@ A crase em locução adverbial também aparece em **Advérbio e locução adverb
 **Reconhecer** (a forma básica)
 
 ?? Complete: “Obedeço ___ regulamento” e “Obedeço ___ lei”.
-=> “Obedeço **ao** regulamento” e “Obedeço **à** lei”. O teste da troca: ao → à.
+=> “Obedeço **ao** regulamento” e “Obedeço **à** lei”. O teste da troca mostra isso: onde cabe “ao”, no masculino, o feminino pede “à”.
 
 ?? “A reunião é ___ 14 horas” e “Fiz o trabalho ___ mão”.
 => “**às** 14 horas” (hora determinada) e “**à** mão” (locução adverbial feminina de instrumento).

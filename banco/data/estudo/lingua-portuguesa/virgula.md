@@ -125,11 +125,11 @@ A oração adjetiva (iniciada por *que, o qual, quem, cujo, onde*) tem **dois** 
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “Os dados **publicados no Diário Oficial** mostram…” → só os dados que foram publicados.
-- “Os dados, **publicados no Diário Oficial**, mostram…” → todos os dados, e todos foram publicados.
+- Em “Os dados **publicados no Diário Oficial** mostram…”, sem vírgulas, a frase fala só dos dados que foram publicados.
+- Em “Os dados, **publicados no Diário Oficial**, mostram…”, com vírgulas, a frase fala de todos os dados, e todos foram publicados.
 
-- “Deus **que os fez maiores** é maior.” → sugere vários deuses.
-- “Deus, **que os fez maiores**, é maior.” → único: a oração acrescenta um atributo.
+- Em “Deus **que os fez maiores** é maior.”, sem vírgulas, a oração restringe e sugere que há vários deuses.
+- Em “Deus, **que os fez maiores**, é maior.”, com vírgulas, o deus é único, e a oração só acrescenta um atributo.
 
 Nas duas séries a frase continua **gramatical**; muda o **sentido**.
 
@@ -226,7 +226,7 @@ O item padrão tem **duas** perguntas escondidas, “mantém a correção?” e 
 
 ## 手本 · Um item resolvido passo a passo
 
-(Cebraspe 2019) Trecho: “um corredor estreito, formado por antigos decodificadores de televisão a cabo, se esconde…”. Item: *A supressão da vírgula empregada logo após o vocábulo “estreito” alteraria os sentidos originais do texto, mas manteria sua correção gramatical.*
+Em 2019, o Cebraspe usou o trecho “um corredor estreito, formado por antigos decodificadores de televisão a cabo, se esconde…”. O item afirmava: *A supressão da vírgula empregada logo após o vocábulo “estreito” alteraria os sentidos originais do texto, mas manteria sua correção gramatical.*
 
 **Passo 1. O que as vírgulas isolam?** “Formado por antigos decodificadores de televisão a cabo” é uma oração reduzida de particípio, intercalada entre o sujeito (“um corredor estreito”) e o verbo (“se esconde”). Há um **par**: uma vírgula depois de “estreito” e outra depois de “cabo”.
 

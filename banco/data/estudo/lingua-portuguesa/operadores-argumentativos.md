@@ -25,7 +25,7 @@ Leia o item, decida e só então abra a resposta. Errar aqui ajuda: tentar antes
 
 ## 練り上げ · Compare três raciocínios
 
-Para o segundo item (“mesmo que” → ?), três candidatos raciocinaram assim. Decida qual você levaria para a prova.
+Para o segundo item (a troca de “mesmo que” por outro conectivo), três candidatos raciocinaram assim. Decida qual você levaria para a prova.
 
 | Raciocínio | Comentário |
 |---|---|
@@ -73,10 +73,10 @@ Três distinções que a tabela esconde e a banca cobra:
 
 **(1) A relação é a mesma?** Troque pelo valor, não pela “cara” da palavra.
 
-- (FGV 2016) “se” → “quando”: inadequado (condição × tempo). Já “mesmo que” → “malgrado”, “mas” → “no entanto”, “conforme” → “segundo” e “uma vez que” → “visto que” foram adequadas.
-- (Cebraspe 2025) “No momento em que” (tempo) → “Na medida que”: **errado.** Além de mudar a relação, a forma correta é “na medida **em que**” (causa ou proporção) ou “à medida que” (proporção).
-- (Cebraspe 2023) “pois” (explicação) → “então” (conclusão): **errado**, porque inverte a relação.
-- (Cebraspe 2022) “pois” (explicação) → “posto que”: **errado**, porque “posto que” é concessivo.
+- Em 2016, a FGV considerou inadequada a troca de “se” por “quando”, porque troca condição por tempo. Foram adequadas as trocas de “mesmo que” por “malgrado”, de “mas” por “no entanto”, de “conforme” por “segundo” e de “uma vez que” por “visto que”.
+- Em 2025, o Cebraspe julgou errada a troca de “No momento em que” (tempo) por “Na medida que”. Além de mudar a relação, a forma correta é “na medida **em que**” (causa ou proporção) ou “à medida que” (proporção).
+- Em 2023, o Cebraspe julgou errada a troca de “pois” (explicação) por “então” (conclusão), porque ela inverte a relação.
+- Em 2022, o Cebraspe julgou errada a troca de “pois” (explicação) por “posto que”, porque “posto que” é concessivo.
 
 **(2) A construção continua correta?**
 
@@ -86,18 +86,18 @@ Três distinções que a tabela esconde e a banca cobra:
 | subordinativo concessivo (embora, conquanto, ainda que) | exige **oração principal**, subjuntivo | “**Conquanto** o índice tenha caído, a inflação persiste.” |
 | preposição ou locução prepositiva (apesar de, a fim de, com vistas a) | **infinitivo ou substantivo**, sem “que” | “**Apesar de** o índice ter caído” / “**Apesar da** queda” |
 
-- (Cebraspe 2022) Em “É usual o tratamento da corrupção sob uma perspectiva moralista […]. Contudo, tal abordagem não apresenta validade científica”, trocar “Contudo” por “Conquanto” **prejudica.** O período ficaria sem oração principal, com indicativo. (Cebraspe 2012) “Entretanto” → “Porém, Contudo, Todavia, Conquanto”: **errado**, por causa de “conquanto”.
-- (Cebraspe 2025) “A fim de” → “Com vistas a”: **certo.** As duas são locuções prepositivas de finalidade e pedem infinitivo.
-- (Cebraspe 2026) “Apesar desses avanços” → “Não obstante esses avanços”: **certo.** “Não obstante” concede como “apesar de” e aceita substantivo sem preposição.
+- Em 2022, o Cebraspe usou o trecho “É usual o tratamento da corrupção sob uma perspectiva moralista […]. Contudo, tal abordagem não apresenta validade científica”. Trocar “Contudo” por “Conquanto” **prejudica** a correção, porque o período ficaria sem oração principal e com o verbo no indicativo. Em 2012, o Cebraspe julgou errada a troca de “Entretanto” por qualquer um entre “Porém, Contudo, Todavia, Conquanto”, justamente por causa de “conquanto”.
+- Em 2025, o Cebraspe julgou certa a troca de “A fim de” por “Com vistas a”: as duas são locuções prepositivas de finalidade e pedem infinitivo.
+- Em 2026, o Cebraspe julgou certa a troca de “Apesar desses avanços” por “Não obstante esses avanços”, porque “não obstante” concede como “apesar de” e aceita substantivo sem preposição.
 
 **(3) O verbo precisa mudar?** “Embora”, “conquanto”, “ainda que”, “mesmo que” e “posto que” pedem **subjuntivo** (Cebraspe 2010: “embora a formação **traga**” é obrigatório). “Se” aceita o futuro do subjuntivo (“se não **perdermos**”); “caso” pede presente ou pretérito imperfeito (“caso não **percamos**”): a troca de “se” por “caso” só mantém a correção **com** a troca do verbo (Cebraspe 2026).
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “**Embora haja** riscos, o projeto avança.” → correto (subjuntivo).
-- “**Embora há** riscos, o projeto avança.” → errado (indicativo depois de “embora”).
-- “**Apesar de haver** riscos, o projeto avança.” → correto (infinitivo).
-- “**Conquanto** há riscos. O projeto avança.” → errado (subordinativo sem principal, com indicativo).
+- “**Embora haja** riscos, o projeto avança.” está correta, porque usa o subjuntivo.
+- “**Embora há** riscos, o projeto avança.” está errada, porque põe o indicativo depois de “embora”.
+- “**Apesar de haver** riscos, o projeto avança.” está correta, porque usa o infinitivo.
+- “**Conquanto** há riscos. O projeto avança.” está errada, porque o conectivo subordinativo ficou sem oração principal e com o verbo no indicativo.
 
 ?? Posso trocar “mas” por “embora” em “Os juros caíram, mas o crédito continuou escasso” sem mexer em mais nada?
 => Não. “Embora” pede subjuntivo e outra ordem das orações: “Embora os juros tenham caído, o crédito continuou escasso.”
@@ -138,10 +138,10 @@ Além da diferença gramatical, há a **orientação argumentativa** (Koch, Ducr
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “O plano é caro, **mas** funciona.” → defende o plano.
-- “O plano funciona, **mas** é caro.” → faz ressalva ao plano.
-- “**Embora** o plano seja caro, funciona.” → equivale à primeira.
-- “**Embora** o plano funcione, é caro.” → equivale à segunda.
+- “O plano é caro, **mas** funciona.” defende o plano.
+- “O plano funciona, **mas** é caro.” faz uma ressalva ao plano.
+- “**Embora** o plano seja caro, funciona.” equivale à primeira.
+- “**Embora** o plano funcione, é caro.” equivale à segunda.
 
 Os fatos são os mesmos; muda **qual deles pesa**. Por isso, inverter as partes de um “mas” pode alterar o sentido mesmo com a gramática intacta. Os demais adversativos (porém, contudo, todavia, entretanto, no entanto) agem como “mas”; diferem na posição: “mas” só abre a oração, enquanto os outros podem vir no meio, entre vírgulas (“a inflação, **contudo**, persiste”).
 
@@ -181,28 +181,28 @@ Alguns conectores organizam os **argumentos** do autor. Koch (*Argumentação e 
 
 **“Ainda”: adição e deslocamento.**
 
-- (Cebraspe 2025) “Há, **ainda**, um obstáculo anterior” → “Há, **porém**, um obstáculo anterior”: **preserva a correção e a coerência**, com sentido distinto. **Certo.** “Mantém a correção” e “mantém o sentido” são testes separados.
-- (Cebraspe 2024) Deslocar “ainda” (“A Conferência reconhece, ainda, que…”) para depois de “podem” faz o operador incidir só sobre aquele verbo e altera o sentido. **Errado** dizer que se preservaria.
+- Em 2025, o Cebraspe julgou certo que trocar “Há, **ainda**, um obstáculo anterior” por “Há, **porém**, um obstáculo anterior” **preserva a correção e a coerência**, com sentido distinto. “Mantém a correção” e “mantém o sentido” são testes separados.
+- Em 2024, o Cebraspe julgou errado dizer que o sentido se preservaria ao deslocar “ainda” (“A Conferência reconhece, ainda, que…”) para depois de “podem”, porque o operador passaria a incidir só sobre aquele verbo e o sentido mudaria.
 
 Os advérbios modalizadores (“sequer”, “claro”, “sim”, FGV 2013) e as palavras denotativas (“ao menos”, “só”, “apenas”) têm material no verbete de advérbio.
 
 ?? “Todos os diretores, **inclusive** o presidente, votaram contra.” Que função tem “inclusive”?
-=> Marca o elemento mais forte e menos esperado da escala (o presidente) e reforça a ideia de rejeição total.
+=> Ele marca o elemento mais forte e menos esperado da escala (o presidente) e reforça a ideia de rejeição total.
 
 ## 一歩 6 · Relação sem conectivo e conectivo que inventa relação
 
 **A relação existe mesmo sem a palavra.** Dois-pontos, ponto e vírgula, vírgula e ponto também a marcam.
 
-- (Cebraspe 2024) Unir dois períodos com dois-pontos mantém a coerência quando o segundo explica o primeiro. **Certo.** (Cebraspe 2010) Esses dois-pontos podem virar “porque”. **Certo.**
-- (FGV 2023) “Democracia é como nadar. Aprende-se praticando”: explicação implícita (“pois se aprende praticando”). Já em “Políticos são interessados em pessoas. Moscas são interessadas em cachorros”, há só **justaposição**, sem relação lógica marcável.
+- Em 2024, o Cebraspe julgou certo que unir dois períodos com dois-pontos mantém a coerência quando o segundo explica o primeiro. Em 2010, julgou certo que esses dois-pontos podem virar “porque”.
+- Em 2023, a FGV mostrou que “Democracia é como nadar. Aprende-se praticando” traz uma explicação implícita (“pois se aprende praticando”). Já em “Políticos são interessados em pessoas. Moscas são interessadas em cachorros”, há só **justaposição**, sem relação lógica marcável.
 
 **O conectivo não pode inventar uma relação que o texto não tem.**
 
-- (Cebraspe 2025) Iniciar o período por “**Portanto**, o Brasil…”: **errado.** O período só acrescenta informação; não é conclusão do anterior. (Cebraspe 2010) “**Por conseguinte**, inovar significa…”: **errado**; o período define “inovar”, não é consequência da dificuldade citada.
-- (Cebraspe 2024) Depois do ponto e vírgula, “**com isso**” mantém a coerência: a segunda parte (a paisagem prejudicada) é consequência da primeira (poluição e destruição das matas). “A despeito disso” (concessão), “por outro lado”, “entretanto” (contraste) e “mas também” (adição) não encaixam.
-- (Cebraspe 2023) “**Dessa forma**” (conclusão) → “**Logo**”: certo; “sobretudo”, “entretanto”, “além disso” e “pois” mudariam a relação.
+- Em 2025, o Cebraspe julgou errado iniciar o período por “**Portanto**, o Brasil…”, porque o período só acrescenta informação e não é conclusão do anterior. Em 2010, julgou errado iniciar por “**Por conseguinte**, inovar significa…”, porque o período define “inovar” e não é consequência da dificuldade citada.
+- Em 2024, o Cebraspe mostrou que, depois do ponto e vírgula, “**com isso**” mantém a coerência, pois a segunda parte (a paisagem prejudicada) é consequência da primeira (poluição e destruição das matas). “A despeito disso” (concessão), “por outro lado”, “entretanto” (contraste) e “mas também” (adição) não encaixam.
+- Em 2023, o Cebraspe julgou certa a troca de “**Dessa forma**”, que é conclusivo, por “**Logo**”. Já “sobretudo”, “entretanto”, “além disso” e “pois” mudariam a relação.
 
-**Oração reduzida esconde conectivo.** (Cebraspe 2024) “limitando suas oportunidades” → “**porque limita** suas oportunidades”: certo (causa). (FGV 2015) “julgando-se ofendidos” → “**dado que** se julgaram ofendidos”: causa. (FGV 2025) “Ele ficou esgotado porque correu muito” → “**Se** ele correu muito, ficou esgotado” **muda o sentido** (causa vira condição); “já que” e “por ter corrido” mantêm a causa. O tema tem verbetes de **orações reduzidas** e de **reescrita e equivalência**.
+**Oração reduzida esconde conectivo.** Em 2024, o Cebraspe julgou certo desfazer “limitando suas oportunidades” em “**porque limita** suas oportunidades”, que mantém a causa. Em 2015, a FGV desfez “julgando-se ofendidos” em “**dado que** se julgaram ofendidos”, também causa. Em 2025, a FGV mostrou que “Ele ficou esgotado porque correu muito” reescrito como “**Se** ele correu muito, ficou esgotado” **muda o sentido**, pois a causa vira condição, enquanto “já que” e “por ter corrido” mantêm a causa. O tema tem verbetes de **orações reduzidas** e de **reescrita e equivalência**.
 
 ## 一歩 7 · Posição, vírgula e pontes
 
@@ -224,11 +224,11 @@ Os advérbios modalizadores (“sequer”, “claro”, “sim”, FGV 2013) e a
 
 (FGV 2016) Assinale a opção em que a substituição do conectivo sublinhado foi feita de forma **inadequada**.
 
-(A) “Nenhuma moralidade pode fundar-se na autoridade, **mesmo que** a autoridade fosse divina.” → malgrado
-(B) “**Se** os teus princípios morais te deixam triste, pode estar certo de que estão errados.” → quando
-(C) “A honestidade é elogiada por todos, **mas** morre de frio.” → no entanto
-(D) “Tudo acontece **conforme** manda a natureza.” → segundo
-(E) “Tudo é artificial, **uma vez que** a natureza é a arte de Deus.” → visto que
+(A) “Nenhuma moralidade pode fundar-se na autoridade, **mesmo que** a autoridade fosse divina.” O conectivo foi trocado por “malgrado”.
+(B) “**Se** os teus princípios morais te deixam triste, pode estar certo de que estão errados.” O conectivo foi trocado por “quando”.
+(C) “A honestidade é elogiada por todos, **mas** morre de frio.” O conectivo foi trocado por “no entanto”.
+(D) “Tudo acontece **conforme** manda a natureza.” O conectivo foi trocado por “segundo”.
+(E) “Tudo é artificial, **uma vez que** a natureza é a arte de Deus.” O conectivo foi trocado por “visto que”.
 
 **Passo 1. A relação de cada conectivo original.** (A) concessão. (B) condição. (C) oposição. (D) conformidade. (E) causa.
 
@@ -277,10 +277,10 @@ Os advérbios modalizadores (“sequer”, “claro”, “sim”, FGV 2013) e a
 => **Errado.** “Embora” é subordinativo e exige subjuntivo e outra ordem das orações.
 
 ?? (Formato Cebraspe) Em “Não houve reajuste, pois o orçamento estava comprometido”, trocar “pois” por *portanto* manteria o sentido do período.
-=> **Errado.** “Pois” explica; “portanto” concluiria, e o texto passaria a dizer que o orçamento comprometido foi consequência da falta de reajuste.
+=> O item está **Errado**. “Pois” explica; “portanto” concluiria, e o texto passaria a dizer que o orçamento comprometido foi consequência da falta de reajuste.
 
-?? (Formato FGV) Em qual troca a relação de sentido mudou? (a) “Ele saiu **embora** estivesse cansado” → ainda que. (b) “Ele dormiu **porque** estava cansado” → se estava cansado. (c) “Ele saiu **apesar de** cansado” → não obstante cansado.
-=> **(b).** “Porque” marca causa; “se” transforma a causa em hipótese. Em (a) e (c) continua a concessão.
+?? (Formato FGV) Em qual troca a relação de sentido mudou? Em (a), “Ele saiu **embora** estivesse cansado” passou a “ainda que”. Em (b), “Ele dormiu **porque** estava cansado” passou a “se estava cansado”. Em (c), “Ele saiu **apesar de** cansado” passou a “não obstante cansado”.
+=> A relação mudou em **(b)**. “Porque” marca causa e “se” transforma a causa em hipótese, enquanto em (a) e (c) continua a concessão.
 
 ## まとめ · O quadro inteiro
 

@@ -206,15 +206,15 @@ O vocábulo **que** tem várias classes. Só o relativo retoma um antecedente e 
 ### Próclise depois do relativo
 
 O relativo é **palavra atrativa**: chama o pronome átono para antes do verbo. “O processo em que **se** expede mandado”, “o que **lhe** restou”, “que **se** havia equipado”.
-- (Cebraspe 2023) “em que **expede-se** mandado” prejudica a correção. **Certo.**
-- (Cebraspe 2022) “que se havia equipado” → “equipado-se” é **errado** (nada de pronome átono depois de particípio), e “que produz-se” pede “que se produzem”.
-- (Cebraspe 2024) “que as está levando” pode virar “que está levando-as”: na locução com gerúndio, o pronome fica junto do auxiliar ou do gerúndio. **Certo.**
+- Em 2023, o Cebraspe julgou certo dizer que “em que **expede-se** mandado” prejudica a correção.
+- Em 2022, o Cebraspe julgou errado trocar “que se havia equipado” por “equipado-se”, porque não se usa pronome átono depois de particípio. Em outra prova do mesmo ano, julgou errada a reescrita “combustíveis que produz-se no Brasil”: o relativo “que” atrai o pronome para antes do verbo, e o verbo concorda com “combustíveis”, o que dá “combustíveis que se produzem no Brasil”.
+- Em 2024, o Cebraspe julgou certo que “que as está levando” pode virar “que está levando-as”, porque, na locução com gerúndio, o pronome fica junto do auxiliar ou do gerúndio.
 
 **Ponte.** Restritiva × explicativa e a vírgula estão em `virgula`; a retomada por outros meios, em `coesao-referencial`.
 
 ## 手本 · Um item resolvido passo a passo
 
-(Cebraspe 2014) Trecho: “A ANATEL anunciou novas regras para os serviços de telefonia fixa e móvel, banda larga e televisão por assinatura, que buscam melhorar a transparência das empresas com seus clientes […]. A estratégia da agência reguladora de fato parece contribuir para que o consumidor seja mais bem atendido e tenha acesso a todos os benefícios a que tem direito.” Item: *O pronome relativo “que” de “que buscam melhorar” refere-se a “novas regras para os serviços de telefonia fixa e móvel, banda larga e televisão por assinatura”, e o de “a que tem direito”, a “o consumidor”.*
+Numa prova de 2014, o Cebraspe usou o trecho “A ANATEL anunciou novas regras para os serviços de telefonia fixa e móvel, banda larga e televisão por assinatura, que buscam melhorar a transparência das empresas com seus clientes […]. A estratégia da agência reguladora de fato parece contribuir para que o consumidor seja mais bem atendido e tenha acesso a todos os benefícios a que tem direito.” O item afirmava: *O pronome relativo “que” de “que buscam melhorar” refere-se a “novas regras para os serviços de telefonia fixa e móvel, banda larga e televisão por assinatura”, e o de “a que tem direito”, a “o consumidor”.*
 
 **Passo 1. Localize o relativo e a oração adjetiva.** O relativo é o “que” de “a que tem direito”; a oração adjetiva é “a que tem direito”.
 

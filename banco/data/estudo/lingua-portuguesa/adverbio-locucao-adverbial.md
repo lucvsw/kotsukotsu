@@ -48,7 +48,7 @@ O caminho C é o que você vai treinar nos passos seguintes.
 
 **Como reconhecer, em três testes:**
 - **Pergunte ao verbo** (ou ao adjetivo): *quando? onde? como? quanto? com que certeza?* Se a palavra responde, é forte candidata.
-- **Tente flexionar.** Troque o substantivo da frase para o feminino ou o plural. Se a palavra não acompanha (“ele está meio cansado” → “elas estão **meio** cansadas”), ela é advérbio.
+- **Tente flexionar.** Troque o substantivo da frase para o feminino ou o plural. Se a palavra não acompanha, ela é advérbio: de “ele está meio cansado” passa-se a “elas estão **meio** cansadas”, e o “meio” não flexiona.
 - **Veja a quem ela se liga.** Se modifica substantivo, não é advérbio (é adjetivo, pronome, numeral, artigo).
 
 **Por quê ele não varia?** Porque não se refere a um ser (que tem gênero e número), e sim a uma ação, a uma qualidade ou a um fato inteiro. A concordância existe para ligar palavras ao substantivo; o advérbio não está ligado a substantivo nenhum.
@@ -100,19 +100,19 @@ A Nomenclatura Gramatical Brasileira (NGB) classifica os advérbios em sete grup
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “Ele trabalhou **bem**.” → modo (de que maneira trabalhou).
-- “É **bem** provável.” → intensidade (quanto é provável).
-- “**Bem**, vamos começar.” → nem advérbio de modo nem de intensidade: marcador de discurso, que abre a fala.
+- Em “Ele trabalhou **bem**.”, o “bem” é advérbio de modo, pois diz de que maneira ele trabalhou.
+- Em “É **bem** provável.”, é advérbio de intensidade, pois diz quanto é provável.
+- Em “**Bem**, vamos começar.”, não é advérbio de modo nem de intensidade, e sim um marcador de discurso, que abre a fala.
 
-- “Ele **ainda** está lá.” → tempo (continua até agora).
-- “Perdeu o emprego e, **ainda** por cima, o carro.” → inclusão, acréscimo.
+- Em “Ele **ainda** está lá.”, o “ainda” é advérbio de tempo: ele continua lá até agora.
+- Em “Perdeu o emprego e, **ainda** por cima, o carro.”, indica inclusão, acréscimo.
 
-- “Não aguentavam **mais** a própria cozinha.” → tempo (deixaram de aguentar).
-- “Quanto **mais** vejo, **mais** amo.” → intensidade.
-- “Está preso a **mais** um círculo vicioso.” → aqui “mais” acompanha substantivo (“um círculo”): é pronome indefinido, e não advérbio (FGV 2024 cobrou exatamente essa diferença).
+- Em “Não aguentavam **mais** a própria cozinha.”, o “mais” é advérbio de tempo: deixaram de aguentar.
+- Em “Quanto **mais** vejo, **mais** amo.”, é advérbio de intensidade.
+- Em “Está preso a **mais** um círculo vicioso.”, o “mais” acompanha um substantivo (“um círculo”) e por isso é pronome indefinido, não advérbio. A FGV de 2024 cobrou exatamente essa diferença.
 
-- “**Logo** após a detecção…” → tempo (= imediatamente após).
-- “Choveu; **logo**, o jogo foi adiado.” → conjunção conclusiva (= portanto).
+- Em “**Logo** após a detecção…”, o “logo” é advérbio de tempo e equivale a “imediatamente após”.
+- Em “Choveu; **logo**, o jogo foi adiado.”, é conjunção conclusiva e equivale a “portanto”.
 
 ### Advérbios em *-mente* que não significam “de modo X”
 
@@ -236,7 +236,7 @@ Quando dois advérbios em *-mente* se coordenam, a língua permite usar o sufixo
 
 ## 手本 · Um item resolvido passo a passo
 
-(Cebraspe 2018) Trecho: “o primeiro cuidado do governo devia ser **não** entregar a particulares tão perigosas pólvoras”. Item: *A correção gramatical seria preservada, embora o sentido fosse alterado, caso o advérbio “não” fosse deslocado para imediatamente após “governo”.*
+Numa prova de 2018, o Cebraspe usou o trecho “o primeiro cuidado do governo devia ser **não** entregar a particulares tão perigosas pólvoras”. O item afirmava: *A correção gramatical seria preservada, embora o sentido fosse alterado, caso o advérbio “não” fosse deslocado para imediatamente após “governo”.*
 
 **Passo 1. A que termo o advérbio se liga?** No original, “não” vem colado a “entregar”: nega a ação de entregar. O cuidado do governo era **deixar de entregar**.
 

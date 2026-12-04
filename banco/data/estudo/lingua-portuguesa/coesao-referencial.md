@@ -95,10 +95,10 @@ A proximidade só serve para desempatar: confira **gênero, número, função e 
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “O ministro recebeu o presidente e **lhe** entregou o relatório.” → “lhe” = o presidente (objeto indireto; o ministro é o sujeito, e “lhe” não o retoma).
-- “O ministro recebeu o presidente e **o** elogiou.” → “o” = o presidente (objeto direto).
-- “O ministro recebeu a presidente e **a** elogiou.” → “a” = a presidente: a mudança de gênero fixa o antecedente.
-- “O ministro recebeu o presidente e **se** elogiou.” → “se” = o ministro: o pronome reflexivo retoma o **sujeito**.
+- Em “O ministro recebeu o presidente e **lhe** entregou o relatório.”, o “lhe” retoma o presidente, como objeto indireto. O sujeito é o ministro, e o “lhe” não o retoma.
+- Em “O ministro recebeu o presidente e **o** elogiou.”, o “o” retoma o presidente, como objeto direto.
+- Em “O ministro recebeu a presidente e **a** elogiou.”, o “a” retoma a presidente, porque a mudança de gênero fixa o antecedente.
+- Em “O ministro recebeu o presidente e **se** elogiou.”, o “se” retoma o ministro, porque o pronome reflexivo retoma o **sujeito**.
 
 ?? “As empresas contrataram os consultores, e eles reduziram os custos.” Quem reduziu os custos?
 => A forma não decide (os dois são masculino plural) e o sentido não fecha: é ambíguo. Veja o passo 7.

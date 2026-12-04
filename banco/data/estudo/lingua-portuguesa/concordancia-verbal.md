@@ -108,16 +108,16 @@ Casos reais: (Cebraspe 2013) Em “As formas e os mecanismos [...] variam”, o 
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “O garçom e os convidados **chegaram**.” → composto anteposto: plural obrigatório.
-- “**Chegou** o garçom e os convidados.” → composto posposto: o singular é aceito (concorda com “o garçom”).
-- “**Chegaram** os garçons.” → sujeito simples posposto: plural (“Chegou os garçons” é erro, FGV 2025).
+- Em “O garçom e os convidados **chegaram**.”, o sujeito composto vem antes do verbo, e o plural é obrigatório.
+- Em “**Chegou** o garçom e os convidados.”, o sujeito composto vem depois do verbo, e o singular é aceito, porque o verbo concorda com “o garçom”.
+- Em “**Chegaram** os garçons.”, o sujeito simples vem depois do verbo, e o plural é obrigatório. “Chegou os garçons” é erro (FGV 2025).
 
-- “Ana ou Maria **será** a presidente.” → só uma ocupará o cargo: exclusão, singular.
-- “A portabilidade ou a renegociação **têm** sido boas estratégias.” → as duas valem: ideia inclusiva, plural.
+- Em “Ana ou Maria **será** a presidente.”, só uma ocupará o cargo, então a ideia é de exclusão e o verbo fica no singular.
+- Em “A portabilidade ou a renegociação **têm** sido boas estratégias.”, as duas valem, então a ideia é inclusiva e o verbo vai ao plural.
 
-- “Tu e ele **sereis** (ou **serão**) íntimos.” → “tu” (2ª) com “ele” (3ª): prevalece a 2ª, “vós”; admite-se a 3ª plural.
-- “Vocês e ele **serão** íntimos.” → “vocês” e “ele” são 3ª pessoa: “sereis” aqui é erro (FGV 2014).
-- “Você e eu **seremos** íntimos.” → “você” leva o verbo à 3ª, mas “eu” é 1ª e prevalece: nós.
+- Em “Tu e ele **sereis** (ou **serão**) íntimos.”, “tu” é 2ª pessoa e “ele” é 3ª, e prevalece a 2ª (“vós”), mas se admite a 3ª do plural.
+- Em “Vocês e ele **serão** íntimos.”, “vocês” e “ele” são ambos de 3ª pessoa, e por isso “sereis” seria erro (FGV 2014).
+- Em “Você e eu **seremos** íntimos.”, “você” levaria o verbo à 3ª pessoa, mas “eu” é 1ª e prevalece, de modo que o verbo concorda com “nós”.
 
 ?? “Um mês de aluguel atrasado e uma multa por rescisão _____ (pesar) no orçamento.” Plural ou singular?
 => **Pesam.** Composto anteposto (dois núcleos, “mês” e “multa”): plural.
@@ -168,8 +168,8 @@ Casos reais: (Cebraspe 2022) “distinguem-se três tipos de corrupção”: o �
 
 ### 変式 · Mude uma coisa só e veja o que muda
 
-- “**Vendem-se** carros usados.” → “vender” é transitivo direto; “carros usados” é sujeito paciente: plural.
-- “**Precisa-se** de vendedores.” → “precisar de” é transitivo indireto: singular, ainda que o termo seguinte seja plural.
+- Em “**Vendem-se** carros usados.”, “vender” é transitivo direto e “carros usados” é o sujeito paciente, então o verbo vai ao plural.
+- Em “**Precisa-se** de vendedores.”, “precisar de” é transitivo indireto, então o verbo fica no singular, ainda que o termo seguinte esteja no plural.
 
 ?? “Aceita-se / aceitam-se cartões de crédito.” Qual está correta, e por quê?
 => **Aceitam-se cartões de crédito.** “Aceitar” é transitivo direto e “cartões de crédito” é o sujeito paciente: concordância no plural, com “se” apassivador.
@@ -234,7 +234,7 @@ Quando o sujeito é uma **oração** (em geral um infinitivo: *preservar, inovar
 
 ## 手本 · Um item resolvido passo a passo
 
-(Cebraspe 2026) Trecho: “Nos meses de outubro e novembro, **saem** do mar e do rio do Pará **grande quantidade de tartarugas**, que vêm criar nos areais de algumas ilhas”. Item: *É facultada a flexão do verbo da primeira oração na terceira pessoa do singular, em concordância com o núcleo do sujeito posposto.*
+Em 2026, o Cebraspe usou o trecho “Nos meses de outubro e novembro, **saem** do mar e do rio do Pará **grande quantidade de tartarugas**, que vêm criar nos areais de algumas ilhas”. O item afirmava: *É facultada a flexão do verbo da primeira oração na terceira pessoa do singular, em concordância com o núcleo do sujeito posposto.*
 
 **Passo 1. Ache o sujeito.** Pergunte: quem sai? “Grande quantidade de tartarugas.” O sujeito vem **depois** do verbo (posposto); “nos meses de outubro e novembro” e “do mar e do rio do Pará” são adjuntos.
 

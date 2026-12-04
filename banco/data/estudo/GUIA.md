@@ -53,7 +53,7 @@ Se o tema tiver uma ponte natural com outro verbete (ex.: advérbio → oraçõe
 
 ## Escrita
 
-Português do Brasil, frases curtas, tom de um bom professor falando com um aluno adulto. Explique o **porquê** das regras. Exemplos curtos e concretos, de preferência tirados das questões do banco. Nada de frases de efeito, de abertura genérica (“Neste material você vai…”), de repetição do título nem de resumo no fim de cada seção.
+Português do Brasil, frases curtas, tom de um bom professor falando com um aluno adulto. Conte cada caso real **em frases completas**, como um professor contaria: o que o texto dizia, o que o item afirmava, qual foi o gabarito e **por quê**, ligados por verbos e conectivos. Nada de ficha telegráfica com rótulos (“Texto: … Item: … **Certo.**”), setas (“X” → “Y”: **prejudica.**) ou citação remendada com parênteses (“foram utilizadas para várias finalidades” (colonização, guerra, comércio)). Exemplo bom: “Numa prova de 2024, o Cebraspe partiu de um texto segundo o qual as primeiras carretas “foram utilizadas para várias finalidades”, como a colonização, a guerra e o comércio. O item dizia que havia uma “multiplicidade de funções” associada a elas, e estava certo: é a mesma informação com outras palavras.” Tabelas podem ser concisas; o corpo do texto, não. Explique o **porquê** das regras. Exemplos curtos e concretos, de preferência tirados das questões do banco. Nada de frases de efeito, de abertura genérica (“Neste material você vai…”), de repetição do título nem de resumo no fim de cada seção.
 
 ## Conferência
 
