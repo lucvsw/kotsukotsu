@@ -131,7 +131,7 @@ O antecedente nem sempre é um substantivo: pode ser uma **oração**, um **per�
 
 | Expressão | O que retoma | Fonte |
 |---|---|---|
-| “**Isso** não significa ativismo político” | a conclusão do primeiro período | Cebraspe 2012, certo |
+| “[…] chegou à conclusão de que 85% dos brasileiros se interessam por política. **Isso** não significa ativismo político.” | a conclusão da pesquisa, o período anterior inteiro | Cebraspe 2012, certo |
 | “Se você pensa que não tem falhas, **isso** já é uma [falha]” | a oração inteira “você pensa que não tem falhas” | FGV 2016 |
 | “**Nesse contexto**” / “**Nesse cenário**” (começo de parágrafo) | o que foi dito no parágrafo anterior | Cebraspe 2026 e 2013, certo |
 

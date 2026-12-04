@@ -4,13 +4,15 @@
 
 Verifica: cabeçalho completo; regex que compila e liga questões; títulos ## com o kanji permitido;
 ordem das etapas; toda pergunta ?? com resposta =>; nenhum caractere japonês fora dos títulos;
-nada de "$" (o app lê como moeda), de listas numeradas "1." nem de travessão como pausa (—).
+item que aponte para um lugar do texto original ("linha 3", "segundo parágrafo"); nada de "$" (o app lê como moeda), de listas numeradas "1." nem de travessão como pausa (—).
 """
 import os, re, sys
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KANJI = {'問い', '練り上げ', '一歩', '変式', '手本', '誤解', '守破離', 'まとめ'}
 ORDEM = ['問い', '練り上げ', '一歩', '手本', '誤解', '守破離', 'まとめ']
+LOCAL = re.compile(r'\blinhas? \d|\(R\. ?\d|\b(primeiro|segundo|terceiro|quarto|quinto|último|penúltimo) (período|parágrafo)\b'
+                   r'|\b(início|final|fim) do texto\b|\btexto \d|\btexto [A-Z]{1,3}\d|\b(do|no) texto (I|II|III)\b', re.I)
 JP = re.compile(r'[぀-ヿ㐀-鿿]')
 
 
@@ -54,6 +56,8 @@ def checar(p):
             erros.append(f'itálico dentro de negrito (o app não lê): {linha[:60]}')
         if '$' in linha:
             erros.append(f'"$" no texto: {linha[:60]}')
+        if LOCAL.search(linha):
+            avisos.append(f'item que remete a lugar de um texto que o leitor não vê (traga o trecho): {linha[:80]}')
         if '—' in linha and not linha.lstrip().startswith('|'):
             avisos.append(f'travessão (—), prefira vírgula, dois-pontos ou parênteses: {linha[:70]}')
     seq = [e for e in etapas if e in ORDEM]

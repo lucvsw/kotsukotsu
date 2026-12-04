@@ -17,7 +17,7 @@ Leia o item, decida e só então abra a resposta. Errar aqui ajuda: tentar antes
 ?? (Cebraspe 2026) Em “soluções institucionais que respondam adequadamente [...] e que, ao mesmo tempo, possibilitem [...] a bioprospecção”, a forma verbal “possibilitem” está no plural porque concorda com “espécies vegetais, animais e microrgânicas”, que seria o sujeito da oração.
 => **Errado.** O sujeito de “possibilitem” é o pronome relativo “que”, que retoma “soluções institucionais”. As “espécies” aparecem num complemento (“da vida das espécies”) e não mandam no verbo.
 
-?? (Cebraspe 2024) No início do texto (“Há muitas especulações…”), a substituição da forma verbal “Há” por “Existe” manteria os sentidos, o grau de formalidade e a correção gramatical.
+?? (Cebraspe 2024) Em “Há muitas especulações sobre qual meio de transporte teria sido ‘inventado’ primeiro”, a substituição da forma verbal “Há” por “Existe” manteria os sentidos, o grau de formalidade e a correção gramatical.
 => **Errado.** “Haver” no sentido de existir é impessoal e fica no singular. “Existir” é pessoal e concorda com o sujeito “muitas especulações”: o certo seria “Existem”. Trocar só o verbo, mantendo o singular, quebra a concordância.
 
 ?? (Cebraspe 2022) No trecho “distinguem-se três tipos de corrupção”, o “se” tem a função de indeterminar o sujeito da oração.

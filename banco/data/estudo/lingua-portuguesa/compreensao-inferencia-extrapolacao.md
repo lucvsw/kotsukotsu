@@ -126,7 +126,7 @@ Dois fatos lado a lado não estão ligados por causa. Só se aceita causa quando
 Um texto pode mencionar ideias que o autor **não defende**. Antes de julgar, pergunte: quem afirma isso?
 
 - **Autor × ideia exposta.** (Cebraspe 2026) O texto expõe humanismo e dataísmo com marcas de atribuição (“De acordo com o humanismo”, “Os dataístas acreditam”). Item: *depreende-se que o autor é crítico do humanismo.* **Errado:** só há exposição, sem juízo de valor.
-- **Conselho do autor × norma do texto.** (Cebraspe 2014) O texto lista novas regras da agência reguladora. Item: *recomenda-se, nas novas normas, que o usuário peça portabilidade para ampliar benefícios.* **Errado:** é conselho do **autor** no último parágrafo (“É aconselhável que o usuário…”), não parte das normas.
+- **Conselho do autor × norma do texto.** (Cebraspe 2014) O texto lista novas regras da agência reguladora. Item: *recomenda-se, nas novas normas, que o usuário peça portabilidade para ampliar benefícios.* **Errado:** é conselho do **autor**, no fecho do texto (“É aconselhável que o usuário…”), não parte das normas.
 - **Distanciamento.** (FGV 2013) Texto: “Muitos acreditam que com a morte se vai desta vida para outra melhor, inclusive mais barata, além de eterna. Só descobriremos quando chegarmos lá.” O autor atribui a crença a “muitos” e não a endossa: apenas suspende o juízo. Dizer que ele “defende a existência de outra vida” erra.
 
 **Por quê?** A fonte citada é recurso de argumentação: serve para apoiar, refutar ou só informar. Transformar “ele cita” em “ele concorda” é atribuir posição que o texto não assume (ver intertextualidade, discurso direto e indireto).
@@ -182,7 +182,7 @@ O item Errado costuma trocar uma **ideia vizinha** pela que o texto trouxe.
 
 ## 手本 · Um item resolvido passo a passo
 
-(Cebraspe 2013) Texto: entrevista. A entrevistada diz: “Temos limites nas nossas políticas econômicas”; “há baixa disposição [da classe média em pagar impostos] porque a classe média não utiliza o serviço”; e, sobre o SUS: “Não acredito que haja risco iminente de colapso.” Item: *Depreende-se do texto que o sistema público de saúde brasileiro corre risco de, em curto prazo, experimentar definitiva ruína quanto às suas funções assistenciais, dada a limitação das políticas econômicas e a abundância de impostos cobrados das classes alta e média.*
+(Cebraspe 2013) Texto: entrevista. A entrevistada diz: “Temos limites nas nossas políticas econômicas”; “há baixa disposição [da classe média em pagar impostos] porque a classe média não utiliza o serviço”; sobre o SUS: “Não acredito que haja risco iminente de colapso”; e “as escolhas que fizermos a partir de agora podem levar à construção de diferentes tipos de sistema”. Item: *Depreende-se do texto que o sistema público de saúde brasileiro corre risco de, em curto prazo, experimentar definitiva ruína quanto às suas funções assistenciais, dada a limitação das políticas econômicas e a abundância de impostos cobrados das classes alta e média.*
 
 **Passo 1. Quebre o item em afirmações.** **(a)** risco de ruína definitiva em curto prazo; **(b)** causa: limitação das políticas econômicas; **(c)** causa: abundância de impostos das classes alta e média.
 

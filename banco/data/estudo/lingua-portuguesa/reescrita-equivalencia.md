@@ -15,7 +15,7 @@ questoes_topico: Reescrita de frases (correção e sentido)
 
 Leia o item, decida e só então abra a resposta. Errar aqui ajuda: tentar antes de estudar firma a explicação seguinte.
 
-?? (Cebraspe 2024) No início do texto, “havia múltiplas diferenças” poderia ter “havia” trocado por *existia*. Julgue: a troca manteria os sentidos, mas prejudicaria a correção gramatical.
+?? (Cebraspe 2024) Em “Entre as civilizações antigas, havia múltiplas diferenças nas crenças religiosas, nos costumes sociais, nas formas de governo e na criação artística”, “havia” poderia ser trocado por *existia*. Julgue: a troca manteria os sentidos, mas prejudicaria a correção gramatical.
 => **Certo.** Os dois testes dão resultados diferentes. Sentido: *haver* e *existir* significam o mesmo aqui. Correção: *haver* com sentido de existir é impessoal e fica no singular; *existir* é pessoal e concorda com “múltiplas diferenças”, então o correto seria *existiam*.
 
 ?? (FGV 2025) “Ele ficou esgotado porque correu muito.” Qual reescrita **modifica** o sentido? (a) Se ele correu muito, ficou esgotado. (b) Porque correu muito, ficou esgotado. (c) Já que correu muito, sentiu-se esgotado.

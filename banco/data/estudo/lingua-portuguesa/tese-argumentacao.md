@@ -227,8 +227,8 @@ Algumas questões pedem julgar a **solidez** do argumento: apontar a crítica pe
 - (FGV 2023) O primeiro parágrafo do editorial da maioridade penal **denuncia falhas da rede do ECA, idênticas às dos presídios**, para negar força ao argumento de que a situação carcerária desaconselharia a redução. (Gabarito C.) Prepara a refutação.
 - (FGV 2023) Na progressão desse texto, os segmentos relacionam menores e adultos (“as mesmas mazelas dos presídios”, “Assim como os presídios”); o **ausente** dessa relação era o dos 17 estados com superlotação, que só fala dos jovens. (Gabarito C.)
 - (FGV 2015) “De qualquer forma, e intrigas à parte, inovação e agilidade transformaram esse pequeno projeto”: depois de duas versões da origem do Facebook, “De qualquer forma” é **tentativa de simplificação**: passa ao essencial sem decidir a questão. (Gabarito D.)
-- (Cebraspe 2022) “Além disso” (terceiro parágrafo do *Homo erectus*) acrescenta **mais um** argumento. O item dizia que era o mais forte, e o gabarito foi Errado: valor aditivo não é hierarquia.
-- (Cebraspe 2022) Os exemplos do terceiro parágrafo de um texto sobre desastres mostram contrastes sociais **que já existiam**; o item que dizia que a pandemia os fez eclodir inverteu a relação. (Gabarito E.)
+- (Cebraspe 2022) “Além disso”, no texto do *Homo erectus*, acrescenta **mais um** argumento. O item dizia que era o mais forte, e o gabarito foi Errado: valor aditivo não é hierarquia.
+- (Cebraspe 2022) Num texto sobre desastres, os exemplos de desigualdade mostram contrastes sociais **que já existiam**; o item que dizia que a pandemia os fez eclodir inverteu a relação. (Gabarito E.)
 - (Cebraspe 2024) Parágrafos que listam considerações e terminam em “Com base nas considerações acima, a UNESCO aprova a presente Recomendação” **funcionam como argumentos** da aprovação. (Gabarito C.)
 
 **Ordem de importância.** Enumeração não cresce necessariamente de menos para mais: no texto do fumo, os três itens não seguem gradação (FGV 2023); “Antes de mais nada”, no texto da natureza, introduz o argumento **principal**.
@@ -240,11 +240,11 @@ Algumas questões pedem julgar a **solidez** do argumento: apontar a crítica pe
 
 ## 手本 · Um item resolvido passo a passo
 
-(FGV 2023) No texto 1, o título “Alterar o ECA independe da situação carcerária” representa: (a) uma opinião que se choca com a do autor; (b) um argumento favorável à redução da maioridade penal; (c) um contra-argumento que é explicitado no corpo do texto; (d) uma tese apoiada em argumentos de autoridade; (e) um argumento que se apoia na intimidação do leitor.
+(FGV 2023) Texto: editorial com o título “Alterar o ECA independe da situação carcerária”. Ele abre dizendo que nas unidades de internação de menores “reproduzem-se as mesmas mazelas dos presídios para adultos”; afirma que o raciocínio segundo o qual as más condições dos presídios desaconselham a redução da maioridade penal “consagra, mais do que uma impropriedade, uma hipocrisia”; rebate com “Falso.” a ideia de que os jovens ficariam mais expostos às facções nos presídios; e fecha: as condições dos presídios e a violência de jovens delinquentes “são questões distintas”, e “o correto é assegurar a redução do limite da inimputabilidade”. O título representa: (a) uma opinião que se choca com a do autor; (b) um argumento favorável à redução da maioridade penal; (c) um contra-argumento que é explicitado no corpo do texto; (d) uma tese apoiada em argumentos de autoridade; (e) um argumento que se apoia na intimidação do leitor.
 
 **Passo 1. Descubra a tese e o alvo.** O texto é um editorial de opinião a favor de reduzir a maioridade penal. Ele combate o raciocínio de que as más condições dos presídios desaconselham a redução (“uma impropriedade, uma hipocrisia”).
 
-**Passo 2. Leia o título à luz do texto.** “Alterar o ECA independe da situação carcerária” diz que uma questão **não depende da outra**. O último parágrafo repete a ideia: as condições dos presídios e a violência juvenil “são questões distintas”.
+**Passo 2. Leia o título à luz do texto.** “Alterar o ECA independe da situação carcerária” diz que uma questão **não depende da outra**. O fecho do editorial repete a ideia: as condições dos presídios e a violência juvenil “são questões distintas”.
 
 **Passo 3. Teste as opções.** (a) é falsa: o título expressa a posição do autor. (b) é tentadora, mas o título não defende a redução: **afasta uma objeção** a ela. (d) e (e) não têm base: não há autoridade nem intimidação no título.
 

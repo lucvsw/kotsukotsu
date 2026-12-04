@@ -214,7 +214,7 @@ O relativo é **palavra atrativa**: chama o pronome átono para antes do verbo. 
 
 ## 手本 · Um item resolvido passo a passo
 
-(Cebraspe 2014) Trecho (com os fragmentos que o banco traz): “o consumidor [...] todos os benefícios a que tem direito”. Item: *O pronome relativo “que” da linha 3 refere-se a “novas regras para os serviços de telefonia fixa e móvel, banda larga e televisão por assinatura” e o da linha 17, a “o consumidor”.*
+(Cebraspe 2014) Trecho: “A ANATEL anunciou novas regras para os serviços de telefonia fixa e móvel, banda larga e televisão por assinatura, que buscam melhorar a transparência das empresas com seus clientes […]. A estratégia da agência reguladora de fato parece contribuir para que o consumidor seja mais bem atendido e tenha acesso a todos os benefícios a que tem direito.” Item: *O pronome relativo “que” de “que buscam melhorar” refere-se a “novas regras para os serviços de telefonia fixa e móvel, banda larga e televisão por assinatura”, e o de “a que tem direito”, a “o consumidor”.*
 
 **Passo 1. Localize o relativo e a oração adjetiva.** O relativo é o “que” de “a que tem direito”; a oração adjetiva é “a que tem direito”.
 
@@ -222,7 +222,7 @@ O relativo é **palavra atrativa**: chama o pronome átono para antes do verbo. 
 
 **Passo 3. Compare com o item.** O substituto de “que” é “aos benefícios”, e não “ao consumidor”, que é o sujeito de “tem”.
 
-?? **Passo 4 (sua vez).** O item afirma que o “que” da linha 17 retoma “o consumidor”. Julgue o item e diga qual é o antecedente.
+?? **Passo 4 (sua vez).** O item afirma que o “que” de “a que tem direito” retoma “o consumidor”. Julgue o item e diga qual é o antecedente.
 => **Errado.** O antecedente é **“benefícios”** (“todos os benefícios a que tem direito”). A primeira metade estava certa, mas uma metade errada basta para errar o item.
 
 ## 誤解 · Mito e fato

@@ -14,7 +14,7 @@ questoes_regex: conectiv|conector|operador argument|articulador|conjunção (“
 
 Leia o item, decida e só então abra a resposta. Errar aqui ajuda: tentar antes de estudar faz a explicação seguinte ficar mais firme na memória.
 
-?? (Cebraspe 2024) A expressão “No entanto”, no início do segundo parágrafo, introduz uma ideia de: (A) adição. (B) concessão. (C) oposição. (D) conclusão. (E) explicação.
+?? (Cebraspe 2024) Em “[…] a vazão média de nossos rios é da ordem de 267 mil metros cúbicos por segundo […]. É um volume muito grande de água, que tem um papel de grande importância na vida das pessoas. No entanto, o país mantém com seus rios uma relação ambígua […]”, a expressão “No entanto” introduz uma ideia de: (A) adição. (B) concessão. (C) oposição. (D) conclusão. (E) explicação.
 => **(C), oposição.** “No entanto” opõe o grande volume de água do país à relação ambígua que ele mantém com seus rios. A tentação é “concessão” (B), relação de “embora” e “ainda que”.
 
 ?? (FGV 2014) Em “…por criar empregos, **mesmo que** eles reduzam a eficiência econômica”, que conectivo substitui “mesmo que” sem alterar nenhum outro elemento? (A) contanto que (B) apesar de (C) sem que (D) embora (E) caso
@@ -86,7 +86,7 @@ Três distinções que a tabela esconde e a banca cobra:
 | subordinativo concessivo (embora, conquanto, ainda que) | exige **oração principal**, subjuntivo | “**Conquanto** o índice tenha caído, a inflação persiste.” |
 | preposição ou locução prepositiva (apesar de, a fim de, com vistas a) | **infinitivo ou substantivo**, sem “que” | “**Apesar de** o índice ter caído” / “**Apesar da** queda” |
 
-- (Cebraspe 2022) “Contudo” → “Conquanto” no início do último período: **prejudica.** O período ficaria sem oração principal, com indicativo. (Cebraspe 2012) “Entretanto” → “Porém, Contudo, Todavia, Conquanto”: **errado**, por causa de “conquanto”.
+- (Cebraspe 2022) Em “É usual o tratamento da corrupção sob uma perspectiva moralista […]. Contudo, tal abordagem não apresenta validade científica”, trocar “Contudo” por “Conquanto” **prejudica.** O período ficaria sem oração principal, com indicativo. (Cebraspe 2012) “Entretanto” → “Porém, Contudo, Todavia, Conquanto”: **errado**, por causa de “conquanto”.
 - (Cebraspe 2025) “A fim de” → “Com vistas a”: **certo.** As duas são locuções prepositivas de finalidade e pedem infinitivo.
 - (Cebraspe 2026) “Apesar desses avanços” → “Não obstante esses avanços”: **certo.** “Não obstante” concede como “apesar de” e aceita substantivo sem preposição.
 

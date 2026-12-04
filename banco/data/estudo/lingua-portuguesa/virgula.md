@@ -17,7 +17,7 @@ Leia o item, decida e só então abra a resposta. Errar aqui ajuda: tentar antes
 ?? (Cebraspe 2018) Em “Estudos mostram que o açúcar […] pode ser o responsável”, a colocação de uma vírgula logo após “mostram” prejudicaria a correção gramatical do texto.
 => **Certo.** A oração iniciada por “que” é o objeto direto de “mostram”. A vírgula separaria o verbo do seu complemento, e isso a norma não admite.
 
-?? (Cebraspe 2013) A introdução de vírgula imediatamente antes da oração “que atrapalham a discussão sobre a quantidade de recursos” alteraria o sentido original do texto e as relações sintáticas nele estabelecidas.
+?? (Cebraspe 2013) Em “Temos limites nas nossas políticas econômicas, além de disputas sociais e políticas que atrapalham a discussão sobre a quantidade de recursos”, a introdução de vírgula imediatamente antes da oração “que atrapalham…” alteraria o sentido original do texto e as relações sintáticas nele estabelecidas.
 => **Certo.** A oração é adjetiva e se refere às “disputas sociais e políticas”. Sem vírgula, é **restritiva**: só as disputas que atrapalham a discussão. Com vírgula, passa a **explicativa**: todas as disputas atrapalham. A frase continua correta, mas o sentido e a relação sintática mudam.
 
 ?? (FGV 2024) Em qual frase a vírgula é empregada por necessidade de clareza? (a) “Se mosquito fosse malandro, mordia antes e zunia depois.” (b) “Há flores em todas as estações, assim como loucuras em todas as idades.” (c) “Meu pai admirava o esforço, e a preguiça considerava desprezível.” (d) “Procura na natureza e, se souberes encontrar, acharás o que procurares.”

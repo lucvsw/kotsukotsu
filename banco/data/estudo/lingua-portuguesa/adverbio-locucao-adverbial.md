@@ -122,7 +122,7 @@ Nem todo advérbio em *-mente* quer dizer “de maneira + adjetivo”. Vários f
 - **especialmente** = principalmente: “cai em todas as provas, **especialmente** na Cebraspe”.
 - **invariavelmente** = sempre, sem exceção.
 
-(Cebraspe 2024) O item dizia que “precisamente” significava “de modo preciso”. **Errado:** no texto, a palavra significa “exatamente” e realça uma informação.
+(Cebraspe 2024) Trechos: “O conceito de civilização não pode ser **precisamente** definido” e “o dramaturgo precisava de teatros **especialmente** construídos”. O item dizia que os advérbios significam “de modo preciso” e “de modo especial”. **Errado:** “precisamente” é mesmo “de modo preciso”, mas “especialmente” aqui é “especificamente, para esse fim”, e não “de modo especial”. Basta um dos dois falhar para o item ficar errado.
 
 ?? “Isso é justamente o que eu queria.” “Justamente” significa “de modo justo”?
 => Não. Significa “exatamente”, “precisamente”: realça “o que eu queria”. Ler “de modo justo” mudaria o sentido.

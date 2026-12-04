@@ -14,7 +14,7 @@ questoes_regex: crase|acento grave
 
 Leia cada item, decida e só então abra a resposta. Errar aqui ajuda: tentar antes de estudar faz a explicação seguinte ficar mais firme na memória.
 
-?? (Cebraspe 2023) No primeiro período do texto, o acento grave em “à entrega” (“a submissão daqueles […] à entrega de seu material genético”) deve-se à regência do nome “submissão” e à determinação de “entrega” por artigo definido.
+?? (Cebraspe 2023) Em “A obrigatoriedade do fornecimento do DNA e a submissão daqueles ainda não condenados e em liberdade condicional à entrega de seu material genético foram assuntos bastante discutidos”, o acento grave em “à entrega” deve-se à regência do nome “submissão” e à determinação de “entrega” por artigo definido.
 => **Certo.** Há duas peças, e as duas precisam existir: (1) o substantivo “submissão” pede a preposição “a” (submissão **a** algo); (2) “entrega” vem com o artigo “a”. Preposição + artigo = “à”.
 
 ?? (Cebraspe 2024) Estaria mantida a correção gramatical se o segmento “para mães servidoras” fosse reescrito como “à mães servidoras”, visto que o termo “mães” está especificado.
