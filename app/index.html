@@ -126,6 +126,10 @@ label.f select, label.f input { border: 1px solid var(--line); background: var(-
 .qwrap.two > :first-child { border-right: 1px solid var(--line); padding-right: 28px }
 @media (max-width: 1000px) { .qwrap.two > :first-child { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 24px } }
 .texto p { margin: 0 0 .8em } .texto p.tcab { font-weight: 600; margin-bottom: .5em } .texto p.tcab.rot { font: 500 13px/1.5 var(--f-ui); color: var(--muted); letter-spacing: .02em; margin-bottom: .3em } .texto p:last-child { margin: 0 }
+/* fonte do texto (autor, obra, "Internet: <…>") em letra menor, à direita; o comando da banca fica fora do texto, depois de um fio fino */
+.texto p.tfonte { font: 13px/1.55 var(--f-ui); color: var(--muted); text-align: right; margin: 1.1em 0 0; overflow-wrap: anywhere }
+.texto p.tcmd { font: 500 14px/1.6 var(--f-ui); color: var(--ink); margin: 1.5em 0 0; padding-top: 1em; border-top: 1px solid var(--line) }
+.texto p.tcmd.ini { margin: 0 0 1.2em; padding: 0 0 .9em; border-top: 0; border-bottom: 1px solid var(--line) }
 .ln, .kbd, .sgrid button { font-variant-numeric: tabular-nums }
 .ln { font: 500 10px var(--f-mono); color: var(--muted); margin-right: 4px; vertical-align: 2px; user-select: none }
 details.tb > summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 10px }
@@ -516,13 +520,71 @@ const TEX = (() => {
 
 // texto da prova: escapa tudo e devolve só os destaques <u>/<b>, marcadores de linha [ℓN], fórmulas \( \) e \[ \],
 // tabelas em Markdown (linhas | a | b | com a linha de traços embaixo do cabeçalho) e parágrafos
-// texto-base: rótulo ("Texto CB1A1-I") e título ("Facebook") que abrem o texto, cada um em parágrafo próprio
-// (curto e sem pontuação no fim), aparecem como cabeçalho, e não como um parágrafo comum do texto.
+// texto-base: rótulo ("Texto CB1A1-I") e título ("Facebook") que abrem o texto aparecem como cabeçalho;
+// a fonte vai em letra menor, à direita, e o comando ("Julgue os itens…", "Considerando o texto…") em bloco próprio, embaixo
+// texto-base em partes: cabeçalho (rótulo "Texto CB1A1-I" e título), corpo, fonte (autor, obra, "Internet: <…>",
+// "(com adaptações)") e comando ("Julgue os itens…", "Considerando o texto…"). Heurística testada em todos os textos do banco.
+const limpoTB = p => p.replace(/<\/?(u|b|i)>|\[ℓ\d+\]\s*/g, "").trim();
+const TB_VERBO = /\b(julgue|juzgue|judge|assinale|responda|answer|conteste|jugez|julgad[ao]s?|correto afirmar|correct to (?:affirm|say|state))\b/i;
+const TB_INI = /(?:^|(?<=[.)>»”"]\s+)|(?<=\s)(?=[A-Z]))(?:(?:Com|Con) (?:relação|referência|respeito|base|fulcro|fundamento|relación|respecto|referencia)|A respeito|A propósito|Acerca|No que|Considerando|Considere|Em relação|Em conformidade|Tendo|A partir|Quanto|Relativamente|[Jj]ulgue|Juzgue|Judge|Jugez|Based on|According to|About|Regarding|Concerning|With (?:regard|respect|reference)|In relation|Taking|Según|Respecto|De acordo com|Segundo|Nos itens|O item|Os itens|Cada um dos itens|Assinale|Ainda com|Ainda em|Levando em|Do ponto de vista|Sobre [oa]s?)(?=[\s,])/g;
+const TB_FONTE = /Internet\s*:|<\s*(?:https?:|www)|https?:\/\/|\((?:com|con) adapta|\(\s*c\s*o\s*m\s+a\s*d\s*a\s*p|\(adapt|\badapted\b|Adapted from|Adaptado de|\(Adaptado|Adaptado\.|Disponível em|Fonte\s*:|Source\s*:|Retrieved|Acesso em|Acessado em|\bIn\s*:\s|\b[A-ZÀ-Ú][\wÀ-ú.]+(?: [\wÀ-ú.]+){0,3}\s*:\s*[^.:]{2,90}?,\s*(?:\d{1,2}\s*ed\.,\s*)?(?:(?:19|20)\d\d|p\.|v\.)/;
+const TB_AUTOR = /^(?:[A-ZÀ-Ú][\wÀ-ú'’-]+(?: (?:d[aeo]s?|de|e|et al\.?|[A-ZÀ-Ú][\wÀ-ú'’.-]*)){1,8}\.\s|\([A-ZÀ-Ú][^()]{2,60}[,.]\s|[A-ZÀ-Ú]{3,}, [A-ZÀ-Ú])/;
+// onde começa o comando no parágrafo (-1 se não há): a última abertura típica seguida do pedido de julgar ou assinalar
+function tbComando(p) {
+  if (!TB_VERBO.test(limpoTB(p))) return -1;
+  const ini = [...p.matchAll(TB_INI)].map(m => m.index);
+  const ok = ini.filter(i => TB_VERBO.test(limpoTB(p.slice(i))) && limpoTB(p.slice(i)).length < 450);
+  if (!ok.length) return -1;
+  let i = ok[ok.length - 1];
+  // a frase anterior entra quando também é do comando ("O item a seguir apresenta uma proposta de reescrita… Julgue-o…")
+  const ant = ini.filter(j => j < i).pop();
+  if (ant != null) { const f = limpoTB(p.slice(ant, i)); if (f.length < 250 && !/[.?!]\s+[A-ZÀ-Ú]/.test(f.slice(0, -2)) && /\b(item|itens|ítems|items|a seguir|seguintes?|following|questões|questions)\b/i.test(f)) i = ant; }
+  return i;
+}
+// onde começa a fonte no fim do parágrafo (-1 se não há): o parágrafo inteiro, ou o trecho final depois de um fim de frase
+function tbFonte(p) {
+  const t = limpoTB(p);
+  if (/^\(.{3,160}\)\.?$/.test(t) && !/[.?!]\s+[a-zà-ú]/.test(t)) return 0; // "(Luís Fernando Veríssimo)", "(Adaptado. Veríssimo, O Globo, 30/6/2013)"
+  if (!TB_FONTE.test(t)) return /[.!?”"»]\s+\(([A-ZÀ-Ú][^()]{2,110})\)\.?$/.test(p) ? p.search(/\([^()]+\)\.?$/) : -1; // "…do ECA. (Aloysio Nunes Ferreira, Época)."
+  if (t.length < 400 || (t.length < 700 && TB_AUTOR.test(t))) return 0;
+  // fonte colada no fim do último parágrafo do corpo
+  const cands = [...p.matchAll(/[.!?”"»]\s+(?=\S)/g)].map(m => m.index + m[0].length);
+  for (const i of cands) { const r = limpoTB(p.slice(i)); if (r.length < 500 && TB_AUTOR.test(r) && TB_FONTE.test(r)) return i; }
+  for (const i of cands) { const r = limpoTB(p.slice(i)); if (r.length < 300 && /^(Internet\s*:|Disponível em|Adapted from|Adaptado de|Fonte\s*:|Source\s*:|<)/.test(r)) return i; }
+  return -1;
+}
+function partesTexto(s) {
+  const ps = String(s ?? "").split(/\n\n+/).filter(p => p.trim()), cab = [], cmd = [], fonte = [];
+  while (cab.length < 2 && ps.length > 1 && limpoTB(ps[0]).length < 80 && !/[.?!:;…,”"]$/.test(limpoTB(ps[0])) && !/^\|/.test(ps[0])) cab.push(ps.shift());
+  // comando no começo (FGV: "Leia o texto a seguir e responda…", "Read Text I and answer…")
+  if (ps.length > 1 && /^(Leia|Read|Lea)\b/i.test(limpoTB(ps[0])) && /\b(responda|answer|conteste|questões|questions|preguntas)\b/i.test(limpoTB(ps[0])) && limpoTB(ps[0]).length < 200) cmd.push(ps.shift());
+  // comando no fim: só quando sobra texto antes dele
+  if (ps.length) {
+    const last = ps[ps.length - 1], i = tbComando(last);
+    if (i === 0 && ps.length > 1) cmd.push(ps.pop().trim());
+    else if (i > 0) { cmd.push(last.slice(i).trim()); ps[ps.length - 1] = last.slice(0, i).trim(); }
+  }
+  // fonte: no fim do corpo; quando partida em dois parágrafos ("Autor. Título. Internet:" + "<…> (com adaptações)."), junta os dois
+  if (ps.length) {
+    const last = ps[ps.length - 1], i = tbFonte(last);
+    const inteiro = i === 0 && ps.length > 1;
+    if (inteiro) fonte.unshift(ps.pop());
+    else if (i > 0) { fonte.unshift(last.slice(i).trim()); ps[ps.length - 1] = last.slice(0, i).trim(); }
+    for (let n = 0; inteiro && n < 2 && ps.length > 1; n++) {
+      const t = limpoTB(fonte[0]), prev = limpoTB(ps[ps.length - 1]);
+      const continua = /^(Internet|<|In\s*:|Disponível|Fonte|Source|Adapted|Adaptado|\(|[a-zà-ú]|[A-ZÀ-Ú][\wÀ-ú ]+:\s|[A-ZÀ-Ú][\wÀ-ú ]+,\s*(?:19|20)\d\d|\d)/.test(t) && !TB_AUTOR.test(t);
+      if (/(Internet|In|Disponível em)\s*:$/.test(prev) && prev.length < 600 || continua && prev.length < 400 && /[.:?]$/.test(prev) && (TB_AUTOR.test(prev) || TB_FONTE.test(prev) && prev.length < 250) || TB_FONTE.test(prev) && prev.length < 160 && TB_AUTOR.test(prev)) fonte.unshift(ps.pop()); else break;
+    }
+  }
+  return { cab, corpo: ps, fonte, cmd };
+}
 function textoBase(s) {
-  const ps = String(s ?? "").split(/\n\n+/), cab = [];
-  const limpo = p => p.replace(/<\/?(u|b|i)>|\[ℓ\d+\]\s*/g, "").trim();
-  while (cab.length < 2 && ps.length > 1 && limpo(ps[0]).length < 80 && !/[.?!:;…,”"]$/.test(limpo(ps[0])) && !/^\|/.test(ps[0])) cab.push(ps.shift());
-  return cab.map(c => `<p class="tcab${/^Texto\b/.test(limpo(c)) ? " rot" : ""}">${richText(c).replace(/^<p>|<\/p>$/g, "")}</p>`).join("") + richText(ps.join("\n\n"));
+  const { cab, corpo, fonte, cmd } = partesTexto(s), sem = h => h.replace(/^<p>|<\/p>$/g, "");
+  const ini = cmd.length && String(s).trimStart().startsWith(cmd[0].slice(0, 20)) ? [cmd.shift()] : [];
+  return ini.map(c => `<p class="tcmd ini">${sem(richText(c))}</p>`).join("") +
+    cab.map(c => `<p class="tcab${/^Texto\b/.test(limpoTB(c)) ? " rot" : ""}">${sem(richText(c))}</p>`).join("") + richText(corpo.join("\n\n")) +
+    (fonte.length ? `<p class="tfonte">${sem(richText(fonte.join(" ")))}</p>` : "") +
+    cmd.map(c => `<p class="tcmd">${sem(richText(c))}</p>`).join("");
 }
 function richText(s) {
   const math = [];
