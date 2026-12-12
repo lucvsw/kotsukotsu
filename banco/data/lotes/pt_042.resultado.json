@@ -10,7 +10,7 @@
   "confianca": "alta",
   "observacao": "O cargo do signatário ('Chefe do SEGED'), última linha do memorando, foi parar no início do campo 'comando' em vez de fechar o texto T1.",
   "transcricao": null,
-  "conteudo": "No padrão do memorando previsto no Manual de Redação da Presidência da República, o documento traz: tipo e número, sigla do setor, data, destinatário indicado pelo cargo, assunto e texto. O texto começa sem vocativo (não se usa \"Prezado\" ou fórmulas semelhantes), pois o memorando é uma comunicação administrativa interna que segue o padrão ofício, com cabeçalho próprio."
+  "conteudo": "No modelo de memorando do MRPR, o cabeçalho traz o tipo e número do documento, a data, o destinatário (indicado pelo cargo) e o assunto, e o texto começa sem vocativo, ao contrário do ofício. Na comunicação apresentada, o destinatário está logo após a data, antes do “Assunto”, e o corpo é numerado. Compare a estrutura da questão com o modelo do manual: posição do destinatário, uso do vocativo e pontuação."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-2",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Resumir um período exige manter as relações lógicas e as informações principais, com correção gramatical e regência adequadas. Verbos como \"requerer\" e \"exigir\" podem ser usados como sinônimos em muitos contextos, e a expressão \"com vistas a\" indica finalidade. Verifique se o resumo preserva a cadeia de ideias (desafio, requisito de gestão, novos modelos e objetivos) sem alterar o sentido."
+  "conteudo": "No segundo parágrafo, o último período diz que o novo desafio de governo gera “um novo requisito de gestão”, que implica desenvolver novos modelos de governança “para se alcançarem os objetivos e metas de governo, em sintonia com a sociedade”. Em questões de resumo ou reescrita, verifique se a ideia central e os elos de causa, implicação e finalidade foram mantidos, se os termos novos (como “governamental”, “requer”, “com vistas a”) equivalem aos do original e se a regência e a concordância continuam corretas."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-3",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A posição dos advérbios e das expressões adverbiais na frase pode mudar o termo que modificam e, portanto, o sentido. Um advérbio como \"invariavelmente\", isolado por vírgulas, pode modificar o verbo da oração (\"exige\") ou o infinitivo seguinte (\"repensar\"), com efeitos de sentido diferentes. Ao deslocá-lo, verifique que termo ele passa a modificar."
+  "conteudo": "No quarto parágrafo, “Governar de modo inovador exige, invariavelmente, repensar o modelo secular de governança pública...” traz o advérbio “invariavelmente” entre vírgulas, isolado após o verbo “exige”. A posição de um advérbio ou adjunto adverbial pode mudar o termo que ele modifica e, com isso, o sentido do período. Identifique o que “invariavelmente” modifica na posição original e o que passaria a modificar na nova posição, comparando as duas leituras."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-4",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo \"exigir\" é transitivo direto e indireto: exige-se algo (objeto direto) de alguém ou de algo (objeto indireto, com a preposição \"de\"). Em construções com o pronome \"se\" (voz passiva sintética), o objeto direto torna-se sujeito paciente e o objeto indireto mantém a preposição. Para analisar a preposição, identifique o termo que ela introduz e a regência do verbo."
+  "conteudo": "No segundo parágrafo, o período começa com “Contemporaneamente, para o alcance de resultados de desenvolvimento nacional, exige-se dessa liderança não apenas o enfrentamento de desafios de gestão (...) mas também o desafio de ‘fazer melhor’”. Aqui o verbo “exigir” aparece na voz pronominal, e “dessa liderança” é o termo que recebe a preposição. Para analisar, identifique o verbo, sua transitividade, quem exige e o que se exige de quem, e a função dos termos introduzidos ou não por preposição."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-5",
@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de interpretação, a inferência deve ter apoio no texto. Um texto sobre desafios da governança pública em geral não equivale a uma crítica a um governo específico, e exemplos citados (como educação e saúde) são ilustrações, não conclusões sobre eficiência. Distinga a ideia geral do texto, o exemplo usado e o que o enunciado atribui ao autor."
+  "conteudo": "O texto trata dos desafios da governança pública contemporânea: “fazer mais com menos” e “fazer melhor”, com a menção a educação e saúde como exemplo do que a sociedade espera. Questões de inferência pedem distinguir o que o texto afirma, o que se pode concluir com segurança dele e o que extrapola. Verifique de quem o texto fala (governos em geral, governo de um país específico), em que tom (descrição de desafios ou avaliação de desempenho) e que função têm as áreas de educação e saúde no argumento."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-6",
@@ -75,7 +75,7 @@
   "confianca": "alta",
   "observacao": "A banca fala em prejuízo à coerência; a rigor, a vírgula muda o sentido (restritiva para explicativa), que é a leitura habitual do Cebraspe nesse tipo de item.",
   "transcricao": null,
-  "conteudo": "A vírgula distingue orações adjetivas restritivas (sem vírgula; delimitam o antecedente, restringindo-o a um subconjunto) e explicativas (com vírgula; acrescentam informação a todo o antecedente). Inserir vírgula antes de \"que\" muda a função da oração e, com isso, o sentido: de um subconjunto passa-se a uma característica de todos os elementos. Avalie se essa mudança seria coerente com o texto."
+  "conteudo": "No primeiro parágrafo, “processos de mudanças que buscam o atendimento das demandas de sociedades cada vez mais complexas e alcançam resultados positivos” tem uma oração adjetiva introduzida por “que”. Sem vírgula, a oração adjetiva restringe o substantivo a que se refere; com vírgula, ela explica ou acrescenta uma característica a todo o conjunto. Analise o que o período afirma nas duas leituras, a quais processos de mudança se refere e se a coerência da ideia desenvolvida no parágrafo se mantém."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-7",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A Lei de Responsabilidade Fiscal (LC 101/2000), em vigor desde 2000, estabeleceu normas de finanças públicas voltadas à responsabilidade na gestão fiscal, com planejamento, transparência, controle e limites de despesa e de endividamento. Em interpretação, convém conferir como o texto relaciona a LRF com o modelo de administração pública e o que ele diz ter sido necessário repensar e por quê."
+  "conteudo": "No terceiro parágrafo, “Nesse cenário, fez-se necessário repensar o modelo de administração da máquina pública” é seguido da menção à LRF, em vigor desde 2000, que estabelece o equilíbrio das contas e a possibilidade de investir na capacidade de execução. O item pede que se saiba o que o texto afirma sobre o motivo de repensar o modelo, o papel da LRF e a relação entre as duas coisas. Confira o que o texto apresenta como causa do repensar e se a lei aparece como objeto da mudança ou como parte da resposta a ela."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-8",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Reescrever para dar clareza exige que a relação entre sujeitos e orações seja lógica: em orações reduzidas de infinitivo, o sujeito implícito normalmente é o mesmo da oração principal. Quando há mudança de sujeito, o texto pode ficar ambíguo. Avalie, em cada versão, quem pratica a ação de cada verbo e se as relações sintáticas permanecem corretas e claras."
+  "conteudo": "No primeiro parágrafo, o segundo período diz “Para estar à altura das exigências da sociedade do século XXI, o desafio que se coloca ao país é a construção de um Estado ‘inteligente’, que incorpore os avanços tecnológicos...”. A oração de finalidade (“Para estar à altura...”) tem sujeito implícito, que normalmente coincide com o da oração principal. Analise o sujeito da oração principal no original e na reescrita, e veja se as relações sintáticas ficam mais claras e se a informação é preservada."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-9",
@@ -114,7 +114,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O adjetivo (ou particípio) que qualifica um substantivo concorda com ele em gênero e número. Quando há vários adjetivos qualificando o mesmo substantivo (\"crescimento populacional e econômico\"), eles não funcionam como núcleos que o particípio possa acompanhar; o termo ao qual \"aliado\" se refere é o substantivo. A concordância nominal depende do núcleo do termo a que a palavra se liga."
+  "conteudo": "No primeiro parágrafo, “O crescimento populacional e econômico, aliado à evolução dos mercados e à complexidade das relações sociais, traduz-se em demandas...”. “Aliado” é particípio com valor adjetivo e concorda com o substantivo a que se refere. Para decidir, identifique qual é o núcleo do sujeito e qual é a função de “populacional e econômico” (adjuntos que qualificam o mesmo núcleo ou núcleos distintos de um sujeito composto) e a quem “aliado” se liga."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-10",
@@ -127,7 +127,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As aspas têm vários usos: citação, discurso direto, destaque de termos estrangeiros ou técnicos, e indicação de sentido especial, figurado ou irônico. A ironia exige que o autor queira dizer o contrário do que diz ou desqualificar o termo. Para identificar o uso, observe o contexto e se o autor defende o sentido do termo ou o contesta."
+  "conteudo": "No primeiro parágrafo, o texto fala da construção de um Estado “inteligente”, com o adjetivo entre aspas, seguido da explicação “que incorpore os avanços tecnológicos, a rapidez e as facilidades da era digital”. As aspas podem indicar citação, ironia, estrangeirismo, termo em sentido especial ou figurado, entre outros. Para decidir qual é o caso, observe o tom do trecho, se o autor defende ou desqualifica a ideia e como a oração seguinte define o termo."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-11",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A expressão \"fazer-se necessário\" é construção pronominal em que \"se\" faz parte do verbo \"fazer-se\", e o sujeito é a oração seguinte (\"repensar o modelo\"). Na reescrita, o pronome deve permanecer ligado ao verbo correto, e a colocação pronominal (ênclise, próclise) segue as regras gramaticais. \"Devido a\" é locução prepositiva com valor causal, exigindo a preposição \"a\"."
+  "conteudo": "O terceiro parágrafo começa com “Nesse cenário, fez-se necessário repensar o modelo de administração da máquina pública”. Há aqui o verbo “fazer” na construção pronominal “fazer-se necessário”, o demonstrativo “nesse”, que retoma o contexto anterior, e o infinitivo “repensar” como sujeito da oração. Ao avaliar a reescrita, confira três pontos: se o pronome continua ligado ao verbo certo, a posição do pronome (ênclise ou próclise) e se a expressão que abre o período mantém o valor de retomada ou muda a relação de sentido."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-12",
@@ -153,7 +153,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A coesão referencial por demonstrativos (\"esse\", \"nesse\", \"isso\") retoma o que acabou de ser dito, de modo anafórico. Expressões como \"nesse cenário\" resumem o contexto descrito antes, e para identificar o referente é preciso reler os trechos anteriores e verificar qual quadro o texto vinha construindo."
+  "conteudo": "O terceiro parágrafo começa com “Nesse cenário”, em que o demonstrativo “esse” é anafórico: remete a algo já mencionado. Para localizar o referente, volte ao que veio antes (crescimento e demandas por serviços sofisticados, o desafio de um Estado “inteligente”, a boa gestão em país de dimensões continentais, o “ambiente de crescimento e de fortes demandas sociais”) e veja qual parte do texto o autor resume ao dizer “cenário”. Confira também se a descrição do enunciado corresponde ao que o texto diz."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-14",
@@ -166,7 +166,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Textos jornalísticos informativos relatam fatos e dados de forma objetiva, citando fontes e declarações. A interpretação deve diferenciar o que é fato noticiado, o que é opinião de pessoa citada e o que é conclusão do autor. Verifique o que o texto diz sobre o IDEB, quem faz cada afirmação e se há menção a aperfeiçoamento do índice."
+  "conteudo": "O texto é uma notícia sobre a auditoria do TCU na educação básica, com falas e achados registrados em terceira pessoa. No terceiro parágrafo, o ministro relator descreve o IDEB como “importante instrumento” e afirma que ele “deve ser aprimorado”, depois de a notícia dizer que a metodologia de obtenção do índice precisa ser aperfeiçoada. Para julgar o item, identifique a função do texto (informar, opinar, convencer), o que a notícia diz sobre o valor do IDEB e sobre sua metodologia, e se o conector “a despeito de” expressa a relação lógica que o texto estabelece entre os dois pontos."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-16",
@@ -179,7 +179,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A crase resulta da fusão da preposição \"a\" com o artigo definido feminino \"a(s)\". Quando um termo exige a preposição \"a\" (como \"relativo a\") e há vários complementos coordenados, a preposição pode ser repetida ou não, e cada complemento feminino determinado recebe crase. Para justificar o acento, indique o termo regente e o artigo do substantivo."
+  "conteudo": "No primeiro parágrafo, “aspectos relativos ao Plano de Ações Articuladas, à assistência técnica prestada pelo Ministério da Educação (MEC) e ao levantamento de dados” traz três complementos coordenados. A crase depende de duas condições: um termo que exija a preposição “a” e uma palavra feminina determinada por artigo definido. Para analisar, descubra qual palavra rege a preposição nesse trecho (e se ela rege cada um dos três complementos), a que termo cabe o artigo e se “Articuladas” pode ou não ter papel regente."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-18",
@@ -192,7 +192,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na voz passiva analítica (\"ser\" + particípio), o verbo auxiliar e o particípio concordam com o sujeito paciente em número, e o particípio também em gênero. Na passiva sintética (verbo + \"se\"), o verbo concorda com o sujeito paciente. Em reescritas, verifique qual é o sujeito e se a concordância e a regência permanecem corretas."
+  "conteudo": "O primeiro período do terceiro parágrafo diz que “A análise do IDEB apontou a necessidade de aperfeiçoamento da metodologia de obtenção desse índice”. A reescrita muda a estrutura para voz passiva analítica (“foi atestado...”) e troca um termo por outro. Em voz passiva analítica, o particípio concorda em gênero e número com o sujeito paciente; verifique qual é o sujeito na reescrita, como o particípio está flexionado e se a mudança em “metodologia que obtém esse índice” preserva a informação original."
  },
  {
   "id": "CEB-ANT_TCU_13_AUDITOR-TCU13POD1_001_01-19",
@@ -296,7 +296,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome relativo \"que\" retoma um antecedente e exerce função sintática dentro da oração adjetiva que introduz: pode ser sujeito, objeto direto, objeto indireto (com preposição), adjunto adverbial, entre outras. Para determinar a função, substitua o \"que\" pelo antecedente e analise o verbo: veja quem pratica a ação (sujeito) ou quem a sofre (objeto)."
+  "conteudo": "O texto sobre os quinze anos da LRF traz dois “que” relativos: em “tantas leis que não saem do papel” (R.9) e em “o novo papel que as leis de diretrizes orçamentárias passaram a desempenhar” (R.15). O pronome relativo substitui um antecedente e exerce função sintática na oração que introduz. Para cada ocorrência, identifique o antecedente, reconstrua a oração adjetiva com o antecedente no lugar do pronome (sujeito de qual verbo? objeto de qual verbo?) e compare as funções."
  },
  {
   "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-2",
@@ -309,7 +309,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na voz passiva analítica (\"ser\" + particípio), o verbo concorda com o sujeito paciente. Com expressões partitivas como \"boa parte de\", a concordância pode ser feita com o núcleo (singular) ou com o complemento plural, por silepse. A inversão de ordem não altera a necessidade de concordância. Em reescritas, verifique o sujeito, o gênero e o número do particípio e se o sentido original é mantido."
+  "conteudo": "O trecho em foco, “Para a surpresa de muitas pessoas, acostumadas a ver em nosso país tantas leis que não saem do papel, a LRF, logo nos primeiros anos, atinge boa parte de seus objetivos”, tem a LRF como sujeito do verbo ativo “atinge” e traz a informação de que muitas pessoas estavam acostumadas a ver leis não cumpridas. Em reescrita, avalie a concordância do verbo ou do particípio na voz passiva, a posição de termos deslocados e se a construção “ver tantas leis que não saem do papel” permanece com o mesmo sentido ao virar “ver que tantas leis...”."
  },
  {
   "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-3",
@@ -322,6 +322,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para identificar o posicionamento do autor, observe os adjetivos, os verbos e as expressões avaliativas, e diferencie a opinião do autor de fatos relatados. A Lei de Responsabilidade Fiscal (LC 101/2000) estabeleceu limites para despesas com pessoal, regras para o fim de mandato, metas fiscais e o papel da LDO. Verifique como o texto avalia a lei e o que diz sobre ajustes."
+  "conteudo": "O texto de Valdecir Pascoal, nos quinze anos da LRF, celebra a consolidação de uma cultura de responsabilidade fiscal, enumera avanços da lei e, no último parágrafo, fala em cautela e na necessidade de aperfeiçoamento. Para saber a avaliação do autor, observe o tom do primeiro e do segundo parágrafos, o papel do conector “Não obstante todos os avanços” e a afirmação sobre ajustes normativos, e compare cada elemento do item com o que o texto diz."
  }
 ]

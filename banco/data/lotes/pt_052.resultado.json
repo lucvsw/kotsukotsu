@@ -10,7 +10,7 @@
   "confianca": "media",
   "observacao": "A alternativa D é fraca ('sempre' generaliza) e sai sobretudo por eliminação, já que as demais contrariam claramente o texto.",
   "transcricao": null,
-  "conteudo": "Para interpretar um fragmento, é preciso reconhecer como as ideias se organizam: conectivos adversativos como 'porém' opõem duas informações, e a ordem em que elas aparecem indica a sequência lógica do raciocínio do autor. Deve-se ler o que o texto de fato afirma, sem acrescentar juízos que ele não faz. A pergunta sobre o que se pode observar no trecho pede a relação entre as ideias efetivamente apresentadas e seus efeitos de sentido."
+  "conteudo": "No segundo parágrafo, o autor expõe primeiro um problema (a sonegação, sobretudo de empresas menores) e, depois do 'Porém', apresenta a Receita Federal com supercomputadores e analistas treinados, que auditam milhares de informações. É preciso observar a relação entre as ideias antes e depois do conectivo adversativo, a que o termo 'órgão' remete e o que o texto efetivamente afirma sobre a sonegação, a tecnologia e as providências. Verifique cada alternativa contra o que o fragmento diz, sem acrescentar informações externas."
  },
  {
   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-12",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na concordância nominal, o adjetivo concorda em gênero e número com o substantivo a que se refere. Quando há expressões como 'Secretarias de Fazenda Estaduais', é preciso identificar qual é o núcleo qualificado pelo adjetivo. Também é útil saber que parênteses podem introduzir exemplos ou esclarecimentos, que 'para + substantivo' pode equivaler a uma oração subordinada e que 'a fim de' introduz finalidade."
+  "conteudo": "O terceiro parágrafo diz que Secretarias de Fazenda Estaduais e Prefeituras se modernizam, cita o DF com a Malha Fiscal entre parênteses, fala do uso de tecnologia e termina com 'a fim de' seguido de duas orações. Aqui se cobram vários pontos de estrutura: a concordância do adjetivo 'Estaduais' com o termo que ele qualifica, a função do parêntese, a equivalência entre nominalização e oração com 'que se' e o valor de finalidade da locução. Confira cada observação contra o trecho, já que a questão pede a que destoa."
  },
  {
   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-13",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Sigla é o conjunto das letras iniciais de uma denominação composta (como TED, DOC, SPED), em geral formada pelas iniciais das palavras de maior peso, sem os conectivos. Ela não equivale simplesmente a uma abreviatura de uma palavra isolada, e seu uso varia conforme o autor considere o termo conhecido ou não do leitor, explicando-a ou não. Para julgar afirmações sobre siglas, vale lembrar o que cada uma significa e como o texto as apresenta."
+  "conteudo": "O texto traz as siglas DF, TED, DOC e SPED; apenas SPED recebe explicação entre parênteses. Siglas são formadas, em regra, pelas iniciais das palavras de maior peso da expressão, e o autor decide explicar ou não conforme o que supõe que o leitor conheça. A questão pede para avaliar afirmações sobre origem e emprego dessas siglas; é preciso saber o que cada uma significa e por que o autor trata umas como familiares e outra como nova."
  },
  {
   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-14",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em português, a posição do adjetivo em relação ao substantivo pode mudar o sentido. Depois do substantivo, 'verdadeiro' tende a ter valor objetivo (autêntico, não falso); antes dele, costuma ter valor subjetivo, enfático ou figurado, intensificando uma caracterização, muitas vezes metafórica. Para comparar usos de uma palavra em frases diferentes, identifique em cada uma se o termo está em sentido literal ou figurado e qual a sua função."
+  "conteudo": "No terceiro parágrafo, o texto diz que a Receita 'montou uma verdadeira armadilha' para quem não declara suas movimentações. Aí o adjetivo 'verdadeira' vem antes do substantivo e opera numa imagem: não se trata de um objeto físico, e sim de um modo de caracterizar o sistema SPED. A habilidade é distinguir o sentido literal de 'verdadeiro' (autêntico, não falso) do sentido figurado ou intensificador, observando em cada frase o que está sendo qualificado e se há metáfora."
  },
  {
   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-25",
@@ -305,6 +305,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Inferência é a conclusão que o leitor tira do que está dito, sem que esteja escrito de forma explícita (implícito ou pressuposto). Para identificá-la, é preciso observar as informações dadas, os termos usados em sentido figurado e a relação entre eles. Nessa frase, chamam atenção o intervalo de tempo mencionado, o adjetivo 'vertiginoso' e a comparação do aparelho a uma 'carroça'."
+  "conteudo": "A crônica de Veríssimo abre com o narrador comparando o próprio computador, de quatro ou cinco anos, a uma 'carroça', dentro do 'vertiginoso mundo dos computadores'. A habilidade é a inferência: partir do que a frase diz (idade do aparelho, qualificativo 'vertiginoso', comparação com um veículo antiquado) para o que ela pressupõe sem afirmar. Pergunte que ideia sobre o ritmo das mudanças tecnológicas torna coerente chamar de carroça uma máquina tão recente, e descarte o que o texto não sugere (preços, a velhice do dono, durabilidade crescente)."
  }
 ]

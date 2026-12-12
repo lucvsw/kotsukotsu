@@ -75,7 +75,7 @@
   "confianca": "media",
   "observacao": "Item anulado; o motivo apontado é inferido, não há justificativa oficial no lote.",
   "transcricao": null,
-  "conteudo": "Do ponto de vista sintático, \"caso você ainda não saiba\" é uma oração subordinada adverbial condicional, ligada à oração principal pela conjunção \"caso\". Orações adverbiais podem, porém, ter função discursiva, isto é, servir à interação com o leitor sem trazer informação essencial. Para avaliar a supressão de um trecho, verifica-se se o período continua gramatical e completo sem ele."
+  "conteudo": "O texto abre com a oração “Caso você ainda não saiba”, que tem uma estrutura sintática (conjunção “caso”, oração subordinada ao restante do período) e também um papel na interlocução com o leitor, ao se dirigir a ele diretamente. Em análises desse tipo, é preciso distinguir a função sintática da função discursiva de um trecho e verificar o que a retirada alteraria na gramática e no tom do período. Considere o que o trecho acrescenta ao conteúdo informativo do primeiro período."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-2",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O Manual de Redação da Presidência da República trata dos pronomes de tratamento. \"Vossa Excelência\" é usado para altas autoridades dos Poderes Executivo, Legislativo e Judiciário, das Forças Armadas e outras autoridades listadas no Manual. \"Vossa Senhoria\" é empregado para as demais autoridades e para particulares, em geral. Em comunicações oficiais, o pronome de tratamento depende do cargo do destinatário, e \"você\" não é adequado nesse tipo de texto."
+  "conteudo": "No primeiro período, o texto se dirige ao leitor com “você”. O Manual de Redação da Presidência da República prevê pronomes de tratamento específicos conforme o cargo ou a categoria do destinatário, como “Vossa Excelência” e “Vossa Senhoria”. O item pede que se avalie, a partir dessa regra, o tratamento adequado ao destinatário mencionado, identificando em qual categoria prevista no Manual ele se situa."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-3",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os dois-pontos são usados para introduzir uma enumeração, uma citação, um esclarecimento, uma explicação ou uma consequência do que foi dito antes. Quando o trecho anterior anuncia algo que o seguinte desenvolve, a pontuação pode ser trocada por dois-pontos. Depois dos dois-pontos, a inicial é minúscula, salvo em citações e nomes próprios."
+  "conteudo": "Na linha 7, “O recado é claro” anuncia uma mensagem, e o período seguinte, “As pessoas querem deixar de usar o carro...”, desenvolve esse anúncio. Os dois-pontos podem introduzir enumeração, citação, esclarecimento, explicação ou consequência, e a letra após eles pode ser minúscula quando o trecho continua o período. O item pede que se avalie a relação entre as duas frases e se o sinal e a letra de “As” respeitam as regras de pontuação."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-4",
@@ -114,7 +114,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O sujeito composto tem dois ou mais núcleos ligados por coordenação. Os termos de uma enumeração são separados por vírgula, e o último costuma vir ligado por \"e\", sem vírgula. Quando o sujeito composto vem antes do verbo, este vai para o plural, concordando com o conjunto dos núcleos. Na 3ª pessoa, o verbo fica na 3ª pessoa do plural."
+  "conteudo": "Em “um futuro em que automóveis, pedestres e governantes respeitem o ciclista”, o verbo “respeitem” tem como sujeito os três termos enumerados. O sujeito composto tem dois ou mais núcleos coordenados, os termos de uma enumeração são separados por vírgula e o último costuma vir ligado por “e”, e o verbo concorda com o conjunto, conforme a posição do sujeito. O item pede que se analise a estrutura do sujeito, a função da vírgula e a flexão do verbo."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-5",
@@ -127,7 +127,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A crase é a fusão da preposição \"a\" com o artigo definido feminino \"a(s)\" (ou com pronomes demonstrativos iniciados em \"a\"). Ocorre diante de substantivo feminino determinado quando o termo anterior exige a preposição \"a\". Há adjetivos e verbos que admitem mais de uma preposição na regência (por exemplo, \"voltado a\" e \"voltado para\"), e a troca de preposição altera o que acontece com o artigo seguinte."
+  "conteudo": "Em “voltadas para a infraestrutura urbana”, a preposição “para” rege “a infraestrutura urbana”. O adjetivo “voltadas” pode ser seguido de mais de uma preposição, e o substantivo feminino “infraestrutura” está determinado pelo artigo “a”. O item pede que se identifique qual preposição o termo exigiria sem “para”, e se, juntando-se ao artigo, essa preposição produziria a crase na escrita padrão."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-6",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome \"se\" junto a verbo transitivo direto pode ser partícula apassivadora (voz passiva sintética): \"delineava-se o federalismo\" equivale a \"o federalismo era delineado\". A voz passiva analítica usa o verbo \"ser\" e o particípio, e o sujeito paciente é o mesmo. Em locuções verbais com \"começar a\" + infinitivo, a passiva se faz com \"começar a ser\" + particípio."
+  "conteudo": "No segundo parágrafo, “o federalismo começava a se delinear no país, à medida que se descentralizava o poder estatal” mostra o processo de descentralização como fundamento para a formação do federalismo. O pronome “se” junto a verbo transitivo direto pode ser partícula apassivadora (voz passiva sintética), e a voz passiva analítica usa o verbo auxiliar “ser” mais particípio. O item pede que se reconheça o valor de “se” no trecho e se verifique se a construção proposta mantém sujeito, sentido e correção."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-7",
@@ -153,7 +153,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A preposição que rege um complemento pode ser repetida diante de cada complemento coordenado, por ênfase ou clareza, ou mencionada uma só vez quando os complementos têm a mesma regência, valendo para todos. Complementos de substantivos como \"poder\" (\"poder de legislar\") são introduzidos por \"de\". Para avaliar a omissão, verifique se ela compromete a relação sintática entre os termos."
+  "conteudo": "O último período do texto diz que os municípios ganharam “o poder de legislar, de tributar seus próprios impostos e, por fim, de ordenar o solo urbano”. Os três verbos no infinitivo completam “poder” e vêm cada um precedido de “de”. Quando os complementos coordenados têm a mesma regência, a preposição pode ser repetida (por clareza ou ênfase) ou mencionada uma só vez. O item pede que se avalie as consequências de manter só a primeira ocorrência da preposição."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-8",
@@ -166,7 +166,7 @@
   "confianca": "media",
   "observacao": "Texto extraído com a referência da fonte truncada (“scala ducacional” em vez de “Escala Educacional”).",
   "transcricao": null,
-  "conteudo": "Os gêneros textuais se distinguem pela finalidade, pela linguagem e pelo conteúdo. O relatório de atividades é um gênero expositivo e informativo, com linguagem formal, impessoal e objetiva, que descreve e contextualiza ações realizadas. Textos opinativos ou interlocutivos costumam ter marcas de subjetividade, como a primeira pessoa e o diálogo direto com o leitor. Para classificar um texto, observe essas marcas."
+  "conteudo": "O texto tem dois parágrafos: o primeiro faz um histórico das políticas urbanas até a década de 70 e o segundo trata da Constituição de 1988 e da descentralização. Os gêneros textuais se distinguem por finalidade, linguagem e conteúdo, e um relatório de atividades é um gênero expositivo e informativo. O item pede que se caracterize o registro e o conteúdo do texto (formalidade, impessoalidade, presença de opinião ou de interlocução) e se confronte com o que se espera desse gênero."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-9",
@@ -218,7 +218,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A palavra \"como\" assume valores diferentes conforme o contexto: pode ser conjunção comparativa, conformativa (\"conforme\"), causal, integrante, ou fazer parte de expressões exemplificativas (\"tais como\", \"como\" = por exemplo). Pode também introduzir predicativo, com sentido de \"na qualidade de\" (\"teve como causa\"). Para identificar o valor semântico, substitua o termo por equivalentes e veja qual deles mantém o sentido."
+  "conteudo": "O texto trata das intervenções humanas nas áreas urbanas e dos efeitos ambientais delas. “Como” aparece duas vezes: no segundo período do primeiro parágrafo (ℓ7), dentro de “tais como”, e no início do segundo parágrafo (ℓ10), na construção “teve como causa principal”. O valor de “como” depende da função que ele exerce em cada trecho: numa ocorrência ele se liga a uma lista de elementos que vêm logo depois, na outra se liga a um termo que qualifica o complemento do verbo “ter”. Para comparar, teste em cada contexto substituições possíveis (“por exemplo”, “na qualidade de”, “conforme”) e veja qual preserva o sentido."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-13",
@@ -231,7 +231,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Reescrever um período sem prejuízo exige conservar a correção gramatical e as relações de sentido e informação. A expressão \"tais como\" introduz exemplos e se liga ao termo imediatamente anterior, que passa a ser o conjunto exemplificado. Em enumerações, os termos devem manter paralelismo, e os dois-pontos não costumam ser usados logo após \"tais como\". Mudar a posição de elementos pode alterar a que termo cada exemplo se refere."
+  "conteudo": "O período em foco diz que as alterações ambientais causadas pelas atividades urbanas são sentidas pela população, e a locução “tais como” introduz exemplos (aumento da temperatura nas áreas centrais, aumento da precipitação, enchentes). Em reescrita de frases, é preciso verificar a que termo cada expressão se liga e o que ela exemplifica: mudar a posição de “tais como” altera quais palavras funcionam como exemplos. Confira também o uso de dois-pontos depois dessa locução e se a reescrita mantém a informação original sobre quem sente o quê."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-14",
@@ -244,7 +244,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Pronomes demonstrativos como \"este\", \"esta\" e \"isto\" fazem referência a elementos do texto (coesão referencial). Em uma enumeração, expressões como \"esta última\" retomam o elemento mais próximo, ou seja, o último citado, concordando em gênero e número com ele. Para identificar o referente, verifique a concordância e o que o restante do parágrafo desenvolve."
+  "conteudo": "No segundo parágrafo, “Esta última consequência do processo de urbanização” abre o período e retoma algo dito antes: a enumeração final do primeiro parágrafo, “o aumento da temperatura nas áreas centrais, o aumento da precipitação e as enchentes”. Demonstrativos como “este/esta” com “último/a” costumam apontar para o elemento mais próximo ou o último de uma sequência. Para achar o referente, confira o que o restante do parágrafo diz da “consequência” (a construção de casas, indústrias e vias nas áreas de rios e problemas nos períodos chuvosos) e veja qual item da lista combina com essa descrição."
  },
  {
   "id": "CEB-ANT_SEPLAG_IBRAM2009-IBRAM_PARTE I_NS-15",
@@ -257,7 +257,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A vírgula tem várias funções: separar elementos de uma enumeração, isolar termos intercalados (adjuntos adverbiais, apostos, orações explicativas), separar orações coordenadas e marcar deslocamentos. O par de vírgulas isola o termo intercalado; a vírgula isolada entre termos de mesma função marca enumeração. Por isso, é preciso identificar a função de cada vírgula antes de compará-las."
+  "conteudo": "O segundo parágrafo é um único período longo: “Esta última consequência (...) teve como causa principal a construção de casas, indústrias, vias marginais (...) e é, atualmente, um problema constante nos períodos chuvosos (...)”. A vírgula pode ter funções distintas: separar elementos de uma enumeração, isolar um termo deslocado ou intercalado, marcar uma oração. Localize cada vírgula do parágrafo, identifique os termos que ela separa (substantivos de uma série, ou um advérbio entre o verbo e seu complemento) e compare as funções, em vez de assumir uma só."
  },
  {
   "id": "CEB-ANT_SUFRAMA_13-SUFRAMA14_008_15-77",
@@ -283,7 +283,7 @@
   "confianca": "alta",
   "observacao": "O texto T7 traz colado no início o cabeçalho “Texto para os itens de 1 a 10”.",
   "transcricao": null,
-  "conteudo": "Em questões de interpretação, a inferência deve decorrer do que o texto afirma, sem acrescentar informação externa. Expressões como \"exceção\", \"já em\" e marcas temporais indicam comparações de tempo e de ocorrência entre fatos. Vale reconhecer o que o trecho diz sobre os reis, o poder e as limitações impostas a eles, no contexto do fim da Idade Média."
+  "conteudo": "O terceiro parágrafo trata do fim da Idade Média e do reforço do poder dos reis absolutos, e então abre uma ressalva: “Exceção a essa regra foi a Inglaterra, onde, já em 1215...”. Em interpretação, distinga o que o texto afirma explicitamente do que ele autoriza concluir. Aqui pesam o papel de “exceção” (contraria o que ocorria nos demais lugares), a datação “já em 1215” em comparação com o período renascentista e o século XV citados antes, e o que de fato foi limitado na Inglaterra e por quem."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-2",
@@ -296,7 +296,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, uma inferência é uma conclusão que o texto autoriza, mesmo sem dizê-la literalmente. É preciso relacionar o que o texto diz sobre a origem das instituições de poder compartilhado na Antiguidade (Grécia e Roma) com a função que tais instituições cumpriam. Verbos como \"dissipar\" e \"dispersar\" têm sentido de espalhar, distribuir."
+  "conteudo": "O segundo parágrafo diz que gregos e romanos foram os primeiros a tentar compartilhar o poder, “criando instituições como a Eclésia e o Senado”. A questão pede que se relacione essa informação com o sentido de “dissipar” (espalhar, dispersar) e com o poder concentrado descrito no primeiro parágrafo para as formas primitivas de organização. Avalie se a ideia de instituições criadas para compartilhar o poder é compatível com o que o enunciado atribui a elas, sem exigir que o texto diga literalmente tudo."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-3",
@@ -309,7 +309,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Questões de compreensão pedem que se verifique se o item reproduz, ainda que em outras palavras, a ideia do texto, sem extrapolar. Convém identificar o que o autor diz sobre a experiência da Antiguidade Clássica de compartilhar o poder e sobre o que ocorreu na Idade Média, período de senhores feudais, reis e papas, e comparar com a afirmação do item."
+  "conteudo": "O segundo parágrafo apresenta duas etapas: a tentativa grega e romana de compartilhar o poder e, depois, a Idade Média, quando “essa experiência foi posta de lado” e o poder ficou com senhores feudais, reis e papas, “que não conheciam outro limite senão seu próprio poder”. Nesse tipo de item, compare cada parte do enunciado com o que o texto diz sobre essas duas etapas, atento à ideia de continuidade ou interrupção e a quem detinha o poder no período medieval."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-4",
@@ -322,6 +322,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, só se pode atribuir ao texto o que ele afirma ou permite inferir; comparações como \"menos\", \"mais\" ou \"o único\" exigem apoio explícito. Vale distinguir o que o texto diz sobre a Inglaterra, sobre o limite ao poder real em 1215 e sobre a cronologia (Idade Média e absolutismo). Também é preciso situar corretamente o período em que o texto coloca a concentração de poder nas mãos dos reis."
+  "conteudo": "O terceiro parágrafo cita a Inglaterra como “exceção a essa regra” da concentração de poder nos soberanos, com os nobres limitando o rei desde 1215 e a Magna Carta como instrumento. O que se cobra é a distinção entre o que o texto declara (o que ocorreu na Inglaterra e quando) e o que se acrescenta por conta própria (comparações de grau entre países, consequências sofridas). Atenção também ao período a que o texto associa o absolutismo e à referência feita no enunciado."
  }
 ]

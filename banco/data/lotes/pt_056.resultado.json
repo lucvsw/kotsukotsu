@@ -75,7 +75,7 @@
   "confianca": "media",
   "observacao": "O texto-base traz trechos marcados com <u>...</u> ('gestão e governança'; 'gestão executa atividades e processos, a governança') que nenhuma das duas questões menciona; provável artefato de extração.",
   "transcricao": null,
-  "conteudo": "A estruturação de um texto se revela na organização das ideias: introdução do tema, desenvolvimento, contraposição de conceitos e conclusão. Conectivos de contraste, como 'enquanto', apontam comparação entre dois elementos. Ao analisar, verifique o que o texto de fato desenvolve (quais conceitos, em que extensão), se há definição, exemplificação ou contraste, e o tom empregado (objetivo ou opinativo)."
+  "conteudo": "O texto organiza-se em torno do contraste 'enquanto a gestão executa..., a governança direciona...', e a segunda frase detalha só a governança (definição de responsabilidades, alocação de recursos, mecanismos de controle). A questão pede classificar a finalidade e a estrutura do texto: se ele define, hierarquiza, opina, narra ou contrapõe conceitos. Observe o conectivo 'enquanto', o tom (objetivo ou opinativo), a ordem das ideias (cronológica ou conceitual) e o verbo de abertura 'não se confunde'."
  },
  {
   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-11",
@@ -88,7 +88,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os textos podem ser classificados por sua estrutura e finalidade: narrativo (fatos em sequência no tempo), descritivo (características), dissertativo-expositivo (explica, informa), dissertativo-argumentativo (defende ponto de vista), injuntivo (instrui, ordena) e outros. Textos informativos apresentam objetivamente dados e conceitos, sem defender tese. Para classificar, observe os verbos, o objetivo do autor e a presença de opinião, ordens ou sequências de ações."
+  "conteudo": "O texto descreve o Analista de Negócios de TI: seu papel, suas responsabilidades e suas funções. O tipo textual se define pela intenção dominante e pela organização do conteúdo: narrar fatos em sequência, descrever características, expor informações, defender ponto de vista ou instruir ações. Verifique se aparecem verbos no imperativo, marcas de tempo e sucessão de acontecimentos, argumentos e tese, ou apenas informações apresentadas de forma direta e objetiva sobre o profissional."
  },
  {
   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-25",
@@ -164,7 +164,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões sobre a posição do autor, é preciso identificar a tese defendida e os recursos que a revelam: o título, adjetivos de valor, a forma como o autor apresenta cada lado de uma polêmica e a avaliação que faz de instituições e decisões citadas. Posição não precisa estar dita explicitamente; pode ser inferida do tom e da escolha de palavras. Deve-se distinguir o que o autor afirma do que ele apenas relata."
+  "conteudo": "O texto 1, de Marcelo Freixo, abre com a imagem de dois 'bancos' (o da escola e o dos réus) para a juventude, e informa que o Congresso 'sinalizou que prefere a segunda opção' ao aprovar a constitucionalidade da PEC que reduz a maioridade penal. A questão pede inferir a posição do autor, que não é declarada com 'sou contra' ou 'sou a favor'. Leia a escolha entre os dois bancos, o verbo 'sinalizou' e a opção atribuída ao Congresso, e deduza qual atitude o autor tem diante da decisão relatada, distinguindo posição sobre a redução da posição sobre o sistema educacional."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-2",
@@ -177,7 +177,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Estratégias argumentativas comuns: argumento de autoridade (citar especialista ou instituição para sustentar a tese), exemplificação, comparação, relação de causa e consequência, apelo emocional e falso dilema (apresentar apenas duas opções como se fossem as únicas possíveis). Para identificar a estratégia, observe como o autor monta o raciocínio e se de fato recorre ao recurso apontado, não apenas à forma como o tema é tratado."
+  "conteudo": "No trecho, o autor reduz a discussão a duas opções, que apresenta ligadas por 'ou' e contrapostas: 'no banco da escola ou no banco dos réus'. Estratégias argumentativas incluem argumento de autoridade, uso da pessoa verbal, apelo emocional ou intimidação, e raciocínios que simplificam o problema em alternativas excludentes. A habilidade é nomear corretamente o recurso usado e verificar se o texto o aplica ali: examine quem é citado (CCJ, Congresso) e com que valor, a pessoa gramatical ('costumo dizer') e a estrutura da alternativa."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-3",
@@ -190,7 +190,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na retomada de dois termos, 'este' refere-se ao mais próximo (o último citado) e 'aquele' ao mais distante (o primeiro). O verbo 'preferir' é transitivo direto e indireto: prefere-se uma coisa (objeto direto) a outra (objeto indireto, com a preposição 'a'). A preposição 'a' seguida de 'aquele' resulta na contração 'àquele' (crase) e, diante de 'este', 'a este'. Na substituição, é preciso respeitar a regência e a ordem de proximidade."
+  "conteudo": "O texto apresenta dois termos em oposição: 'no banco da escola' e 'no banco dos réus', e então diz que o Congresso prefere 'a segunda opção'. Ao substituir essa expressão por um demonstrativo, é preciso aplicar a regra de retomada de dois elementos já mencionados: um pronome aponta o mais próximo de quem escreve (o último citado) e outro o mais distante (o primeiro). Considere também a regência de 'preferir', que liga o termo preterido por preposição, e a fusão dessa preposição com o demonstrativo."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-4",
@@ -214,7 +214,7 @@
    ],
    "descricao_figura": "Charge: sala de parto com luminária em que se lê 'Redução da maioridade penal'; uma mulher na mesa de parto, coberta por um lençol, e, de pé ao lado, um policial que aponta um revólver para o bebê que está nascendo e grita 'Saia com as mãos na cabeça!!'."
   },
-  "conteudo": "Figuras de linguagem comuns: hipérbole (exagero intencional), ironia (dizer o contrário do que se pensa), metáfora, metonímia, antítese, eufemismo, paradoxo, personificação. Charges frequentemente usam hipérbole ou ironia gráfica para criticar fatos da atualidade. Para identificá-la, observe o que está representado, o que há de exagerado, contraditório ou deslocado e o tema político ou social em debate."
+  "conteudo": "A charge mostra uma cena de nascimento em que há uma luminária com a inscrição 'Redução da maioridade penal', uma figura de policial e uma fala dirigida ao recém-nascido. O humor vem de um procedimento figurado, expresso na imagem. A habilidade é identificar a figura: metáfora (comparação implícita), metonímia (substituição por contiguidade), hipérbole (exagero intencional), pleonasmo (repetição enfática) ou catacrese (uso de termo por falta de outro). Pergunte que ideia do texto está levada a um extremo irreal na cena."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-5",
@@ -238,7 +238,7 @@
    ],
    "descricao_figura": "Charge em dois quadros sob o título 'Redução da maioridade penal': à esquerda, um menino de camisa amarela chuta uma bola de futebol; à direita, o mesmo menino, de roupa cinza de presidiário, com uma corrente presa ao tornozelo ligada a uma bola de ferro."
   },
-  "conteudo": "Charges comentam criticamente fatos do cotidiano por meio de imagens, às vezes com contraste entre quadros (antes e depois, dois lados de uma questão). Para interpretá-las, descreva os elementos visuais (personagens, roupas, objetos como bolas e correntes) e o contraste entre eles, e relacione-os com a discussão que representam, no caso a redução da maioridade penal e o tratamento de menores."
+  "conteudo": "A charge tem dois quadros em sequência que contrapõem uma mesma criança em duas situações: uma em atividade infantil e outra em situação de condenado. A questão pede relacionar essa imagem a um ponto de vista no debate sobre a maioridade penal. A leitura de charge exige descrever os elementos visuais (roupas, objetos, cenário), reconhecer o contraste entre os quadros e traduzir essa mensagem em uma frase que a resuma, sem acrescentar causas ou soluções que a imagem não sugere."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-6",
@@ -251,7 +251,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para saber se uma opinião contraria uma afirmação específica do texto, é preciso identificar com precisão o que o texto afirma e comparar com cada carta, observando se ela nega especificamente essa ideia ou se apenas discorda do tema em geral, ou até concorda. Não basta haver divergência genérica: a contradição deve incidir sobre a afirmação do texto."
+  "conteudo": "Aqui se comparam trechos de cartas de leitores com o texto 1, cujo autor associa a redução da maioridade penal à juventude 'no banco dos réus' e à escolha de não investir na escola. O que se pede é a carta que contraria uma afirmação específica do texto, e não apenas a que defende uma posição geral diferente. Para isso é preciso identificar, em cada carta, se ela retoma, reforça, resume argumentos ou nega diretamente algo que o texto 1 diz, comparando afirmação a afirmação."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-7",
@@ -264,7 +264,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O título é elemento de construção do sentido e já pode antecipar a posição do autor. A palavra 'mito' tem dois sentidos principais: narrativa tradicional e crença sem fundamento na realidade. Para interpretar o título, relacione o termo escolhido ao conteúdo do texto e à postura que o autor assume ao longo dele."
+  "conteudo": "O título 'O mito da maioridade penal' usa 'mito' em sentido corrente, de crença sem fundamento ou ideia que se aceita sem comprovação, e o texto que o segue critica a decisão do Congresso de reduzir a maioridade. A questão cobra a função do título na construção do texto: um título pode apenas nomear o tema, destacar sua relevância ou antecipar o ponto de vista do autor. Relacione o sentido da palavra escolhida à posição que o desenvolvimento do texto revelará."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-8",
@@ -277,7 +277,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em textos que listam argumentos a favor e contra uma medida, é importante saber classificar cada razão pela posição que sustenta. Argumentos contrários a uma medida criticam seus efeitos ou fundamentos, e os favoráveis a justificam. Para identificar o que não está adequadamente expresso, verifique, para cada item, se ele de fato fundamenta a posição indicada (contra) ou a oposta (a favor)."
+  "conteudo": "A questão supõe que se conheçam os principais argumentos do debate sobre a redução da maioridade penal e pede identificar o que não se sustenta como razão contra a redução. Entre as razões habitualmente apresentadas contra estão as de ordem jurídica (cláusulas pétreas), as de eficácia (reinserção social), as de política pública (educação) e as sociais (perfil de quem seria atingido). É preciso verificar em cada alternativa se a ideia apresentada favorece a posição contrária à redução ou, ao contrário, sustenta a favorável."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-9",
@@ -290,7 +290,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Argumento de comparação ou de exemplo: o autor aponta como modelo o que ocorre em outro país, em geral considerado desenvolvido, para justificar uma proposta. Para analisar, observe a conclusão defendida, a premissa usada (o que se faz no país citado), a quantificação ('na maioria dos Estados') e o pressuposto de que o exemplo estrangeiro merece ser seguido."
+  "conteudo": "O argumento citado compara a legislação brasileira à de países desenvolvidos, dando como exemplo os Estados Unidos, onde 'na maioria dos Estados' adolescentes acima de 12 anos podem ser processados como adultos. Trata-se de um argumento por exemplo ou modelo: apresenta um caso tido como referência para sustentar uma tese. É preciso identificar a que posição o argumento serve (favorável ou contrária à redução), que quantidade está em jogo ('maioria dos Estados', não todos) e se há apelo ao absurdo ou a um exemplo de comparação."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-10",
@@ -303,7 +303,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Argumentos contra uma medida podem avaliar a medida em si (seu valor, justiça ou eficácia) ou apontar obstáculos práticos externos a ela, como custos, estrutura, capacidade institucional ou condições de execução. Para distinguir, pergunte se a razão apresentada diz algo sobre a natureza da medida ou apenas sobre as condições em que seria aplicada."
+  "conteudo": "O documento citado lista razões contra a redução da maioridade penal, e a questão pede aquela que se baseia em fator alheio a um julgamento sobre a medida em si, ou seja, uma razão de ordem prática ou circunstancial, e não uma avaliação de valor ou de eficácia da própria redução. Para cada alternativa, pergunte se ela julga a medida (injusta, ineficaz, ilegal, atacando efeito e não causa) ou se aponta uma condição externa que dificultaria sua aplicação."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-11",
@@ -316,7 +316,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para caracterizar a argumentação de um enunciador, é preciso identificar a tese central, as concessões (reconhecimentos de pontos contrários) e a conclusão. Em textos assim, é comum elogiar uma lei, criticar sua aplicação e propor um complemento. Distinga a posição do autor sobre a lei em si da posição sobre sua implementação, e leia as conclusões ('mas', 'porém', 'portanto')."
+  "conteudo": "O texto 2, de Aloysio Nunes Ferreira, começa elogiando o ECA ('lei bem justa e generosa'), critica a sua aplicação incompleta pelos poderes públicos e, no segundo parágrafo, concede que a punição não é o único remédio para depois introduzir a ressalva com 'Mas'. A questão pede o movimento argumentativo do conjunto: a quem se dirige a crítica, o que se reconhece, o que se defende ao final e se a posição é absoluta ou condicionada. Siga a estrutura concessão-ressalva e confira cada alternativa com o que o texto diz sobre o ECA, o governo, os poderes públicos e a maioridade."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-12",
@@ -329,7 +329,7 @@
   "confianca": "media",
   "observacao": "Concessão e adversidade são relações próximas; a banca preferiu a adversativa.",
   "transcricao": null,
-  "conteudo": "Vírgula entre orações ou termos pode indicar um conector implícito: contraste ('porém', 'mas', 'contudo'), explicação ('pois'), conclusão ('portanto'), adição ('e') ou concessão ('embora'). Para descobrir qual, leia as duas informações e verifique a relação entre elas: se a segunda contraria a expectativa criada pela primeira, há oposição; se justifica, há explicação; se decorre dela, conclusão."
+  "conteudo": "A frase afirma que o ECA é uma lei 'bem justa e generosa, ainda largamente ignorada em suas medidas de proteção e promoção'. Entre as duas informações, separadas por vírgula, não há conectivo, mas a relação lógica está pressuposta: a segunda ideia vai contra a expectativa criada pela primeira. A habilidade é recuperar o conector implícito, analisando a relação entre a qualidade atribuída à lei e o tratamento que ela recebe, e diferenciar adversidade, concessão, conclusão, explicação e proporção, que podem parecer próximas."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-13",
@@ -342,6 +342,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Mesmo' pode ser adjetivo (o mesmo homem), pronome demonstrativo ('ela mesma') ou palavra denotativa de inclusão, equivalente a 'até' e 'inclusive' ('Mesmo as crianças vieram'), ou ainda advérbio ('mesmo assim'), e faz parte de locuções conjuntivas ('mesmo que'). Para classificá-lo, substitua pelas equivalências possíveis e observe se ele varia em gênero e número, o que ocorre quando é adjetivo ou pronome."
+  "conteudo": "O período traz 'mesmo' duas vezes: em 'Mesmo quanto às sanções previstas no estatuto' e em 'mesmo em casos em que isso não se justifica'. O vocábulo tem vários empregos: pronome ou adjetivo (idêntico, próprio), advérbio de inclusão ou realce (equivale a 'até', 'inclusive'), e componente de locução concessiva ('mesmo que', 'mesmo assim'). Para cada ocorrência, verifique o que vem depois (um sintagma preposicionado, nenhuma oração com verbo) e teste a substituição por 'até' ou 'inclusive' e por 'ainda que'."
  }
 ]

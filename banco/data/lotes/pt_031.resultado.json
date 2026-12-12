@@ -10,7 +10,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na concordância verbal, o verbo concorda com o núcleo do sujeito. Quando o sujeito é formado por substantivo coletivo ou 'a maioria de', 'a variedade de' seguido de substantivo plural, a concordância pode ser feita com o núcleo (singular) ou, em certos casos, com o termo no plural. Se o sujeito é substituído por outro com núcleo plural, o verbo precisa ser ajustado."
+  "conteudo": "O primeiro parágrafo diz que \"A imensa variedade de corpos e acontecimentos que nos envolvem gerou as noções de matéria, de espaço e de tempo\". A concordância verbal depende do núcleo do sujeito. É preciso identificar esse núcleo no original e o que passa a ser o sujeito com a substituição proposta, verificando a concordância do verbo \"gerou\" e o sentido do trecho."
  },
  {
   "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-4",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Adjunto adverbial é o termo que indica circunstância (lugar, tempo, modo etc.) e modifica o verbo, adjetivo ou advérbio. Na ordem inversa, o sujeito vem depois do verbo, o que exige identificar o núcleo do sujeito pela concordância. Para analisar a função do termo inicial, reordene a frase na ordem direta (sujeito, verbo, complementos)."
+  "conteudo": "O período \"No estado de repouso e de movimento dos objetos [...] estão intimamente associados os conceitos de lugar [...], de espaço e de tempo\" está em ordem inversa, com o verbo no plural e os termos do sujeito depois dele. A habilidade é recompor a ordem direta, identificar o sujeito e determinar a função do segmento inicial, que é preposicionado, à luz da pergunta onde, quando ou como os conceitos se associam."
  },
  {
   "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-5",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O travessão pode isolar elementos intercalados, assim como as vírgulas e os parênteses, com função de dar destaque. Quando a informação intercalada contém vírgulas internas, o travessão ajuda a delimitar o trecho e evita confusão entre os níveis da enumeração. A escolha do sinal depende do grau de ênfase e da clareza que se quer garantir."
+  "conteudo": "No primeiro parágrafo, a lista \"esta casa parada, aquela pedra atirada que cai, o movimento do sol, da lua, no céu\" já tem vírgulas internas e vem isolada por travessões. É preciso reconhecer o travessão duplo como sinal de intercalação, compará-lo com o uso de vírgulas e avaliar o que se perde ou se ganha quando há vírgulas dentro do trecho intercalado, quanto à clareza da hierarquia entre as informações."
  },
  {
   "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-6",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O termo 'pois' pode ser conjunção explicativa, quando vem no início da oração e equivale a 'porque', ou conjunção conclusiva, quando vem depois do verbo, geralmente entre vírgulas, e equivale a 'portanto'. Conjunções explicativas e conclusivas têm relações lógicas diferentes: a primeira justifica o que foi dito antes, e a segunda tira uma conclusão. A posição do 'pois' muda seu valor."
+  "conteudo": "No segundo parágrafo, \"Tempo, espaço e matéria são, pois, ideias que penetram...\" traz \"pois\" depois do verbo e entre vírgulas, retomando o que o parágrafo anterior expôs. A conjunção \"pois\" tem valor conclusivo ou explicativo conforme sua posição na oração. A habilidade é identificar o valor que ela assume em cada posição e como isso altera a relação lógica entre as ideias dos dois parágrafos."
  },
  {
   "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-7",
@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome relativo 'que' retoma um antecedente (geralmente o substantivo mais próximo) e exerce função sintática na oração subordinada adjetiva. Para identificar a que ele se refere, basta substituí-lo por 'o qual', 'a qual' e verificar a concordância. Quando há orações coordenadas, o relativo da segunda pode retomar o mesmo antecedente da primeira."
+  "conteudo": "No segundo parágrafo, há duas orações introduzidas por \"que\" ligadas por \"e\": \"ideias que penetram o nosso conhecimento das coisas [...] e que evoluíram por meio das especulações filosóficas\". É preciso determinar o antecedente de cada relativo, olhando a concordância do verbo (\"penetram\", \"evoluíram\") e o que, no sentido do texto, evoluiu até as investigações científicas modernas."
  },
  {
   "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-8",
@@ -75,7 +75,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em reescrita, pronomes relativos e demonstrativos podem retomar um substantivo (antecedente) ou uma oração inteira. Quando 'o que' substitui um termo, passa a se referir a toda a oração anterior, em geral sem concordância de gênero. A substituição só é válida se a concordância do verbo, do particípio e dos demais termos permanecer correta."
+  "conteudo": "O trecho final do texto diz que as ideias foram integradas pela ciência \"em um nível mais profundo de síntese, uma unificação que levou milênios para ser atingida\". A expressão \"uma unificação que\" retoma e resume a ideia anterior por meio de um aposto. É preciso avaliar o que o pronome \"o que\" passaria a retomar e como isso afeta a concordância do particípio \"atingida\" e o sentido da frase."
  },
  {
   "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-11",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "No presente do subjuntivo, 'ser' conjuga-se 'seja, sejas, seja, sejamos, sejais, sejam', e 'fazer-se' 'faça-me, faças-te...'. Esse tempo expressa desejo, dúvida ou possibilidade e é exigido, por exemplo, depois de 'é que' em orações que exprimem desejo. Para verificar a reescrita, confira modo, tempo e pessoa do verbo, e se o pronome átono está posicionado corretamente."
+  "conteudo": "O trecho está na fala do pai de Janjão, que usa a 2.ª pessoa do singular (tu) em todo o diálogo e, no desejo manifestado, \"que te faças grande e ilustre\" emprega o presente do subjuntivo. Para avaliar a reescrita, observe o verbo substituído (\"fazer-se\" por \"ser\"), o modo e o tempo exigidos depois de \"o meu desejo é que\" e a conjugação correspondente à pessoa do discurso."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-2",
@@ -153,7 +153,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O aposto é termo que explica, especifica ou resume outro termo da oração. O aposto explicativo vem entre vírgulas, travessões ou parênteses, enquanto o vocativo (termo de chamamento) também aparece entre vírgulas, mas serve para dirigir-se ao interlocutor. Para diferenciar, observe se o trecho apenas esclarece um termo da frase ou se interpela alguém."
+  "conteudo": "Na fala do pai, \"verás que muitos dos leitores, estimáveis cavalheiros, repetir-te-ão as mesmas opiniões\" traz uma expressão entre vírgulas logo depois do sujeito. É preciso classificar a função sintática desse segmento (aposto, vocativo, adjunto adverbial) e considerar o que ele acrescenta ao termo que o antecede, bem como o efeito de ironia do tratamento."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-3",
@@ -166,7 +166,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na transposição para a voz passiva, o objeto direto da voz ativa passa a sujeito paciente, e o verbo passa a concordar com ele em número e pessoa. Em locuções verbais, como 'irá sendo ensinado', o verbo auxiliar e o particípio devem concordar com o novo sujeito. O agente da passiva é introduzido pela preposição 'por' (ou 'de')."
+  "conteudo": "O último período do texto, \"o ofício te irá ensinando os elementos dessa arte difícil de pensar o pensado\", tem locução verbal na voz ativa. Para passar à voz passiva, o objeto direto vira sujeito e o verbo passa a concordar com ele, o agente aparece com a preposição \"por\" e a locução acompanha o novo sujeito. Confira, na reescrita, a concordância da locução, o particípio e a estrutura do período."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-4",
@@ -179,7 +179,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de textos literários, como o diálogo de 'Teoria do Medalhão', de Machado de Assis, é necessário identificar o tom, a intenção dos personagens e a ironia presente. Na obra, um pai orienta o filho a se tornar 'medalhão', isto é, alguém de prestígio social sustentado em aparência. Para avaliar uma afirmação, confira o que o personagem diz, o tom empregado e o conselho dado."
+  "conteudo": "A fala inicial do pai de Janjão, \"Chegaste aos teus vinte e um anos. Estás homem...\", abre o diálogo de \"Teoria do medalhão\", conto em que o pai orienta o filho sobre como construir uma carreira de prestígio. Para julgar o item, distinga o papel dessa fala de abertura do conteúdo do conselho paterno em todo o texto (que tipo de conduta o pai recomenda e com que tom) e avalie se a atualização do texto proposta no item se sustenta nesse conteúdo."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-5",
@@ -192,7 +192,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, 'fica provado' e 'comprova-se' são expressões fortes, que exigem que o texto apresente evidência explícita da afirmação. Num texto literário, fala de personagem não equivale a fato demonstrado, e relações de causa e consequência entre grupos sociais precisam estar sustentadas no texto. É preciso distinguir o que o personagem sugere do que o texto prova."
+  "conteudo": "A fala do pai enumera \"vinte e um anos, algumas apólices, um diploma\" e diz que o filho pode entrar em carreiras como parlamento, magistratura, imprensa e lavoura. É preciso distinguir o que o texto diz sobre esses atributos (condições de acesso a posições de prestígio) do que o item adiciona sobre as elites nacionais e o poder político, observando se o diálogo permite tais conclusões e o que é só a visão do personagem."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-6",
@@ -205,7 +205,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em 'Teoria do Medalhão', de Machado de Assis, o pai aconselha o filho sobre como obter prestígio na sociedade, e o texto é carregado de ironia, isto é, diz uma coisa para sugerir outra, em geral crítica. Para inferir uma ideia sobre o trecho, é preciso considerar o que o personagem recomenda, e não só o que o autor pretende criticar. A leitura exige diferenciar a voz do personagem da intenção do autor."
+  "conteudo": "Na parte final do diálogo, o pai de Janjão fala de como lidar com a linguagem: ler compêndios de retórica, ouvir discursos, usar figuras expressivas, máximas, sentenças latinas, frases feitas e fórmulas consagradas. A habilidade é inferir a atitude do pai diante da retórica (se a recomenda, se critica) e distinguir a posição da personagem da do autor, que escreve com ironia."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-7",
@@ -218,7 +218,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A ironia consiste em dizer algo de modo a sugerir o contrário ou a criticar. Em textos literários do século XIX, como os de Machado de Assis, ela é recurso frequente de crítica social. Para identificar a intenção do autor, observe expressões contraditórias ou exageradas, como chamar de 'arte difícil' algo trivial, e o contexto em que aparecem."
+  "conteudo": "O trecho \"o ofício te irá ensinando os elementos dessa arte difícil de pensar o pensado\" fecha o diálogo. A expressão \"arte difícil\" é aplicada a \"pensar o pensado\", isto é, repetir o que já foi pensado. A habilidade é reconhecer a ironia machadiana, em que o pai elogia como arte algo que na verdade dispensa pensamento próprio, e inferir o que isso revela da sociedade e da racionalidade que o conto retrata."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-8",
@@ -231,7 +231,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na regência, a preposição que acompanha um verbo ou um nome pode ser repetida diante de cada complemento ou usada apenas diante do primeiro, desde que a forma seja compatível com todos. A contração de preposição com artigo ('no', 'na', 'nas') varia com gênero e número do substantivo. Se os substantivos têm gêneros ou números diferentes, a contração de um não serve aos demais."
+  "conteudo": "A fala do pai lista profissões que Janjão pode abraçar: \"podes entrar no parlamento, na magistratura, na imprensa, na lavoura, na indústria, no comércio, nas letras ou nas artes\". Cada elemento da lista é introduzido por \"em\" combinado com um artigo que concorda com o substantivo. É preciso verificar se a preposição e o artigo podem ficar apenas no primeiro núcleo, considerando o gênero e o número de cada substantivo coordenado."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-9",
@@ -244,7 +244,7 @@
   "confianca": "media",
   "observacao": "O item cita 'foi um sonho da minha mocidade', mas o texto extraído traz 'foi o sonho da minha mocidade'; pode ser divergência da própria prova.",
   "transcricao": null,
-  "conteudo": "Oração independente é aquela com sentido completo e sem relação de dependência sintática com outra; pode vir separada por ponto e vírgula, e não funciona como termo da oração anterior. Termo explicativo, como o aposto ou a oração adjetiva explicativa, esclarece um termo da oração e costuma vir entre vírgulas. Analise a relação sintática e semântica entre o trecho e a oração anterior."
+  "conteudo": "Na fala do pai, \"Nenhum me parece mais útil do que o de medalhão; foi o sonho da minha mocidade\" tem duas orações separadas por ponto e vírgula, e a segunda tem sujeito implícito. É preciso determinar a quem ou a que o sujeito de \"foi\" se refere, a função da oração (coordenada independente ou termo explicativo de outro) e qual informação ela acrescenta, comparando com a menção, mais adiante, à época em que o medalhão se manifesta."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-10",
@@ -257,7 +257,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Conjunções e locuções conjuntivas causais, como 'porque', 'visto que' e 'uma vez que', introduzem a causa ou o motivo do que se afirma. Em interpretação, identificar relações de causa e consequência exige localizar o fato e sua explicação. O sentido de um período iniciado por 'mas' depende da relação que ele estabelece com o trecho anterior."
+  "conteudo": "No início do texto de Clarice Lispector, o narrador diz que o homem é gerente de uma loja de sapatos e que ele se perguntava \"onde está o meu erro?\". O período seguinte, iniciado por \"Mas\", volta a essa pergunta e fala do \"motivo da indagação\". É preciso identificar a relação lógica entre as orações desse período, observando a locução \"uma vez que\" e o que, no texto, é apresentado como origem da pergunta, ou seja, o que se diz sobre como ele se sente em relação ao mundo."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-11",
@@ -275,7 +275,7 @@
    "alternativas": [],
    "descricao_figura": ""
   },
-  "conteudo": "Na acentuação gráfica, as proparoxítonas (sílaba tônica na antepenúltima) são sempre acentuadas, as paroxítonas são acentuadas conforme a terminação (por exemplo, -l, -r, -x, -n, -ps, ditongo), e as oxítonas, quando terminam em a(s), e(s), o(s), em(ns). Para identificar a regra, separe as sílabas, localize a tônica e classifique a palavra."
+  "conteudo": "As duas palavras vêm do último parágrafo (\"arqueológica\", no trecho sobre cultura histórica; \"áspera\", em \"esta áspera terra\"). A habilidade é separar as sílabas, localizar a sílaba tônica de cada uma e classificá-las (oxítona, paroxítona, proparoxítona), para então aplicar a regra de acentuação gráfica correspondente à posição da tônica."
  },
  {
   "id": "CEB-ANT_BACEN_13_ANALISTA_TECNICO-BACEN13_CB2_01-12",
@@ -288,6 +288,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, atribuir ideias à autora exige que elas estejam no texto de forma explícita ou por inferência segura. Temas como prestígio e remuneração das profissões, erudição e técnica só podem ser atribuídos ao texto se ele os trata. É preciso identificar o foco do trecho, que costuma ser o personagem e sua indagação, e não criar relações novas."
+  "conteudo": "O texto de Clarice apresenta um homem que foi bom aluno de história, tem erudição, mas lhe falta \"a compreensão íntima\" de que os fatos ocorreram neste mundo e com esses homens; por isso estende sapatos \"como se não pertencesse a esse mundo\". A habilidade é distinguir o tema do texto (o sentimento de inadequação e o contraste entre erudição e vivência) do que o item atribui à autora sobre profissões, prestígio, remuneração e organização do trabalho."
  }
 ]

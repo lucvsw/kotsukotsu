@@ -10,7 +10,7 @@
   "confianca": "media",
   "observacao": "Questão controversa: a alternativa C (resultado de pesquisa como ponto de partida da discussão) descreve bem a função da frase, já que o autor logo pergunta 'mas a frase é verdadeira?'. A banca manteve A, possivelmente por considerar inadequada a expressão 'discussão a ser informada'.",
   "transcricao": null,
-  "conteudo": "Em um texto argumentativo, o autor usa recursos para dar credibilidade ao que afirma, como a citação de fontes reconhecidas, dados de pesquisa, exemplos e o argumento de autoridade. Citar um instituto de pesquisa conhecido como fonte de um dado indica de onde vem a informação e influencia a confiança do leitor. Para interpretar a função de um trecho, observe o que ele introduz e qual é o objetivo do autor."
+  "conteudo": "O artigo de Hélio Schwartsman abre com “Deu no Datafolha: para 62% dos brasileiros...”, e logo em seguida questiona a frase (“mas a frase é verdadeira?”). Em questões sobre a função de um trecho no texto, pergunte o que a fonte citada (instituto de pesquisa ligado a um jornal) acrescenta, o que as aspas assinalam (citação, ironia, destaque) e o que o autor faz com o dado depois. Cuidado ao distinguir a função do trecho (apresentar fonte, introduzir tema, apresentar resultado) do papel que o texto dá à discussão posterior."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-2",
@@ -23,7 +23,7 @@
   "confianca": "media",
   "observacao": "A leitura de 'acho melhor' como forma sem grau é a da banca; morfologicamente 'melhor' continua sendo o comparativo de 'bom'.",
   "transcricao": null,
-  "conteudo": "Os adjetivos têm dois graus: comparativo (de superioridade, inferioridade ou igualdade, como \"mais...que\", \"menos...que\", \"tão...quanto\") e superlativo (absoluto, que intensifica sem comparar; relativo, que compara o elemento a um conjunto). Palavras como \"melhor\" e \"pior\" são formas sintéticas de comparativo (de \"bom\" e \"mau\"), mas podem ter outros valores conforme o contexto, como o sentido de \"preferível\"."
+  "conteudo": "Os segmentos citados trazem “melhor que qualquer outra”, “tão forte”, “a pior forma”, “mais sutis” e “acho melhor limitar a comparação”. Grau do adjetivo é a variação que exprime intensidade ou comparação (comparativo de superioridade, de igualdade ou inferioridade, superlativo relativo ou absoluto). Para cada trecho, identifique a palavra, sua classe (adjetivo, advérbio) e se há comparação ou intensificação explícita ou se a palavra funciona com outro valor, como em “é melhor” com sentido de “é preferível” seguido de infinitivo."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-3",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A palavra \"mais\" pode ser advérbio de intensidade (modifica verbo, adjetivo ou outro advérbio), pronome indefinido (acompanha substantivo, com sentido de quantidade), substantivo (\"o mais\") e conjunção aditiva (em Matemática, \"dois mais dois\"). Para classificá-la, identifique a palavra que ela modifica e veja se pode ser trocada por \"menos\"."
+  "conteudo": "No quarto parágrafo, o vocábulo “mais” aparece em “quanto mais avançamos”, “novas e mais sutis maneiras” e “usam muito mais a emoção do que a razão”. A classe de uma palavra se define pela função que ela exerce na frase, e não pela forma: “mais” pode ser advérbio de intensidade (modifica verbo, adjetivo ou outro advérbio), pronome indefinido (acompanha ou substitui substantivo) ou substantivo. Para cada ocorrência, pergunte qual palavra “mais” modifica e se há substantivo determinado por ela."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-4",
@@ -49,7 +49,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Figuras de linguagem como ironia, paradoxo, antítese, metáfora e eufemismo organizam o pensamento de modos diferentes. A ironia ocorre quando se diz o contrário do que se quer dizer, em geral com intenção crítica ou de ressalva. Para identificar a estratégia, analise o que a frase afirma literalmente, o que ela sugere de fato e como as partes se relacionam, como em restrições introduzidas por \"salvo\"."
+  "conteudo": "No segundo parágrafo, Churchill diz que “a democracia é a pior forma de governo, salvo todas as demais que têm sido experimentadas”. A estrutura combina uma afirmação com uma ressalva (“salvo todas as demais”). Para identificar o recurso, compare o que a frase afirma na superfície com o que, tomada a ressalva, ela passa a significar sobre a democracia diante das outras formas. Distinga ironia (dizer o contrário do que se pretende comunicar), antítese (oposição de termos), polissemia (vários sentidos de uma palavra), pleonasmo e intertextualidade."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-5",
@@ -62,7 +62,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O tema de um texto é o assunto central que organiza suas partes, e se distingue de detalhes, exemplos e da tese. Para definir o tema, observe o título, o ponto de partida do texto, os assuntos que se desenvolvem em cada parágrafo e o ponto de chegada. Convém evitar alternativas que tratam de parte do texto ou o ampliam além do que ele aborda."
+  "conteudo": "O texto “Valores democráticos” parte de uma pesquisa, relativiza uma frase sobre a democracia, lista seus defeitos (demagogia, vieses cognitivos) e fecha com o que a torna valiosa na prática (moderação e disputa institucionalizada e pouco violenta do poder). O tema é a ideia central que atravessa todo o texto, e não uma etapa dele. Considere a abrangência de cada formulação: história, crítica, alerta, análise dos valores e o que o título e a conclusão do texto sugerem."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-6",
@@ -75,7 +75,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O texto jornalístico opinativo (artigo, coluna, editorial, crônica) expressa o ponto de vista do autor, que busca persuadir o leitor com argumentos. Difere do texto informativo (notícia, reportagem), que privilegia a objetividade e a impessoalidade. Costuma usar a norma culta, ter tese e argumentação organizada e pode recorrer a ironia, exemplos e citações."
+  "conteudo": "O texto é um artigo opinativo de jornal: o autor expressa um ponto de vista (“Eu não faria uma afirmação tão forte”), cita outras vozes (Datafolha, Churchill, Platão, Caplan) e organiza o raciocínio em etapas. As características do gênero opinativo envolvem posicionamento do autor, argumentação, registro e organização do texto. Examine cada alternativa e veja se ela descreve um traço próprio e definidor do gênero ou uma característica que pode aparecer em outros gêneros, e se contradiz o que o texto faz."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-7",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A nominalização é o processo de transformar um verbo em substantivo, mantendo o sentido (por exemplo, \"decidir\" e \"decisão\", \"limitar\" e \"limitação\"). O substantivo deve corresponder ao verbo na ação que ele expressa, e a mudança de classe pode exigir ajustes de regência e de sentido. Verbos reflexivos podem ter substantivo com prefixo (como \"auto-\"). Nem todo substantivo de mesma família tem o mesmo sentido do verbo."
+  "conteudo": "Nominalização é a transformação de uma forma verbal em substantivo cognato, mantendo o sentido (limitar, limitação; criar, criação; promover, promoção). O adequado exige correspondência de sentido, derivação do mesmo radical ou formação equivalente, e coerência com o contexto. Em cada opção, compare o verbo do texto com o substantivo proposto: veja se ele deriva do verbo e se o sentido da frase se mantém, inclusive em casos com pronome reflexivo (“defender-se”)."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-8",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Verbos de dizer (\"afirmar\", \"declarar\", \"sussurrar\", \"proclamar\", \"admitir\") indicam, além do ato de fala, a maneira ou a intenção com que algo é dito. \"Proclamar\" tem o sentido de anunciar publicamente, com ênfase ou solenidade. Ao interpretar o verbo, atenção ao seu significado dicionarizado e ao contexto."
+  "conteudo": "No segundo parágrafo, a fala de Churchill vem seguida de “proclamou o estadista britânico”. O verbo de elocução escolhido pelo autor informa algo sobre a maneira como a fala foi dita (dizer, afirmar, gritar, sussurrar, proclamar). Para responder, verifique o significado de “proclamar” (declarar publicamente, solenemente) e procure nas alternativas as duas características atribuídas, descartando as que traem o sentido do verbo (discrição, registro erudito, pompa)."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-9",
@@ -114,7 +114,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação, o valor atribuído a algo no texto deve ser extraído do que o autor afirma, sem trocar quem diz o quê. No texto, falam o autor, a pesquisa citada e a frase atribuída a um estadista. Para identificar o valor atribuído à democracia, é preciso separar essas vozes e perceber o sentido real de afirmações que envolvem ressalvas e restrições."
+  "conteudo": "O artigo reúne vozes diferentes sobre a democracia: o Datafolha (62% dos brasileiros), Churchill, Platão, Bryan Caplan e o próprio autor. Questões desse tipo exigem atribuir cada ideia à voz certa e distinguir o que cada uma diz: Churchill, o que a pesquisa mostra, o que Caplan afirma sobre limites do sistema, o que o autor defende (virtudes práticas) e o que ele diz dos iluministas e da violência. Confira em cada alternativa o sujeito e o que se atribui a ele."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-10",
@@ -127,7 +127,7 @@
   "confianca": "media",
   "observacao": "Classificação dos apelos é subjetiva; a explicação segue a lógica do gabarito oficial.",
   "transcricao": null,
-  "conteudo": "Os meios argumentativos são os recursos usados para convencer: a razão (lógica, dados, exemplos, bom senso), a emoção (apelos a sentimentos, medo, esperança), o argumento de autoridade e a promessa de vantagem. Argumentos que apelam à razão procuram levar o ouvinte a avaliar fatos e conduta, e os que apelam à emoção buscam despertar sentimentos como medo, simpatia ou desejo."
+  "conteudo": "O trecho diz que há “novas e mais sutis maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão”. A propaganda política recorre a vários apelos: emoção, sentimento, medo, promessa de benefício, autoridade, razão, bom senso. Em cada slogan, identifique a que o apelo se dirige (sentimento, medo, interesse material, avaliação racional da conduta) e confira se o nome dado ao recurso corresponde ao efeito do enunciado."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-11",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A progressão textual é o avanço do texto pela introdução de informações novas. Em textos argumentativos, perguntas retóricas, problemas ou objeções costumam abrir novos blocos de ideias. Para identificar a frase que motiva a progressão, veja qual trecho gera a necessidade de explicação ou desenvolvimento que ocupa o restante do texto."
+  "conteudo": "O texto começa com um dado da pesquisa e logo depois faz uma pergunta e uma ressalva, que abrem as seções seguintes: a relativização com Churchill, os defeitos da democracia e, por fim, as virtudes. Progressão textual é o avanço do texto, com cada parte acrescentando algo novo a partir de uma anterior. Para identificar o trecho que motiva a progressão, procure o ponto em que o autor cria uma questão, uma tensão ou um problema que os parágrafos seguintes passam a desenvolver ou responder."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-12",
@@ -153,7 +153,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome relativo \"que\" retoma o antecedente mais próximo e que lhe faz sentido, mas, quando há mais de um candidato a antecedente, pode surgir ambiguidade (duplo sentido). A clareza exige que o referente do pronome seja identificável de modo único. Observe o antecedente imediato e outros termos possíveis, e a concordância do verbo da oração relativa."
+  "conteudo": "No quarto parágrafo, “maneiras de influenciar os eleitores, que usam muito mais a emoção do que a razão” traz um pronome relativo “que”, precedido por dois substantivos plurais. Problemas de redação incluem ambiguidade (o pronome pode retomar mais de um termo), erros de concordância, regência e colocação. Verifique para cada alternativa se o problema apontado existe de fato (concordância de “humana”, regência de “influenciar”, posição de “mais sutis”, uso do plural) e, em especial, qual termo o pronome “que” pode retomar."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-14",
@@ -166,7 +166,7 @@
   "confianca": "media",
   "observacao": "Questão controversa: A apaga o agente 'ela' (a democracia), e B ('Ela oferece a grupos antagônicos um caminho para a disputa do poder') também parece preservar o sentido; a banca deve ter considerado que B transforma os grupos em destinatários da oferta.",
   "transcricao": null,
-  "conteudo": "Reescrever mantendo o sentido pode envolver mudança de voz (ativa e passiva), nominalização, troca de conectivos e reordenação, sem alterar as relações lógicas e preservando a correção gramatical (tempo e modo verbais, regência, concordância). Locuções como \"a fim de que\" pedem verbo no subjuntivo, e mudanças de tempo verbal alteram o sentido."
+  "conteudo": "O segmento “ela oferece um caminho para grupos antagônicos disputarem o poder” tem sujeito “ela”, verbo transitivo direto e indireto (implícito) e oração final reduzida de infinitivo flexionado. Reescrever exige preservar o sentido e a relação entre os termos (quem oferece o quê, para quem, com que finalidade) e respeitar a gramática: voz verbal, tempo, regência e nominalização. Examine em cada alternativa quem pratica a ação, o tempo verbal, a correção da estrutura e se a relação de finalidade se mantém."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-15",
@@ -179,7 +179,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Termos de valor adjetivo que modificam um substantivo podem ser adjetivos, locuções adjetivas (\"de + substantivo\") ou orações adjetivas, e desempenham a função de adjunto adnominal. O complemento nominal, ao contrário, completa o sentido de um nome (substantivo, adjetivo ou advérbio) que exige complemento, em geral com preposição. É preciso contar os termos que qualificam cada substantivo e distinguir adjunto adnominal de complemento nominal."
+  "conteudo": "O enunciado pergunta onde um substantivo é caracterizado por um único termo de valor adjetivo (adjetivo ou locução adjetiva). Em cada trecho, identifique o substantivo e quantos termos o qualificam (por exemplo, dois adjetivos coordenados, adjetivo e locução adjetiva, adjetivo e complemento nominal). Diferencie adjunto adnominal (qualifica) de complemento nominal (completa o sentido de nome transitivo), e conte apenas os termos que caracterizam o mesmo substantivo."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-16",
@@ -192,7 +192,7 @@
   "confianca": "alta",
   "observacao": "O sublinhado se perdeu na extração; na opção A há dois 'se' (conjunção 'Se' e pronome em 'se presta'), e o avaliado é o pronome.",
   "transcricao": null,
-  "conteudo": "O \"se\" pode ser: pronome reflexivo (a ação recai sobre o sujeito), recíproco, parte integrante de verbo pronominal, partícula apassivadora (com verbo transitivo direto, na voz passiva sintética), índice de indeterminação do sujeito ou conjunção (integrante ou condicional). Para classificá-lo, observe a transitividade do verbo e se é possível reescrever a frase na voz passiva ou com sujeito indeterminado."
+  "conteudo": "A questão pede o “se” de valor diferente dos demais. A partícula “se” pode ser conjunção (condicional, integrante), pronome reflexivo, parte integrante de verbo pronominal, partícula apassivadora ou índice de indeterminação do sujeito. Em cada trecho, identifique o verbo, sua transitividade, o sujeito e se a ação recai sobre o próprio sujeito ou se o termo paciente é outro. Verifique também se o primeiro “se” da frase da alternativa em que há dois é o mesmo da questão."
  },
  {
   "id": "FGV-alba-tecnico_de_nivel_superior_-_economia_-_tipo01-21",

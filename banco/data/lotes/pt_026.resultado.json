@@ -176,7 +176,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Questões de inferência pedem uma conclusão que decorre logicamente do que o texto afirma, ainda que não esteja escrita literalmente. A inferência válida precisa ter base nas informações do texto, sem acrescentar dados externos e sem extrapolar além do que foi dito. Para julgar, localize no texto os trechos que tratam do tema do item e veja se a conclusão proposta é consequência deles."
+  "conteudo": "O texto trata de como a leitura mobilizou circuitos cerebrais que levaram milhares de anos para se desenvolver, e Wolf afirma que o cérebro não nasce com um circuito projetado para ler e que, quanto mais se lê, mais o sistema \"molda o cérebro\". Em itens de inferência, a conclusão deve decorrer do que o texto estabelece, ainda que não escrita literalmente. Reúna as premissas dadas (a origem não inata do circuito, o efeito cumulativo da prática, a mudança cerebral exigida pela decifração de símbolos) e verifique se a conclusão do item é consequência delas."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-2",
@@ -189,7 +189,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Nas questões de interpretação, a banca compara o item com o que o texto diz de fato, atentando para a força das formulações. Palavras como risco, ameaça, possibilidade e probabilidade expressam graus diferentes de certeza, e a mudança de grau altera o sentido do que foi dito. Extrapolar o texto, transformando hipótese em certeza, é um dos tipos de erro de interpretação cobrados."
+  "conteudo": "No terceiro parágrafo, o texto diz que Wolf \"adverte que a habilidade de leitura profunda está sob risco\", por causa de hábitos digitais como apenas \"passar os olhos\" em textos online. A força das expressões faz diferença: risco, ameaça, possibilidade e certeza são graus distintos de afirmação. Para julgar o item, compare o grau de certeza do que a pesquisadora afirma com o do que o item diz que ela afirma, e observe se a relação de causa que o item atribui coincide com a do texto."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-3",
@@ -202,7 +202,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, atribuir ao autor uma ideia só é correto quando ela aparece no texto de forma explícita ou pode ser extraída dele por inferência segura. Mencionar um tema ou um fenômeno não equivale a afirmar uma relação específica entre ele e outro. Por isso é preciso identificar exatamente o que o texto diz sobre o assunto antes de aceitar a paráfrase do item."
+  "conteudo": "No quinto parágrafo, o texto cita o que os cientistas acreditam: os ancestrais \"reciclaram\" para a leitura circuitos antes usados para outro fim (o reconhecimento de objetos). Já o terceiro e o segundo parágrafos tratam de como a leitura molda o cérebro. Para julgar o item, diferencie o que o texto diz sobre o reaproveitamento de circuitos e sobre o efeito da prática da leitura de uma ideia diferente, a de áreas em desuso voltarem a funcionar. Atribuir ao texto uma ideia só é possível se ela aparecer explícita ou se for inferência segura."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-4",
@@ -215,7 +215,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As locuções conjuntivas de tempo, causa e proporção são formas fixas, e cada uma tem regência própria. 'No momento em que' e 'quando' indicam tempo. 'Na medida em que' tem valor causal ou proporcional, e 'à medida que' tem valor proporcional. A norma-padrão registra 'na medida em que' e 'à medida que', e a troca de conectivos só é possível se mantiver a correção e a relação de sentido."
+  "conteudo": "No início do primeiro parágrafo, \"No momento em que realizamos uma leitura, ativamos circuitos cerebrais\" tem valor temporal, descrevendo o instante em que a ação ocorre. As locuções conjuntivas são formas fixas, com regência própria: \"na medida em que\" (causa ou proporção), \"à medida que\" (proporção) e \"no momento em que\" (tempo). Para julgar a substituição, verifique a forma da locução proposta (se existe na norma-padrão com a preposição ou o acento exigidos) e a relação de sentido que ela estabelece entre as duas orações."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-5",
@@ -228,7 +228,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na reescrita de frases, a mudança de posição de uma oração pode alterar a que termo ela se liga e, com isso, o sentido da frase. Uma oração adverbial ou adjetiva se relaciona com o verbo ou o substantivo ao qual está próxima, de modo que deslocá-la pode redirecionar a modificação. Uma reescrita só é válida se preservar as relações entre os termos e a correção gramatical."
+  "conteudo": "O trecho final do primeiro parágrafo diz que decodificar letras e símbolos \"criou algo que não existia quando a nossa espécie surgiu\". A oração temporal \"quando a nossa espécie surgiu\" liga-se ao verbo \"existia\" (momento em que a coisa não existia). Em reescritas, mudar a posição de uma oração adverbial pode fazê-la modificar outro verbo e alterar o sentido. Para julgar o item, identifique a que verbo a oração temporal se liga em cada versão e o que se afirma sobre o momento de criação e o momento de não existência."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-6",
@@ -241,7 +241,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As conjunções coordenativas expressam relações distintas: aditivas (e, nem) somam informações, e adversativas (mas, porém, contudo) opõem ideias. Trocar uma conjunção por outra muda a relação lógica entre as orações e pode torná-las contraditórias ou incoerentes, ainda que a frase continue gramatical. Para avaliar uma substituição, identifique a relação que cada conectivo estabelece no contexto."
+  "conteudo": "No segundo parágrafo, Wolf diz: \"Nós pensamos na linguagem como algo natural [...]. Mas não é, nem um pouco.\" e depois \"E, quanto mais você lê, mais esse sistema molda o cérebro\". As conjunções coordenativas têm valores distintos: aditivas somam informações e adversativas opõem ideias. Para julgar o item, releia cada trecho com a conjunção trocada e observe o efeito: se a oposição ou a adição desejada permanece, se a fala continua coerente e se a mudança altera só o sentido ou também compromete a lógica do raciocínio."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-7",
@@ -254,7 +254,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome 'você' pode ter referência determinada, quando se dirige a um interlocutor específico, ou valor genérico (indeterminado), equivalendo a 'a gente', 'qualquer pessoa' ou 'todos'. O contexto mostra qual dos usos ocorre: em afirmações de caráter geral, sem interlocutor identificado, o pronome tende a ter sentido genérico. Na coesão referencial, é preciso verificar a quem ou a que o termo remete."
+  "conteudo": "No segundo parágrafo, Wolf diz \"quanto mais você lê, mais esse sistema molda o cérebro\". Trata-se de uma citação de fala que descreve um efeito geral da leitura no cérebro. O pronome \"você\" pode ter referência determinada, quando se dirige a um interlocutor específico, ou valor genérico, equivalendo a \"a gente\", \"qualquer pessoa\" ou \"todos\". Para julgar o item, considere o contexto: a quem Wolf se dirige e se a afirmação vale para um interlocutor identificado ou para qualquer leitor."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-8",
@@ -267,7 +267,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na substituição de verbos, o que importa é o sentido que a palavra tem no contexto. Verbos de dizer e de pensar têm nuances distintas: 'advertir' significa alertar, chamar a atenção para um perigo, enquanto 'ensinar' significa transmitir conhecimento. Sinônimos só são intercambiáveis quando mantêm o valor semântico e a regência exigida pela construção original."
+  "conteudo": "No terceiro parágrafo, \"Wolf, no entanto, adverte que a habilidade de leitura profunda está sob risco\": o \"no entanto\" marca contraste com o que foi dito antes sobre a leitura moldar o cérebro, e o verbo introduz um perigo. Verbos de dizer têm nuances distintas: advertir (alertar, chamar a atenção para um risco) difere de ensinar (transmitir conhecimento). Para julgar a substituição, teste o verbo no contexto e veja se o sentido de alerta e a relação com o conectivo adversativo e com o risco citado permanecem."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-9",
@@ -280,7 +280,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na coesão referencial, substantivos como 'processo' podem funcionar como retomada de ideias já expostas, resumindo um conjunto de informações dos parágrafos anteriores (anáfora). Para identificar a que o termo se refere, deve-se examinar o que vinha sendo tratado antes dele e o que o parágrafo seguinte desenvolve. A referência correta é a que se sustenta no encadeamento do texto."
+  "conteudo": "No quarto parágrafo, \"O processo provavelmente começou por volta do ano 3300 a.C., com o povo sumério\". O substantivo \"processo\" funciona como retomada de algo já exposto (anáfora), resumindo um conjunto de informações de trechos anteriores. Para encontrar o referente, volte aos parágrafos que antecedem e pergunte o que o texto vinha descrevendo: a leitura em si, a mudança no cérebro, a escrita ou outra coisa, e o que a datação com os sumérios situa no tempo."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-10",
@@ -293,7 +293,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo 'existir' é pessoal e concorda em número e pessoa com seu sujeito: existe um debate, existem debates. O verbo 'haver' no sentido de existir ou ocorrer é impessoal, ficando sempre na 3ª pessoa do singular: há debates, havia dúvidas, haja debates. Por ser impessoal, 'haver' não concorda com o termo que o acompanha, ao contrário de seus sinônimos pessoais."
+  "conteudo": "No quarto parágrafo, o texto diz \"embora existam debates entre alguns cientistas\". \"Existir\" é verbo pessoal e concorda em número e pessoa com o sujeito (\"debates\", plural). Já \"haver\" no sentido de existir é impessoal: não tem sujeito e fica na terceira pessoa do singular, mesmo em tempos compostos, como em \"embora haja debates\". Para julgar a substituição, identifique o sujeito de \"existam\", o sentido de \"haver\" que cabe ali e a forma que a norma-padrão pede."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-11",
@@ -311,7 +311,7 @@
    "alternativas": [],
    "descricao_figura": ""
   },
-  "conteudo": "A acentuação segue o padrão de tonicidade e da terminação da palavra, e o Vocabulário Ortográfico da Língua Portuguesa (VOLP) registra palavras com mais de uma pronúncia aceita. Quando a sílaba tônica varia, a grafia e o acento também variam: proparoxítonas são sempre acentuadas, enquanto paroxítonas terminadas em -o não recebem acento. Algumas palavras de origem grega admitem duas pronúncias registradas, com grafias e acentuação diferentes."
+  "conteudo": "No quarto parágrafo, o texto menciona os egípcios \"com seus hieróglifos\". Para saber se o acento é obrigatório, determine a sílaba tônica e a terminação da palavra: as proparoxítonas são sempre acentuadas, enquanto as paroxítonas terminadas em -o não são. O Vocabulário Ortográfico da Língua Portuguesa (VOLP) registra palavras com mais de uma pronúncia aceita, e cada uma tem sua grafia própria. Para julgar o item, verifique se esta palavra admite mais de uma prosódia e que grafia corresponde a cada uma."
  },
  {
   "id": "CEB-TJ_PA_25_SERVIDOR-7B302B06480147D547365E7799BDF697AD40B8B8882C85753D805FAFC4E6640D-12",
@@ -324,6 +324,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo que introduz a oração subordinada determina o modo do verbo dela. Verbos como 'acreditar' admitem indicativo, quando expressam certeza, ou subjuntivo, quando expressam dúvida ou hipótese. O pretérito perfeito composto do subjuntivo ('tenham reciclado') indica ação concluída e se forma com o presente do subjuntivo de 'ter' mais o particípio. A troca de tempo ou modo é aceitável quando preserva a correção e o sentido global do trecho."
+  "conteudo": "No quinto parágrafo, o trecho diz que os cientistas \"acreditam que os nossos ancestrais 'reciclaram' para a leitura circuitos\" já usados para outra função. Verbos como \"acreditar\" admitem, na subordinada, o indicativo (quando expressam certeza) ou o subjuntivo (dúvida, hipótese). Para julgar a substituição, observe o tempo e o modo da locução \"tenham reciclado\" (pretérito perfeito composto do subjuntivo), a relação com o verbo da principal e se o fato continua situado no passado, e se a ideia de hipótese científica permanece coerente."
  }
 ]

@@ -10,7 +10,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Nas questões de interpretação, a fidelidade ao texto é o critério: o item pode reformular a ideia com outras palavras, mas não deve acrescentar nem alterar a relação entre as informações. Quando o texto cita uma pesquisa, é preciso identificar o que ela afirma e a quem o dado se refere. Verifique se a relação causal ou de contribuição que o item apresenta aparece no texto."
+  "conteudo": "O segundo parágrafo do texto apresenta uma pesquisa global da McKinsey sobre diversidade e logo a seguir fornece dados sobre equipes diversas (cronograma, acidentes, criatividade e resiliência). O item reformula a relação entre diversidade e desempenho operacional com outras palavras. A habilidade é a paráfrase: comparar o que o texto atribui à pesquisa e o que o item diz, para ver se o sentido, a fonte da afirmação e o grau de certeza se mantêm."
  },
  {
   "id": "CEB-ANM_24-038_ANM_CG4_01-2",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Ao interpretar dados e comparações em um texto, distinga o que o texto diz de forma expressa do que seria uma extrapolação. Afirmar que um país ocupa certa posição em uma faixa não equivale automaticamente a dizer que ele tem o maior valor entre todos. Superlativos e comparações entre países só se sustentam se o texto os afirmar ou permitir deduzi-los."
+  "conteudo": "O primeiro parágrafo situa a presença feminina na mineração em uma faixa global de 8% a 17% e diz que o Brasil está na “ponta positiva do espectro”, com média de 17%. A expressão posiciona o país dentro da faixa, em um dos extremos. O item pede uma depreensão, e é preciso distinguir o que se infere dos dados (a posição relativa do Brasil) do que seria uma comparação com todos os países, e verificar se o texto fornece base para ela."
  },
  {
   "id": "CEB-ANM_24-038_ANM_CG4_01-3",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Percentuais só têm sentido em relação à base a que se referem. Um mesmo número pode se referir a todas as mulheres, às universitárias ou às estudantes de determinada área, e trocar essa base altera completamente o dado. Ao julgar um item que cita um percentual, localize no texto qual é o universo de referência e compare com o que o item apresenta."
+  "conteudo": "O quinto parágrafo apresenta dados sobre cursos de STEM: 10% das universitárias e 28% dos homens universitários estão matriculados nessas áreas. O foco é o universo a que cada percentual se aplica. Para julgar o item, identifique a base de cálculo do número (qual grupo de mulheres é considerado) e compare com o grupo mencionado no enunciado, observando se a reescrita preserva a mesma população."
  },
  {
   "id": "CEB-ANM_24-038_ANM_CG4_01-4",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'A fim de' e 'com vistas a' são locuções prepositivas que introduzem finalidade, e ambas se constroem com infinitivo ('a fim de vencer', 'com vistas a vencer'). Em substituições de conectivos, a troca preserva a correção se mantiver a regência (a mesma preposição final, no caso) e o sentido. 'Com vistas a' exige a preposição 'a' ao final, sem artigo em contexto de infinitivo."
+  "conteudo": "No último parágrafo, “A fim de vencer esse obstáculo” introduz a finalidade das bolsas oferecidas por mineradoras em parceria com universidades. Locuções prepositivas finais (“a fim de”, “com vistas a”, “com o objetivo de”) têm regência própria. Para avaliar a troca, confira o valor semântico das duas expressões e se a substituta combina com a oração reduzida de infinitivo que vem depois, sem exigir outra preposição ou alterar a estrutura."
  },
  {
   "id": "CEB-ANM_24-038_ANM_CG4_01-5",
@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Conectivos conclusivos, como 'portanto', 'logo' e 'assim', marcam que a ideia que introduzem decorre do que foi dito antes. Já a adição, a ilustração ou a especificação são relações diferentes. Para testar a troca de um conectivo, verifique se o período novo é consequência lógica do anterior ou apenas acrescenta uma informação, pois a troca altera o sentido do texto se a relação não for conclusiva."
+  "conteudo": "O primeiro parágrafo apresenta primeiro o dado global (8% a 17% de mulheres na força de trabalho) e depois, no segundo período, situa o Brasil nessa faixa, acrescentando uma ressalva sobre o setor industrial. “Portanto” é conectivo conclusivo, que introduz uma consequência do que foi dito antes. Para avaliar a substituição, verifique se o segundo período decorre logicamente do primeiro ou apenas lhe acrescenta informação, e qual relação seria criada pelo conectivo."
  },
  {
   "id": "CEB-ANM_24-038_ANM_CG4_01-6",
@@ -75,7 +75,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O advérbio 'ainda' pode indicar continuidade, adição ('há, ainda, outro obstáculo') ou concessão em certos contextos. 'Porém' é conjunção adversativa, que contrapõe ideias, mas pode vir intercalado no meio da oração, entre vírgulas. A substituição preserva a correção se a posição e a pontuação permitirem o uso do novo termo e se a coerência do texto for mantida, mesmo que mude o valor lógico entre as ideias."
+  "conteudo": "O quarto parágrafo abre dizendo “Há, ainda, um obstáculo anterior”, depois de o terceiro mostrar o avanço da participação feminina na mineradora. “Ainda” tem aí valor de acréscimo, enquanto “porém” é adversativo. A questão pede duas coisas: avaliar a correção gramatical da frase com a troca (inclusive a pontuação em torno do conectivo) e a coerência com a relação entre o parágrafo anterior e o seguinte, reconhecendo que conectivos diferentes podem ainda assim funcionar naquele ponto."
  },
  {
   "id": "CEB-ANM_24-038_ANM_CG4_01-7",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pretérito perfeito composto do indicativo ('tem impulsionado') indica ação iniciada no passado que se repete ou continua até o presente, enquanto o pretérito perfeito simples ('impulsionou') indica ação concluída. A troca é possível quando o contexto, como as datas ou o período delimitado, é compatível com as duas formas. Para julgar, observe as marcas de tempo no período e a ideia de continuidade ou conclusão."
+  "conteudo": "No segundo período do terceiro parágrafo, a locução “tem impulsionado” (pretérito perfeito composto) descreve o efeito de uma medida e vem seguida do dado de que o índice passou de 13% para 22% entre 2019 e 2022. A forma composta indica ação iniciada no passado que se prolonga ou se repete até o presente, enquanto a simples apresenta o fato como concluído. Observe o que o contexto delimita, se a troca mantém a coerência e se a gramática permanece intacta, ainda que o aspecto verbal mude."
  },
  {
   "id": "CEB-ANM_24-038_ANM_CG4_01-8",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Resiliência é a capacidade de um indivíduo, grupo ou sistema de se recuperar de choques e adversidades ou de se adaptar a mudanças, retomando seu funcionamento. O termo vem da física, em que designa a propriedade de um material de voltar à forma original, e passou ao uso em psicologia, administração e economia. Para o item, compare o sentido do adjetivo com o contexto em que é aplicado às equipes."
+  "conteudo": "No final do segundo parágrafo, o texto diz que equipes diversas são “mais criativas e resilientes”. “Resiliente” vem da ideia de elasticidade, de voltar à forma original após uma pressão, e foi estendida para pessoas e grupos diante de adversidades. Para julgar o item, confirme o sentido dicionarizado da palavra, aplique-o ao contexto de equipes de trabalho e verifique se a explicação dada abrange o mesmo campo de significado."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_003_01-56",
@@ -127,7 +127,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Um período composto tem tantas orações quanto verbos ou locuções verbais. As orações coordenadas aditivas ligam-se por 'e', 'nem', 'não só... mas também'; as adversativas, por 'mas', 'porém', 'todavia'. 'Mas também', depois de 'não só', tem valor de adição. Orações adverbiais temporais são introduzidas por conjunções como 'quando', 'enquanto', 'assim que'. Para classificar, conte os verbos e identifique o conectivo que introduz cada oração."
+  "conteudo": "O segundo período do segundo parágrafo lista usos das primeiras carretas: o auxílio à colonização, a participação em guerras, carregadas de material bélico, e o apoio ao comércio. Para analisar o período, separe as orações pelos verbos (“auxiliaram”, “ajudaram”, “estavam carregadas”) e identifique, para cada uma, a relação que o conectivo estabelece com a anterior (adição, oposição, tempo, causa). O trecho “mas também” exige atenção ao valor da conjunção na correlação, e a oração com “quando” pede a classificação da circunstância que expressa."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-2",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Compreensão de texto exige identificar as informações explícitas e verificar se o item as reformula com fidelidade. Expressões como 'multiplicidade de funções' podem ser paráfrase de 'várias finalidades' se o texto mencionar mais de um uso. Localize o trecho sobre os usos das primeiras carretas e confira se o item mantém o sentido e a abrangência do que está escrito."
+  "conteudo": "O segundo parágrafo trata dos usos das primeiras carretas e começa dizendo que foram utilizadas para “várias finalidades”, seguidas de exemplos que vão da colonização à guerra e ao comércio. O item reformula essa ideia com outras palavras. A habilidade é a paráfrase: reconhecer se a reescrita mantém o sentido do trecho, na sua abrangência, sem acrescentar nem retirar informação."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-3",
@@ -153,7 +153,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Inferência em interpretação de texto é uma conclusão que decorre necessariamente do que o texto diz. Quando o texto informa que um termo passou a ser usado para designar algo, isso não permite concluir automaticamente o destino de outro termo antes usado para a mesma coisa (se continuou em uso, se desapareceu ou se é sinônimo). Para julgar, separe o que o texto afirma do que o item acrescenta como consequência."
+  "conteudo": "O primeiro parágrafo explica que “carreta” passou a designar o que até então se chamava “carroça”, e levanta a hipótese de que “carreteiro” teria surgido para quem as conduzia. O texto trata apenas da origem das duas palavras, sem comentar o destino delas. A habilidade é distinguir inferência (o que se conclui do que está escrito) de extrapolação (o que se supõe a respeito do que o texto não aborda): confira que informação o parágrafo fornece sobre “carroça” depois da criação do novo termo."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-4",
@@ -166,7 +166,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A estrutura de um parágrafo pode ser analisada pela função de cada parte: apresentação de um fato (afirmação sobre algo comprovado), hipótese (suposição, marcada por expressões como 'é possível pensar que', 'talvez', 'provavelmente'), exemplificação, conclusão etc. Para classificar, observe a ordem em que as ideias aparecem e os marcadores de modalização que indicam certeza ou possibilidade."
+  "conteudo": "O primeiro parágrafo tem dois blocos separados por ponto e vírgula. O primeiro informa sobre o emprego da palavra “carreta”; o segundo traz a expressão “é possível pensar que” antes da referência ao termo “carreteiro”. Para avaliar a estrutura do parágrafo, observe o grau de certeza que cada parte expressa (afirmação, suposição) e a marca linguística que o revela, e compare com a descrição feita no item."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-5",
@@ -179,7 +179,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de compreensão, convém comparar o nível de detalhe do item com o do texto. Quando o texto apenas menciona que determinadas representações passaram a compor uma identidade profissional, o item não pode atribuir a elas relações com fatores que o texto não cita. Verifique se cada relação estabelecida pelo item (representações plurais, atividades, tipos) aparece no texto."
+  "conteudo": "O último período do segundo parágrafo diz que, com o surgimento do carreteiro, surgiam também “as representações que iriam compor a identidade desses profissionais”. O trecho situa as representações na formação da identidade, sem detalhá-las. Ao julgar o item, verifique o que o texto relaciona a essas representações e se há base nele para ligá-las às atividades e aos tipos de carreta, separando o que está dito do que foi acrescentado."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-6",
@@ -192,7 +192,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Cadeia referencial é o conjunto de expressões de um texto que se referem à mesma entidade (por substituição, pronomes, sinônimos, elipses). Pronomes possessivos como 'seu(s)' e 'sua(s)' retomam o possuidor, que pode variar dentro de um mesmo período. Para saber se os termos pertencem à mesma cadeia, identifique, para cada pronome, a quem pertence o que se menciona."
+  "conteudo": "No último período do texto, “o homem pode ter notado a facilidade de lidar com determinadas espécies animais a ponto de utilizar sua força para transportar seus pertences”. Cadeia referencial é o conjunto de expressões que retomam o mesmo referente ao longo do texto. Para avaliar os termos do item, identifique a quem se refere cada possessivo (“sua”, “seus”): quem é o possuidor da força e quem é o possuidor dos pertences, e então compare com o referente de “determinadas espécies animais”."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-7",
@@ -205,7 +205,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de comparação, o item deve manter a relação que o texto estabelece entre as duas alternativas (mais eficiente, menos eficiente, equivalente). Quando o texto fala de uma solução apresentada como melhor a partir de certa época, convém verificar quais meios são comparados e qual deles recebe a avaliação positiva. Troque a ordem dos termos e verifique se a ideia permanece."
+  "conteudo": "O texto afirma que os pés foram os primeiros responsáveis pelos deslocamentos humanos e acrescenta que a melhor solução para o transporte, “a partir dessa época”, surgiu com a domesticação de animais. O item compara a eficiência de dois modos de deslocamento. É preciso identificar, na construção “A melhor solução [...] surgiu com...”, qual dos modos o texto avalia como o melhor e conferir se a comparação do item preserva essa relação."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-8",
@@ -218,7 +218,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Relações de causa e consequência precisam ser identificadas pelos conectivos e pela estrutura do período: o que comprova ou não comprova, o que gera dúvidas ou certezas. Em uma afirmação como 'como pouco pode ser comprovado, restam poucas certezas', a causa e o efeito são definidos pela estrutura do período. Para julgar, reconstrua a relação lógica do texto e compare com a do item, atentando também aos termos usados (hipóteses, certezas, especulações)."
+  "conteudo": "No primeiro parágrafo, o texto diz que muito pouco pode ser comprovado a respeito do período e que isso “nos deixa com algumas hipóteses e poucas certezas”. A estrutura traz uma relação de causa e efeito, em que o pronome “o que” resume a ideia anterior. Ao analisar o item, identifique qual fato aparece como causa e qual como consequência, e verifique o que o texto diz serem poucas, de fato, as hipóteses ou as certezas."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-9",
@@ -231,7 +231,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para julgar se um item reproduz a posição do autor, verifique o grau de certeza expresso: o texto pode considerar algo provável e, ao mesmo tempo, indicar dificuldade em afirmar categoricamente outra coisa. Marcadores como 'é provável', 'talvez', 'é bem mais complicado' revelam a modalização. Compare o que o item diz com essas gradações e com as ideias exatas apresentadas."
+  "conteudo": "No primeiro parágrafo, o texto diz que é provável que o ser humano tenha pensado em soluções para transportar a caça ou transpor obstáculos, e depois que afirmar com exatidão que isso virou algum meio de transporte é “bem mais complicado”. A passagem tem uma estrutura de concessão e ressalva, com graus de certeza diferentes em cada parte. Compare essa gradação com a descrição do item, atentando para a modalização das duas afirmações do autor."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-10",
@@ -244,7 +244,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo 'haver' no sentido de 'existir' é impessoal: não tem sujeito e fica na terceira pessoa do singular ('há problemas'). Já 'existir' é pessoal e concorda com o sujeito ('existem problemas'). Ao substituir um verbo por outro, é preciso verificar a concordância e se a substituição mantém a correção e o nível de formalidade do texto."
+  "conteudo": "O primeiro período do texto inicia com “Há muitas especulações”, em que “haver” tem o sentido de existir. O ponto gramatical envolvido é a diferença entre verbos impessoais (que não têm sujeito) e verbos pessoais (que concordam com um sujeito). Para avaliar a troca, reconheça a função do termo “muitas especulações” em cada construção e a consequência disso para a concordância, além de comparar o registro das duas formas."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-11",
@@ -257,7 +257,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na colocação pronominal, a próclise (pronome antes do verbo) é obrigatória em alguns casos: com palavras negativas, advérbios sem pausa, pronomes relativos e indefinidos, conjunções subordinativas (inclusive a integrante 'que') e frases optativas. A ênclise é a regra quando o verbo inicia a oração, e a mesóclise ocorre com futuro do presente e do pretérito em início de oração. Identifique o tipo de oração e o termo atrativo."
+  "conteudo": "No primeiro período do terceiro parágrafo, o trecho “Sabemos que o homem pré-histórico se deslocava...” contém o pronome átono “se” dentro de uma oração subordinada, introduzida por “que”. A colocação pronominal depende do contexto sintático: certas palavras, como pronomes relativos e conjunções subordinativas, atraem o pronome. Identifique a classe da palavra “que” nesse ponto, a natureza da oração e o que a norma-padrão estabelece para esse caso."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-12",
@@ -270,7 +270,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Complemento nominal completa o sentido de um substantivo, adjetivo ou advérbio de significação transitiva, ligado por preposição, e recebe a ação ou o processo expresso por esse nome (como em 'oferta de alimentos'). O adjunto adnominal, por sua vez, caracteriza o substantivo sem ser alvo da ação. Para classificar um termo preposicionado, identifique o nome ao qual ele se liga e se é o paciente da ideia de ação ou só uma característica."
+  "conteudo": "O item compara a função sintática de dois termos preposicionados. O primeiro está no segundo período do primeiro parágrafo (“Referentemente a esse período”), e o segundo no primeiro período do terceiro (“a oferta de alimentos”). Para cada um, identifique a palavra que o termo completa (advérbio, substantivo, verbo, adjetivo) e a classe dela, e então diferencie complemento nominal de adjunto adnominal, complemento verbal e adjunto adverbial."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-13",
@@ -283,7 +283,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A crase resulta da fusão da preposição 'a' com o artigo definido feminino 'a(s)'. Para haver crase, o termo regente deve pedir a preposição 'a' e o termo regido deve admitir o artigo feminino. Não há crase diante de palavras masculinas, verbos ou quando o 'a' está no singular e o substantivo seguinte está no plural, sem artigo. Para testar, substitua por um termo masculino: se aparecer 'ao', há crase."
+  "conteudo": "No segundo período do primeiro parágrafo, a expressão “para mães servidoras” tem a preposição “para” diante de substantivo feminino plural sem artigo. A crase resulta da fusão da preposição “a” com o artigo definido feminino, e por isso depende de a palavra seguinte admitir artigo, de haver regência que peça a preposição e de concordância entre ambos. Ao avaliar a reescrita proposta, observe o número do substantivo e da forma “a” e se o sentido de “mães” traz alguma determinação."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-14",
@@ -296,7 +296,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os tipos textuais são narrativo, descritivo, dissertativo-expositivo, dissertativo-argumentativo e injuntivo. O texto injuntivo (ou instrucional) orienta e direciona a conduta do leitor, usa verbos no imperativo ou no infinitivo e aparece em receitas, manuais e avisos. Para classificar um trecho, observe a intenção do autor (informar, convencer, narrar ou instruir) e os marcadores linguísticos."
+  "conteudo": "O último parágrafo do texto, depois do bloco informativo sobre a iniciativa, traz uma orientação ao leitor sobre a quem recorrer em caso de dúvida. Os tipos textuais classificam-se pela finalidade: narrativo, descritivo, expositivo, argumentativo e injuntivo. Para avaliar o item, observe o modo verbal predominante no parágrafo e o objetivo da comunicação, e compare com as características do tipo apontado."
  },
  {
   "id": "CEB-ANTT_23-951_ANTT_CB1_01-15",
@@ -309,7 +309,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Vírgulas isolam termos explicativos, apostos e adjuntos intercalados, que acrescentam informação acessória. Quando o termo é restritivo, não há vírgulas, porque ele delimita o sentido do antecedente. Retirar vírgulas de um termo explicativo geralmente mantém a correção gramatical, mas muda a relação sintática e o sentido: o termo passa de explicação para especificação. Ao analisar, veja se a retirada deixa a frase gramatical e como ela altera a relação entre os termos."
+  "conteudo": "No primeiro período do primeiro parágrafo, o trecho “inserida no contexto do programa Pró-Equidade de Gênero” aparece entre vírgulas, logo depois de “A iniciativa Mãe Servidora”. A pontuação do termo intercalado indica se ele é explicativo, acrescentando uma informação acessória, ou restritivo, o que muda as relações com o termo a que se refere. Para julgar o item, descreva a função do trecho com e sem as vírgulas e avalie se a frase continua correta e o que muda nas relações sintáticas."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-1",
@@ -322,6 +322,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de inferência, identifique como o texto trata um conceito e quais são as relações apresentadas, como classificações, oposições (empregado versus contratado) e consequências. Um sistema descrito como 'binário' pressupõe duas categorias separadas com tratamento jurídico diferente. A conclusão deve decorrer logicamente do que o parágrafo afirma e não de conhecimento externo."
+  "conteudo": "O último parágrafo explica que a força de trabalho fica mais vulnerável porque as leis trabalhistas se baseiam num sistema “binário”, em que quem é empregado recebe direitos e, para quem é contratado, o acesso a eles tende a ser restringido. O item pede uma conclusão a partir dessa descrição. Observe o que o termo “binário” implica, a que categorias o texto se refere e como as leis tratam cada uma, para decidir se a conclusão decorre do que foi escrito."
  }
 ]

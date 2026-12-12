@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de interpretação, a resposta correta deve poder ser sustentada pelo que o texto afirma, ainda que com outras palavras (paráfrase). Opções que generalizam, acrescentam informações ou invertem o que foi dito não têm respaldo textual. Vale reconhecer sinônimos e reformulações (por exemplo, \"coação\" por \"violência\", \"preconceito\" por \"intolerância\") e comparar o sentido com as ideias efetivamente apresentadas pelo autor."
+  "conteudo": "O texto, de abordagem sobre a defensoria pública, aborda desigualdade, democracia e acesso à justiça. Defende que a CF atribui à defensoria o papel de instituição essencial à justiça e sustenta que direitos reconhecidos só têm valor se forem concretizados. Para esta questão de compreensão, releia cada parágrafo, localize o que o autor afirma de forma explícita sobre democracia, Constituição, defensoria e população e compare com cada opção, atentando para generalizações, inversões e atribuições que o texto não faz."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-2",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "O texto-base veio sem marcadores de linha, e as opções citam linhas (R.1-17); os trechos foram localizados pelo conteúdo.",
   "transcricao": null,
-  "conteudo": "Uma reescrita correta preserva o sentido do trecho original e respeita a norma culta. É preciso verificar a equivalência entre os termos trocados (sinônimos adequados ao contexto), se não foram acrescentadas ou suprimidas ideias, e a regência dos termos, como em \"em face de\" e \"a despeito de\". Expressões como \"não obstante\" e \"apesar de\" são concessivas e podem se substituir entre si."
+  "conteudo": "A questão trata de reescrita de trechos do texto: é preciso comparar cada proposta com o original quanto a sentido e correção. Os passos são: identificar a ideia do trecho (por exemplo, concessão, ênfase, relação entre conceito e consenso), checar se os sinônimos propostos têm o mesmo sentido e a mesma regência, e conferir se foram acrescentados ou alterados dados que o texto não traz (quantidades, advérbios de tempo, causa)."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-3",
@@ -49,7 +49,7 @@
   "confianca": "media",
   "observacao": "Questão mista (referência pronominal, sujeito, predicativo, relativo); classificada pelo enunciado ('aspectos sintáticos'). O texto-base não tem marcadores de linha; as linhas citadas foram localizadas pelo conteúdo.",
   "transcricao": null,
-  "conteudo": "Na análise sintática, é preciso identificar a função de cada termo: sujeito, objeto, predicativo, adjunto e aposto. O pronome \"lhe\" tem função de complemento e retoma a pessoa a quem algo se refere. Pronomes relativos como \"que\" retomam um antecedente e podem ser substituídos por \"preposição + o qual\" quando o verbo da oração exige preposição. A concordância verbal depende de achar o verdadeiro sujeito, que pode vir depois do verbo ou ser uma oração."
+  "conteudo": "A questão cobra análise sintática de pontos do texto, espalhados pelos parágrafos. Para cada opção, é preciso identificar a função do termo indicado: o referente de um pronome oblíquo, o sujeito ou complemento de verbos, a posição de um predicativo e o antecedente de \"que\" em \"em que\". O caminho é recompor a ordem direta, buscar o sujeito pela concordância e testar a substituição proposta."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-4",
@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "O texto-base não tem marcadores de linha; as linhas citadas foram localizadas pelo conteúdo.",
   "transcricao": null,
-  "conteudo": "As vírgulas que isolam termos intercalados (aposto, adjunto adverbial deslocado, expressões explicativas) funcionam em par: se uma é usada, a outra também deve ser, e a supressão de apenas uma gera erro. Já vírgulas de pares facultativos podem ser retiradas em conjunto, desde que não mude o sentido. Não se separa por vírgula o sujeito do verbo nem o verbo de seu complemento, salvo quando há termo intercalado."
+  "conteudo": "A questão cobra o uso das vírgulas em pontos do texto. Para cada opção, analise a estrutura do trecho: quais termos são intercalados (aposto, adjunto adverbial, expressão explicativa), quais vírgulas formam par e quais separam termos que não podem ser separados (sujeito e verbo, verbo e complemento). Considere também que algumas vírgulas são obrigatórias e outras facultativas, conforme a função do termo isolado."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-5",
@@ -75,7 +75,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para analisar ideias e estrutura de um texto, identifica-se a tese (a posição defendida), os argumentos que a sustentam e o tipo textual predominante. Textos dissertativo-argumentativos defendem um ponto de vista com raciocínio e exemplos, ao passo que textos descritivos ou narrativos apenas retratam objetos ou relatam fatos. A resposta deve se apoiar no que o texto diz, sem atribuir-lhe causas ou conclusões que ele não apresenta."
+  "conteudo": "O texto da questão relaciona direito, justiça e defensoria: afirma que justiça não é só acesso ao Judiciário, que não se pode exercer um direito de que não se sabe titular e que dizimar essa ignorância é papel da defensoria. Para analisar as opções, identifique a tese, o modo como é sustentada e o que o texto afirma explicitamente, e compare com cada alternativa quanto à tipologia textual e à causa, à relação entre justiça e Judiciário e ao acesso à defensoria."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-6",
@@ -88,7 +88,7 @@
   "confianca": "media",
   "observacao": "Questão mista (vocabulário, classe de palavras, referência pronominal), classificada pela alternativa correta. O texto-base não tem marcadores de linha.",
   "transcricao": null,
-  "conteudo": "Questões de vocabulário e gramática cobram o sentido contextual das palavras e a classe gramatical de cada termo. Palavras como \"ideal\" podem ser adjetivo ou substantivo conforme o contexto, e \"mazelas\" tem sentido de males, chagas, o que difere de \"desigualdades\". Para identificar referentes de pronomes (\"o qual\", \"a\"), localize o antecedente com o qual o pronome concorda em gênero e número e que se encaixa no sentido. Termos opostos são os que se contrapõem semanticamente, como antônimos."
+  "conteudo": "A questão cobra vocabulário e gramática de pontos distintos do texto: a oposição entre \"pacífica ou contenciosamente\", o sentido de \"mazelas\", a classe de \"ideal\" em \"é o ideal\" e os referentes de \"o qual\" e do pronome \"a\" em \"não a promove\". Para cada opção, releia a frase, identifique a palavra ou expressão em causa, determine o sentido ou o antecedente e confirme se a análise proposta cabe ao trecho."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-7",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na interpretação de textos argumentativos, as opções devem ser comparadas com a posição do autor, atentando para o grau de certeza das afirmações: enunciados que apresentam como garantia o que o texto trata como possibilidade ou tendência não têm respaldo textual. Citações de autores servem de apoio à tese do texto e devem ser lidas em seu contexto. Deve-se distinguir o que o texto afirma sobre a democracia representativa, a participação popular e os limites desse sistema do que é mera extrapolação."
+  "conteudo": "O texto sobre democracia segue um fio: a democracia direta grega se mostrou inviável em sociedades grandes, surgiu a representação e, no terceiro parágrafo, o autor pondera seus limites, citando Robert Dahl sobre o “lado sombrio”. Para julgar as opções, localize cada ideia no parágrafo em que aparece (origem da representação, alcance da escolha de representantes, efeito das eleições periódicas, fatores que limitam a participação direta) e compare o grau de certeza que o texto dá a cada uma. A habilidade exige separar o que o autor afirma, muitas vezes com ressalvas como “nem sempre” e “certo compromisso”, do que seria uma garantia total ou uma causa não mencionada."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-8",
@@ -114,7 +114,7 @@
   "confianca": "media",
   "observacao": "Questão mista (pontuação, elipse, preposição, ortografia, vocabulário), classificada pela alternativa correta. O texto-base não tem marcadores de linha.",
   "transcricao": null,
-  "conteudo": "Esta questão cobra a leitura atenta do vocabulário e da estrutura do texto. Travessões e vírgulas duplas isolam termos intercalados, como apostos e explicações, que esclarecem a expressão anterior. Em ortografia, \"recorde\" é paroxítona terminada em -e e não leva acento, e a troca de preposições como \"sobre\" e \"sob\" altera o sentido. Palavras como \"composta de\" e \"constituída de\" podem ser sinônimas, e termos omitidos (elipse) devem ser recuperados pelo contexto."
+  "conteudo": "O segundo parágrafo diz que, por ser impossível reunir todos os envolvidos, adotou-se a representação. Logo após essa expressão, o autor abre um trecho entre travessões, e a questão cobra o papel desse recurso de pontuação e outros pontos de vocabulário e estrutura: o termo subentendido depois de “alguns”, a troca entre homônimos (sobre/sob), a grafia e a acentuação de “recorde” e a equivalência entre “composta de” e outra expressão. Para cada opção, releia o trecho citado com o número da linha e teste a mudança proposta no contexto, verificando se a frase continua coerente e gramatical."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-9",
@@ -127,7 +127,7 @@
   "confianca": "alta",
   "observacao": "O texto-base não tem marcadores de linha; as linhas citadas foram localizadas pelo conteúdo.",
   "transcricao": null,
-  "conteudo": "Na concordância verbal, o verbo concorda em número e pessoa com o sujeito, que pode ser posposto ou composto. Verbos na voz passiva sintética ou analítica concordam com o sujeito paciente. Verbos como \"existir\" são pessoais e concordam com o sujeito, ao contrário de \"haver\" no sentido de existir, que é impessoal. O infinitivo pode ser flexionado quando tem sujeito próprio, e dois verbos ligados ao mesmo sujeito mantêm a mesma flexão."
+  "conteudo": "A questão reúne pontos de concordância em trechos do segundo e do terceiro parágrafos. Para cada opção, identifique o sujeito do verbo em questão (inclusive quando vem depois do verbo ou quando o verbo está na voz passiva sintética, com “se”) e verifique o número e a flexão que ele exige. Observe também a diferença entre o infinitivo flexionado e o não flexionado, quando há sujeito próprio, e entre verbos pessoais e impessoais, como “existir” e “haver”, ao se reescrever a oração."
  },
  {
   "id": "CEB-ANT_DPU_ADMINISTRATIVO2010-DPUADM10_006_10-10",

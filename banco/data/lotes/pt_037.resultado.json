@@ -10,7 +10,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na concordância verbal com oração adjetiva, o verbo concorda com o pronome relativo \"que\", que por sua vez assume o número e a pessoa do antecedente. Por isso é preciso identificar o antecedente do relativo para saber a flexão. Termos de outras partes do período, mesmo próximos do verbo, não determinam a concordância."
+  "conteudo": "Na primeira resposta, “disputas sociais e políticas que atrapalham a discussão” tem o verbo “atrapalham” no plural. Em oração adjetiva introduzida por “que”, o verbo concorda com o pronome relativo, e este toma o número do seu antecedente. Identifique o antecedente do “que” nesse trecho e verifique se o plural se explica por ele ou por outro termo do período, como “limites”."
  },
  {
   "id": "CEB-ANT_MS_13-MS13_CBNS_01-13",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo concorda com o núcleo do sujeito, e não com o termo mais próximo ou com complementos nominais. Em sintagmas longos, como \"um sistema de qualidade e com oferta de serviços\", é preciso identificar qual é o núcleo e quais termos são apenas adjuntos ou complementos. Só o núcleo do sujeito determina o número do verbo."
+  "conteudo": "A frase que começa em “Sabemos que um Sistema Único de Saúde (SUS) de qualidade e com oferta universal de serviços aumentaria a disposição da classe média...” tem sujeito extenso, com vários termos ligados a “Sistema Único de Saúde”. O verbo concorda com o núcleo do sujeito, e não com o substantivo mais próximo nem com complementos. O item pede que se identifique esse núcleo e se avalie a possibilidade de flexionar “aumentaria” em concordância com o termo apontado."
  },
  {
   "id": "CEB-ANT_MS_13-MS13_CBNS_01-14",
@@ -36,7 +36,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em coesão e coerência, a inserção de termos em um trecho deve respeitar a regência e as relações sintáticas já estabelecidas. Substantivos como \"disposição\" regem preposições específicas, e a omissão de elementos (elipse) só é possível quando o complemento já foi expresso. Antes de inserir uma expressão, verifique a que termo ela se liga e se a preposição e a estrutura se mantêm."
+  "conteudo": "No fragmento “há baixa disposição porque a classe média não utiliza o serviço”, “disposição” já apareceu antes, em “aumentaria a disposição da classe média em contribuir com o pagamento de impostos”. O substantivo “disposição” tem regência própria, e a inserção de um termo preposicionado altera a relação sintática se a preposição escolhida não for a que o nome exige. O item pede que se compare a regência de “disposição” com a expressão a inserir e se avalie o efeito no sentido e na estrutura."
  },
  {
   "id": "CEB-ANT_MS_13-MS13_CBNS_01-15",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As orações subordinadas adverbiais se classificam pelo sentido: causais (porque, já que), consecutivas (tão... que), finais (para que, a fim de que), condicionais, concessivas, temporais e outras. A locução \"para que\" é a que, em regra, indica finalidade, isto é, o objetivo da ação da oração principal. A consecutiva expressa o resultado de uma ação ou de uma intensidade."
+  "conteudo": "Na pergunta “O que precisa ser feito para que não ocorra um colapso no sistema público?”, “para que” introduz uma oração subordinada ligada ao verbo “precisa ser feito”. As orações adverbiais se classificam pelo sentido: causa, consequência, finalidade, condição, concessão, tempo, entre outras, e cada uma tem conectivos típicos. Identifique a relação entre o que precisa ser feito e o que se quer que não ocorra, e compare com a ideia atribuída no item."
  },
  {
   "id": "CEB-ANT_MS_13-MS13_CBNS_01-16",
@@ -158,7 +158,7 @@
   "confianca": "alta",
   "observacao": "Item anulado; o motivo da anulação não foi publicado no material e é inferido.",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, compara-se o que a afirmação diz com os resultados apresentados pelo texto, atentando para quem é comparado (homens e mulheres), em que aspecto e com que grau de intensidade. Locuções como \"embora\" e \"mesmo não tendo\" indicam concessão, ou seja, uma ressalva que não anula a ideia principal. Também é preciso observar a correção gramatical do próprio enunciado, como a concordância do verbo com o sujeito."
+  "conteudo": "O segundo parágrafo apresenta os resultados da pesquisa do DataSenado por sexo, com uma estrutura concessiva (“embora as mulheres os sigam de perto”) que compara dois grupos. A leitura exige localizar quem aparece à frente e quem o segue e em que aspecto se compara, e conferir se a afirmação do item mantém a mesma relação entre os grupos e o mesmo grau de interesse. Em itens que também examinam a língua, vale observar a forma verbal usada e sua concordância com o sujeito."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-2",
@@ -171,7 +171,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de interpretação, a afirmação pode ser uma paráfrase do texto, reorganizando as ideias com outras palavras. Para verificar, identifique o que o texto diz sobre a relação entre denúncias e desvios de políticos, interesse do cidadão e priorização da política, e a condição a que cada uma dessas ideias está sujeita. Pequenas mudanças de ênfase ou de condição alteram o sentido."
+  "conteudo": "O terceiro parágrafo trata de “denúncias e desvios envolvendo políticos” e de como o interesse se relaciona com a prioridade que a política passa a ter para as pessoas. O período é longo e tem a estrutura “revelam interesse, mas apenas a partir do momento em que... é que a política passa a ser priorizada”. A habilidade exige reconhecer o que a primeira parte atribui às denúncias, o que a segunda parte condiciona e como o item reorganiza essas ideias com outras palavras."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-3",
@@ -184,7 +184,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Inferência é a conclusão que decorre das informações do texto, mesmo sem estar escrita literalmente. Termos como \"amostragem\" indicam que a pesquisa foi feita com parte da população, e comparações entre grupos (sexo, idade, renda, escolaridade) supõem que esses grupos tenham sido considerados na amostra. Verifique se os dados apresentados no texto sustentam logicamente a conclusão proposta."
+  "conteudo": "No segundo parágrafo, o texto apresenta os resultados por sexo e relaciona a importância da política à idade, à renda e à escolaridade, e diz “Foi o que revelou a amostragem”. Inferir é concluir o que decorre necessariamente das informações, mesmo sem constar de modo literal. Verifique o que cada termo (“amostragem”, as comparações entre grupos) permite concluir sobre o modo como a pesquisa foi feita e sobre quem foi entrevistado."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-4",
@@ -197,7 +197,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, é essencial distinguir o que o autor afirma do que a questão lhe atribui. É preciso identificar o que o autor considera intrigante ou surpreendente na pesquisa e que ressalvas faz (por exemplo, sobre interesse e ativismo político). Atribuir ao autor uma ideia, como contrariar uma crença geral, só é válido se o texto assim o diz ou se isso decorre dele."
+  "conteudo": "No primeiro parágrafo, o autor chama a pesquisa de “no mínimo intrigante” e, na frase seguinte, faz uma ressalva sobre o que a conclusão significa. O item atribui ao autor um motivo para a surpresa. A habilidade exige localizar o que o texto diz ser intrigante, o que é feito dessa conclusão logo depois e se a razão apontada no item aparece no texto ou é acrescentada a ele."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-5",
@@ -210,7 +210,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os pronomes demonstrativos (isto, isso, aquilo) podem retomar uma ideia anterior ou antecipar uma ideia, e funcionam como elemento de coesão referencial. \"Isso\" costuma retomar algo já dito, que pode ser um termo, uma oração ou todo um período. Para identificar o referente, pergunte o que o pronome substitui sem perda de sentido no texto."
+  "conteudo": "O primeiro parágrafo abre com a conclusão da pesquisa, que o autor chama de intrigante, e logo depois escreve “Isso não significa ativismo político”. Os demonstrativos “isto”, “isso” e “aquilo” funcionam como elementos de coesão: retomam o que foi dito antes ou antecipam o que vem a seguir. O item pede que se identifique o que “Isso” retoma e se corresponde ao conteúdo do primeiro período."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-6",
@@ -223,7 +223,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em \"outro(a)\" como elemento de coesão, o pronome indefinido acrescenta um novo elemento da mesma natureza do já mencionado. Assim, \"outra constatação\" soma uma constatação às anteriores, o que exige identificar quais informações o texto apresenta como constatações da pesquisa e quais são comentários do autor. A palavra \"outra\" retoma a categoria (constatações), e não qualquer ideia anterior."
+  "conteudo": "No segundo parágrafo, o texto diz que os homens são os mais interessados e as mulheres os seguem de perto, e na frase seguinte começa com “Outra constatação”. O pronome indefinido “outra” acrescenta um elemento da mesma natureza dos já mencionados. Para o item, identifique o que o texto apresenta como constatação da pesquisa antes e o que seria o comentário do autor, e veja a que a palavra “Outra” se liga."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-7",
@@ -236,7 +236,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na concordância verbal com porcentagens, o verbo concorda com o numeral ou com o especificador (o termo que vem depois), conforme o caso, sendo as duas concordâncias aceitas em muitas construções. A regra se aplica quando o numeral é percentual ou fracionário e o especificador está no plural; já com expressões como \"1%\" o verbo fica no singular. Para avaliar, verifique o valor do numeral e o número do especificador."
+  "conteudo": "Em “85% dos brasileiros se interessam por política”, a porcentagem está acompanhada do especificador “dos brasileiros”. Na concordância verbal com porcentagens, o verbo pode concordar com o numeral ou com o termo especificador, e o resultado depende do número de cada um. O item pede que se analise o numeral e o especificador nesse trecho e se ambos admitiriam a forma singular do verbo."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-8",
@@ -249,7 +249,7 @@
   "confianca": "alta",
   "observacao": "Item anulado; motivo inferido. A citação do item traz 'mas, apenas', com vírgula, que não aparece no texto-base extraído ('mas apenas').",
   "transcricao": null,
-  "conteudo": "Ao reescrever frases, é preciso verificar a correção gramatical, a regência e a manutenção do sentido. Em expressões temporais como \"a partir do momento em que\", há discussão sobre o emprego da preposição antes do pronome relativo (\"em que\" ou apenas \"que\"). Também se avalia se as palavras como \"somente\" e \"apenas\" mantêm o sentido de restrição e se a ordem das orações permanece coerente."
+  "conteudo": "O trecho das linhas 15 a 18 é um período longo, com a estrutura “mas apenas a partir do momento em que decisões são tomadas... é que a política passa a ser priorizada”. A reescrita proposta reorganiza as orações e troca “apenas” por “somente”, e muda também a locução “a partir do momento em que”. Ao avaliar uma reescrita, é preciso verificar o sentido, a regência e a correção gramatical, sobretudo no uso da preposição antes do pronome relativo."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-9",
@@ -262,7 +262,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na colocação pronominal, a próclise é obrigatória quando há palavra atrativa antes do verbo: conjunção subordinativa (que, se, quando), pronome relativo, advérbio sem pausa, palavras negativas e pronomes indefinidos. Em orações subordinadas iniciadas por \"que\", o pronome átono vem antes do verbo (\"que se manifeste\"). Ao analisar uma reescrita, verifique a colocação do pronome e se as relações de causa e consequência do original foram preservadas."
+  "conteudo": "O trecho original, nas linhas 4 a 6, diz “as atenções são maiores, até porque do cidadão exige-se que se manifeste por meio do voto”. A reescrita proposta altera a relação entre as ideias e a posição do pronome “se” em relação ao verbo “manifestar”. A colocação pronominal depende de haver ou não palavra atrativa antes do verbo (conjunções subordinativas, relativos, advérbios, negações). Verifique também se a nova relação entre as orações mantém a ideia original."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-10",
@@ -275,7 +275,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A crase é a fusão da preposição \"a\" com o artigo definido feminino. Ela só ocorre se houver artigo antes da palavra regida: substantivos usados em sentido genérico e sem determinação não aceitam artigo, de modo que o \"a\" nesses casos é só preposição. Para decidir, verifique a regência do termo anterior e teste se o substantivo aceitaria o artigo naquele contexto."
+  "conteudo": "Em “está ligada à idade, à renda e à escolaridade”, as crases resultam da fusão entre a preposição “a”, exigida por “ligada”, e o artigo definido feminino. O item propõe reescrever o trecho sem artigo antes dos substantivos e também substituir a expressão inicial por outra. Para avaliar, pergunte-se se o sentido muda quando os substantivos perdem o artigo e se o “a” continua sendo apenas preposição, além de conferir a equivalência entre as duas formas de introduzir a constatação."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-11",

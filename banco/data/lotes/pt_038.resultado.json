@@ -28,7 +28,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome relativo \"o qual\" (e flexões) pode ser substituído por \"que\" quando não houver risco de ambiguidade nem exigência de preposição obrigatória, mantendo-se a preposição se ela vier antes do relativo (\"com as quais\" e \"com que\"). A substituição entre as duas formas é válida quando o antecedente continua evidente. Verifique qual é o antecedente e se a troca cria dúvida sobre ele."
+  "conteudo": "Em “situações com as quais ele se defronta”, a oração adjetiva é introduzida pelo relativo “as quais”, precedido da preposição “com”. O pronome “que” também retoma antecedentes, e seu emprego depende de a preposição ser mantida antes dele e de o antecedente ficar claro. Para o item, identifique o antecedente de “as quais” e o que ele é no contexto, e verifique se a troca por “que” cria dúvida sobre a que termo o relativo se refere."
  },
  {
   "id": "CEB-ANT_MPU2010-MPU10_011_30-2",
@@ -41,7 +41,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Conectivos como \"por conseguinte\", \"portanto\" e \"logo\" introduzem oração conclusiva, isto é, uma consequência do que foi dito antes. Para usar um conectivo conclusivo, o trecho seguinte deve decorrer logicamente do anterior. Quando o segundo período define, explica ou acrescenta uma ideia, a relação é outra (explicação, adição ou oposição) e exige conectivo diferente."
+  "conteudo": "O período que começa em “Inovar significa transformar os pontos frágeis de um empreendimento em uma realidade duradoura e lucrativa” vem logo depois da frase em que se diz que o caminho da inovação é de difícil travessia para a maioria das instituições. Conectivos conclusivos como “por conseguinte” exigem que a segunda ideia decorra da primeira. Compare a relação real entre os dois períodos (continuação, definição, oposição, consequência) com a relação que o conectivo proposto estabeleceria."
  },
  {
   "id": "CEB-ANT_MPU2010-MPU10_011_30-3",
@@ -54,7 +54,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os pronomes demonstrativos (este, esse, aquele e flexões) funcionam como elementos de coesão e retomam, no texto, termos ou ideias já mencionados. \"Esse\" costuma retomar o que foi dito imediatamente antes. Para saber o referente, procure a informação mais próxima que tenha relação de sentido com o termo que o demonstrativo qualifica (por exemplo, \"tipo de investimento\")."
+  "conteudo": "Na linha 20, “os resultados desse tipo de investimento” traz o demonstrativo “desse”, e o texto, ao longo do parágrafo, fala de inovação, de pesquisa e de investimento. Os demonstrativos de segunda pessoa (esse, essa) costumam retomar o que foi dito imediatamente antes. Para o item, localize o investimento mencionado na frase anterior e compare com a expressão da linha 4 apresentada como referente."
  },
  {
   "id": "CEB-ANT_MPU2010-MPU10_011_30-4",
@@ -67,7 +67,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo concorda em número e pessoa com o sujeito. O sujeito pode estar elíptico (oculto), quando é recuperável pelo contexto, e pode ser uma oração reduzida de infinitivo, caso em que o verbo fica na terceira pessoa do singular. Para analisar a concordância, identifique o sujeito de cada verbo e verifique se o termo omitido pode ser recuperado em períodos anteriores."
+  "conteudo": "O texto começa com “Inovar é recriar...” e, no período seguinte, “Ou seja, é o fermento do crescimento econômico e social de um país”, em que o verbo “é” não tem sujeito expresso. Em concordância verbal, é preciso identificar o sujeito oculto e o seu núcleo: quando é um verbo no infinitivo, o verbo fica na terceira pessoa do singular. O item pede que se confirme a que termo o sujeito de “é” se refere e se a justificativa apresentada corresponde a essa relação."
  },
  {
   "id": "CEB-ANT_MPU2010-MPU10_011_30-5",
@@ -80,7 +80,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Questões de interpretação cobram o que o texto afirma sobre a condição humana descrita. É preciso localizar como o autor caracteriza as \"condições contraditórias\" e qual a origem que ele lhes atribui, evitando inserir motivos ou explicações que o texto não apresenta. Compare a afirmação com os trechos que tratam de ser social e ser individual."
+  "conteudo": "No texto, o autor apresenta o ser humano como social, vivendo em imbricação com os outros, e, ao mesmo tempo, individual, vivendo experiências próprias. Em seguida, afirma que ser social e ser individual “parecem condições contraditórias”. O item trata da origem dessa contradição, e a leitura exige identificar quais são as duas condições citadas e o que o texto diz sobre admitir cada uma delas, diferenciando o que está dito do que se acrescenta como causa."
  },
  {
   "id": "CEB-ANT_MPU2010-MPU10_011_30-6",
@@ -93,7 +93,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A coesão referencial se dá por expressões que retomam ideias anteriores, como \"esse dilema\" e \"dessa dualidade\". Substantivos como dilema e dualidade resumem uma oposição apresentada antes, e o demonstrativo indica que a ideia já foi introduzida. Para identificar o referente, localize no texto os termos opostos que formam a dualidade."
+  "conteudo": "Na linha 10, “esse dilema” e, na linha 12, “dessa dualidade” são expressões nominais com pronome demonstrativo, que retomam algo dito antes. A habilidade é identificar o referente: o que, no trecho que precede cada expressão, é resumido como dilema e como dualidade. Compare esse referente com a condição atribuída ao ser humano no item e com as expressões citadas das linhas 2 e 15 para ver se a retomada coincide."
  },
  {
   "id": "CEB-ANT_SAEB_12_SEI-SAEBSEI12_CBNS1_01-15",
@@ -221,7 +221,7 @@
    ],
    "descricao_figura": ""
   },
-  "conteudo": "Em interpretação de texto, a afirmação correta é a que se confirma pelo que o texto diz, ainda que com outras palavras. Termos como \"prescindir\" (dispensar) e \"não deve prescindir\" invertem a formulação sem alterar o sentido. Compare cada trecho com o texto e atente para quantificadores (todos, alguns) e para a distinção entre dever e faculdade."
+  "conteudo": "O texto descreve o PAR (plano de ações articuladas) e o papel do MEC, dos estados, do DF e dos municípios: a adesão ao Compromisso, a elaboração do plano com a participação de determinados atores, a ajuda a municípios e a ordem de prioridades. Cada opção é uma afirmação sobre um desses pontos e deve ser confrontada com o parágrafo correspondente. Atenção a quem faz o quê (MEC, estados, municípios), ao grau de obrigação (“devem”, “assumiram o compromisso”) e ao que o texto de fato diz sobre os municípios prioritários e sobre os objetivos do Compromisso."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-4",
@@ -245,7 +245,7 @@
    ],
    "descricao_figura": ""
   },
-  "conteudo": "Em questões de aspectos linguísticos, verifica-se regência, crase, pontuação e substituição de pronomes relativos. O verbo \"constar\" tem regência com \"de\" ou \"em\", e o pronome relativo \"o qual\" acompanha a preposição exigida pelo verbo da oração (\"do qual\", \"no qual\"). A crase só ocorre diante de palavra feminina que aceite artigo, e a vírgula, quando isola termos intercalados, tem de ser mantida em pares."
+  "conteudo": "A questão reúne vários pontos linguísticos do texto sobre o PAR: a reescrita do período sobre o termo de cooperação (linhas 45 a 48), a determinação de “a comunidade local” numa enumeração, a vírgula após “PAR”, a regência de “auxiliem” e a troca de “do qual” por outra expressão com preposição. Em cada caso, identifique a regência do verbo ou do nome (por exemplo, “constar” e “auxiliar”), a função da vírgula e o efeito da mudança sobre a estrutura do período e o sentido. Compare as mudanças propostas com a estrutura original do trecho."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-5",
@@ -269,7 +269,7 @@
    ],
    "descricao_figura": ""
   },
-  "conteudo": "Em substituições de palavras, a nova forma deve manter correção e sentido. Expressões partitivas (\"a maior parte dos\") aceitam verbo no singular ou no plural. \"A fim de\" é locução prepositiva (três palavras), \"onde\" indica lugar, e verbos como \"sujeitar\" e \"condicionar\" têm regências e sentidos próprios. A mudança de tempo verbal (de \"devem elaborar\" para \"elaborarão\") altera o sentido de dever para futuro."
+  "conteudo": "Cada opção propõe substituir uma palavra ou expressão do texto sobre o PAR, e o desafio é manter correção gramatical e sentido. Os pontos cobrados são a grafia da locução de finalidade com “para”, a concordância do verbo com “A maior parte dos municípios” (expressão partitiva), a substituição de um pronome relativo por “onde”, a equivalência semântica entre dois verbos e a troca de “devem elaborar” por uma forma de futuro. Teste cada troca no contexto, identificando o sujeito e o sentido original."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-6",
@@ -282,7 +282,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A interpretação exige conferir, em cada opção, números, datas, relações de causa e consequência e o alcance dos termos (todos, alguns, a cada ano). Percentuais precisam ser lidos com a base a que se referem (períodos, totais), e as normas citadas (decreto, instrução normativa) devem ser lidas nos limites do texto. A resposta deve ser fiel ao que o texto afirma."
+  "conteudo": "O texto sobre contratações públicas sustentáveis traz informações específicas: o início da política em 2010, a Instrução Normativa n.º 1, o Decreto n.º 7.746 de 2012, valores e percentuais do primeiro trimestre de 2012 em relação a 2010 e 2011 e o objetivo da política. A habilidade exige localizar, em cada opção, o dado correspondente no texto e verificar as bases de comparação dos percentuais, o alcance de termos como “podem” e “todas” e a existência de relação de causa ou de tendência afirmada no texto."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-7",
@@ -295,7 +295,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em análise linguística, é preciso identificar a função sintática dos termos, o uso da crase (preposição \"a\" somada ao artigo \"a\"), o efeito da vírgula sobre o sentido das orações e o valor das locuções conjuntivas e prepositivas. Locuções como \"de acordo com\" exprimem conformidade e têm sinônimos como \"conforme\", \"segundo\" e \"consoante\". A crase ocorre quando o termo regente exige \"a\" e o termo regido admite artigo feminino, como em \"proteção à natureza\"."
+  "conteudo": "A questão examina aspectos linguísticos de vários trechos do texto sobre compras sustentáveis: a função sintática de “a política de ‘licitações sustentáveis’” na oração, a crase em “proteção à natureza”, o efeito da vírgula após “Instrução Normativa n.º 1”, o referente de “Nesse mesmo ano” e o sentido de “de acordo com”. Em cada opção, releia o trecho citado com o contexto: identifique sujeito e complemento, verifique a regência do termo que exige a preposição, o tipo de oração adjetiva e a data a que o texto se refere."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-8",
@@ -308,7 +308,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A reescrita de trechos exige manter a correção gramatical e o sentido original. Verbos como \"originar\" mudam de regência conforme a construção (transitivo direto, ou \"originar-se\" com valor pronominal), e a correlação \"de... até\" marca um intervalo de tempo, assim como \"desde... até\". Ao trocar estruturas, observe também se o período continua com oração principal completa e se pontuação e concordância permanecem adequadas."
+  "conteudo": "Cada opção propõe uma substituição em um trecho do texto sobre compras sustentáveis, e o critério é manter a correção e a coerência. Para cada uma, verifique a regência do verbo proposto (como “originar” e “iniciar-se”), o sentido e a concordância da expressão nova, a coerência entre o pronome ou conectivo trocado e o restante do período, e se a locução temporal proposta preserva o intervalo de tempo indicado na linha 31. Compare sempre o sentido da expressão original, no contexto, com o da substituta."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-9",
@@ -321,7 +321,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Reescrever com correção e coerência depende de concordância, regência e equivalência de sentido entre conectivos. \"Já que\" e \"uma vez que\" têm valor causal, e locuções como \"com fundamento em\" e \"com lastro em\" são sinônimas. Na voz passiva sintética (verbo + \"se\"), o verbo concorda com o sujeito paciente (\"propuseram-se técnicas\"), e o verbo \"existir\" concorda com o sujeito: \"existem momentos\"."
+  "conteudo": "O texto trata da origem e da elaboração do orçamento público, e a questão apresenta cinco trechos com reescritas que devem preservar correção e coerência. Em cada uma, compare a nova redação com o original quanto a concordância (em “há” e “existe”, e na voz passiva sintética com “se”), equivalência entre conectivos e locuções, quem exerce cada função (pessoa de confiança, detentor do poder) e o que se afirma sobre as etapas de elaboração, aprovação e sanção. Avalie se a mudança preserva exatamente a relação entre os elementos do trecho."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-10",
@@ -334,7 +334,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Substituir termos em um texto exige conservar sentido e regência. \"Implicar\", no sentido de acarretar, é transitivo direto; \"acarretar\" tem o mesmo sentido e a mesma regência. Já o complemento de verbos como \"levar\" vem com preposição (\"levou ao surgimento\"), e expressões como \"quanto a\" indicam assunto, não causa. A pontuação e o adjunto adverbial também influenciam o que é complemento e o que é acessório."
+  "conteudo": "A questão reúne cinco análises linguísticas de trechos do texto sobre orçamento: a troca de “implica” por outro verbo, a função de “em um processo histórico” na oração de “levou”, a substituição de expressões com “quanto” por outras, o referente de “seus” (linha 14) e o uso de vírgulas após “primeiro” e “segundo”. Para cada opção, releia o contexto, identifique a regência do verbo, a função sintática do termo e o que o pronome retoma, e verifique se a alteração mantém sentido e correção."
  },
  {
   "id": "CEB-ANT_SEFAZ_ES_13-SEFAZ13_001_01-21",

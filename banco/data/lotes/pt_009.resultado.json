@@ -93,7 +93,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Textos informativos expõem fatos, dados e explicações de forma objetiva, enquanto textos argumentativos defendem um ponto de vista com juízos de valor, recomendações e justificativas. Um mesmo texto pode combinar as duas funções. Indícios de argumentação são adjetivos e expressões avaliativas (\"fundamental\", \"central\"), propostas de ação e posicionamentos do autor."
+  "conteudo": "O texto de Clarisse Linke e Marcel Martin combina dados (percentuais de emissões, número de ônibus elétricos, estimativas de economia) com trechos em que os autores avaliam e recomendam, com expressões como \"é fundamental\", \"é central\" e \"cabe ao governo\". A habilidade é distinguir o texto informativo, que apenas expõe fatos, do argumentativo, que sustenta um ponto de vista e orienta ações. Procure no texto marcas de opinião e de prescrição além dos números."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-2",
@@ -106,7 +106,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, a afirmação de que algo \"não está circunscrito a\" um âmbito significa que vai além dele. Para avaliar, identifique todos os benefícios que o texto cita e as áreas a que pertencem (ambiental, econômica, de saúde, entre outras). Dados numéricos, como valores de economia, são exemplos de benefícios que o texto usa para sustentar o argumento."
+  "conteudo": "O segundo e o quinto parágrafos tratam da eletrificação da frota de ônibus, e o quinto traz a construção \"não somente benefícios ambientais, mas também de saúde e qualidade de vida\". O sexto parágrafo menciona ainda estimativa de economia em custos de saúde pública. A habilidade é reunir os benefícios citados em diferentes pontos do texto e ver se o item os restringe a uma única categoria ou considera o conjunto."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-3",
@@ -119,7 +119,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, é preciso observar a relação entre as partes e o todo. Quando um dado numérico expressa a participação de um setor ou subsetor no total de outro, o menor está contido no maior. Confira sempre qual grandeza o texto apresenta como parte de qual outra antes de comparar volumes de emissões entre setores."
+  "conteudo": "O primeiro parágrafo cita que o transporte responde por 53,3% das emissões \"do setor de energia\", e acrescenta que o transporte rodoviário responde por mais de 90% dessas emissões. A habilidade é interpretar a relação entre parte e todo nos dados percentuais, identificando o que está contido em quê e qual é a base de cálculo da porcentagem, antes de comparar os dois setores."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-4",
@@ -132,7 +132,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para julgar o que o texto diz sobre os efeitos de uma medida ou estratégia, localize o trecho em que o autor a descreve e identifique a finalidade e os resultados esperados que ele associa a ela. Em textos sobre políticas ambientais, é comum que uma mesma estratégia seja apresentada com benefícios para emissões, qualidade do ar e saúde da população."
+  "conteudo": "O segundo parágrafo trata da eletrificação da frota de ônibus como estratégia na transição energética justa do setor de transportes. A frase \"uma das estratégias mais eficazes para reduzir emissões... e melhorar...\" apresenta dois efeitos coordenados. Confira, nessa frase, os efeitos atribuídos à eletrificação e se o item os menciona de modo compatível com o que o texto diz."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-5",
@@ -145,7 +145,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, comparações entre países ou regiões dependem do que o autor afirma sobre o desempenho de cada um. Expressões como \"ainda que\", \"ficam atrás\" e \"à frente\" estabelecem posição relativa. Os exemplos citados (países, regiões, percentuais) sustentam a posição do texto, e a conclusão deve ser lida em conjunto com eles."
+  "conteudo": "O quarto parágrafo comenta o desempenho das cidades brasileiras e usa \"ainda que sigam atrás dos esforços de outros países\" para fazer uma concessão, e depois traz os exemplos da China e da Europa. Em questões de compreensão, convém ler a frase inteira e perceber qual é a ideia principal e qual é a ressalva. Veja o que o texto diz sobre a posição do Brasil em relação a outros países e compare com a afirmação do item."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-6",
@@ -158,7 +158,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para avaliar a relação de dependência entre uma meta e uma ação, procure no texto como o autor caracteriza a ação: como etapa única, como etapa inicial de um esforço maior, ou como condição suficiente. Expressões como \"primeira etapa\" e \"esforço mais amplo\" indicam que outras medidas também compõem o caminho até o objetivo."
+  "conteudo": "O parágrafo final afirma que a eletrificação das frotas é \"apenas a primeira etapa de um esforço mais amplo\" e que o Brasil tem ainda \"um caminho longo\" até a meta de neutralidade climática até 2050. A habilidade é fazer uma inferência a partir dessas duas informações, avaliando o que a expressão \"apenas a primeira etapa\" permite concluir sobre a relação entre a eletrificação e a meta, sem extrapolar além do que o texto diz."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-7",
@@ -171,7 +171,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Textos de políticas públicas costumam distribuir atribuições entre esferas de governo: a União, em geral, trata de financiamento e regras nacionais, enquanto estados e municípios tratam de regulação e gestão locais, como transporte público, licitações e contratos. Para julgar a afirmação, identifique o que o texto atribui a cada esfera e se as responsabilidades são as mesmas ou diferentes."
+  "conteudo": "O parágrafo que começa com \"No âmbito federal\" distribui papéis a duas esferas: ao governo federal cabe estruturar mecanismos de financiamento, enquanto \"Já os governos locais\" devem modernizar marcos regulatórios por meio de licitações, contratos e remuneração. O item exige identificar as responsabilidades atribuídas a cada esfera e verificar se o texto as trata como iguais ou como complementares."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-8",
@@ -184,7 +184,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para identificar o sujeito de formas verbais no infinitivo, observe a estrutura da oração. Em locuções verbais com verbo auxiliar (\"pode reduzir\", \"pode melhorar\"), o infinitivo tem o mesmo sujeito do auxiliar. Em orações subordinadas, o sujeito pode estar elíptico e ser retomado por um termo anterior. Verifique quem pratica cada ação."
+  "conteudo": "No último parágrafo, o período \"o país pode não só reduzir emissões e melhorar a qualidade de vida urbana, mas também sinalizar ao mundo que é capaz de liderar pelo exemplo\" combina uma locução com \"pode\", uma correlação \"não só... mas também\" e uma oração subordinada iniciada por \"que\". A habilidade é identificar o sujeito de cada verbo, incluindo o da oração introduzida por \"que\", e ver a qual agente cada ação se atribui."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-9",
@@ -197,7 +197,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Palavras formadas pelo sufixo \"-mente\" são advérbios. \"Justa\" é adjetivo (feminino de \"justo\") e concorda com o substantivo que qualifica, exercendo função de adjunto adnominal. \"Justamente\" é advérbio e modifica verbos, adjetivos ou outros advérbios. Trocar adjetivo por advérbio altera a classe gramatical, a função sintática e frequentemente o sentido."
+  "conteudo": "No segundo parágrafo, a expressão \"transição energética justa\" tem \"justa\" como palavra que acompanha \"transição\" e concorda com ele em gênero e número. \"Justamente\" pertence a outra classe gramatical e se comporta de modo diferente na frase. A habilidade é reconhecer a classe de cada palavra, o termo a que se liga e o efeito da troca sobre o sentido da expressão e sobre as relações sintáticas."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-10",
@@ -210,7 +210,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Expressões como \"nesse contexto\", \"nesse caso\" e \"nesse sentido\" são elementos de coesão referencial que retomam informações já apresentadas, em geral no trecho imediatamente anterior. O pronome demonstrativo \"esse\" aponta para algo já mencionado. Para identificar o que é retomado, releia o parágrafo ou o período precedente e veja qual ideia dá sentido ao que vem depois."
+  "conteudo": "O quarto parágrafo abre com \"Nesse contexto\", expressão que retoma informações anteriores. O parágrafo imediatamente anterior compara as emissões de ônibus a diesel e as de ônibus elétricos ao longo do ciclo de vida. A habilidade é identificar o antecedente de uma expressão anafórica, verificando qual informação o termo recupera e se o conteúdo atribuído a ela corresponde ao que o parágrafo anterior traz."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-11",
@@ -223,6 +223,6 @@
   "confianca": "media",
   "observacao": "O valor de conformidade está correto, mas pela gramática normativa 'segundo' seguido de sintagma nominal ('um estudo lançado recentemente') é preposição acidental; só é conjunção conformativa quando introduz oração ('segundo dizem'). A banca o tratou como conjunção. Na extração, os últimos parágrafos do texto aparecem fundidos; pelos demais itens da prova, o sétimo parágrafo começa de fato em 'Segundo um estudo...'.",
   "transcricao": null,
-  "conteudo": "\"Segundo\" pode ser numeral ordinal, preposição acidental (\"segundo o estudo\"), conjunção conformativa e substantivo. Como preposição, indica a fonte da informação, equivalendo a \"de acordo com\"; com valor de conjunção conformativa, introduz oração (\"segundo se afirma\"). A classe depende da função na frase, e as gramáticas divergem quanto à classificação."
+  "conteudo": "O parágrafo que traz \"Segundo um estudo lançado recentemente\" introduz dados e estimativas por meio dessa palavra, que indica a fonte da informação. \"Segundo\" é palavra de múltipla classificação: pode ser numeral ordinal, preposição acidental ou conjunção, a depender do contexto. A habilidade é reconhecer a classe da palavra pelo que ela introduz (um substantivo, um sintagma ou uma oração) e pelo valor que tem na frase."
  }
 ]

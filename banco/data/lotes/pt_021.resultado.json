@@ -10,7 +10,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O texto dissertativo-expositivo informa e explica sem defender uma posição, enquanto o dissertativo-argumentativo defende uma tese e usa dados e argumentos para sustentá-la, geralmente com conclusão. O texto descritivo caracteriza, o narrativo conta fatos no tempo e o injuntivo instrui. Para decidir, procure no parágrafo se há uma tese explícita e se os dados servem para comprová-la."
+  "conteudo": "O primeiro parágrafo traz dados (superávit de 6,4 bilhões de reais, nota A+ na CAPAG, desaceleração em segmentos sensíveis a juros) e os usa para sustentar uma afirmação do autor logo na primeira frase, retomada em uma inferência no último período ('O que se pode inferir...'). Para identificar a tipologia, é preciso observar se o parágrafo apenas informa, descreve ou narra, ou se defende uma ideia com apoio em fatos, apresentando conclusão. A habilidade exige distinguir texto expositivo (explica um tema) de argumentativo (sustenta uma tese)."
  },
  {
   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-3",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O aposto é termo que explica, identifica ou especifica outro termo da oração. O aposto especificativo liga-se ao nome por preposição ou diretamente, como em \"a cidade de Curitiba\" ou \"o rio Amazonas\". O adjunto adnominal, por sua vez, qualifica ou determina o substantivo (adjetivos, locuções adjetivas, artigos), sem identificá-lo como aposto. Teste se o termo nomeia o substantivo anterior."
+  "conteudo": "O termo está no primeiro período do primeiro parágrafo: 'o estado do Paraná demonstra que...'. O substantivo 'estado' é seguido por 'do Paraná', formado pela preposição 'de' mais o artigo. É preciso decidir se o termo caracteriza ou delimita o substantivo, como adjunto adnominal (que atribui uma característica ou posse, p. ex. 'o governo do Paraná'), se o complementa, como complemento nominal, ou se o identifica nominalmente, como aposto especificativo (p. ex. 'a cidade de Curitiba'). O teste é perguntar se 'do Paraná' diz o que é o estado ou apenas de quem ele é."
  },
  {
   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-4",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Regras da vírgula: não se separa o sujeito do verbo nem o verbo de seus complementos, e termos intercalados devem ser isolados por duas vírgulas (ou nenhuma). Adjuntos adverbiais deslocados e orações intercaladas podem ser isolados. Em enunciados com vários itens, avalie cada item separadamente, pois uma alteração de pontuação pode quebrar a relação entre sujeito e verbo."
+  "conteudo": "A questão analisa três pontos de pontuação do texto. O primeiro está no último período do primeiro parágrafo, em que 'mesmo a gestão fiscal responsável' é termo da estrutura 'que mesmo a gestão ... não está imune'. O segundo está no início do segundo parágrafo: 'A experiência de estados como o Paraná, que consolidaram ... pagamento, oferece lições importantes', em que há uma oração adjetiva. O terceiro está no quarto período do segundo parágrafo, em que a oração 'que comprometem a prestação de serviços públicos' se liga a 'correções abruptas'. Para julgar, é preciso identificar a função de cada termo (sujeito, aposto, oração adjetiva restritiva ou explicativa), lembrando que sujeito e verbo não se separam por vírgula e que a vírgula antes de oração adjetiva muda o seu valor."
  },
  {
   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-5",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de compreensão, quando o enunciado pergunta a razão de uma afirmação do texto (\"é um paradoxo porque...\"), a resposta costuma estar expressa por um trecho que explica a causa. Paradoxo é a reunião de duas ideias aparentemente contraditórias numa mesma realidade. Localize no texto a passagem em que o autor justifica o termo e distinga o que vem dela do que é apenas outra ideia presente no texto."
+  "conteudo": "O primeiro parágrafo abre com a afirmação de que 'O ser humano é um paradoxo' e, logo a seguir, apresenta a razão, introduzida por 'porque': o que os humanos são capazes de fazer e o que entendem de sua condição. Depois o texto passa ao ciclo da natureza e às grandes perguntas do espírito humano. A habilidade exige localizar a justificativa que o autor dá explicitamente para o paradoxo, sem confundi-la com outras ideias do mesmo parágrafo (o ciclo, as indagações sobre a origem, a exclusividade da espécie)."
  },
  {
   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-7",
@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em orações adjetivas, o pronome relativo \"que\" é o sujeito do verbo e concorda com o antecedente, tomando a pessoa e o número dele. Quando o antecedente é um pronome de primeira pessoa (\"nós... que nascemos\"), o verbo pode acompanhar a pessoa do pronome. Sujeito oculto (desinencial) é aquele cuja identificação se faz pela terminação verbal, e é diferente do sujeito expresso por relativo. Analise cada verbo identificando seu sujeito e o termo com o qual concorda."
+  "conteudo": "A questão reúne três pontos de concordância. No primeiro, 'Nós somos criaturas que nascemos' contém uma oração adjetiva, e é preciso identificar o sujeito de 'nascemos' (o pronome relativo 'que' e seu antecedente, ou um sujeito oculto). No segundo, 'planetas que existem no universo' pede avaliar se 'haver', no sentido de existir, é impessoal e como fica na oração adjetiva. No terceiro, o adjetivo 'similar' vem depois de 'uma evolução e uma história', e é preciso lembrar como o adjetivo posposto a substantivos coordenados pode concordar, e se 'à do' retoma o conjunto."
  },
  {
   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-8",
@@ -75,7 +75,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome relativo \"o qual\" (e flexões) pode ser substituído por \"que\" ou por \"onde/em que\", conforme a regência do verbo ou do nome a que se liga. Quando vem precedido de preposição (\"no qual\" = \"em o qual\"), a preposição deve ser mantida na substituição. \"Cujo\" exprime posse e vem entre dois substantivos, e \"quando\" e \"onde\" têm valor circunstancial de tempo e de lugar, respectivamente."
+  "conteudo": "Em 'um ciclo no qual a própria natureza repete essa ordem', o pronome relativo 'qual' retoma 'ciclo' e vem precedido da preposição 'em', exigida pela relação com o resto da oração, fundida com o artigo ('no'). Para reescrever, é preciso identificar o antecedente e a função do relativo, conferir se a preposição é mantida e se a palavra proposta preserva essa relação, sem alterá-la para posse, tempo ou meio. Cuja, quando, que, onde e 'pelo qual' têm, cada um, regência e valor próprios."
  },
  {
   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-9",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O \"se\" pode ser: pronome apassivador (com verbo transitivo direto, em que o sujeito é paciente e o verbo concorda com ele), índice de indeterminação do sujeito (com verbo intransitivo, transitivo indireto ou de ligação), pronome reflexivo, parte integrante do verbo (verbos pronominais como \"arrepender-se\") e partícula expletiva. Para classificar, identifique a transitividade do verbo e se há sujeito expresso com o qual ele concorda."
+  "conteudo": "O último período do primeiro parágrafo diz 'É sob a égide desse pensamento que se propõe a existência de um replicador cultural, o que permite que as culturas evoluam'. A palavra 'se' pode ter funções distintas conforme a transitividade do verbo e a presença de um sujeito: apassivadora (verbo transitivo direto com sujeito paciente), índice de indeterminação (verbo sem objeto direto), reflexivo, recíproco, expletivo ou parte integrante. É preciso classificar o verbo 'propor', identificar o termo que pratica ou sofre a ação e verificar se a frase pode ser convertida para a voz passiva analítica."
  },
  {
   "id": "CEB-SEFA_PR_25-B7881240CC60CF1CEA5C2A42F3CBC018457E96D6D02200151544B9F654265839-10",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Coesão referencial é a que retoma ou antecipa um termo do texto (por pronomes, sinônimos, etc.), e coesão sequencial é a que liga orações e períodos, estabelecendo relações lógicas (por conectivos). O pronome relativo é peculiar porque retoma um antecedente e, ao mesmo tempo, conecta a oração subordinada adjetiva à principal. Para classificar um pronome, verifique o termo a que se refere e se ele estabelece vínculo entre orações."
+  "conteudo": "A questão pede um pronome que cumpra duas funções ao mesmo tempo: retomar um termo anterior (coesão referencial) e ligar orações ou segmentos, estabelecendo sequência (coesão sequencial). Em geral, pronomes pessoais, possessivos e demonstrativos só retomam ou apontam termos, enquanto os relativos retomam um antecedente e também conectam orações. Para decidir, é preciso verificar, em cada ocorrência indicada do texto, a que termo o pronome se refere e se ele introduz uma nova oração, o que depende de se localizar cada período citado nos dois parágrafos."
  },
  {
   "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-7",
@@ -114,7 +114,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A preposição \"a\" em estruturas como \"transferências a alguém\" indica o destinatário (complemento nominal ou objeto indireto). A preposição \"de\" (e suas contrações \"do/da/das\") pode indicar origem, posse, assunto ou matéria. Trocar a preposição altera a relação entre os termos e, portanto, o sentido, mesmo quando a frase continua gramaticalmente possível. Verifique que relação cada preposição estabelece entre \"transferências\" e \"famílias\"."
+  "conteudo": "O trecho 'a promoção de transferências monetárias às famílias de baixa renda' está no segundo período do primeiro parágrafo e integra uma lista de políticas públicas pelas quais o Estado atenua desigualdades. 'Promoção de transferências' tem 'transferências' como termo ligado ao nome, e 'às famílias' indica a quem elas se dirigem, com a preposição 'a' fundida ao artigo. Para julgar a troca por 'das', é preciso comparar as relações de sentido que cada preposição estabelece (destinatário, origem, posse) e verificá-las com a ideia de política redistributiva do parágrafo, além de conferir a regência do termo."
  },
  {
   "id": "CEB-SEFIN_FORTALEZA_CE_23-848_SEFIN_CE_ANALISTA_CG1_01-9",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, depreender é concluir a partir de pistas do próprio texto. Marcas de habitualidade incluem expressões como \"todas as tardes\" e o presente do indicativo com valor de hábito (o chamado presente habitual). Para julgar uma inferência, verifique se o trecho indica rotina ou se descreve apenas um fato ocasional."
+  "conteudo": "O primeiro parágrafo abre com 'Como em todas as tardes abafadas de Americana', antes de mostrar Adílson circulando entre as velharias eletrônicas. A expressão de tempo e o verbo no presente do indicativo ('circula') são os elementos a considerar: o presente pode indicar ação em curso ou ação habitual, e a expressão 'todas as tardes' orienta qual valor aparece aqui. A habilidade exige inferir, a partir da forma verbal e da circunstância de tempo, o que o texto sugere sobre a relação de Adílson com o lugar, sem acrescentar dados sobre ele."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-4",
@@ -153,7 +153,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A crase é a fusão da preposição \"a\" com o artigo definido feminino \"a(s)\" (ou com pronomes demonstrativos). Não ocorre crase antes de palavras masculinas, de artigos indefinidos (um, uma), de verbos e de pronomes que não admitem artigo. O verbo \"chegar\" rege a preposição \"a\" e, antes de palavra masculina ou de artigo indefinido, ela aparece sem acento. Verifique também se a troca de verbo mantém o sentido."
+  "conteudo": "No texto, 'alcançam' aparece em 'as pilhas, que alcançam um metro de altura', e a proposta de substituição por 'chegam à' exige analisar duas coisas. A primeira é o sentido: 'chegar a' e 'alcançar' podem equivaler quando indicam o ponto atingido. A segunda é a crase, que resulta da fusão da preposição 'a' com o artigo feminino 'a' (ou com os pronomes 'aquele/a', 'a qual'). É preciso verificar o gênero e a presença de artigo no termo seguinte ('um metro de altura') para decidir se o acento é cabível."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-5",
@@ -166,7 +166,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A vírgula que isola um termo intercalado vem sempre em par: elimina-se ou mantém-se as duas. Eliminar apenas uma deixa uma vírgula solta que pode separar termos que não devem ser separados, como sujeito e verbo. Além disso, uma alteração de pontuação pode mudar o sentido (como em orações explicativas e restritivas) ou afetar apenas a correção. Identifique o termo intercalado e qual vírgula restaria após a supressão."
+  "conteudo": "A vírgula está após 'estreito' em 'um corredor estreito, formado por antigos decodificadores de televisão a cabo, se esconde sob uma poeira fina'. O trecho 'formado por ... cabo' é uma oração reduzida de particípio, intercalada entre o sujeito e o verbo, e por isso isolada por duas vírgulas. Para avaliar a supressão da primeira vírgula, é preciso lembrar que a intercalação exige o par de vírgulas e que sujeito e verbo não se separam por uma única vírgula, e verificar o efeito, na estrutura e no sentido, de apagar apenas uma."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-6",
@@ -179,7 +179,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em textos descritivos ou procedimentais, um termo genérico (como \"linha de produção repetitiva\") pode ser seguido de uma enumeração que o detalha. Para reconhecer essa relação, observe se o trecho seguinte lista etapas, exemplos ou componentes do que foi anunciado antes. A relação de detalhamento ou exemplificação é diferente de contraste ou de causa."
+  "conteudo": "A linha 13 diz que Adílson 'mantém, de joelhos, uma linha de produção repetitiva', e as linhas 14 a 21 vão de 'Desparafusa' até 'faz voar por cima de sua cabeça', numa sequência de verbos no presente que relatam as ações de Adílson sobre a CPU. Para julgar o papel do trecho, é preciso observar a relação entre a afirmação geral e a sequência de ações que a segue, isto é, se o segundo trecho concretiza, detalha ou muda de assunto em relação ao primeiro."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-7",
@@ -192,7 +192,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na reescrita de frases, os elementos devem manter o mesmo papel sintático, o mesmo tempo verbal e o mesmo sentido. O objeto direto pode ser antecipado na frase sem mudar de função, como em \"O resto faz...\" e \"As outras partes... arremessa\". Verifique ainda a concordância do verbo com o sujeito oculto, a equivalência entre expressões (\"fazer voar\" e \"arremessar\") e o uso de \"própria\" como reforço do possessivo."
+  "conteudo": "O trecho 'O resto faz voar por cima de sua cabeça' (ℓ. 20-21) tem como sujeito oculto Adílson e como objeto direto antecipado 'O resto', enquanto 'faz voar' é uma locução com sentido de arremessar. A reescrita exige verificar: a equivalência entre 'o resto' e 'as outras partes'; a equivalência verbal entre 'fazer voar' e 'arremessar', incluindo transitividade e a forma 'arremessa'; a manutenção do referente em 'sua cabeça' e 'própria cabeça'; e a ausência de preposição ou vírgula incorretas na estrutura com o objeto antecipado."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-8",
@@ -205,7 +205,7 @@
   "confianca": "alta",
   "observacao": "A justificativa da banca está truncada no lote ('retoma'); o restante dela foi parar no texto T9.",
   "transcricao": null,
-  "conteudo": "O pronome relativo \"que\" retoma um antecedente expresso antes, geralmente o termo imediatamente anterior. Para identificar a que ele se refere, substitua \"que\" pelo antecedente candidato e verifique o sentido, e confira a concordância do verbo da oração adjetiva com ele. Se o verbo está no plural, o antecedente deve ser plural."
+  "conteudo": "Em 'revendendo sobras de computadores, que recebem o nome de e-lixo' (ℓ. 24-26), o 'que' é pronome relativo, que retoma um antecedente e introduz uma oração adjetiva. Para identificar o antecedente, é preciso observar a proximidade, o sentido e a concordância: o verbo da oração adjetiva ('recebem') concorda com o termo retomado. A vírgula antes do 'que' mostra que a oração é explicativa e se refere ao termo imediatamente anterior ou ao conjunto, e a pergunta é qual termo, de fato, 'recebe o nome de e-lixo'."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-10",
@@ -218,7 +218,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Ironia é uma figura em que se afirma o contrário do que se pensa, ou em que se parte de uma premissa para criticá-la. Para interpretar o texto, identifique a lógica que o autor desenvolve a partir da expressão \"dias úteis\" e qual é a posição dele a respeito dela. A conclusão de uma passagem irônica não deve ser tomada como recomendação literal do autor."
+  "conteudo": "A crônica começa com um raciocínio irônico: se de segunda a sexta os dias são 'úteis', então sábado e domingo seriam 'inúteis', assim como as atividades que o autor lista (cinema, piquenique, almoço em família, cerveja, leitura, séries). O desenvolvimento do texto mostra que o termo 'inútil' é medido pela 'régua da produtividade', lógica que o autor contesta. A habilidade exige interpretar a ironia e o ponto de vista do autor, separando o que ele afirma (como crítica ou provocação) do que o leitor poderia deduzir sobre quando as atividades devem ou não ser feitas."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-11",
@@ -231,7 +231,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Argumentar é apresentar razões que sustentam uma tese. Em um texto, verbos como \"é possível defender\", \"pode-se argumentar\" sinalizam que o autor expõe um argumento, ainda que não seja necessariamente o seu. Para julgar, verifique se o trecho citado é apresentado como razão em defesa da utilidade de atividades de lazer e convivência."
+  "conteudo": "No terceiro parágrafo, o texto acrescenta um segundo exemplo de defesa possível da utilidade de atividades de lazer: 'Também é possível defender o piquenique com os filhos ou a cerveja com os amigos afirmando-se que...'. O trecho da questão é a oração que completa essa defesa e vem seguido de 'Mas a lógica que avalia...', que apresenta o posicionamento do autor. É preciso distinguir o papel do trecho no argumento (argumento que o texto apresenta como possível, argumento do autor ou refutação) da avaliação que o autor faz em seguida."
  },
  {
   "id": "CEB-SLU_DF_19-CB_449_SLUDF_CB1_00_COM_JUST-12",
@@ -244,6 +244,6 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação, é preciso distinguir o autor expor uma ideia de ele aderir a ela. Marcadores de oposição como \"mas\" e marcas de primeira pessoa (\"prefiro\") revelam o posicionamento do autor. Localize no texto onde ele apresenta a lógica descrita e como se posiciona em seguida, se por concordância ou por rejeição."
+  "conteudo": "O terceiro parágrafo apresenta a lógica que avalia 'as experiências culturais e as relações afetivas por seus incrementos à carreira', que justifica 'a própria felicidade por sua contrapartida laboral', e o 'Mas' que a introduz marca o início da posição do autor, seguida de 'Prefiro tentar encontrar o que há de útil no supostamente inútil...'. A habilidade exige identificar o posicionamento do autor e o grau em que ele aparece no texto: se é declarado de forma direta (verbos de opinião, primeira pessoa, oposição) ou apenas sugerido pelo leitor."
  }
 ]

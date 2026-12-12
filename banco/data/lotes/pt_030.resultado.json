@@ -15,7 +15,7 @@
    "alternativas": [],
    "descricao_figura": "Quadrinho 1: personagem futurista (capacete com antena, roupa espacial) mexe no celular e diz: 'GENTE, MEU CELULAR TEM TANTOS APLICATIVOS INTERESSANTES! SÃO TANTAS OPÇÕES QUE É COMO SE ELE ME TRANSPORTASSE PRO FUTURO!'. Quadrinho 2: homem das cavernas, com tacape e roupa de pele, fala ao celular com expressão irritada: 'JÁ A MINHA OPERADORA...'."
   },
-  "conteudo": "O vocativo é o termo que serve para chamar ou interpelar o interlocutor, não faz parte da estrutura da oração e deve ser isolado por vírgula (ou por ponto de exclamação). Aparece no início, no meio ou no fim da frase. Em diálogos e em histórias em quadrinhos, expressões como 'gente', 'pessoal' e nomes próprios usados para chamar alguém funcionam como vocativos."
+  "conteudo": "A tirinha tem um personagem futurista que se dirige a interlocutores com a palavra \"Gente\" no começo de sua fala. É preciso identificar a função sintática desse termo (vocativo, sujeito, aposto) e a regra de pontuação aplicável a ele: se o vocativo, termo que não integra a estrutura da oração, é isolado por vírgula e em que posição pode aparecer."
  },
  {
   "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-15",
@@ -46,7 +46,7 @@
    "alternativas": [],
    "descricao_figura": "Mesma tirinha do item 14: no primeiro quadrinho, '...SÃO TANTAS OPÇÕES QUE É COMO SE ELE ME TRANSPORTASSE PRO FUTURO!'."
   },
-  "conteudo": "A locução 'como se' introduz comparação hipotética e exige o verbo no pretérito imperfeito ou mais-que-perfeito do subjuntivo ('como se fosse', 'como se tivesse'). O modo subjuntivo expressa dúvida, desejo, hipótese ou irrealidade, e o indicativo expressa fatos, certezas. A classificação do valor de uma forma verbal depende do modo e do contexto em que ela aparece."
+  "conteudo": "No primeiro quadrinho, o personagem diz que o celular tem tantas opções que \"é como se ele me transportasse pro futuro\". A locução \"como se\" introduz uma comparação hipotética e se combina com determinado tempo e modo verbal. É preciso saber qual é essa combinação e o que o modo verbal empregado expressa em geral (fato real, hipótese, irrealidade) para interpretar a fala do personagem."
  },
  {
   "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-17",
@@ -64,7 +64,7 @@
    "alternativas": [],
    "descricao_figura": "Mesma tirinha do item 14: no segundo quadrinho, o homem das cavernas diz 'JÁ A MINHA OPERADORA...'. Abaixo do item, o recorte traz um gráfico de outros itens, 'Índice de satisfação comparativo - 2002 e 2012' (ANATEL): TV a cabo 68,2 (2002) e 51,6 (2012); TV por assinatura via micro-ondas (MMDS) 72 e 57,9; TV por assinatura via satélite (DTH) 71,6 e 72,1."
   },
-  "conteudo": "A palavra 'já' pode ser advérbio de tempo ('ele já saiu') ou assumir outros valores no discurso, como conjunção adversativa ou expressão de contraste, equivalente a 'por outro lado' ou 'em contrapartida'. A classificação da palavra depende da função no contexto: indica momento, intensidade, ênfase ou oposição. Para avaliar, tente substituir por sinônimos e veja qual mantém o sentido."
+  "conteudo": "A tirinha contrasta o primeiro quadrinho, em que o celular é elogiado como algo que leva ao futuro, com o segundo, em que um homem das cavernas fala ao celular e começa por \"Já a minha operadora...\". A palavra \"Já\" pode ser advérbio de tempo ou conectivo que marca oposição. Analise o que o personagem faz com essa fala em relação ao quadrinho anterior e como o humor se constrói para decidir o valor do termo."
  },
  {
   "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-21",
@@ -77,7 +77,7 @@
   "confianca": "media",
   "observacao": "O fecho e a assinatura ('Atenciosamente, José da Silva') foram colados no campo de comando, e não ao fim do ofício.",
   "transcricao": null,
-  "conteudo": "O Manual de Redação da Presidência da República orienta que o ofício seja estruturado em introdução (apresentação do assunto), desenvolvimento (detalhamento das ideias) e conclusão, com cada ideia distinta em parágrafo próprio. A estrutura em parágrafos numerados organiza o texto, e a clareza exige coesão e objetividade. Para avaliar o documento, verifique quantos assuntos há em cada parágrafo."
+  "conteudo": "O ofício hipotético tem cabeçalho, vocativo, dois parágrafos numerados e fecho. Segundo o padrão ofício do Manual de Redação da Presidência, o texto deve conter introdução (apresenta o motivo da comunicação), desenvolvimento (detalha ou fundamenta) e conclusão, e cada parágrafo deve tratar de uma ideia. Examine o parágrafo 1 e verifique quantos assuntos ele reúne, em comparação com o parágrafo 2."
  },
  {
   "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-22",
@@ -90,7 +90,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "No padrão ofício do Manual de Redação da Presidência da República, o texto é organizado em parágrafos numerados, exceto quando se usam itens e títulos, e o fecho segue um padrão (Respeitosamente, Atenciosamente). O número de parágrafos não é critério para a numeração. O manual fixa regras de fonte, margens, alinhamento, cabeçalho e identificação do signatário."
+  "conteudo": "O documento é um ofício com texto em dois parágrafos precedidos de \"1.\" e \"2.\". O Manual de Redação da Presidência traz regras de formatação para o padrão ofício, inclusive sobre a numeração dos parágrafos. O item exige saber qual é a regra sobre numerar os parágrafos e se há algum número mínimo de parágrafos exigido para isso."
  },
  {
   "id": "CEB-ANT_ANATEL_14-106ANATEL14_CBNS01_01-23",
@@ -103,7 +103,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os pronomes demonstrativos situam algo em relação às pessoas do discurso: 'este/esta/isto' referem-se à 1ª pessoa (quem fala ou escreve), 'esse/essa/isso' à 2ª pessoa (com quem se fala) e 'aquele/aquela/aquilo' à 3ª. Em documentos oficiais, 'esta Coordenação' costuma se referir à do próprio emissor, e 'essa Coordenação' à do destinatário. Identifique de quem é a instituição mencionada em cada trecho."
+  "conteudo": "Nos dois parágrafos do ofício aparecem \"desta Coordenação\" e \"esta Coordenadoria\". O texto é escrito pelo IE, de Brasília, e dirigido a um Coordenador de Estudos Econômicos Regionais, cujas publicações são pedidas. Os demonstrativos de 1.ª pessoa (este) e de 2.ª (esse) marcam a pessoa do discurso a quem o objeto pertence. Identifique de quem é a Coordenação mencionada e que demonstrativo a norma associa a essa pessoa em correspondência oficial."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_004_11-69",
@@ -142,7 +142,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, é preciso distinguir os sentidos que uma palavra assume no contexto. 'Voluntarismo' designa a postura de quem privilegia a vontade e a decisão como motor da ação, e não tem relação com trabalho voluntário. Para julgar uma afirmação atribuída ao texto, localize como o termo é empregado e a que etapa ou tema ele se liga."
+  "conteudo": "O texto, de Ignacy Sachs, usa \"voluntarismo\" no segundo parágrafo, ao dizer que \"projeto\" remete à antecipação e ao voluntarismo, e em seguida pede \"um voluntarismo responsável\". Para responder, é preciso identificar o sentido que o autor dá ao termo nesse trecho (vontade de mudar o rumo das coisas) e verificar se o texto associa isso a alguma forma de trabalho não remunerado ou à etapa de planejamento."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-2",
@@ -155,7 +155,7 @@
   "confianca": "media",
   "observacao": "Item anulado pela banca; motivo provável inferido (ambiguidade da referência de 'como sugeria').",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, uma afirmação atribuída a um autor citado deve ser avaliada com base em como o texto apresenta as ideias dele. Citações e referências a terceiros, como poetas ou economistas, podem ser usadas para endossar, criticar ou ilustrar uma tese. Passagens que admitem mais de uma leitura exigem atenção ao sentido do trecho e ao conjunto do parágrafo."
+  "conteudo": "O trecho em foco está no segundo parágrafo: o autor pede um voluntarismo responsável, que formule propostas viáveis \"sem cair na ilusão de que é possível medir as forças pelas intenções generosas, como sugeria o poeta\". A habilidade exige delimitar a que se refere a oração \"como sugeria...\" (à ilusão criticada ou à crítica a ela) e analisar o que o texto, de fato, permite inferir sobre a ideia do poeta, sem extrapolar para a conclusão de que a pobreza teria sido vencida com boas intenções."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-6",
@@ -168,7 +168,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A regência verbal define a relação entre o verbo e seus complementos, que podem exigir ou não preposição. Verbos como 'remeter-se' e 'referir-se' regem complemento com preposição 'a'; essa preposição, quando seguida de artigo definido, pode formar contração (a + a = à; a + o = ao). A retirada da preposição, mantendo o artigo, altera a estrutura exigida pelo verbo e pode gerar erro."
+  "conteudo": "No segundo parágrafo, \"A palavra 'projeto' remete-se à antecipação e, em boa parte, ao voluntarismo\" traz dois complementos precedidos de \"à\" e \"ao\". Cada um é a contração da preposição \"a\" com o artigo definido. É preciso saber que regência o verbo \"remeter-se\" exige nesse sentido e o que acontece com a estrutura da frase se só o artigo permanecer, sem a preposição."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-7",
@@ -181,7 +181,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na concordância nominal, o adjetivo ou o particípio concorda com o substantivo a que se refere. Quando se refere a dois substantivos, pode ir ao plural ou concordar com o mais próximo, e é preciso identificar a que termos de fato se liga pelo sentido do trecho. Para avaliar, verifique se o termo qualifica apenas o último núcleo ou todos eles."
+  "conteudo": "O trecho \"a implosão da União Soviética e a contrarreforma neoliberal baseada no mito dos mercados que se autorregulam\" pertence ao terceiro parágrafo, que explica por que o planejamento caiu em descrédito, em uma lista de três fatores. A habilidade é identificar a qual termo \"baseada\" se liga, observando o gênero e o número da palavra e o sentido do particípio: qual dos fatores listados se fundamentaria no mito dos mercados."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-8",
@@ -194,7 +194,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Mal' e 'mau' são palavras diferentes: 'mal' é advérbio (ou substantivo) e opõe-se a 'bem'; 'mau' é adjetivo e opõe-se a 'bom'. Para decidir, substitua por seu antônimo: se 'bem' couber, é 'mal'; se 'bom' couber, é 'mau'. Expressões coloquiais como 'estar mal' mantêm o advérbio, e a troca de uma forma por outra altera sentido e correção."
+  "conteudo": "A expressão \"mal das pernas\", no terceiro parágrafo, é coloquial e aparece na frase em que o autor diz que o mito dos mercados que se autorregulam \"está mal das pernas\". É preciso distinguir \"mal\" de \"mau\" quanto à classe gramatical, ao oposto de cada um (bem x bom) e à sua combinação com o verbo estar. Teste a substituição e verifique o que ocorre com o sentido e a correção."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-9",
@@ -207,7 +207,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A palavra 'até' pode ser preposição (de lugar, tempo ou limite) ou palavra denotativa de inclusão, equivalente a 'inclusive' ou 'mesmo', caso em que reforça o elemento destacado. Palavras denotativas são acessórias: sua retirada não afeta a estrutura sintática, mas muda a ênfase do sentido. Avalie o papel do termo na construção argumentativa do período."
+  "conteudo": "No terceiro parágrafo, o autor lista apoiadores do planejamento e cita \"Até Jeffrey Sachs\", diretor do Earth Institute e conselheiro da ONU, como mais um nome em favor da ideia. A palavra \"até\" é uma palavra denotativa de inclusão, equivalente a \"inclusive\" ou \"mesmo\". A habilidade exige reconhecer o efeito argumentativo desse termo e avaliar se, na estrutura da frase, sua ausência afetaria a correção gramatical."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-10",
@@ -220,7 +220,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Expressões de coesão como 'para tanto', 'para isso' e 'nesse sentido' retomam ideias já apresentadas e servem de elo entre períodos (coesão referencial). Para identificar o que é retomado, observe o que vinha sendo tratado imediatamente antes e o sentido da finalidade expressa. A retomada pode referir-se a uma palavra, a uma oração ou a uma ideia mais ampla."
+  "conteudo": "A expressão \"Para tanto\", no início do quarto parágrafo, é um articulador anafórico, que retoma algo dito antes. O parágrafo anterior termina com a defesa, atribuída a Jeffrey Sachs, de um planejamento flexível a longo prazo, voltado para três desafios e baseado na cooperação entre setores. É preciso determinar o que \"tanto\" retoma e se corresponde ao trecho indicado no item, olhando o que vem a seguir, \"convém prever vários níveis territoriais\"."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-11",
@@ -233,7 +233,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Deletério' é adjetivo que significa nocivo, prejudicial ao ser humano ou à saúde. 'Irreversível' é o que não pode ser revertido, e 'indelével' é o que não se apaga. Em semântica, é preciso distinguir palavras de campos semânticos próximos, mas com significados distintos, e conferir seu sentido no contexto."
+  "conteudo": "No quinto parágrafo, o autor diz que o crescimento econômico baseado nas energias fósseis provocou um aquecimento global de \"consequências deletérias e, em parte, irreversíveis\". Os dois adjetivos coordenados acrescentam informações diferentes sobre as consequências. Para responder, é preciso saber o significado de \"deletério\" e compará-lo com o de \"irreversível\", considerando por que o autor usou os dois ligados por \"e\"."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-12",
@@ -246,7 +246,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O acento indicativo de crase é obrigatório em locuções prepositivas, adverbiais e conjuntivas formadas por palavra feminina, como 'à procura de', 'à espera de', 'à medida que'. Ele também ocorre quando a preposição 'a' se une ao artigo feminino 'a'. A crase distingue construções, pois sem o acento pode surgir leitura diferente, com artigo e substantivo."
+  "conteudo": "No quinto parágrafo, o autor diz que \"4,8 milhões de famílias sem-terra estão à espera do chão para plantar\". A expressão \"à espera de\" é uma locução prepositiva de núcleo feminino. A habilidade é saber qual é a regra de uso do acento indicativo de crase em locuções desse tipo e como a leitura da frase mudaria sem o acento."
  },
  {
   "id": "CEB-ANT_ANEEL2010-ANEEL10_100_1-13",
@@ -285,7 +285,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os pronomes relativos retomam um antecedente e podem ser substituídos por equivalentes: 'em que', 'no qual' e 'onde' (este para lugar). A escolha depende da regência do verbo e do sentido do antecedente. Para verificar uma substituição, cheque se o antecedente indica lugar, se a preposição exigida está presente e se há concordância com o termo retomado."
+  "conteudo": "O texto de José Leite Lopes abre com \"No mundo moderno em que vivemos\", onde o relativo \"que\" retoma \"mundo\" e vem precedido de preposição. Para avaliar as substituições, é preciso identificar a regência do verbo \"viver\" (qual preposição ele pede com ideia de lugar), o antecedente do pronome e o comportamento de \"no qual\" e \"onde\" como equivalentes do relativo nesse contexto."
  },
  {
   "id": "CEB-ANT_ANTAQ2009-ANTAQ09_001_1-2",
@@ -298,6 +298,6 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A vírgula pode separar elementos coordenados no mesmo nível sintático, substituindo conjunções. Conjunções aditivas (e) somam e alternativas (ou) indicam escolha ou equivalência. Para avaliar a substituição, identifique a função das partes separadas pela vírgula e veja se a conjunção mantém a relação de sentido e a correção."
+  "conteudo": "No primeiro parágrafo, o texto diz que é difícil reconstituir \"as sensações, as impressões que tiveram os primeiros homens\". A vírgula separa dois termos que desempenham a mesma função (complemento do verbo \"reconstituir\"). A habilidade é reconhecer a vírgula como marca de coordenação sem conectivo (assindético) e verificar o valor que \"e\" e \"ou\" dão a esses dois termos, observando se continuam coerentes com o sentido do texto."
  }
 ]

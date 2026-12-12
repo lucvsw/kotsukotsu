@@ -10,7 +10,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A preposição \"de\" pode estabelecer diferentes relações entre termos: posse, matéria, origem, assunto, causa, agente ou paciente. Quando o substantivo de ação é complementado por \"de\", o termo seguinte pode ser o objeto da ação (complemento nominal) ou o seu agente (adjunto adnominal). Identificar a função exige perguntar que relação existe entre os dois termos ligados."
+  "conteudo": "No texto, a preposição 'de' aparece em vários sintagmas: 'objetivos organizacionais da empresa', 'definição de responsabilidades', 'alocação de recursos', 'criação de mecanismos', 'controle de atividades'. A mesma preposição pode ligar termos com relações distintas: posse, autoria, especificação, ou o complemento de um substantivo derivado de verbo (complemento nominal, que representa o alvo da ação). Para cada ocorrência, identifique o tipo de substantivo antes do 'de' (concreto, abstrato de ação) e a relação que o termo seguinte mantém com ele."
  },
  {
   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-12",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Adjetivos classificam ou caracterizam o substantivo. Os adjetivos de relação ou classificatórios indicam pertencimento ou área (\"empresarial\", \"tecnológico\") e não exprimem opinião; os adjetivos avaliativos ou subjetivos expressam um julgamento do falante (\"importante\", \"excelente\", \"crucial\") e variam conforme o ponto de vista de quem fala. A distinção é útil para separar objetividade de subjetividade no texto."
+  "conteudo": "No texto sobre o Analista de Negócios de TI aparecem adjetivos de natureza diferente: os classificatórios (que indicam pertencimento a uma categoria, formados a partir de substantivos) e os qualificativos (que expressam uma qualidade e podem trazer avaliação do enunciador). Em 'papel crucial', 'objetivos empresariais', 'soluções tecnológicas', 'processos estruturais' e 'empresas modernas', verifique em cada caso se o adjetivo apenas classifica ou delimita o substantivo ou se acrescenta um julgamento subjetivo sobre o que ele representa."
  },
  {
   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-22",
@@ -244,7 +244,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em frases atribuídas a uma figura histórica, é preciso extrair do enunciado a imagem usada (aqui, o chefe como \"comerciante de esperanças\") e o que ela implica sobre o papel do líder. A interpretação se apoia no vocabulário do pensamento: o que o povo precisa receber e o que o chefe deve oferecer. A resposta é a qualidade que a imagem metafórica indica."
+  "conteudo": "A frase de Napoleão tem duas partes unidas por ponto e vírgula: a primeira diz em que condição um povo se deixa guiar (\"quando lhe apontam um futuro\") e a segunda define o chefe por uma metáfora, \"comerciante de esperanças\". Para chegar à qualidade indispensável, interprete a metáfora: o que um comerciante oferece e o que, no caso do chefe, é oferecido ao povo. Evite atribuir ao texto ideias que ele não declara, como julgamentos morais sobre o uso dessa habilidade."
  },
  {
   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-5",
@@ -257,7 +257,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A conjunção \"quando\" é em geral temporal, mas pode ter outros valores: com \"só\" e verbo no presente, equivale a uma condição (\"só se deixa guiar se lhe apontam...\"). O ponto e vírgula separa orações coordenadas mais extensas e pode introduzir conclusão, explicação ou contraste, conforme o sentido. Para analisar a estrutura, identifica-se a relação lógica entre as orações."
+  "conteudo": "O pensamento se organiza em duas orações separadas por ponto e vírgula, com os pronomes \"se\" e \"lhe\" na primeira e a metáfora do comerciante na segunda. Para avaliar cada ponto, analise: o valor de \"quando\" (tempo ou condição, conforme se possa trocá-lo por \"se\" ou \"sempre que\"); o que o ponto e vírgula pode indicar (conclusão, explicação, oposição); a quem cada pronome se refere; e o tom da palavra \"comerciante\" no contexto. Confira cada item contra o texto, não contra a ideia geral dele."
  },
  {
   "id": "FGV-epe22-analista_de_pesquisa_energetica_economia_de_energians110_tip-6",

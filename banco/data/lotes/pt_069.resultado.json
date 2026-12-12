@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em um texto, expressões como 'a alternativa' retomam ideias anteriores ou posteriores (coesão referencial). O sentido de um termo depende do contexto imediato: o texto costuma explicá-lo nas frases seguintes. Para saber a que se refere a expressão, procure a explicação que o próprio autor oferece e não use sentidos externos."
+  "conteudo": "O texto de Veríssimo abre com \"a alternativa é pior\", e a palavra \"alternativa\" é retomada ao longo da crônica com referentes diferentes. Em coesão referencial, o sentido de um termo depende do que o contexto imediato lhe atribui: observe a frase seguinte à afirmação, que desenvolve a ideia com \"morreu e voltou\" e \"existir... não existir\". O item exige identificar a que \"alternativa\" se refere nesse ponto, sem confundi-la com outras ideias do primeiro parágrafo."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-2",
@@ -75,7 +75,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, expressões como 'claro', 'sem dúvida' e 'naturalmente' são marcas de modalização, ou seja, revelam a atitude do autor diante do que diz. Podem indicar concessão (admitir algo para seguir adiante), certeza, evidência ou ironia. O valor da expressão se define pelo que vem antes e depois dela no texto."
+  "conteudo": "No primeiro parágrafo, depois do \"consenso geral\" de que existir é melhor do que não existir, vem \"Há dúvidas, claro.\". O advérbio \"claro\", entre vírgulas, funciona como modalizador: expressa a atitude do autor diante do que acaba de afirmar e do que vem a seguir (concessão, evidência, tom conciliatório). O item pede o que essa marca revela sobre a relação entre o consenso e as dúvidas, e não o assunto da ciência ou da religião, que aparecem apenas depois."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-3",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Pleonasmo vicioso é a repetição desnecessária de uma ideia já contida em outra palavra (como 'subir para cima'). Em questões de reparo de construção, também se avaliam colocação pronominal, uso dos dois-pontos, modo verbal e estruturas comparativas. Consolemo-nos vem de 'consolemos' + 'nos', com perda do 's' final, e dois-pontos podem introduzir explicações, enumerações ou citações. Na oração adjetiva ligada a 'ninguém', usa-se o subjuntivo."
+  "conteudo": "O segmento reúne várias construções passíveis de reparo: o verbo com pronome enclítico (\"consolemo-nos\"), os dois-pontos, o modo subjuntivo em \"que eu conheça\", a expressão \"consenso geral\" e a comparação \"melhor do que\". Avalie cada reparo separadamente com a norma: perda do \"s\" final da primeira pessoa do plural antes de \"nos\"; função dos dois-pontos (explicação, enumeração, citação); modo exigido em oração adjetiva com antecedente indefinido ou negativo; e o sentido de \"consenso\" em relação ao adjetivo."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-4",
@@ -101,7 +101,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Inferência é a conclusão que decorre das informações do texto, ainda que não esteja escrita de forma explícita. Para inferir, é preciso observar quem sustenta cada afirmação (o autor ou 'muitos'), o tom (irônico, neutro) e o que o texto de fato diz. Atribuições como 'muitos acreditam' marcam a crença de outros, e não necessariamente a do autor."
+  "conteudo": "O trecho afirma que \"muitos acreditam\" numa vida melhor depois da morte, inclusive \"mais barata\", e fecha com \"Só descobriremos quando chegarmos lá\". Em inferência, é preciso separar o que o autor atribui a outros (\"muitos acreditam\") do que ele próprio assume, e perceber o tom (humor, ironia, distanciamento) das escolhas lexicais. O item pede que se avalie o que o texto sustenta sobre a posição do autor, sem acrescentar doutrinas ou valores que o parágrafo não traz."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-5",
@@ -114,7 +114,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Estratégias textuais são recursos usados pelo autor para introduzir o tema, criar efeito de sentido e conduzir o leitor. Um texto pode partir de um assunto aparentemente distante (como o envelhecimento) para chegar ao tema principal por analogia ou comparação. Para identificar a função de um trecho, é preciso observar o texto completo e o que o autor pretende discutir no fim."
+  "conteudo": "O primeiro parágrafo trata de envelhecer e da morte; o segundo parágrafo começa com \"Mas\" e passa a \"casos em que a alternativa para as coisas como estão é conhecida\", ligando a ideia a um episódio da história política do país. A estratégia textual consiste em usar um tema para chegar a outro: veja o papel da palavra \"alternativa\" como fio que liga os dois blocos e para que serve, no desfecho (\"respire fundo e pense na alternativa\"), essa passagem do plano pessoal ao político."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-6",
@@ -127,7 +127,7 @@
   "confianca": "media",
   "observacao": "A menção específica à ‘fé católica’ na alternativa A extrapola o texto, mas a A é a única compatível com a frase analisada.",
   "transcricao": null,
-  "conteudo": "Pressuposto e subentendido são sentidos implícitos que o leitor reconstrói a partir do que o texto diz. Quando o autor afirma que só se saberá algo 'quando chegarmos lá', ele indica a que tipo de conhecimento se refere: o da experiência ou o da fé. Nas questões de inferência, vale apenas o que decorre do texto, sem acrescentar crenças ou posições que o autor não manifesta."
+  "conteudo": "A frase \"Só descobriremos quando chegarmos lá\" aparece depois da menção à crença de \"muitos\" na vida após a morte. O item pede o que se infere da posição do autor, o que exige distinguir o dito (só se saberá ao morrer), o que se pode deduzir (ele não faz afirmações de fé) e o que extrapola o texto (negar valores espirituais, confirmar ou negar dogmas). Atenção ao pronome \"nós\" implícito na forma verbal e à relação entre a frase e a crença atribuída a \"muitos\"."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-7",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A referência de um termo anafórico ou catafórico é definida pelo contexto: o autor costuma explicar, em seguida, o que quis dizer. 'Alternativa', no texto, tem sentidos diferentes em partes distintas (a alternativa ao envelhecimento e a alternativa à democracia). Para saber qual está em jogo, localize no texto o que o autor diz ter 'já passado' e qual período histórico ele descreve."
+  "conteudo": "O trecho \"Já passamos pela alternativa e sabemos muito bem como ela é\" abre o segundo parágrafo. A coesão referencial de \"alternativa\" e de \"ela\" depende do que vem explicado nas frases seguintes: \"Por exemplo: a alternativa de um país sem políticos...\" e \"Tivemos vinte anos desta alternativa\". Releia esses períodos para identificar a que época e a que regime o autor se refere, e confirme se a experiência é coletiva (\"passamos\") ou individual."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-8",
@@ -153,7 +153,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As aspas podem indicar citação, estrangeirismo, gíria, neologismo ou ironia. Nas aspas irônicas, o autor usa a palavra mas se distancia dela, sugerindo que não concorda com o sentido que ela costuma ter. Para decidir o valor das aspas, observe como o autor qualifica o termo no restante da frase."
+  "conteudo": "No texto, \"milagre\" aparece entre aspas em \"uma política econômica subserviente a um 'milagre' econômico enganador\". Aspas podem marcar citação, estrangeirismo, gíria, termo técnico, neologismo ou ironia, e o valor depende do contexto. Considere o adjetivo \"enganador\" que acompanha a expressão e o tom do trecho em que o autor enumera características do regime, para decidir a atitude do enunciador diante da palavra."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-9",
@@ -166,7 +166,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Marcadores de opinião (modalizadores) revelam a subjetividade do autor: advérbios como 'claro', 'sequer', 'demais', expressões enfáticas ('pra valer') e termos de avaliação. Já as constatações apresentadas como fatos, sem juízo de valor, são objetivas. Para distinguir, procure palavras que expressem avaliação, ênfase ou atitude, em vez de apenas informações."
+  "conteudo": "O item pede a frase do texto que NÃO traz marcador de opinião do autor. Marcadores opinativos incluem advérbios modalizadores (\"claro\", \"sim\"), intensificadores (\"demais\", \"pra valer\"), expressões atenuativas (\"que seja\") e advérbios de ênfase (\"sequer\"). Para cada frase, procure palavra ou expressão que revele julgamento, atenuação ou ênfase do autor e a distinga da que apenas enuncia uma constatação sobre ditadura e morte."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-10",
@@ -190,7 +190,7 @@
    ],
    "descricao_figura": ""
   },
-  "conteudo": "Quanto à sílaba tônica, as palavras são oxítonas (última sílaba), paroxítonas (penúltima) ou proparoxítonas (antepenúltima). Todas as proparoxítonas são acentuadas graficamente, e 'édito' (é-di-to) é um exemplo. Para classificar palavras sem acento, é preciso separar as sílabas e identificar qual delas é pronunciada com mais força. Palavras como 'gratuito' e 'exegese' têm tonicidade que nem sempre corresponde à pronúncia intuitiva."
+  "conteudo": "A palavra \"édito\" aparece no segundo parágrafo, em \"éditos papais\", e o item toma sua classificação como modelo. A sílaba tônica de cada palavra define se ela é oxítona, paroxítona ou proparoxítona; todas as proparoxítonas levam acento gráfico. Como o enunciado diz que as palavras foram escritas sem acento \"propositalmente\", divida cada uma em sílabas, localize a tônica e verifique a posição dela contando a partir da última sílaba."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-11",
@@ -203,7 +203,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os modos e tempos verbais têm usos distintos: o infinitivo (garantir, cuidar) é forma nominal e pode ser regido por preposição; o futuro do subjuntivo (quando eu desesperar, se ele enojar) expressa fato eventual e aparece em orações subordinadas temporais ou condicionais. Muitos verbos regulares têm formas idênticas no infinitivo e no futuro do subjuntivo, e o que as distingue é a função na frase (sujeito próprio, conjunção anterior)."
+  "conteudo": "O período tem cinco verbos destacados, numerados, em formas que se distinguem entre infinitivo e futuro do subjuntivo, pois em verbos regulares as duas formas são idênticas (cuidar, desesperar, enojar). A distinção se faz pelo contexto sintático: após preposição ou locução como \"é preciso\", há infinitivo; em oração subordinada iniciada por \"quando\", \"se\" ou \"que\" com sentido de tempo ou condição eventual, e com sujeito próprio, há futuro do subjuntivo. Analise cada verbo pela oração em que aparece."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-12",
@@ -216,7 +216,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A ideia de comparação aparece em comparativos (mais/menos... que, melhor do que), em conectivos comparativos como 'como' e 'tal qual' e em estruturas em que um segundo termo fica subentendido. Melhor é o comparativo de superioridade de 'bom'. Nem toda ocorrência de 'como' indica comparação: ele pode introduzir pergunta indireta de modo ou ter outros valores, e advérbios como 'muito bem' apenas intensificam."
+  "conteudo": "O item pede o segmento em que NÃO há ideia comparativa. Comparação pode estar em formas como \"melhor\" (comparativo de superioridade de \"bom\"), em estruturas com \"do que\" ou em termos subentendidos. Já \"como\" pode ser conjunção comparativa, advérbio interrogativo de modo ou conjunção integrante. Analise a função de \"como\", de \"melhor\" e de \"muito bem\" em cada segmento e verifique, em cada caso, se há dois termos postos em confronto."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-13",
@@ -229,7 +229,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Palavras derivadas se formam por prefixação (acréscimo antes do radical) e sufixação (acréscimo depois). Palavras primitivas ou de origem histórica opaca não têm afixos reconhecíveis hoje. Para identificar, tente decompor a palavra e verificar se cada parte corresponde a um prefixo ou sufixo e se o radical existe como palavra."
+  "conteudo": "O item cobra análise de formação de palavras: prefixos (pré-, re-), sufixos (-dura, -mente, -ível, -ência) e radical. Para cada vocábulo, identifique o radical e os afixos que ele recebe, observando que \"pre-\" e \"-ente/-ência\" podem aparecer em várias palavras. Alguns vocábulos têm origem histórica que não se decompõe em prefixo e sufixo no português atual, e é essa distinção que o enunciado pede que você faça."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-14",
@@ -242,7 +242,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Tipologia textual é o modo de organização predominante de um texto: narrativo (fatos em sequência), descritivo (características), expositivo (explicação) e argumentativo (defesa de uma tese com argumentos para convencer). Um mesmo texto pode misturar sequências de vários tipos, mas se classifica pelo que predomina e pela finalidade global. O gênero (crônica, notícia, artigo) é uma categoria distinta da tipologia."
+  "conteudo": "A crônica começa com humor sobre envelhecer, passa por um exemplo político (a ditadura), faz uma recomendação e fecha com um apelo (\"prefira a vida – e o voto\"). Para classificar a tipologia predominante, distinga os modos: narrar (sequência de fatos), descrever (caracterizar), informar (expor dados), instruir e argumentar (defender uma tese com razões). Pergunte-se que tese o texto defende e que funções exercem os trechos narrativos e descritivos em relação a ela."
  },
  {
   "id": "FGV-sudene-sudene_2013_ns_economista_tipo_01-15",
@@ -266,7 +266,7 @@
    ],
    "descricao_figura": "Cinco personagens lado a lado, cada um com um balão. Da esquerda para a direita: homem de terno e gravata (‘Eu desviei a verba da segurança pública!’); outro homem de terno e gravata, igual ao primeiro (‘Eu emiti as notas fiscais frias!’); homem de uniforme e boné, como agente penitenciário (‘Eu recebi um “por fora” pra deixar entrar celulares e armas na cadeia!’); homem encapuzado com o rosto coberto (‘Eu mandei matar policiais e incendiar ônibus!’); homem de camiseta, cidadão comum (‘Eu votei no primeiro da fila!’)."
   },
-  "conteudo": "A charge é um gênero que combina imagem e texto para criticar fatos da atualidade, usando humor e exagero. A leitura exige observar cada personagem, suas falas, suas características visuais e a ordem em que o conteúdo é apresentado. Afirmações sobre a charge devem ser conferidas com o que ela mostra e diz, e não com generalizações sobre o gênero."
+  "conteudo": "A charge, com personagens que falam em sequência, trata de corrupção e de responsabilidade, o que dialoga com o tema do texto (críticas à política e ao voto). O texto-base da crônica não traz a imagem, e o item se apoia na charge. Em leitura de charge, avalie o alvo da crítica em cada fala, o papel de elementos visuais como as roupas, e o efeito da ordem em que as falas são lidas, distinguindo o que a imagem permite afirmar do que é acréscimo do leitor."
  },
  {
   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-1",

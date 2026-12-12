@@ -10,7 +10,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A locução \"em função de\" significa \"por causa de, em razão de\" e exige complemento introduzido pela preposição \"de\". Esse complemento pode ser um termo único ou uma enumeração de termos coordenados. Para analisar a relação entre um trecho e uma expressão, observe a regência e o sentido de cada elemento e a função sintática do conjunto."
+  "conteudo": "A locução prepositiva \"em função\" aparece no primeiro parágrafo, na frase sobre a justificativa do incentivo à fecundidade, e exige complemento introduzido por \"de\". O trecho entre vírgulas lista quatro elementos coordenados, cada um iniciado por \"de\" combinado com artigo. A habilidade é identificar o termo que completa o sentido de uma locução e reconhecer a enumeração como estrutura de coordenação."
  },
  {
   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-6",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na voz passiva sintética (com pronome \"se\"), o verbo concorda com o sujeito paciente: \"adotou-se uma medida\" e \"adotaram-se medidas\". Já a voz passiva analítica usa o verbo \"ser\" mais o particípio, que concorda com o sujeito (\"foram adotados dispositivos\"). Em transformações de voz, confira a flexão do verbo e a concordância com o sujeito."
+  "conteudo": "\"Foram adotados dispositivos legais\" está na voz passiva analítica, e o sujeito (\"dispositivos legais\") fica no plural, depois do verbo. A reescrita proposta usa a voz passiva sintética, em que o pronome \"se\" faz o verbo transitivo direto concordar com o sujeito paciente. Verifique qual é o sujeito da oração na frase original e se o verbo na nova forma concordaria com ele."
  },
  {
   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-7",
@@ -36,7 +36,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Complementar, privilegiar e outros verbos têm regência própria. \"Complementar\" é, em geral, transitivo direto (complementar a renda) e \"privilegiar\" é transitivo direto (privilegiar alguém). O uso de preposição indevida, ou de crase onde ela não cabe, é um desvio de regência. Também se deve manter o paralelismo entre os termos de uma enumeração (substantivos com substantivos, verbos com verbos)."
+  "conteudo": "O trecho reescrito é parte da lista que se segue a \"medidas:\" no segundo parágrafo, formada por substantivos (\"desestímulo\", \"facilidades\", \"complemento\", \"regras\"). A proposta troca esses substantivos por verbos no infinitivo e altera a regência de \"complementar\" e \"privilegiar\". Avalie três aspectos: a regência desses verbos, o paralelismo da enumeração e se o sentido original se conserva."
  },
  {
   "id": "CEB-EBSERH_18_ADMINISTRATIVO-393_EBSERHADMINISTRATIVACB2__PAG_3-8",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "\"Vigia\" pode ser forma do verbo \"vigiar\" (observar, guardar) ou do verbo \"viger\" (estar em vigor), conforme o contexto. \"Viger\" é verbo defectivo, aplicado a leis, normas e costumes, e significa ter vigência. O sentido do verbo se descobre pelo sujeito, pelo complemento e pelo contexto em que aparece."
+  "conteudo": "\"Vigia\" aparece no terceiro parágrafo, em \"vigia uma legislação que proibia o uso de métodos contraceptivos\". A forma é ambígua, pois pode vir de \"vigiar\" ou de \"viger\", e só o contexto define qual é. Teste cada hipótese na frase: qual verbo combina com \"uma legislação\" como sujeito e com o sentido do parágrafo, que fala de normas jurídicas de determinada época?"
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-1",
@@ -62,7 +62,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A reescrita de um período inicial de texto envolve atenção ao sentido e à coesão: o primeiro período costuma introduzir o tema, e as retomadas posteriores (pronomes, nominalizações) dependem dele. Mudar o núcleo do período, o tempo verbal ou a pontuação pode afetar o referente de pronomes e a relação com os períodos seguintes. Compare o efeito de cada mudança no conjunto do texto."
+  "conteudo": "O primeiro período, \"Esta é uma declaração de amor: amo a língua portuguesa\", anuncia o gênero do texto (\"uma declaração\") e, depois dos dois-pontos, apresenta o conteúdo. O período seguinte começa com \"Ela\", pronome que depende do que vem imediatamente antes. Ao avaliar uma reescrita, é preciso considerar o efeito da mudança de determinante e de estrutura sobre o sentido, a organização das orações e o referente de \"Ela\"."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-2",
@@ -75,7 +75,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Linguagem figurada é o uso de palavras em sentido diferente do literal para expressar ideias de forma expressiva, como em metáforas e comparações. Em interpretação, o termo figurado deve ser lido pela ideia que o contexto lhe atribui. \"Pontapé\" é, no sentido próprio, um golpe com o pé; no sentido figurado, pode indicar uma reação brusca ou rejeição."
+  "conteudo": "No primeiro parágrafo, a autora afirma que a língua portuguesa \"não é maleável\" e tende a reagir \"com um verdadeiro pontapé\" a quem ousa transformá-la em linguagem de sentimento. \"Pontapé\" é imagem figurada, que se apoia no sentido literal de golpe com o pé. O parágrafo seguinte fala em guiar a língua como um cavalo por rédeas. Interprete a figura e o tom da reação descrita dentro desse conjunto de imagens."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-3",
@@ -88,7 +88,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O gerúndio pode formar oração reduzida com diferentes valores: modo, tempo, causa, condição, concessão. Quando indica o modo como uma ação é realizada, responde à pergunta \"de que maneira?\" e pode ser substituído por \"de modo que\" ou \"ao...\", conforme o caso. Identificar o valor de uma oração reduzida de gerúndio exige conferir o contexto da frase."
+  "conteudo": "O período final do primeiro parágrafo diz que a língua é um desafio \"sobretudo para quem escreve tirando das coisas e das pessoas a primeira capa de superficialismo\". \"Tirando\" é gerúndio e inicia uma oração reduzida. Gerúndios podem exprimir modo, tempo, causa, condição e outros valores. Identifique o valor da oração dentro do período e a relação dela com \"quem escreve\"."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-4",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Pronomes pessoais retos, como \"ela\", retomam termos já mencionados (coesão anafórica), e seu referente deve concordar em gênero e número com o pronome e ser compatível com o sentido da ação. Para descobrir o antecedente, pergunte quem pratica a ação do verbo e qual termo anterior combina com ele. Em textos longos, o referente pode vir de períodos antes."
+  "conteudo": "No segundo parágrafo, \"Às vezes ela reage diante de um pensamento mais complicado. Às vezes se assusta com o imprevisível de uma frase\". Os verbos \"reage\" e \"se assusta\" têm um sujeito que vem do parágrafo anterior. A habilidade é recuperar o referente do pronome pela concordância e pelo sentido, considerando o que pode, de fato, reagir e assustar-se no contexto."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-5",
@@ -114,7 +114,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As preposições \"a\" e \"em\" estabelecem relações distintas: \"a\" costuma indicar direção, limite ou destino (\"chegar ao máximo\"), enquanto \"em\" indica lugar, estado ou situação (\"no máximo\" pode significar \"quando muito\"). Ao substituir uma preposição, avalie a regência do verbo e o efeito sobre o sentido. Ambiguidade é a possibilidade de mais de uma interpretação no mesmo enunciado."
+  "conteudo": "No terceiro parágrafo, \"Eu queria que a língua portuguesa chegasse ao máximo nas minhas mãos\" traz a expressão \"chegar ao máximo\", com a preposição \"a\" regida por \"chegar\". A troca por \"em\" produz a locução \"no máximo\", que pode ter outro significado em português. A habilidade é comparar o sentido das duas construções e verificar se a frase original apresenta duplo sentido."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-6",
@@ -127,7 +127,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, é preciso identificar a que se refere o termo \"herança\" e qual é a dificuldade apontada pela autora no contexto. \"Não me chega\" é expressão coloquial que equivale a \"não me basta\". Compare o que o texto afirma com o que o item atribui à autora, evitando incluir ideias não presentes, como a falta de acesso a determinadas obras."
+  "conteudo": "O último parágrafo retoma o terceiro, em que a autora menciona Camões e a \"herança de língua já feita\" que não foi deixada. Em \"O que recebi de herança não me chega\", \"chegar\" tem o sentido de ser suficiente. É preciso definir o que é a herança nesse contexto e que dificuldade a autora aponta ao falar da língua que \"não foi aprofundada\", comparando com o que o item afirma sobre as dificuldades da autora."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-7",
@@ -140,7 +140,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "\"Na medida em que\" é locução conjuntiva que expressa causa ou proporção. Não deve ser usada como simples marcador de tempo ou de localização. Em reescritas, conectivos diferentes produzem relações lógicas diferentes e podem mudar quem experimenta o sentimento ou o fenômeno descrito. Observe também a ortografia, pois \"dia a dia\" como substantivo é escrito sem hífen."
+  "conteudo": "O primeiro parágrafo situa o dado sobre as traduções automáticas \"em um momento no qual\" a inteligência artificial gera medo e paranoia na mesma proporção em que fascina. A reescrita proposta troca essa estrutura por \"na medida em que\" e altera quem sente o medo e o modo de escrever a expressão final. Compare a relação lógica entre as partes, quem é o sujeito do sentimento em cada versão e a grafia de \"dia a dia\" segundo o Acordo Ortográfico."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-8",
@@ -153,7 +153,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Substantivos como \"atividade\" funcionam como termos genéricos que retomam, num só nome, um processo mencionado antes (coesão por nominalização). Para saber o alcance do referente, releia o período anterior e veja se o termo abrange o conjunto da ação descrita ou apenas uma parte dela. O pronome demonstrativo \"nessa\" aponta para algo já citado."
+  "conteudo": "O segundo parágrafo menciona o relatório de uma organização que quer \"fazer avançar o uso do computador nessa atividade\", e logo depois diz que ela, \"particularmente em sua vertente literária\", pleiteia o status de arte. \"Nessa atividade\" é uma retomada por nome genérico, e o antecedente deve ser buscado no parágrafo anterior, que trata de \"traduções\". Verifique o alcance do termo comparando o que lhe é atribuído com a extensão do referente."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-9",
@@ -166,7 +166,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A tipologia expositiva informa, explica e apresenta dados e conceitos; a argumentativa defende um ponto de vista, usando juízos de valor, críticas e justificativas para convencer o leitor. Textos reais costumam combinar tipologias. Para classificar, procure no texto a presença de dados objetivos e de posicionamentos do autor."
+  "conteudo": "A tipologia textual se define pela finalidade predominante: expor informações, argumentar para sustentar uma tese, narrar, descrever. O texto traz dados quantitativos do relatório (99% das traduções, 250 bilhões de palavras) e também avaliações do autor sobre a \"falsa medida de eficiência\" e o argumento de que a linguagem humana é texto e contexto. Identifique que trechos expõem e que trechos defendem posição para decidir quais tipos aparecem."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-10",
@@ -179,7 +179,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, atente para o alcance das expressões quantitativas e dos grupos mencionados. Dizer que \"muitos\" profissionais foram afetados é diferente de dizer que foram \"poucos\". Cada item precisa ser confrontado com o que o texto afirma sobre quem foi atingido, em que medida e em que período."
+  "conteudo": "O terceiro parágrafo diz que \"muitos foram dispensados ao longo das últimas décadas, exceto um punhado de privilegiados\" e acrescenta que não se tem notícia de romance, conto ou poema traduzido satisfatoriamente por algoritmos. Uma inferência precisa ter apoio no texto. Veja a quem se refere \"muitos\" (tradutores em geral ou só de textos literários) e se há informação sobre quantos tradutores literários perderam trabalho."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-11",
@@ -192,7 +192,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na voz passiva sintética, formada com o pronome \"se\", o verbo transitivo direto concorda com o sujeito paciente: \"traduz-se o texto\" e \"traduzem-se os textos\". Na reescrita, é preciso verificar a concordância do verbo com o novo sujeito. Também devem ser comparados o sentido original e a reescrita, incluindo termos de realce como \"até\" e \"nem mesmo\"."
+  "conteudo": "No trecho original, \"até a menos sofisticada das recriações... não se faz palavra por palavra\" traz \"se faz\" com sujeito \"a menos sofisticada das recriações\". A reescrita propõe \"não se traduz\" e \"os textos mais simples\", com esse segmento depois do verbo. Na voz passiva sintética, o verbo concorda com o sujeito paciente. Identifique o sujeito na reescrita, sua posição e o número, e confira a concordância."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-12",
@@ -205,7 +205,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Advérbios de modo e de intensidade, como \"precisamente\", \"exatamente\" e \"justamente\", realçam ou delimitam uma circunstância, destacando o momento ou a condição em que algo ocorre. Em interpretação, é preciso verificar o efeito do advérbio na relação entre as ideias do período, como ênfase em relações de causa ou de tempo."
+  "conteudo": "O quarto parágrafo diz que o avanço das máquinas \"só começou, precisamente, quando seus desenvolvedores perceberam que a linguagem humana transcende o nível lexical\". \"Precisamente\" é advérbio de modo que intensifica a relação temporal e causal entre o avanço e essa percepção. Interprete o papel do advérbio entre as vírgulas e o que significa \"transcender o nível lexical\", ou seja, ir além das palavras isoladas, para texto e contexto."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-13",
@@ -218,7 +218,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Adjetivos e expressões avaliativas revelam a opinião do narrador ou do autor, pois atribuem um juízo de valor ao que é descrito. Para identificar o posicionamento, observe adjetivos, advérbios e comentários que vão além da simples descrição dos fatos, e confira se outros trechos do mesmo parágrafo reforçam ou ponderam a avaliação."
+  "conteudo": "No primeiro parágrafo, o narrador relata a cena na farmácia em terceira pessoa, mas intercala qualificações como \"compreensível resignação\" e termina com a generalização \"Letra de médico já se tornou sinônimo de hieróglifo\". Adjetivos desse tipo podem carregar avaliação subjetiva do narrador. A habilidade é identificar a marca de opinião no adjetivo e verificar se o último período vai ou não na mesma direção."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-14",
@@ -231,7 +231,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de narrativas, é importante distinguir o que o texto afirma explicitamente, o que dele pode ser inferido e o que é apenas suposição do leitor. Observe quem age, o que cada personagem faz e por que o texto diz que o faz, tomando cuidado para não atribuir motivos ou ações que não aparecem na narrativa."
+  "conteudo": "O primeiro parágrafo narra uma cena em que \"balconista e cliente tentam, inutilmente, decifrar o nome de um medicamento\". Depois, o cliente diz o que vai fazer: telefonar ao médico e voltar mais tarde. A habilidade é separar o que a narrativa diz (quem tenta, o que acontece depois, o que o cliente decide) do que o item atribui como causa e como decisão, comparando cada elemento."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-15",
@@ -244,7 +244,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A preposição \"para\", seguida de verbo no infinitivo, introduz oração subordinada adverbial final, que indica a finalidade da ação. Pode ser reescrita por \"a fim de que\", com verbo no subjuntivo, concordando com o sujeito. Em reescritas, confira se a oração mantém a mesma relação de sentido, o sujeito da ação e a correção do modo verbal."
+  "conteudo": "No segundo parágrafo, \"devem escrever de modo legível para conquistar a boa vontade dos professores\" traz \"para\" mais infinitivo, cujo sujeito é o mesmo da oração principal, \"os alunos\". A forma desenvolvida usa \"a fim de que\" com verbo no subjuntivo. A habilidade é reconhecer o valor semântico da locução, a concordância verbal na reescrita e se o verbo escolhido preserva o sentido de \"conquistar\"."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-16",
@@ -257,7 +257,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A ironia é um recurso em que se diz algo com sentido diferente do literal, geralmente para criticar ou ridicularizar. Em textos opinativos, o autor pode apresentar uma explicação e desenvolvê-la com tom crítico no período seguinte. Para identificar a ironia, observe o contraste entre o que é dito e o que se pretende comunicar."
+  "conteudo": "O terceiro parágrafo apresenta como \"primeira explicação\" a que atribui os garranchos a \"um mecanismo de poder\", qualificada por \"mais óbvia (e mais ressentida)\". O período seguinte desenvolve essa explicação em tom particular, com a oposição entre \"Doutor\" e \"os seres humanos comuns\". A habilidade é perceber a relação de desenvolvimento entre os dois períodos e o tom da formulação, considerando como o autor se posiciona."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-17",
@@ -270,7 +270,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "\"Satisfazer\" e \"atender\" podem ser sinônimos no sentido de corresponder a uma necessidade. Em reescritas, considere a regência de cada verbo e o uso da crase, que exige preposição \"a\" regida pelo verbo mais artigo definido feminino. \"Avidez\" é sinônimo de \"voracidade\" (desejo intenso, sofreguidão). A troca é correta se mantiver sentido e gramática."
+  "conteudo": "A oração original diz que a receita satisfaz \"a voracidade de nossa cultura pelo remédio\". A reescrita usa outro verbo e outro substantivo. Para avaliar, verifique a regência do verbo proposto (se exige preposição, caso em que pode haver crase diante do substantivo feminino com artigo), o sinônimo do substantivo no contexto e o uso opcional do artigo diante do pronome possessivo."
  },
  {
   "id": "CEB-FUB_18-MATRIZ_433_FUBCB1__PAG_4-18",
@@ -283,7 +283,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "\"Daí\" é a contração da preposição \"de\" com o advérbio \"aí\" e, em textos, equivale a \"disso\", \"por isso\", \"em consequência\". É elemento de coesão referencial que retoma algo dito antes, e o que vem depois dele costuma ser uma consequência do que foi retomado. Para identificar o referente, observe o trecho imediatamente anterior."
+  "conteudo": "No último parágrafo, \"Daí a dúvida, daí a ansiedade da dúvida\" aparece depois de uma explicação sobre a luta contra a doença, que \"não se apoia em certezas, mas sim em tentativas\". \"Daí\" é advérbio de lugar com valor de consequência e pode indicar origem ou causa. Para decidir o que ele retoma, identifique o que vem antes e o que vem depois dele, ou seja, o que é consequência de quê."
  },
  {
   "id": "CEB-INPI_23-930_INPI_CB1_01-11",
@@ -296,7 +296,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, não se podem tomar como afirmados fatos que o texto apenas sugere ou pressupõe. A questão exige distinguir o que o texto diz (por exemplo, que, no Renascimento, os inventores passaram a demandar reconhecimento) de ideias externas, como atribuir o pioneirismo das invenções a certa região."
+  "conteudo": "O texto é um relato histórico sobre o surgimento das patentes. O primeiro parágrafo situa o avanço científico e tecnológico na Europa renascentista como contexto em que os inventores passaram a demandar reconhecimento oficial. Em itens de inferência, é preciso separar o que o texto diz explicitamente sobre esse contexto de ideias externas, como pioneirismo ou origem das invenções, que dependem de conhecimento de fora do texto."
  },
  {
   "id": "CEB-INPI_23-930_INPI_CB1_01-12",
@@ -309,7 +309,7 @@
   "confianca": "alta",
   "observacao": "Item anulado pela banca; o motivo provável (imprecisão de 'meio século' para 53 anos) não foi confirmado por justificativa oficial.",
   "transcricao": null,
-  "conteudo": "As patentes são direitos de exclusividade concedidos pelo Estado a inventores por prazo determinado. A literatura costuma indicar que as primeiras concessões ocorreram na Itália renascentista e que o Estatuto Veneziano de 1474 é considerado a primeira lei de patentes. Em interpretação, é preciso conferir datas, intervalos e prazos mencionados no texto, incluindo a conta entre eles."
+  "conteudo": "O item trata do intervalo entre a primeira patente, concedida em Veneza (1421), e o Estatuto de Veneza (1474), ambos no primeiro parágrafo. O texto também informa o prazo de exploração comercial garantido pelo estatuto. A habilidade exige comparar as datas apresentadas, calcular o intervalo e verificar se a expressão de tempo usada no item é compatível com essa informação."
  },
  {
   "id": "CEB-INPI_23-930_INPI_CB1_01-13",
@@ -322,6 +322,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em textos históricos, é preciso distinguir a relação entre fatos que o texto estabelece (sucessão cronológica, influência, substituição) de relações que o leitor supõe. Dizer que uma norma contribuiu para a criação de outra é diferente de dizer que a substituiu. Confira os verbos usados para relacionar as normas."
+  "conteudo": "O segundo parágrafo trata da Inglaterra: o Estatuto dos Monopólios (1623), a Lei de Patentes (1624) e o sistema britânico. O texto usa verbos específicos para ligar esses marcos, como 'consistiu', 'contribuiu' e 'instituiu'. É preciso ler cada verbo e identificar que relação ele estabelece entre as normas, para saber se o texto autoriza falar em substituição de uma pela outra."
  }
 ]

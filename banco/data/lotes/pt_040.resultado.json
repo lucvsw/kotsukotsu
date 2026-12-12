@@ -10,7 +10,7 @@
   "confianca": "media",
   "observacao": "Item anulado; o motivo é inferido. O texto T1 traz colado no início o cabeçalho “Texto para os itens de 1 a 10”.",
   "transcricao": null,
-  "conteudo": "Questões de compreensão pedem que se identifique o agente, a ação e o período que o texto atribui a cada fato. O texto trata da experiência grega e romana de compartilhar o poder e do que ocorreu com ela na Idade Média, dominada por senhores feudais, reis e papas. É importante observar como o enunciado relaciona essa experiência com a ideia de absolutismo e de seu fim."
+  "conteudo": "Este item foi anulado. O conteúdo ligado ao texto está no segundo parágrafo: a experiência grega e romana de compartilhar o poder, por meio de instituições como a Eclésia e o Senado, é “posta de lado” com as “trevas medievais”, sob senhores feudais, reis e papas. Ao analisar uma afirmação sobre causa e responsabilidade, confira quem o texto indica como agente da interrupção, e se os termos usados no enunciado (como “absolutismo” aplicado às civilizações antigas) cabem na periodização que o texto estabelece."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-6",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A vírgula isola termos intercalados e deslocados: o adjunto adverbial intercalado entre a conjunção e o verbo deve ser isolado por um par de vírgulas, que funcionam como parênteses. A conjunção adversativa \"mas\" não é, por si só, seguida de vírgula; ela aparece quando há elemento intercalado depois dela. Retirar apenas uma das vírgulas de um par prejudica a pontuação."
+  "conteudo": "No terceiro parágrafo, o período começa em “O fim da Idade Média (...) representaram profundas mudanças (...), mas, do ponto de vista político, assistiu-se a uma concentração (...)”. A conjunção “mas” introduz oposição, e a expressão “do ponto de vista político” é um adjunto adverbial que aparece deslocado dentro da oração. Adjuntos intercalados entre vírgulas formam um par de sinais. Analise quais vírgulas cercam esse adjunto, o que cada uma delimita e o que acontece com a pontuação se um dos sinais for retirado."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-7",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A crase é a fusão da preposição \"a\" com o artigo definido feminino \"a(s)\". Para que ocorra, é preciso que o termo regente exija a preposição \"a\" e que o termo regido admita artigo feminino. Pronomes demonstrativos como \"esta\", \"essa\", \"esse\" e pronomes indefinidos não admitem artigo antes de si, de modo que, diante deles, não se usa o acento grave, exceto em casos específicos fixados pela gramática."
+  "conteudo": "A expressão “Exceção a essa regra foi a Inglaterra” (terceiro parágrafo) traz o substantivo “exceção”, que pede complemento introduzido pela preposição “a”, seguido de “essa regra”. A crase resulta da fusão da preposição “a” com o artigo definido “a(s)” (ou com pronomes iniciados por “a”). Para decidir, identifique a classe de cada palavra depois do “a” e se há ali um artigo definido; examine também o que muda quando o determinante é um pronome demonstrativo. Lembre que há casos de crase obrigatória, proibida e facultativa."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-8",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os pronomes oblíquos átonos (\"o\", \"a\", \"lhe\") retomam termos da oração anterior pela coesão referencial, e o referente é o termo com o qual o pronome concorda e que exerce a ação ou sofre o efeito indicado no contexto. Em expressões como \"o poder do rei\", \"rei\" é o possuidor e \"poder\" o núcleo do sintagma. Identificar o referente exige perguntar quem faz ou sofre a ação do verbo."
+  "conteudo": "No terceiro parágrafo, a oração “pelos nobres, que o obrigaram a pedir autorização a um conselho (...) para aumentar os impostos” tem o pronome oblíquo “o” como objeto direto de “obrigaram”. A expressão antecedente é “o poder do rei”, e dentro dela há mais de um termo possível. Para achar o referente de um pronome, pergunte quem é obrigado a pedir autorização para aumentar impostos e confira concordância de gênero e número com o termo retomado."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-9",
@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O sujeito composto tem dois ou mais núcleos; o verbo concorda com o conjunto, no plural, quando o sujeito vem antes dele. É preciso distinguir os núcleos do sujeito dos adjuntos adverbiais e demais termos intercalados entre vírgulas, que não participam da concordância. Núcleo é a palavra principal do termo, à qual se ligam os modificadores."
+  "conteudo": "O período do terceiro parágrafo começa por “O fim da Idade Média, no século XV, e o ressurgimento das cidades, no período renascentista, representaram profundas mudanças...”. A concordância verbal com sujeito composto depende de identificar os núcleos do sujeito e separar deles os adjuntos adverbiais intercalados entre vírgulas (indicação de tempo, por exemplo). Para analisar, isole o sujeito, marque seus núcleos e verifique se cada termo apontado pelo enunciado exerce de fato essa função."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-10",
@@ -75,7 +75,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "\"Senão\" (junto) pode ser conjunção adversativa, com sentido de \"caso contrário\" ou \"mas\", preposição com sentido de \"exceto\" ou \"a não ser\", ou substantivo. \"Se não\" (separado) é a conjunção condicional \"se\" seguida do advérbio de negação \"não\", que introduz oração, como em \"se não chover\". A troca entre as formas depende de a construção admitir uma oração condicional ou apenas o sentido de exceção."
+  "conteudo": "No segundo parágrafo, “que não conheciam outro limite senão seu próprio poder” descreve senhores feudais, reis e papas. “Senão” (junto) tem sentido de “a não ser”, “exceto”; já “se não” (separado) é a conjunção “se” mais o advérbio “não”, usada em condicionais (“se não fosse...”). Teste a troca no trecho: examine se a construção resultante continua gramatical e, depois, se o sentido de exceção é preservado, atento a que o enunciado faz duas avaliações distintas (correção e sentido)."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-11",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Analogia é a relação de semelhança estabelecida entre dois elementos distintos. Diógenes, filósofo grego célebre pela vida pobre, Creso, rei lendário pela riqueza, e a fábula da cigarra e da formiga (imprevidente e previdente) são alusões culturais usadas para caracterizar situações de pobreza e de abundância. Para interpretar o trecho, é preciso reconhecer o sentido tradicional de cada figura e o que o narrador compara."
+  "conteudo": "No último período do texto, “Diógenes batiza-se Creso; a cigarra virou formiga”, o narrador usa figuras conhecidas: Diógenes (filósofo associado à vida de extrema simplicidade), Creso (rei lendário pela riqueza), a cigarra e a formiga (fábula da imprevidência e da previdência). O contexto é a notícia de que a Câmara vai comprar uma arca forte, depois de o narrador sempre ter ouvido falar da escassez das rendas municipais. Analogia é comparação entre pares de elementos: veja quem é comparado a quem, que mudança as duas imagens sugerem e a que o narrador as aplica."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-12",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em textos de ironia e de crônica, o narrador revela sua atitude por meio de interjeições, adjetivos e expressões como \"Cáspite!\", que marcam espanto, admiração ou surpresa. Para identificar o sentimento, é preciso observar a notícia que ele recebe, a reação que expressa e como isso se relaciona com o que ele pensava antes."
+  "conteudo": "O texto é uma crônica em que o narrador reage à notícia de que a Câmara resolveu autorizar o tesoureiro a comprar “uma arca forte para recolher nela as suas rendas”. A interjeição “Cáspite!” e a frase seguinte sobre suas ideias acerca das rendas do município indicam a atitude dele diante da notícia. Para julgar, identifique o que o narrador pensava antes sobre as finanças da Câmara, o que a compra da arca sugere e como ele reage."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-13",
@@ -114,7 +114,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Inferir é concluir algo que decorre logicamente do texto sem estar dito literalmente. Frases \"estereotipadas e prontas\" indicam expressões repetidas de forma automática, de uso recorrente. Para inferir o hábito de quem fala, é preciso observar o que o narrador diz sobre o uso dessa frase e a situação do município."
+  "conteudo": "No trecho “A frase — escassez das rendas municipais — há muito tempo que nenhum tipógrafo a compõe; está já estereotipada e pronta, para entrar no período competente, quando alguém articula as suas ideias acerca dos negócios locais”, o narrador usa a imagem de uma frase tipográfica fixa (estereotipada) para falar de um argumento repetido. Em itens de inferência, relacione esse tipo de imagem, a “primeira convicção política” e o contexto em que a frase é usada, e verifique se a conclusão proposta decorre dessas pistas sem acrescentar informação nova."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-14",
@@ -127,7 +127,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em narrativas, o presente histórico (ou narrativo) dá vivacidade à cena. A substituição de tempos verbais pode alterar a sequência temporal e a correlação com outros verbos, conjunções e orações. Os modos subjuntivos (presente, pretérito) devem concordar com o tempo da oração principal, e as formas do presente e do pretérito perfeito do indicativo diferem em valor aspectual."
+  "conteudo": "No fim do texto, “Vai senão quando a Câmara ordena que se lhe compre uma arca, e recomenda que seja forte, deita fora as suas muletas de mendiga, erige o corpo (...) e tilinta as chaves”. Os verbos estão no presente, numa narração de cena, e se articulam com orações subordinadas em subjuntivo (“que se lhe compre”, “que seja forte”). Para avaliar uma troca de tempo verbal, verifique a correlação entre o verbo principal e os verbos das orações dependentes, e o efeito expressivo do tempo escolhido pelo autor."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-15",
@@ -140,7 +140,7 @@
   "confianca": "media",
   "observacao": "O item mistura análise sintática e interpretação; a leitura da banca se apoia na retomada no singular (“convicção que me acompanhou até hoje”).",
   "transcricao": null,
-  "conteudo": "Orações subordinadas substantivas predicativas completam o sentido de um verbo de ligação (\"ser\") e exercem a função de predicativo do sujeito. Mais de uma oração pode compor um mesmo predicativo, quando coordenadas entre si, e o conteúdo informativo pode ser único mesmo com duas orações. Para saber quantas ideias existem, verifique a relação de sentido entre elas, como consequência ou adição."
+  "conteudo": "No início do texto, “A primeira convicção política incutida em meu espírito foi que o município não tinha recursos, e que por esse motivo andava descalçado, ou devia o calçado; convicção que me acompanhou até hoje”. Aparecem duas orações iniciadas por “que”, ligadas ao verbo “foi” (predicativo do sujeito), unidas por “e”. Para analisar, identifique a função sintática de cada oração, a relação de sentido entre elas (a expressão “por esse motivo” é pista) e o fato de a oração seguinte retomar o termo “convicção” em singular e plural."
  },
  {
   "id": "CEB-ANT_TCDF_2011-TCDF11_001_01-16",
@@ -296,7 +296,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto com dados numéricos, é preciso ler com cuidado as porcentagens e as bases de comparação (PIB, população, renda). Comparar valores ao longo do tempo pede identificar qual indicador aumentou ou diminuiu e em quanto, por exemplo verificando se um percentual caiu a menos da metade do valor inicial, o que exige comparar valor final com a metade do inicial. Também se deve separar o que o texto afirma do que seria extrapolação."
+  "conteudo": "O texto, sobre o Bolsa Família, traz vários números: a queda da proporção de brasileiros com menos de 70 reais entre 2002 e 2012, os gastos como percentual do PIB no Brasil e nos Estados Unidos, o número de famílias atendidas e a fração da população beneficiada. Em questões de “depreende-se”, a resposta deve decorrer de cálculos e relações feitas com os dados do próprio texto. Confira em cada opção quais números estão sendo comparados (valores absolutos ou percentuais do PIB, população beneficiada ou população em pobreza) e a que o texto atribui a sustentabilidade do programa."
  },
  {
   "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-2",
@@ -309,7 +309,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Uma reescrita deve preservar correção gramatical (concordância, regência, crase, pontuação) e as informações e relações de sentido do texto. Alguns pontos: a crase não ocorre diante de palavras masculinas e de pronomes indefinidos; o sujeito composto leva o verbo ao plural; a mudança de expressões pode alterar o sentido (por exemplo, \"ao menor custo\" e \"de maneira mais eficiente\" não são equivalentes). Também é preciso manter dados e relações de causa, consequência e oposição."
+  "conteudo": "Em reescrita de trechos, avalia-se ao mesmo tempo a correção gramatical (concordância verbal e nominal, crase, regência, pontuação) e a fidelidade às informações do original. Aqui os trechos são: a queda da proporção de pessoas abaixo de 70 reais (2002 a 2012), o programa que reduz desigualdade e pobreza ao menor custo, a comparação de gastos em relação ao PIB com países europeus, a população beneficiada (“um quarto de toda a população”) e o gasto dos EUA em 2012. Examine cada opção, primeiro quanto ao sujeito e ao verbo, à crase e à preposição, e depois quanto ao que a nova redação passa a dizer."
  },
  {
   "id": "CEB-ANT_TCE_ES_13_ANALISTA-TCEES13_CB1_01-3",

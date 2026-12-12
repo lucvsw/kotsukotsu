@@ -10,7 +10,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Ao julgar uma conclusão sobre um texto, verifique se ela corresponde ao balanço que o próprio texto faz. Um texto pode reconhecer vantagens de um modelo e ainda apontar riscos e custos, sem afirmar que um lado prevalece sobre o outro. Comparações como 'mais vantagens que desvantagens' só são sustentadas se o texto fizer tal balanço."
+  "conteudo": "O último parágrafo do texto, depois de apresentar a flexibilidade como vantagem do modelo de plataformas, passa a tratar da vulnerabilidade da força de trabalho e dos custos sociais. A estrutura “se o modelo oferece vantagens [...], esse mesmo modelo suscita questões” é concessiva e equilibra os dois lados. Para julgar a conclusão do item, verifique se o texto estabelece algum balanço entre vantagens e desvantagens ou apenas reconhece ambas, separando inferência de extrapolação."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-3",
@@ -23,7 +23,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O travessão duplo isola um trecho intercalado, que pode ter função explicativa, causal, temporal, entre outras. Locuções como 'em função de', 'por causa de' e 'devido a' introduzem causa, enquanto 'apesar de' introduz concessão e 'a fim de', finalidade. Para classificar, identifique o conectivo do trecho e a relação que ele estabelece com a oração principal."
+  "conteudo": "No quarto período do primeiro parágrafo, o trecho entre travessões “em função do impacto disruptivo de tecnologias digitais na intermediação dessas relações” intercala uma informação dentro da sequência “contexto de crescente instabilidade macroeconômica, de desregulamentação das relações de trabalho”. A locução “em função de” pode expressar causa, finalidade ou dependência, conforme o contexto. Para avaliar o item, identifique a qual termo o trecho se liga e que relação de sentido estabelece com ele."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-4",
@@ -36,7 +36,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A função de um parágrafo pode ser descritiva, explicativa, argumentativa ou injuntiva, e é preciso distinguir descrever um fenômeno de incentivá-lo. Textos analíticos expõem características e consequências de um modelo sem recomendar sua adoção. Para julgar, procure no parágrafo verbos e expressões que revelem recomendação, valorização ou apenas constatação."
+  "conteudo": "O segundo parágrafo descreve o papel das plataformas: facilitam a articulação entre ofertantes e demandantes, tornam as transações mais eficientes e, por algoritmos, diminuem o tempo para encontrar trabalhadores. O terceiro parágrafo, em seguida, introduz com “No entanto” a vulnerabilidade do trabalhador. Ao julgar o item, diferencie texto descritivo ou analítico de texto que recomenda ou defende uma prática, observando se há no parágrafo marcas de avaliação favorável ou de incentivo."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-5",
@@ -49,7 +49,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A conjunção 'ou' pode ter valor de alternância (uma possibilidade ou outra), de exclusão ou de equivalência (retificação ou explicação, como em 'o professor, ou mestre'). Para saber se dois termos ligados por 'ou' são sinônimos, compare os significados dos dois: se designam ações ou conceitos distintos, o 'ou' liga possibilidades diferentes. Verifique ainda o contexto do período."
+  "conteudo": "No terceiro período do primeiro parágrafo, a expressão “suplementado ou substituído” descreve o que acontece com o “emprego padrão” diante do trabalho temporário “fora do padrão”. A conjunção “ou” pode indicar alternância, equivalência (reformulação) ou exclusão. Para avaliar o item, compare o significado dos dois verbos no contexto (acrescentar ou trocar) e decida se o “ou” liga termos de mesmo sentido ou apresenta possibilidades distintas."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-6",
@@ -62,7 +62,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A conjunção 'pois' pode ser explicativa (equivale a 'porque', vem depois de uma oração e é separada por vírgula) ou conclusiva (equivale a 'portanto', vem depois do verbo, entre vírgulas, na oração posterior). As orações explicativas justificam a afirmação anterior, e as conclusivas apresentam consequência. Para classificar, observe a posição do 'pois' e teste a substituição por 'porque' ou por 'portanto'."
+  "conteudo": "No primeiro período do terceiro parágrafo, o texto afirma que a força de trabalho se torna mais vulnerável e, introduzido por “pois”, aponta que as leis trabalhistas se baseiam em um antigo sistema “binário”. A conjunção “pois”, posposta à oração principal, pode ter valor explicativo (justifica a afirmação anterior) ou, em outra posição, conclusivo. Verifique a posição do “pois” e a relação lógica entre as duas orações para identificar o que cada uma representa."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-7",
@@ -75,7 +75,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Os travessões duplos isolam elementos intercalados, mas a pontuação que a estrutura da frase pede continua necessária. Quando um adjunto adverbial longo vem deslocado para o início do período, costuma ser separado do restante por vírgula, que marca o fim do adjunto. Para analisar, identifique onde começa e termina cada termo deslocado ou intercalado e quais sinais delimitam cada um."
+  "conteudo": "No quarto período do primeiro parágrafo, a expressão “em função do impacto disruptivo de tecnologias digitais...” está entre travessões, dentro de um adjunto adverbial longo (“Em um contexto de ... relações de trabalho”) que abre a frase antes de “verifica-se”. Há, portanto, dois usos de sinais: os travessões isolam o trecho intercalado, e a vírgula fica depois do segundo travessão. Para julgar a supressão, identifique o que a vírgula separa nesse ponto e se os travessões já cumprem essa função."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-8",
@@ -88,7 +88,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Adjunto adverbial é o termo que indica uma circunstância (modo, intensidade, tempo, lugar etc.) e pode modificar verbo, adjetivo ou outro advérbio. 'Mais' é advérbio de intensidade quando modifica adjetivo ou advérbio, e 'drasticamente' é advérbio de modo quando modifica o verbo. Para comparar a função de dois termos, identifique a palavra que cada um modifica e a circunstância que expressa."
+  "conteudo": "O item compara dois advérbios em orações diferentes: “drasticamente”, no terceiro período do primeiro parágrafo, e “mais”, no primeiro período do segundo parágrafo. Para classificar a função de um advérbio, identifique a palavra a que ele se liga (verbo, adjetivo, outro advérbio) e a circunstância que expressa (modo, intensidade, tempo, lugar). Com isso, verifique se ambos exercem a mesma função sintática nas orações em que se inserem."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-9",
@@ -101,7 +101,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A oração subordinada adjetiva pode ser restritiva (sem vírgula, delimita ou especifica o antecedente, só alguns do conjunto) ou explicativa (entre vírgulas, acrescenta uma característica a todo o conjunto designado). Para classificar, observe a pontuação e veja se a retirada da oração mudaria a identificação do antecedente. Se mudar, é restritiva; se apenas retirar um comentário, é explicativa."
+  "conteudo": "No último período do primeiro parágrafo, a oração “que conectam ofertantes e demandantes de trabalho” vem depois de “plataformas digitais” e separada por vírgula. As orações adjetivas se dividem em restritivas, que delimitam o conjunto a que o antecedente se refere, e explicativas, que acrescentam uma informação sobre ele. Para avaliar o item, observe a pontuação e o efeito da oração sobre o antecedente, isto é, se ela seleciona uma parte das plataformas ou caracteriza todas elas."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-10",
@@ -114,7 +114,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Para haver crase é preciso ter a preposição 'a' (exigida por um termo regente) e o artigo feminino 'a'. Em construções com 'como' em sentido de exemplificação, não há regência de preposição 'a', então o 'a' que segue é apenas artigo, e a crase não ocorre. Para julgar, procure o termo que exige a preposição e verifique se há de fato preposição e artigo juntos. A crase facultativa existe em casos específicos, como antes de pronomes possessivos femininos e nomes próprios femininos."
+  "conteudo": "No último período do texto, a construção “suscita questões relevantes como a distribuição desigual de oportunidades” tem o “a” antes de “distribuição”. A crase exige a fusão de uma preposição “a” com o artigo ou outro elemento iniciado por “a”, e o termo regente da construção deve pedir essa preposição. Para julgar o item, identifique a função de “como” nesse ponto, a presença ou a ausência de preposição antes da expressão e a natureza do “a”."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-11",
@@ -127,7 +127,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo concorda com o sujeito em número e pessoa. Quando o sujeito é um pronome relativo ('que'), a concordância se faz com o antecedente do pronome: o verbo flexiona de acordo com o termo retomado. Para analisar, identifique o sujeito da forma verbal, seu antecedente e o número deste último."
+  "conteudo": "No primeiro período do segundo parágrafo, “ofertantes e demandantes de trabalho que, de outra forma, poderiam ter dificuldades para interagir” traz o verbo “poderiam” em uma oração adjetiva introduzida por “que”. Nessas orações, o relativo “que” funciona como sujeito, e a concordância do verbo depende do antecedente a que ele se refere. Para avaliar o item, identifique o antecedente de “que”, seu número e a pessoa do verbo."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-12",
@@ -140,7 +140,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O pronome relativo 'o qual' (e flexões) retoma um termo antecedente e pode ser usado em lugar de 'que', principalmente depois de preposição ('segundo o qual'). Em geral, retoma o substantivo mais próximo que faça sentido, concordando em gênero e número. Para saber o que ele retoma, substitua o pronome por cada candidato possível e veja qual produz sentido na oração."
+  "conteudo": "No primeiro período do terceiro parágrafo, a locução “segundo o qual” introduz a explicação do que se diz de quem é empregado e de quem é contratado. Pronomes relativos retomam um termo antes citado, e “o qual” concorda em gênero e número com esse antecedente. Para avaliar o item, procure na oração anterior o termo que concorda com “o qual” e que faz sentido de acordo com o que é explicado depois dele."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-13",
@@ -153,7 +153,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na colocação pronominal pela norma-padrão, a próclise é obrigatória diante de palavras atrativas (negação, advérbios sem pausa, pronomes relativos e indefinidos, conjunções subordinativas). Fora esses casos, a ênclise é a regra, e não se inicia oração com pronome átono. Quando um adjunto adverbial deslocado vem seguido de vírgula, o pronome não é atraído pelo adjunto, porque há pausa. Para analisar, identifique se existe algum termo atrativo imediatamente antes do verbo e se há pausa."
+  "conteudo": "No quarto período do primeiro parágrafo, “verifica-se” aparece depois do longo adjunto adverbial iniciado por “Em um contexto de crescente instabilidade” e da vírgula que o encerra. A colocação do pronome átono segue regras da norma-padrão: certas palavras atraem o pronome para antes do verbo (próclise), e outras exigem a ênclise. Para julgar o item, observe se há palavra atrativa e qual é a posição da forma verbal na oração, e confirme como a norma trata verbo no início da oração ou depois de pausa."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-14",
@@ -166,7 +166,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de interpretação de textos institucionais, a conclusão deve ser coerente com as posições que o texto atribui a quem fala. Em um documento que reconhece riscos de uma tecnologia e declara valores como justiça, confiança e equidade, convém ver a relação entre a preocupação e o posicionamento adotado. Localize o trecho em que o texto trata das divisões e desigualdades e o que se afirma sobre a defesa desses valores."
+  "conteudo": "No terceiro parágrafo, a Conferência reconhece que a IA pode aprofundar as divisões e as desigualdades existentes e que “a justiça, a confiança e a equidade devem ser defendidas” para que ninguém seja deixado para trás. As duas orações aparecem no mesmo período, ligadas por “e” e pela finalidade (“para que”). O item pede uma conclusão sobre a posição da instituição. Verifique, nas orações em que se enunciam os valores, que relação o texto estabelece entre defender esses valores e o risco apontado, e se é isso que o item afirma."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-15",
@@ -179,7 +179,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Inferir é concluir com base em pistas do texto, e não acrescentar ideias. Modalizadores e adjetivos como 'inevitável' trazem uma ideia de necessidade que precisa ter respaldo no texto. Um documento que reconhece impactos positivos e negativos e prevê medidas de proteção pode ou não tratá-los como inevitáveis; avalie o que as medidas propostas pressupõem sobre a possibilidade de evitar efeitos."
+  "conteudo": "O primeiro parágrafo diz que a Conferência “reconhece” os impactos profundos e dinâmicos, positivos e negativos, da IA. O texto fala de impactos reconhecidos e depois de medidas de proteção contra implicações negativas. Reconhecer a existência de algo, defender medidas contra suas consequências e considerá-lo inevitável são atitudes diferentes. Ao julgar a inferência, verifique que verbo e que construções o texto usa e se elas permitem atribuir à Conferência a ideia de inevitabilidade."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-16",
@@ -192,7 +192,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em uma enumeração, expressões como 'entre outros', 'por exemplo' e 'como' indicam que os itens são exemplos e não um rol exaustivo ou hierarquizado. Dizer que alguns itens se destacam como principais exige que o texto lhes confira essa posição de relevância. Para julgar, leia a introdução da lista e verifique se há marcas de hierarquia."
+  "conteudo": "O segundo período do segundo parágrafo enumera, em lista, os aspectos sobre os quais a IA tem potencial impacto (dignidade humana, direitos humanos, igualdade de gênero, democracia, ecossistemas etc.), precedida de “entre outros aspectos”. A expressão que antecede uma enumeração indica se ela é exaustiva, exemplificativa ou hierarquizada. A habilidade é depreender do texto apenas o que a estrutura autoriza e verificar se há alguma marca de destaque ou prioridade."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-17",
@@ -205,7 +205,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A estrutura de um texto em parágrafos costuma ter funções distintas: contextualização, desenvolvimento de ideias, posicionamento, conclusão ou ato (como a aprovação de um documento). Afirmar que todos os parágrafos se estruturam com base em uma mesma ideia exige que cada um deles a desenvolva. Verifique a função de cada parágrafo do texto antes de julgar o item."
+  "conteudo": "O texto tem quatro parágrafos com funções diferentes: o primeiro reconhece os impactos da IA, o segundo trata dos benefícios e das questões éticas, o terceiro, das desigualdades e dos valores a defender, e o último anuncia a aprovação da Recomendação. Ao julgar uma afirmação que generaliza a estrutura de todos os parágrafos, verifique o assunto principal de cada um e se o mesmo eixo organiza todos."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-18",
@@ -218,7 +218,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Na reescrita de frases, a voz passiva sintética ('reconhecem-se as circunstâncias') pode ser convertida para a voz ativa com agente expresso, mantendo o sentido. É preciso conferir a concordância, a correção da pontuação, a equivalência dos conectivos (como 'e' e 'ademais', ambos aditivos) e se a troca preserva a coerência com o resto do texto. Para testar, transforme a nova frase de volta para a forma original."
+  "conteudo": "O segundo período do terceiro parágrafo, “Reconhecem-se as diferentes circunstâncias de diferentes países e respeita-se o desejo de algumas pessoas...”, usa a voz passiva sintética (verbo + “se”), em que o agente fica indeterminado. A reescrita proposta muda a voz, o conectivo, a escolha de alguns termos e a regência do substantivo “desejo”. Para avaliar o item, verifique a correção da concordância, o valor do conectivo novo em relação ao “e” original e se o sentido dos termos permanece o mesmo."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-19",
@@ -231,7 +231,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Expressões figuradas como 'ser deixado para trás' podem ser substituídas por palavras de sentido equivalente se o significado no contexto for preservado. 'Negligenciar' significa tratar com descuido, deixar de dar a atenção devida. Na substituição, é preciso verificar também a regência e a concordância, em especial quando o verbo está na voz passiva."
+  "conteudo": "No primeiro período do terceiro parágrafo, a expressão “deixados para trás” aparece em “para que nenhum país e nenhum indivíduo sejam deixados para trás”, na ideia de que ninguém seja excluído do acesso às tecnologias de IA e de seus benefícios. Para avaliar a troca por outro particípio, identifique o sentido figurado da expressão, a estrutura da voz passiva e a concordância com “nenhum país e nenhum indivíduo”, e compare com o significado do vocábulo proposto."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-20",
@@ -244,7 +244,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O ponto e vírgula separa itens de uma enumeração, sobretudo quando eles são longos ou já contêm vírgulas. Quando os itens não contêm vírgulas internas, a troca do ponto e vírgula pela vírgula mantém a correção gramatical, embora possa afetar a clareza. Para decidir, observe se os segmentos separados têm vírgulas internas, o que pode gerar ambiguidade."
+  "conteudo": "O segundo período do segundo parágrafo é uma longa enumeração de aspectos que sofrem impacto potencial das tecnologias de IA, em que os itens são separados por ponto e vírgula, e alguns têm vírgulas ou conjunções internas. O ponto e vírgula nas enumerações serve para organizar itens complexos, e a vírgula também separa elementos de uma série. Para julgar o item, considere se a troca deixa a estrutura gramatical intacta, mesmo que a leitura se torne menos clara."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-21",
@@ -257,7 +257,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A expressão 'mas também' costuma formar a correlação aditiva 'não só... mas também', em que 'mas' tem valor aditivo. Fora dessa correlação, a conjunção 'mas' é adversativa e opõe ideias, e 'também' reforça a adição. Para classificar, verifique se existe 'não só', 'não apenas' ou expressão equivalente na primeira parte do período e como as duas ideias se relacionam."
+  "conteudo": "No primeiro período do segundo parágrafo, “podem ser de grande utilidade [...] e podem beneficiar todos os países, mas também suscitam questões éticas fundamentais” combina benefícios e problemas. A expressão “mas também” é muitas vezes parte de “não só... mas também”, correlação aditiva. Sem o primeiro elemento, o valor das palavras muda. Avalie, nesse período, a relação entre as duas ideias e qual palavra é responsável por cada valor semântico."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-22",
@@ -270,7 +270,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo concorda com o sujeito, que pode ser um pronome relativo. Em 'distorções que podem incorporar', o 'que' pode ser sujeito ou objeto de cada verbo, e é preciso analisar a função do pronome em cada oração. Quando o verbo auxiliar e o principal têm sujeitos distintos de seus complementos, a concordância é do auxiliar com seu sujeito. Identifique o sujeito de cada forma verbal."
+  "conteudo": "No primeiro período do segundo parágrafo, o segmento “distorções que podem incorporar e exacerbar” tem o relativo “que” depois de “distorções”. O pronome relativo pode exercer a função de sujeito ou de objeto na oração adjetiva. Para decidir a concordância de “podem”, identifique o que as distorções fazem ou sofrem em relação a “incorporar e exacerbar”, qual é o sujeito dessas formas verbais no período e a que termo o verbo “podem” se refere."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-23",
@@ -283,7 +283,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A regência verbal define as preposições exigidas pelo verbo. 'Resultar' no sentido de ter como consequência pede 'em' ('resultar em'), e 'acarretar' é transitivo direto (acarretar algo). Ao trocar o verbo, mudam também a regência e a estrutura da frase, o que pode demandar outros ajustes. Verifique se, após a troca, a preposição 'em' continua exigida."
+  "conteudo": "No primeiro período do segundo parágrafo, “o que resultaria potencialmente em discriminação...” usa o verbo “resultar”, que exige a preposição “em” antes do complemento. A troca de um verbo por outro de sentido próximo depende da regência: verbos de significado semelhante podem pedir complementos diferentes. Para avaliar o item, compare a regência de “resultar” e a de “acarretar” e verifique se a frase continua correta após a troca, sem ajuste na estrutura."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-24",
@@ -296,7 +296,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Ainda', entre vírgulas, pode funcionar como marcador discursivo de adição e se refere ao ato de dizer ou reconhecer algo, ou modificar um verbo específico. A posição do termo na frase determina o que ele modifica e, portanto, o sentido. Ao deslocar o termo, verifique se continua a relação com a mesma parte do período ou se o foco do sentido mudou."
+  "conteudo": "No primeiro período do terceiro parágrafo, o termo “ainda”, entre vírgulas, vem depois de “A Conferência reconhece”, e liga este reconhecimento aos anteriores (primeiro e segundo parágrafos). O sentido de uma palavra de acréscimo depende do elemento sobre o qual ela incide, e a posição dentro da frase pode mudar esse elemento. Para julgar o deslocamento, identifique a que “ainda” se refere em cada posição e se o sentido original se mantém."
  },
  {
   "id": "CEB-BCB_24-959_BCB_CB1_01-25",
@@ -309,7 +309,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em um documento institucional, a estrutura costuma ser: considerações (justificativas), declarações e ato de aprovação. Argumentos são razões apresentadas para justificar uma tese ou decisão, e conectivos conclusivos como 'com base nas considerações' indicam que os trechos anteriores fundamentam o que vem depois. Para julgar, verifique como os parágrafos se relacionam com a decisão ao final."
+  "conteudo": "O texto é um preâmbulo de recomendação: os três primeiros parágrafos reúnem as considerações da Conferência sobre impactos, benefícios, riscos e valores, e o último diz que, “com base nas considerações acima, entre outras”, a UNESCO aprova a Recomendação. A expressão “com base em” faz a ligação lógica entre o que veio antes e a decisão. Ao avaliar o item, verifique a função que os parágrafos anteriores têm em relação ao parágrafo final, e a natureza do que é apresentado (argumentos, descrição, relato)."
  },
  {
   "id": "CEB-CAGEPA_24-992_CAGEPA_CG1_01-1",
@@ -322,6 +322,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de inferência sobre um texto, a alternativa deve decorrer das ideias do texto sem exagero, sem críticas que o texto não faz e sem generalizações. Observe como o texto avalia o tema central (no caso, a relação entre rios, água e cidades) e quais atores são responsabilizados. Evite escolher afirmações com quantificadores absolutos ('os maiores responsáveis', 'todos') sem respaldo textual."
+  "conteudo": "O texto abre com a extensão da rede hidrográfica e o volume de água do Brasil, destaca o papel dessa água na vida das pessoas e, no segundo parágrafo, descreve a relação ambígua do país com os rios: usados para crescer, mas poluídos e degradados. Uma inferência é o que se conclui a partir do que o texto diz, sem estar escrito literalmente. Para cada alternativa, verifique se ela se apoia nos argumentos do texto ou se acrescenta relações de causa, grau de responsabilidade ou inevitabilidade que o autor não estabelece."
  }
 ]

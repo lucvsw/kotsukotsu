@@ -10,7 +10,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Elementos de coesão referencial retomam termos já mencionados: pronomes relativos ('que'), pronomes indefinidos ('outras'), demonstrativos ('isso') e o conjunto de substantivos que remetem a um antecedente. Um termo que introduz uma informação nova, como o primeiro de uma enumeração, não retoma nada anterior. Para analisar, verifique para cada termo o antecedente a que remete."
+  "conteudo": "No período em análise, vários termos remetem a elementos já mencionados: 'outras' (a quê?), 'que' (1) (retoma o quê?), 'que' (2) (antecedente?) e 'isso' (resume o quê?). A coesão referencial se faz quando uma palavra retoma ou antecipa outro termo do texto. Já um substantivo que apenas inicia uma enumeração de exemplos introduz informação nova. A questão pede o elemento que não retoma nenhum termo: identifique, para cada um, o referente no trecho."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-15",
@@ -23,7 +23,7 @@
   "confianca": "media",
   "observacao": "'Ignorada' e 'previstas' são ambos particípios; a banca distinguiu-os pelo caráter avaliativo, não pela forma.",
   "transcricao": null,
-  "conteudo": "Adjetivos podem ser objetivos, quando apenas descrevem ou classificam algo que se pode verificar, e subjetivos, quando exprimem avaliação do enunciador ('justa', 'generosa', 'severa'). Particípios com valor adjetivo também podem ser objetivos ('previstas no estatuto') ou carregar valoração, a depender do contexto. Para distinguir, pergunte se o termo expressa opinião de quem fala ou apenas um dado."
+  "conteudo": "O primeiro parágrafo do texto 2 qualifica o ECA, as sanções e a forma como são aplicadas com vários adjetivos: 'justa', 'generosa', 'ignorada', 'severas', 'previstas'. Adjetivos podem exprimir avaliação subjetiva do enunciador (valor, mérito, defeito) ou apenas informar um dado verificável, sem juízo. A questão pede o que difere dos demais nesse aspecto, e para isso é preciso distinguir, em cada caso, se há julgamento do enunciador ou apenas atribuição objetiva, lembrando o contexto argumentativo do trecho."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-16",
@@ -36,7 +36,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A intensificação de adjetivos ocorre por advérbios de intensidade (muito, bem, extremamente), por sufixos (-íssimo), por comparativos e superlativos (mais, menos, tão) e por outros recursos. Advérbios de frequência (sempre, frequentemente) indicam com que regularidade algo ocorre, e não a intensidade da qualidade. Para decidir, identifique o adjetivo e o advérbio que o modifica, e a que ideia ele se liga."
+  "conteudo": "A intensificação de adjetivos se faz por advérbios de intensidade ('bem justa'), por advérbios em -mente que reforçam o grau ('largamente ignorada'), e por graus comparativo e superlativo ('menos severas', 'mais eficaz'). Já os advérbios de frequência, tempo ou modo modificam o verbo ou a circunstância sem alterar a intensidade da qualidade. Em cada frase, identifique o adjetivo ou particípio, a palavra que o acompanha e se ela quantifica a qualidade ou apenas situa a ação no tempo."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-17",
@@ -60,7 +60,7 @@
    ],
    "descricao_figura": "Infográfico com o título 'A melhor idade para a responsabilidade penal existe?' e o subtítulo 'Qual a idade da responsabilidade penal em alguns países.' Bandeiras e idades: Alemanha 18 anos; França 13 anos; Itália 14 anos; Polônia 13 anos; Reino Unido 8 anos; Escócia 10 anos; Rússia 14 anos; Ucrânia 10 anos."
   },
-  "conteudo": "Em questões sobre gráficos e infográficos, é preciso ler o título, a legenda, as unidades e os dados, e concluir apenas o que eles mostram. Dados que variam muito entre casos indicam falta de padrão, e dados que se repetem indicam consenso. Não se deve atribuir ao infográfico posição política, nem extrapolar informações ausentes, como juízos de valor ou causas."
+  "conteudo": "O gráfico (infográfico) apresentado tem como título uma pergunta sobre a melhor idade para a responsabilidade penal e traz idades de países diferentes. A leitura de gráficos exige extrair apenas o que os dados mostram: comparação entre valores, variação, ordem de grandeza e ausência ou presença de informações sobre outros assuntos. Analise cada alternativa e verifique se se apoia nos dados do gráfico (idades) ou se acrescenta opinião ou informação não apresentada (posição de países, segurança pública, ressocialização, comparação com o Brasil)."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-18",
@@ -73,7 +73,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A gradação é a organização de elementos em ordem crescente ou decrescente de intensidade, importância ou gravidade. Em uma enumeração de sanções, a ordem pode refletir o grau de rigor, da mais branda à mais severa. Para interpretar, analise o sentido de cada elemento e compare a gravidade de cada um com os outros, bem como com o termo que serve de referência (a internação, no caso)."
+  "conteudo": "O trecho enumera sanções do ECA 'menos severas' que a internação: 'a advertência, a prestação de serviços à comunidade e a liberdade assistida', e diz que se passa 'diretamente à privação de liberdade'. A questão cobra a leitura da organização interna do trecho: o critério de ordem da lista, a posição da internação em relação às outras sanções e a relação entre 'internação' e 'privação de liberdade'. Releia cada medida considerando seu rigor e verifique se elas formam gradação, em que direção, ou se são citadas sem critério."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-19",
@@ -86,7 +86,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em português, a posição de certos adjetivos em relação ao substantivo muda o sentido: anteposto, 'determinado' tem valor indefinido (certo, algum); posposto, significa definido, preciso, estabelecido. Outros adjetivos, como 'único', 'mesmo' e 'simples', também variam de sentido conforme a posição. Em outros pares, a troca de posição mantém o sentido. Para avaliar, analise cada par e a classe da palavra deslocada."
+  "conteudo": "A inversão da posição de adjetivo e substantivo pode alterar o sentido. Alguns adjetivos mudam de significado ou de classe conforme a posição: 'determinados' antes do substantivo pode funcionar como pronome indefinido, e depois como adjetivo, e 'único' pode indicar singularidade ou exclusividade. Nas expressões do enunciado, que vêm do texto 2, teste cada par invertido, verificando se o significado permanece ou se muda, e atenção também às inversões em nomes próprios, nos quais a ordem pode ser fixa."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-20",
@@ -99,7 +99,7 @@
   "confianca": "media",
   "observacao": "Do ponto de vista histórico, 'população' também tem o sufixo '-ção'; a banca considerou o valor semântico (ação x coletivo).",
   "transcricao": null,
-  "conteudo": "Formação de palavras: substantivos em '-ção' costumam derivar de verbos e nomear a ação (promover > promoção, proteger > proteção). Há também substantivos coletivos, que indicam conjunto de seres, e outros processos de formação (prefixação, composição, derivação regressiva). Para encontrar a palavra de formação distinta, verifique a origem e o processo de formação de cada uma."
+  "conteudo": "As palavras listadas terminam em '-ção', sufixo que forma, em geral, substantivos de ação a partir de verbos (verbo + sufixo = ato ou resultado). A questão pede a formação que se distingue das demais. Para cada palavra, procure o verbo correspondente de uso corrente em português e veja se o substantivo nomeia o processo expresso por ele, ou se tem origem em outro radical ou valor, como o de coletivo, ligado a um substantivo."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-21",
@@ -112,7 +112,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Sentido denotativo é o sentido literal, objetivo e dicionarizado da palavra. Sentido conotativo é o sentido figurado, que depende do contexto e traz valores subjetivos, como em metáforas (remédio para um problema social, por exemplo). Para classificar o uso de uma palavra, verifique se ela está sendo usada com seu significado básico ou transferido por analogia."
+  "conteudo": "No trecho 'a punição não é o único remédio para a violência cometida pelos jovens', o enunciador trata de formas de combater um problema social. A questão pede o termo empregado em sentido figurado, ou seja, com sentido diferente do literal ou dicionarizado primário. É preciso distinguir o sentido denotativo (literal, objetivo) do conotativo (figurado, associativo), perguntando, para cada termo, se ele conserva seu significado básico no contexto ou se está sendo usado por semelhança."
  },
  {
   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-50",

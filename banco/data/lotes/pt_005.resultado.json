@@ -28,7 +28,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de compreensão, verifique se a relação de causa e efeito indicada no item coincide com a do texto. Expressões como 'por conta de', 'em razão de' e 'devido a' marcam causa. A paráfrase em outras palavras é aceitável se mantiver os mesmos elementos e a mesma relação. Identifique no texto o motivo atribuído ao destaque do tema."
+  "conteudo": "No primeiro parágrafo, o conectivo 'por conta de' liga o destaque recente da cibersegurança no Brasil a dois fatores, a migração de dados para a nuvem e a interconexão de dispositivos. Em itens de compreensão, comparar o item com o trecho exige reconhecer a relação lógica que a expressão estabelece (causa, finalidade, oposição) e verificar se o item mantém essa relação com os mesmos elementos."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-2",
@@ -41,7 +41,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Termos como 'suficiente' e 'eliminar' indicam resultado absoluto. Para julgar se o texto os sustenta, procure o que ele diz sobre o alcance das medidas de prevenção e da existência de soluções únicas, bem como a analogia que usa para explicar o propósito do investimento. Verifique se o texto trata a prevenção como garantia total ou como redução de danos."
+  "conteudo": "O texto defende que a cibersegurança exige soluções personalizadas, sem 'bala de prata', e, no último parágrafo, compara o investimento a um seguro, cujo objetivo é minimizar danos. A habilidade é distinguir o que o texto afirma sobre a eficácia das medidas de prevenção do que o item atribui a elas, atentando para a força da afirmação (reduzir, minimizar, eliminar) e para a extensão do que é prometido."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-3",
@@ -54,7 +54,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018) disciplina o tratamento de dados pessoais por pessoas naturais e jurídicas, de direito público ou privado, e prevê princípios, direitos dos titulares, deveres de segurança, comunicação de incidentes e sanções. Em questões de interpretação, verifique o que o texto atribui à lei, pois o item deve refletir o que o texto afirma e não o conteúdo geral da lei."
+  "conteudo": "O quarto parágrafo traz a LGPD como marco no cenário de cibersegurança e usa a expressão 'ao estabelecer diretrizes'. Em questões de compreensão literal, a tarefa é localizar o trecho, identificar o sujeito da ação (a lei) e o que ela estabelece, e comparar com o conteúdo do item, atentando para o objeto das diretrizes mencionado."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-4",
@@ -67,7 +67,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A comparação é a figura em que se aproxima dois elementos por meio de conectivo comparativo, como 'como', 'tal qual' ou 'assim como', destacando o que têm em comum. Distingue-se da metáfora, que identifica um termo ao outro sem conectivo. Em análise de trechos, identifique os termos comparados, o conectivo e o ponto de semelhança."
+  "conteudo": "O último período do texto usa a estrutura 'deve ser entendido como um seguro de carro' e explica o ponto de contato com a expressão 'deve-se investir na prevenção'. Reconhecer uma comparação é identificar os dois termos aproximados, o conectivo que os une e o traço em comum que justifica a aproximação, distinguindo-a de outras figuras e relações semânticas."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-5",
@@ -80,7 +80,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Proliferação' é o ato de multiplicar-se com rapidez, de aumentar em número, designando um processo; 'grande quantidade' designa um estado (muitos). Sinônimos devem poder substituir um ao outro no contexto, sem alterar o sentido. Compare a ideia de processo de aumento com a de quantidade já existente."
+  "conteudo": "No terceiro período do primeiro parágrafo, 'proliferação' aparece em 'A proliferação de dispositivos conectados à Internet', como sujeito de 'aumentou consideravelmente a superfície de ataque'. Para decidir sobre sinonímia, considere a classe e o sentido da palavra: se nomeia processo ou estado e como a expressão proposta se comporta no mesmo contexto. Sinônimos exigem equivalência de sentido naquele uso."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-6",
@@ -93,7 +93,7 @@
   "confianca": "media",
   "observacao": "A leitura de gradação de complexidade é interpretativa; 'desde... até' marca primariamente a amplitude da série. O gabarito oficial a considerou correta.",
   "transcricao": null,
-  "conteudo": "A estrutura 'desde... até...' indica o intervalo ou limites de uma série, podendo ou não sugerir gradação. Em enumerações entre extremos, os elementos citados marcam o alcance do conjunto. Para julgar, considere os exemplos citados e se há entre eles uma relação de escala (simples e complexo, pequeno e grande) que o contexto permita reconhecer."
+  "conteudo": "O terceiro período do primeiro parágrafo enumera os dispositivos 'desde eletrodomésticos até equipamentos industriais'. A correlação 'desde... até...' marca os extremos de uma série e pode sugerir uma escala ou gradação entre eles. Avalie se a série apresentada e o sentido dos termos extremos permitem entender a ideia de crescimento de complexidade, e não apenas de abrangência."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-7",
@@ -106,7 +106,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O verbo 'expor' é transitivo direto e indireto: exige a preposição 'a' ('expor alguém a algo'). A crase exige a fusão da preposição com artigo feminino, portanto só ocorre diante de palavra feminina que admita artigo. Para decidir, verifique o gênero e o número do substantivo seguinte. Substantivos masculinos não admitem crase, e nesses casos o acento grave não é facultativo, é proibido."
+  "conteudo": "No segundo período do segundo parágrafo, 'expor empresas a riscos substanciais' contém a preposição 'a' exigida pela regência de 'expor' (expor algo a algo). A crase exige preposição e artigo feminino; portanto, é preciso analisar o gênero e o número da palavra que vem depois do 'a' e verificar se admite artigo, para só então classificar o acento como obrigatório, proibido ou facultativo."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-8",
@@ -119,7 +119,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Pois' pode ser conjunção explicativa (equivale a 'porque', liga uma oração que justifica a anterior) ou conclusiva (equivale a 'portanto', vem posposta ao verbo e entre vírgulas). 'Então', 'logo' e 'portanto' marcam conclusão. A troca de conectivos só preserva o sentido se a relação lógica for a mesma. Identifique se a oração com 'pois' justifica ou conclui."
+  "conteudo": "No segundo período do segundo parágrafo, 'pois' liga a oração 'Essa falta de consideração [...] pode expor empresas a riscos substanciais' à que a segue ('a falta de preparação [...] pode permitir que brechas sejam exploradas'). A conjunção 'pois' pode ser explicativa (posposta ao verbo ou à oração) ou conclusiva (entre vírgulas, dentro da oração). Verifique qual valor há aqui e se 'então' expressa o mesmo, considerando a ordem entre causa e consequência."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-9",
@@ -132,7 +132,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As aspas podem indicar citação, ironia, estrangeirismo, gíria, termo técnico ou expressão em sentido figurado. Em expressões metafóricas de uso corrente, como 'bala de prata', as aspas destacam que o sentido não é literal. Termo técnico é uma palavra com significado específico em uma área do saber. Analise o motivo do destaque no contexto e a explicação que o texto dá."
+  "conteudo": "No primeiro período do terceiro parágrafo, as aspas em 'bala de prata' são seguidas de 'ou seja, uma solução única para todas as falhas'. Aspas podem marcar termo técnico, citação, ironia, estrangeirismo ou expressão em sentido figurado. Para escolher entre esses usos, observe o tipo de expressão, o contexto em que aparece e a explicação que o próprio texto fornece logo depois."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-10",
@@ -145,7 +145,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Advérbios, em especial os de tempo, têm posição relativamente livre na oração, e a mudança de posição pode alterar a ênfase, mas nem sempre o sentido. Em reescritas, verifique se a nova posição mantém a concordância e a correção e se não cria ambiguidade. Ao mover o termo para o início, ajuste maiúsculas e minúsculas e confira se é necessária vírgula."
+  "conteudo": "No segundo período do último parágrafo, 'agora' é advérbio de tempo em 'Empresas são agora obrigadas a adotar medidas proativas'. A mobilidade de advérbios na frase depende do termo que modificam e da pontuação que o deslocamento exige. Avalie se, ao iniciar o período, 'agora' continua a se referir à mesma ideia de tempo, mantendo o sentido e sem criar problema de pontuação ou de ordem."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-11",
@@ -158,7 +158,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Ao julgar afirmações sobre tendências, verifique se o texto traz uma série de dados ou apenas uma comparação pontual. Uma variação entre dois anos não permite, por si só, concluir que algo ocorre ano após ano. A expressão 'a cada ano' exige uma sequência de dados no texto. Procure no texto os números e os períodos de comparação apresentados."
+  "conteudo": "O primeiro parágrafo informa que o número subiu de 76,8 para 77 anos na comparação com 2020, com base na Tábua Completa de Mortalidade de 2021. Em questões de depreender, o enunciado generaliza ou projeta o dado. É preciso verificar o recorte temporal do que o texto apresenta (quantos anos são comparados) e se as informações permitem afirmar uma tendência."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-12",
@@ -171,7 +171,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A expectativa de vida ao nascer, divulgada pelo IBGE na Tábua Completa de Mortalidade, é usada em políticas públicas e no cálculo do fator previdenciário, que considera idade, tempo de contribuição e expectativa de sobrevida do segurado. Em interpretação, compare o que o item diz com a lista de usos da informação que o texto apresenta, observando se o alcance do item (por exemplo, 'entre outros fatores') é compatível."
+  "conteudo": "O segundo parágrafo explica para que as informações sobre expectativa de vida são usadas: políticas públicas em geral e, como exemplo, o fator previdenciário no cálculo das aposentadorias do Regime Geral. Em itens de compreensão, note a expressão 'por exemplo' e como ela situa um caso dentro de um conjunto maior. A tarefa é confrontar o item com esse recorte, verificando o escopo e a relação entre a parte e o todo."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-13",
@@ -184,7 +184,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões sobre pesquisas, distinga o que a pesquisa mediu do que aconteceu na realidade. Quando uma metodologia deixa de incluir determinado fator, os resultados não refletem o efeito desse fator, mas isso não significa que ele não exista. Confira o que o texto diz sobre os dados incluídos e excluídos no levantamento."
+  "conteudo": "O segundo parágrafo explica que as mortes decorrentes da covid-19 não foram incluídas no levantamento de 2020 e que a divulgação seguiu a metodologia anterior 'sem o impacto da pandemia'. A habilidade é distinguir o que o dado mede (e o que ele deixa de incluir) do efeito real do fenômeno sobre a população, sem converter a exclusão metodológica em conclusão sobre os fatos."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-14",
@@ -197,7 +197,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de interpretação, a causa de um fato precisa estar indicada no texto. Informar que determinados dados não foram incluídos em uma divulgação e serão incorporados depois é diferente de afirmar que a publicação foi atrasada. Compare o que o item atribui como causa e consequência com o que o texto efetivamente diz sobre prazos, inclusões e datas."
+  "conteudo": "No segundo parágrafo, o texto trata da divulgação dos números de 2020 e do momento em que as mortes por covid-19 deverão ser incorporadas (2023, referente a 2022). A questão pede verificar se o texto menciona a data de publicação da Tábua de 2020, uma relação de causa entre a pandemia e o prazo, ou apenas a metodologia adotada. Itens do tipo 'de acordo com o texto' só aceitam informação que nele conste ou dele decorra."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-15",
@@ -210,7 +210,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Oração reduzida de particípio entre vírgulas tem valor explicativo e acrescenta informação sobre o termo anterior; sem vírgulas, ela passa a restringir o termo. A supressão das vírgulas não torna o período incorreto, mas muda a relação sintática e semântica. Para avaliar, verifique se a frase continua gramatical e como o sentido do termo antecedente se altera."
+  "conteudo": "No segundo período do primeiro parágrafo, 'Os dados, publicados no Diário Oficial da União, mostram...' tem oração reduzida de particípio entre vírgulas. Vírgulas isolam termos explicativos, e sua retirada pode transformar a oração em restritiva, alterando a nuance sem necessariamente gerar erro. Avalie se, sem as vírgulas, a frase continua gramatical e estruturalmente coerente, separando correção gramatical de variação de sentido."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-16",
@@ -223,7 +223,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Sobre' é preposição que indica assunto ('a respeito de'), posição superior ou tema. 'Sob' indica posição inferior, subordinação ou condição ('debaixo de'). São parônimos, e a troca altera o sentido, podendo comprometer a coerência. Para analisar, teste a frase com cada preposição e veja se o resultado faz sentido."
+  "conteudo": "No primeiro período do segundo parágrafo, 'sobre' introduz o assunto das informações ('as informações sobre a expectativa de vida'). 'Sobre' e 'sob' são preposições distintas, com sentidos diferentes (assunto ou posição superior, de um lado; posição inferior ou subordinação, de outro). Verifique que relação o contexto exige entre 'informações' e 'expectativa de vida' e se a troca preserva a regência e a lógica da frase."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-17",
@@ -236,7 +236,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As orações subordinadas substantivas completam o sentido de um verbo, funcionando como objeto direto, sujeito, predicativo, entre outras funções; são introduzidas por conjunção integrante ('que' ou 'se'). As adverbiais, por sua vez, expressam circunstâncias (causa, tempo, finalidade etc.) e são introduzidas por conjunções adverbiais. Para classificar a oração iniciada por 'que', pergunte ao verbo da oração principal 'o quê?'."
+  "conteudo": "O terceiro período do segundo parágrafo tem a oração 'o IBGE informou' seguida de duas orações iniciadas por 'que'. Para classificar a função dessas orações, pergunte o que o verbo exige e qual é a relação com ele: complemento verbal (substantiva) ou circunstância (adverbial, como causa). A conjunção 'que' também pode introduzir orações com valores diversos, e o teste de substituição por 'isso' ajuda a identificar o complemento."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-18",
@@ -249,7 +249,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O advérbio de intensidade modifica verbo, adjetivo ou outro advérbio, indicando grau ('muito', 'bastante', 'bem', 'mais', 'menos'). Em linguagem informal, 'bem' pode funcionar com valor de 'muito' antes de adjetivos. Para classificar, identifique a palavra modificada e o efeito do termo sobre o seu sentido."
+  "conteudo": "No primeiro período do último parágrafo, 'É bem provável que...', a palavra 'bem' está junto ao adjetivo 'provável'. 'Bem' pode ser advérbio de modo, substantivo ou intensificador, conforme o termo a que se liga. Para identificar o valor, observe a classe da palavra modificada e verifique se 'bem' graduou ou intensificou a qualidade expressa por ela."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-19",
@@ -262,7 +262,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O registro formal da língua evita construções típicas da oralidade, como 'a gente' no lugar de 'nós' e o futuro perifrástico ('vai ter'), preferindo o futuro simples e estruturas como a voz passiva. Para comparar o grau de formalidade de duas formulações, observe a escolha vocabular, a conjugação e a estrutura sintática."
+  "conteudo": "No último período do texto, a fala da demógrafa traz 'a gente vai ter', expressão típica da língua falada, entre aspas por ser citação direta. Registro formal e informal diferem no uso de pronomes, tempos verbais e voz. Avalie se a forma 'será divulgada' pertence a um registro mais cuidado e que ajustes de sujeito e voz seria preciso considerar ao comparar as duas formas."
  },
  {
   "id": "CEB-DATAPREV_23-893_DATAPREV_CG1_01-20",
@@ -275,7 +275,7 @@
   "confianca": "media",
   "observacao": "Alguns gramáticos aceitam 'é necessário' com sujeito sem determinante mesmo no plural; o gabarito oficial considerou a reescrita incorreta.",
   "transcricao": null,
-  "conteudo": "Quando o verbo 'ser' acompanha predicativo como 'necessário', a concordância depende da natureza do sujeito: com sujeito determinado por artigo ou outro determinante (os dados, estes dados), o verbo e o predicativo vão ao plural; o predicativo invariável aparece quando o sujeito é substantivo sem determinante. Para analisar, localize o sujeito e verifique se ele vem determinado."
+  "conteudo": "No último parágrafo, o trecho 'para as unidades da Federação, são necessários os dados do Ministério da Saúde' traz o verbo 'ser' com predicativo e sujeito posposto. Em 'ser necessário', a concordância do predicativo e do verbo depende de o sujeito ser determinado ou indeterminado, singular ou plural. Na reescrita, identifique o sujeito (o que é necessário), observe se há determinante que o especifique e confira a concordância resultante."
  },
  {
   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-1",
@@ -288,7 +288,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em questões de interpretação, compare a frequência ou a intensidade só quando o texto fizer isso expressamente. Uma enumeração de possíveis culpados indica o que as pessoas buscam atribuir, mas não define qual é o mais frequente. Verifique se o item introduz uma comparação inexistente no texto."
+  "conteudo": "No segundo parágrafo, o texto enumera três instâncias a que se pode atribuir a culpa (Deus, a natureza, o destino) e depois comenta especificamente o 'destino'. Em itens de compreensão, é preciso diferenciar uma enumeração de uma comparação de frequência ou de importância entre os elementos. Verifique o que o trecho diz sobre cada um deles e o que o período seguinte afirma apenas sobre um deles."
  },
  {
   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-2",
@@ -301,7 +301,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A tese do texto é o ponto de vista que o autor defende, e costuma ser desenvolvida em contraposição a uma ideia comum. Aqui, o autor distingue as forças da natureza, que são indiferentes à sociedade, dos efeitos que elas produzem, que dependem da organização social. Para julgar o item, identifique a quem o texto atribui a responsabilidade pelas consequências de um desastre."
+  "conteudo": "O primeiro parágrafo contrapõe a indiferença das forças da natureza ao papel das estruturas sociais na definição de consequências, e o segundo comenta o 'destino' como expressão que encobre algo. A habilidade é reunir esses dois movimentos do argumento e verificar a quem o texto atribui a responsabilidade pelos efeitos dos desastres, distinguindo o fenômeno natural em si de suas consequências."
  },
  {
   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-3",
@@ -314,7 +314,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A função de um parágrafo deve ser identificada pelo que ele efetivamente desenvolve. Quando o texto cita um evento como exemplo, não está necessariamente fazendo narrativa desse evento, nem situando-o em um período específico. Verifique o foco do parágrafo (a desigualdade, o isolamento, o início da pandemia) e se há marcas temporais."
+  "conteudo": "O terceiro parágrafo parte da afirmação de que o vírus atinge o 'planeta' e a 'humanidade' para mostrar quem esses termos abrangem. O item descreve um momento da pandemia e uma atitude da população. Avalie se o parágrafo trata de cronologia e de convicções coletivas ou de outro assunto, observando o que o texto efetivamente menciona, como e para quê."
  },
  {
   "id": "CEB-DPDF_20_ANALISTA-548_DPDF_CB1_01-4",
@@ -327,6 +327,6 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em um texto dissertativo, exemplos servem para sustentar a tese do autor. Para saber se eles confirmam a tese como o item descreve, identifique primeiro a tese central e depois o que os exemplos mostram. Atente ao fato de que o item pode reformular a tese de modo diferente do texto, por exemplo atribuindo-lhe a ideia de surgimento ou de ampliação de contrastes."
+  "conteudo": "A tese do texto está em seus parágrafos iniciais: as estruturas sociais determinam as consequências, o sofrimento e quem morre mais. O terceiro parágrafo apresenta contrastes entre grupos (quem pode se isolar, quem já passava fome) com função argumentativa. Ao avaliar se os exemplos confirmam a tese, é preciso verificar também a relação temporal e causal entre pandemia e desigualdade que o texto estabelece."
  }
 ]

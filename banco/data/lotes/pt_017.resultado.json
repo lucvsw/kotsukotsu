@@ -54,7 +54,7 @@
   "confianca": "alta",
   "observacao": "O texto-base T4 está incompleto: falta o cabeçalho da portaria (epígrafe e preâmbulo); o nome e o cargo da signatária ficaram no campo 'comando'. Isso não impede julgar os itens.",
   "transcricao": null,
-  "conteudo": "O Manual de Redação da Presidência da República (MRPR) indica que a redação oficial deve seguir a norma padrão da língua, com impessoalidade, clareza, concisão e formalidade. Ele não prevê 'padrão oficial de linguagem' à parte e trata o jargão burocrático, o excesso de formalismo e as expressões rebuscadas como vícios a evitar."
+  "conteudo": "A portaria da questão, hipotética, atribui função de confiança a uma servidora, cita a lei que a fundamenta e é assinada pela Procuradora-Geral de Contas. O Manual de Redação da Presidência da República trata da linguagem dos atos e comunicações oficiais, tema ligado à impessoalidade, ao uso da norma padrão, à clareza e à concisão, e lista vícios a evitar, como o jargão burocrático. A habilidade é relacionar o que o MRPR diz sobre 'padrão oficial de linguagem' e sobre o jargão com a linguagem usada nessa portaria."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-2",
@@ -67,7 +67,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Segundo o Manual de Redação da Presidência da República, a portaria é o instrumento pelo qual ministros ou outras autoridades expedem instruções sobre a organização e o funcionamento dos serviços e praticam outros atos de sua competência, como os relativos a pessoal. É ato administrativo de caráter interno, com numeração e data próprias."
+  "conteudo": "O MRPR descreve a portaria como o ato pelo qual autoridades de diversos níveis expedem instruções sobre a organização e o funcionamento de serviço e praticam outros atos de sua competência. A portaria apresentada trata de uma atribuição de função de confiança a uma servidora, com fundamento em lei complementar e efeitos a partir de data indicada. A habilidade é comparar o conceito do manual com o tipo de assunto a que esse documento se destina."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-3",
@@ -80,7 +80,7 @@
   "confianca": "alta",
   "observacao": "A dispensa de ementa em atos de pessoal segue o entendimento do gabarito oficial; não foi possível conferir a redação exata do MRPR sobre esse ponto.",
   "transcricao": null,
-  "conteudo": "Pelo MRPR, a ementa é o resumo, em poucas linhas, do assunto do ato, e é obrigatória nos atos normativos. Os atos de pessoal, como nomeação, designação e dispensa, não a levam, mas atos de alcance mais amplo exigem ementa. É importante conhecer a estrutura de cada ato e a natureza do assunto."
+  "conteudo": "A ementa é o resumo do conteúdo do ato, usado para facilitar sua identificação, e o MRPR trata de sua presença em atos normativos. A portaria do texto começa direto com o verbo 'ATRIBUIR', seguido do nome da servidora, da matrícula, da função e do fundamento legal, sem resumo no cabeçalho. É preciso verificar, no manual, em que tipos de ato a ementa é prevista ou dispensada, e se o assunto desta portaria (pessoal) entra em uma dessas categorias."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-4",
@@ -93,7 +93,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Fecho é a frase de cortesia que encerra comunicações oficiais dirigidas a destinatário, como o ofício ('Atenciosamente' ou 'Respeitosamente'). Atos normativos como a portaria seguem estrutura própria: epígrafe, ementa quando houver, preâmbulo, texto, local, data e assinatura. Veja no MRPR a estrutura de cada tipo de documento."
+  "conteudo": "O fecho é a fórmula de cortesia que encerra as comunicações oficiais dirigidas a um destinatário, como o ofício, o aviso e o memorando, e varia conforme a relação entre remetente e destinatário. A portaria, por outro lado, é um ato que a autoridade expede, sem destinatário no sentido de uma comunicação. O texto traz local, data e assinatura com cargo logo após o dispositivo. A habilidade é saber a estrutura da portaria no MRPR e se a regra citada no item existe no manual."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-5",
@@ -106,7 +106,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O MRPR dispõe que a data nos documentos oficiais é escrita com o dia do mês em numeral cardinal, sem zero à esquerda, exceto o primeiro dia, que se escreve com o ordinal (1º). O mês é indicado por extenso e com inicial minúscula, e o ano, por numeral sem ponto. Há regras próprias para cada elemento da data."
+  "conteudo": "A portaria traz a data de expedição na forma 'Florianópolis, 1º de setembro de 2022'. O MRPR trata da forma de escrever a data nos documentos oficiais: local, dia, mês por extenso e ano, sem zero à esquerda no dia, com uma regra específica para o primeiro dia do mês. É preciso verificar o que o manual diz sobre numeral ordinal e cardinal nessa posição e sobre o zero à esquerda, e comparar com a alternativa '01' mencionada."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-6",
@@ -119,7 +119,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Polissemia é a propriedade de uma palavra ter vários sentidos. Em interpretação de texto, relações de causa e consequência devem ser extraídas do que o texto estabelece: um mesmo fato pode ser causa de outro sem que ambos tenham a mesma origem. Identifique no texto a relação entre incerteza conceitual e polissemia da palavra 'corrupção'."
+  "conteudo": "No primeiro parágrafo, o autor explica a origem latina de 'corrupção' e, na sequência, afirma que ela é um termo polissêmico e que sua história conceitual é incerta. O período une as duas ideias por meio de uma oração iniciada por 'Por ela ser', que expressa uma relação lógica entre elas. A habilidade é identificar essa relação (causa, consequência ou causas comuns) e ver se o item mantém a ordem e o vínculo estabelecidos pelo texto."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-7",
@@ -132,7 +132,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, relações entre a base de uma abordagem e sua validade devem ser retiradas do texto. A moral é atributo individual, subjetivo e culturalmente situado, e uma abordagem que depende de juízos morais enfrenta dificuldade de ser tratada como científica. Compare o que o texto diz sobre a abordagem moralista e seus fundamentos."
+  "conteudo": "No primeiro parágrafo, depois de dizer que é usual tratar a corrupção por uma perspectiva moralista, o texto introduz o período seguinte com 'Contudo' e faz uma avaliação científica dessa abordagem, acompanhada de uma justificativa iniciada por 'já que'. É preciso localizar o que o autor afirma sobre a validade científica da abordagem moralista e o motivo apresentado, e comparar com a relação de causa que o item estabelece."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-8",
@@ -145,7 +145,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Ao classificar tipos de corrupção (grande, burocrática, legislativa), o texto distingue quem participa da troca corrupta, o que não equivale a dizer quem toma a iniciativa ou facilita a transação. Em questões de interpretação, convém separar o que o texto diz do que se pode acrescentar por suposição."
+  "conteudo": "O segundo parágrafo apresenta três tipos de corrupção que envolvem agentes públicos (grande, burocrática e legislativa), distinguidos 'em relação a quem participa da troca corrupta'. Cada tipo é descrito em uma frase: atos da elite política, atos da burocracia, compra de votos de legisladores. Depreender é concluir com base no que o texto sustenta; por isso, é preciso verificar o que o parágrafo diz sobre quem inicia as trocas e sobre o papel dos agentes nas transações, e se essas informações constam do texto ou foram acrescentadas."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-9",
@@ -158,7 +158,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, é importante diferenciar ilegalidade de indesejabilidade social. Na abordagem do texto, a corrupção é tratada como troca em que a sociedade perde ('soma zero'), e nem toda corrupção é necessariamente ilegal. Verifique como o autor articula esses dois aspectos na conclusão."
+  "conteudo": "No último parágrafo, o autor conclui que a corrupção tem natureza essencialmente econômica e a define como 'uma troca socialmente indesejada'. Em seguida, usa 'apesar de' para fazer uma ressalva sobre a legalidade de seus tipos e termina caracterizando-a como jogo de soma zero entre a sociedade e os participantes. O item exige acompanhar a relação entre concessão (legalidade) e conclusão (natureza da troca) e ver a que tipos de corrupção cada afirmação se aplica."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-10",
@@ -171,7 +171,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Juízo de valor é a avaliação positiva ou negativa de algo, expressa por termos valorativos. Constatar que uma abordagem é comum ou usual é diferente de julgá-la. Em interpretação, localize no período a marca de avaliação (adjetivos, advérbios, conectivos) e confira se o autor apenas descreve ou se também aprecia."
+  "conteudo": "O terceiro período do primeiro parágrafo diz que é usual tratar a corrupção por uma perspectiva moralista, como resultado da falta de caráter dos indivíduos. O período seguinte começa com 'Contudo', conectivo adversativo, e faz uma avaliação dessa abordagem. A habilidade é distinguir o que o período constata (frequência de uso, descrição) do que ele avalia, e saber em que ponto do parágrafo o autor se posiciona."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-11",
@@ -184,7 +184,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em interpretação de texto, o tema e o alcance de um conceito devem ser extraídos do que o autor afirma: se ele delimita o fenômeno a um âmbito (como o poder público) ou o apresenta em ambientes variados, e qual natureza lhe atribui (política, moral, econômica). Observe os trechos que qualificam a corrupção e onde ela ocorre."
+  "conteudo": "O segundo parágrafo diz onde a corrupção se manifesta, e o terceiro parágrafo conclui a respeito de sua natureza. O texto menciona ambientes públicos e privados, trocas entre agentes e, ao final, a caracteriza como uma troca socialmente indesejada, de natureza econômica. Para julgar o item, é preciso reunir o que o texto diz sobre o âmbito da corrupção e sobre sua natureza, e comparar com a ideia de tema político restrito ao poder público."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-12",
@@ -197,7 +197,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Sujeito é o termo com o qual o verbo concorda e que, na voz ativa, pratica a ação. Em orações com verbo de ligação (ser, estar), o sujeito pode vir posposto, e o adjetivo que o qualifica é predicativo do sujeito. Para identificar a função, reordene o período na ordem direta (sujeito, verbo, complementos)."
+  "conteudo": "O terceiro período do primeiro parágrafo é 'É usual o tratamento da corrupção sob uma perspectiva moralista, como algo resultante da falta de caráter dos indivíduos'. Está na ordem inversa: o verbo 'ser' aparece antes do termo de que se fala. Para identificar o sujeito, convém reordenar a frase, perguntar 'o que é usual?' e verificar com quem o verbo concorda. Também é preciso distinguir o papel de 'usual' e do termo entre 'É' e a vírgula."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-13",
@@ -210,7 +210,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Nas locuções verbais com verbo auxiliar e infinitivo, o pronome oblíquo átono pode, em regra, ficar enclítico ao auxiliar (pode-se dar) ou ao verbo principal (pode dar-se), desde que não haja palavra que atraia o pronome (palavra negativa, pronome relativo, certos advérbios), caso em que ocorre próclise."
+  "conteudo": "Em 'pode-se dar', o verbo auxiliar 'pode' é seguido do infinitivo 'dar', e o pronome 'se' está ligado ao auxiliar por hífen. A colocação pronominal em locuções verbais com infinitivo depende de haver ou não fator de próclise (palavra negativa, advérbio, pronome relativo etc.), e de haver ou não possibilidade de ligar o pronome ao verbo principal. Para julgar o item, é preciso verificar o que antecede o verbo no período e como ficaria 'pode dar-se'."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-14",
@@ -223,7 +223,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "As vírgulas podem isolar orações intercaladas ou deslocadas, e é preciso classificar a oração para saber o motivo: oração explicativa, adjetiva restritiva, adverbial concessiva. A oração iniciada por 'apesar de' tem valor de concessão, isto é, exprime um fato contrário à expectativa, mas que não impede o da oração principal."
+  "conteudo": "No último parágrafo, 'apesar de não se configurar necessariamente como ilegal em todos os seus tipos' está entre vírgulas, dentro do período 'Com isso, queremos dizer que, [...], ela se configura como um jogo de soma zero'. A oração começa com 'apesar de', locução que expressa concessão, e está em forma reduzida de infinitivo. Para julgar a pontuação, é preciso identificar o valor semântico da oração e a razão sintática do uso das vírgulas (intercalação, deslocamento, explicação)."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-15",
@@ -236,7 +236,7 @@
   "confianca": "media",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em orações adjetivas, o verbo concorda com o antecedente do pronome relativo 'que', que é, em regra, o substantivo imediatamente anterior. O modo subjuntivo é exigido em orações adjetivas que exprimem finalidade, possibilidade ou hipótese. Para avaliar a troca de flexão, identifique o antecedente de 'que' e o sentido da oração."
+  "conteudo": "No segundo parágrafo, 'A primeira normalmente se refere a atos da elite política que cria políticas econômicas que a beneficiem' contém dois 'que' e dois verbos (cria, beneficiem). A concordância do verbo da oração relativa depende do antecedente do pronome, e o pronome 'a' em 'a beneficiem' retoma outra expressão do trecho. É preciso identificar o antecedente de cada 'que', ver com que termo cada verbo concorda e avaliar como a mudança para o singular afetaria a correção e o sentido."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-16",
@@ -249,7 +249,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O presente do indicativo é usado para fatos atuais, verdades gerais e afirmações que o autor apresenta como certas. Hipóteses, conjecturas e estimativas são geralmente expressas pelo futuro do pretérito, pelo subjuntivo ou por advérbios de dúvida (talvez, possivelmente). Observe os verbos e os advérbios do trecho antes de classificar a intenção."
+  "conteudo": "O último período do texto diz que 'queremos dizer que, apesar de [...], ela se configura como um jogo de soma zero'. A escolha do tempo e do modo verbal indica a atitude do enunciador diante do que diz: certeza e conclusão, de um lado, possibilidade e suposição, de outro. O presente do indicativo costuma marcar fatos e afirmações dadas como certas; hipóteses, conjecturas e estimativas aparecem em outros modos e tempos. A habilidade é relacionar a forma verbal ao efeito de sentido no contexto."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-17",
@@ -262,7 +262,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Em reescrita, é preciso conferir crase (preposição + artigo ou pronome 'aquele'), concordância verbal (com sujeito posposto) e voz verbal. 'Relativamente a' exige a preposição 'a'; diante de 'aqueles' ela se funde formando 'àqueles'. A voz passiva sintética (verbo + se) equivale à analítica (ser + particípio) e mantém o sentido."
+  "conteudo": "A reescrita do item muda a estrutura do trecho do segundo parágrafo: troca a locução 'Em relação a' por um advérbio, 'a quem' por 'àqueles que', 'há participação de agentes públicos' por 'participam agentes públicos' e a voz passiva sintética por analítica. Para julgar, é preciso verificar cada mudança quanto à regência e ao emprego de crase, à concordância do verbo com o sujeito posposto, à equivalência entre as vozes verbais e à manutenção do sentido original."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-18",
@@ -275,7 +275,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "Polissemia é a propriedade de uma palavra ter vários significados (do grego poly, 'muitos', e sema, 'sinal, significado'). O adjetivo polissêmico qualifica o termo com essa propriedade. Distingue-se de sinonímia (palavras diferentes com sentido semelhante) e de homonímia (mesma forma, sentidos sem relação)."
+  "conteudo": "No primeiro parágrafo, 'polissêmico' qualifica o termo 'corrupção' e funciona como justificativa para a incerteza de sua história conceitual. A palavra é formada por elementos gregos (poli-, 'muitos', e sema, 'significado'), e conhecer a estrutura ajuda a determinar o conceito. A tarefa é verificar o que o termo expressa e como ele se relaciona com o que o texto afirma sobre 'corrupção'."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-19",
@@ -288,7 +288,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "'Contudo' é conjunção coordenativa adversativa e não altera a estrutura do período. 'Conquanto' é subordinativa concessiva (= embora), exige o verbo no subjuntivo e liga uma oração subordinada a uma principal. Ao trocar conjunções de classes diferentes, é preciso conferir se a estrutura sintática e o modo verbal continuam adequados."
+  "conteudo": "No último período do primeiro parágrafo, 'Contudo' abre um período que contrapõe a ideia anterior (o tratamento moralista é usual) à avaliação da validade científica. 'Conquanto' também é conectivo, mas de classe e valor diferentes: pertence a outro grupo de conjunções e exige determinado modo verbal e uma oração principal. Para julgar a troca, é preciso comparar a classe de cada conjunção, o modo do verbo 'apresenta' e a estrutura do período resultante, e ver se a relação entre os dois períodos se mantém."
  },
  {
   "id": "CEB-MPC_SC_22_SERVIDOR-727_MPC_SC_SERVIDOR_CB1_01-20",
@@ -301,7 +301,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "A partícula 'se' pode ser pronome apassivador, junto de verbo transitivo direto, com sujeito paciente e concordância com ele; ou índice de indeterminação do sujeito, junto de verbo intransitivo, transitivo indireto ou de ligação, com verbo na 3ª pessoa do singular. Para classificar, veja a transitividade do verbo e a concordância."
+  "conteudo": "No segundo parágrafo, 'distinguem-se três tipos de corrupção' é construção em que o verbo vem seguido de 'se' e de um termo plural. O sentido de 'se' depende da transitividade do verbo e da concordância: com verbo transitivo direto, o 'se' pode ser partícula apassivadora (concorda com o sujeito paciente) ou índice de indeterminação do sujeito (com verbo transitivo indireto, intransitivo ou de ligação, no singular). É preciso identificar o tipo de verbo e com que termo ele concorda."
  },
  {
   "id": "CEB-PETROBRAS_21_NS-658_PETROBRAS_008_01-98",
