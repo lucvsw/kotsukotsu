@@ -1,0 +1,355 @@
+{
+ "lote": "fmt_033",
+ "grupos": [
+  {
+   "grupo": "g0",
+   "caderno": "conder_2013_ns_economista_tipo_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Tecnologia\n\nPara começar, ele nos olha na cara. Não é como a máquina de escrever, que a gente olha de cima, com superioridade. Com ele é olho no olho ou tela no olho. Ele nos desafia. Parece estar dizendo: vamos lá, seu desprezível pré‐eletrônico, mostre o que você sabe fazer. A máquina de escrever faz tudo que você manda, mesmo que seja a tapa. Com o computador é diferente. Você faz tudo que ele manda. Ou precisa fazer tudo ao modo dele, senão ele não aceita. Simplesmente ignora você. Mas se apenas ignorasse ainda seria suportável. Ele responde. Repreende. Corrige. Uma tela vazia, muda, nenhuma reação aos nossos comandos digitais, tudo bem. Quer dizer, você se sente como aquele cara que cantou a secretária eletrônica. É um vexame privado. Mas quando você o manda fazer alguma coisa, mas manda errado, ele diz “Errado”. Não diz “Burro”, mas está implícito. É pior, muito pior. Às vezes, quando a gente erra, ele faz “bip”. Assim, para todo mundo ouvir. Comecei a usar o computador na redação do jornal e volta e meia errava. E lá vinha ele: “Bip!” “Olha aqui, pessoal: ele errou.” “O burro errou!”\n\nOutra coisa: ele é mais inteligente que você. Sabe muito mais coisa e não tem nenhum pudor em dizer que sabe. Esse negócio de que qualquer máquina só é tão inteligente quanto quem a usa não vale com ele. Está subentendido, nas suas relações com o computador, que você jamais aproveitará metade das coisas que ele tem para oferecer. Que ele só desenvolverá todo o seu potencial quando outro igual a ele o estiver programando. A máquina de escrever podia ter recursos que você nunca usaria, mas não tinha a mesma empáfia, o mesmo ar de quem só aguentava os humanos por falta de coisa melhor, no momento. E a máquina, mesmo nos seus instantes de maior impaciência conosco, jamais faria “bip” em público.\n\nDito isto, é preciso dizer também que quem provou pela primeira vez suas letrinhas dificilmente voltará à máquina de escrever sem a sensação de que está desembarcando de uma Mercedes e voltando à carroça. Está certo, jamais teremos com ele a mesma confortável cumplicidade que tínhamos com a velha máquina. É outro tipo de relacionamento, mais formal e exigente. Mas é fascinante. Agora compreendo o entusiasmo de gente como Millôr Fernandes e Fernando Sabino, que dividem a sua vida profissional em antes dele e depois dele. Sinto falta do papel e da fiel Bic, sempre pronta a inserir entre uma linha e outra a palavra que faltou na hora, e que nele foi substituída por um botão, que, além de mais rápido, jamais nos sujará os dedos, mas acho que estou sucumbindo. Sei que nunca seremos íntimos, mesmo porque ele não ia querer se rebaixar a ser meu amigo, mas retiro tudo o que pensei sobre ele. Claro que você pode concluir que eu só estou querendo agradá‐lo, precavidamente, mas juro que é sincero.\n\nQuando saí da redação do jornal depois de usar o computador pela primeira vez, cheguei em casa e bati na minha máquina. Sabendo que ela aguentaria sem reclamar, como sempre, a pobrezinha.\n\n(<b>VERÍSSIMO</b>, <b>Luis Fernando</b>. O Globo)",
+   "questoes": [
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-15",
+     "numero": 15,
+     "formato": "ME",
+     "enunciado_extraido": "“Pa arece estar dize endo: vamos lá á, seu desprezí ível pré‐eletrôn nico, mo ostre o que você ê sabe fazer”.\n\nSob bre os element tos desse segm mento, assinale e a alternativa que ind ica um coment tário <u><b>inadequad</b></u> <u><b>do</b></u>.",
+     "alternativas_extraidas": {
+      "A": "Ao afirmar qu ue a máquina “parece estar dizendo”, o au utor evita o em prego da lin nguagem figur rada denomin nada personificação o.",
+      "B": "A expressão “v vamos lá” indic ca um incentivo o à mudança.",
+      "C": "Ao designar o o cronista como o “pré‐eletrônic co”, o computa ador quer mostrar o o anacronismo do usuário.",
+      "D": "A utilização d e “seu” em lug gar de “senhor r” indica a falta a de conhecimento o da norma cult ta por parte do computador.",
+      "E": "Ao desafiá‐lo a mostrar o q ue ele sabe faz zer, o computa ador pretende, na v verdade, humil há‐lo."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-16",
+     "numero": 16,
+     "formato": "ME",
+     "enunciado_extraido": "“O jornal russo ‘Izvestia’ infor rmou nesta q quinta‐feira qu ue o Ser rviço Federal d de Proteção do o país comprou u 20 máquinas s de esc crever para evit tar que inform ações sigilosas s vazem por m eios ele trônicos. Segu ndo o diário, a medida fo i tomada apó ós a rev velação do esq uema de espio onagem dos Es stados Unidos, em jun ho”.\n\nNes sse caso, a info rmação",
+     "alternativas_extraidas": {
+      "A": "dá razão ao c cronista, quant to às vantagen ns da máquina a de escrever.",
+      "B": "mostra a cau usa e a conseq quência da de ecisão de com prar máquinas.",
+      "C": "contribui para a o atraso tecno ológico da Rúss ia.",
+      "D": "indica uma va ntagem do uso o de máquinas d de escrever.",
+      "E": "demonstra qu ue a moderna te ecnologia não é é durável."
+     },
+     "gabarito_oficial": "D",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-17",
+     "numero": 17,
+     "formato": "ME",
+     "enunciado_extraido": "“Ag gora compree ndo o entusi iasmo de ge ente como M Millôr Fer rnandes e Ferna ando Sabino, qu ue dividem a su ua vida profissio onal em antes dele e de epois dele”.\n\nEss e segmento do o texto tem a fu unção de",
+     "alternativas_extraidas": {
+      "A": "mostrar a im mportância do computador para a literat tura moderna.",
+      "B": "indicar a difer ença entre auto ores cultos e po opulares.",
+      "C": "demonstrar quer autores importantes já aderiram ao computador.",
+      "D": "comprovar a n necessidade do o uso do comp utador para tex xtos rápidos.",
+      "E": "informar ao le eitor sobre as va antagens da co mputação."
+     },
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-18",
+     "numero": 18,
+     "formato": "ME",
+     "enunciado_extraido": "“Ag gora compree ndo o entusi iasmo de ge ente como M Millôr Fer rnandes e Ferna ando Sabino, qu ue dividem a su ua vida profissio onal em antes dele e de epois dele”.\n\nNes sse segmento, c cinco termos es stabelecem a c oesão textual.\n\nAss sinale a alternat tiva em que a r referência coesi iva é adequada a.",
+     "alternativas_extraidas": {
+      "A": "“Gente” se ref fere a termos fu uturos da progr ressão textual.",
+      "B": "O pronome re elativo “que” se refere a Ferna ndo Sabino.",
+      "C": "O possessivo “ “sua” se refere a “Fernando Sa abino”.",
+      "D": "Os dois pro onomes “ele” não se refe erem ao mes smo antecedente.",
+      "E": "Todos os term mos coesivos de e referem a term mos anteriorme ente expressos."
+     },
+     "gabarito_oficial": "A",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "FGV-conder-conder_2013_ns_economista_tipo_01-19",
+     "numero": 19,
+     "formato": "ME",
+     "enunciado_extraido": "A c rônica de Verís ssimo pode ser definida como",
+     "alternativas_extraidas": {
+      "A": "uma narrativa a curta de cunho o pessoal.",
+      "B": "um depoimen nto sobre o choq que entre velho os e novos háb itos.",
+      "C": "uma argumen tação em defes sa do computad dor.",
+      "D": "uma descrição o das vantagens s das máquinas s de escrever.",
+      "E": "uma exposiçã ão de motivos técnicos para a adoção da n nova tecnologia."
+     },
+     "gabarito_oficial": "B",
+     "anulada": false,
+     "imagens": []
+    }
+   ]
+  },
+  {
+   "grupo": "g1",
+   "caderno": "9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Texto CG1A1\n\nO transporte responde por 53,3% das emissões do setor de energia no Brasil, segundo dados do Sistema de Estimativa de Emissões e Remoções de Gases de Efeito Estufa (SEEG) de 2023. O transporte rodoviário por carros, caminhões e ônibus é responsável por mais de 90% dessas emissões de carbono.\n\nQuando o assunto é transição energética justa no setor de transportes, é fundamental começar pela principal forma de deslocamento da população brasileira: os sistemas de transporte coletivo por ônibus. No centro da discussão, está a eletrificação da frota de ônibus, uma das estratégias mais eficazes para reduzir emissões de gases de efeito estufa e melhorar a qualidade do ar nas cidades.\n\nDe acordo com um estudo desenvolvido no Brasil, os ônibus movidos a diesel produzem, em média, 3 a 4 vezes mais emissões de gases de efeito estufa ao longo do ciclo de vida do que os ônibus elétricos, incluída a produção das baterias.\n\nNesse contexto, as cidades brasileiras já apresentaram avanços importantes na transformação de seus sistemas de transporte, ainda que sigam atrás dos esforços de outros países. Na China, por exemplo, ônibus elétricos correspondem a 98% das vendas, enquanto na Europa são a tecnologia mais vendida desde 2024. A América Latina, por sua vez, conta atualmente com mais de 7.000 ônibus elétricos, segundo dados da E-bus Radar, plataforma que monitora frotas de ônibus elétricos e divulga dados para ajudar governos a atingirem suas metas climáticas. Desse total, 1.143 estão no Brasil, e a cidade de São Paulo concentra a maior parte, com 841 veículos.\n\nO desenvolvimento de políticas públicas com metas nacionais de eletrificação e mobilização de investimentos do setor privado é central para impulsionar a eletrificação das frotas de ônibus, garantindo não somente benefícios ambientais, mas também de saúde e qualidade de vida para toda a população.\n\nNo âmbito federal, cabe ao governo estruturar mecanismos de financiamento estáveis, com linhas de crédito contínuas e garantias que ofereçam previsibilidade e segurança aos investimentos, especialmente para municípios com orçamentos menores. Já os governos locais devem avançar na modernização dos marcos regulatórios do transporte público por meio de processos de licitação, contratos e modelos de remuneração que incentivem a qualidade na prestação dos serviços. Segundo um estudo lançado recentemente, o Brasil tem potencial para substituir, nos próximos cinco anos, mais de 14 mil ônibus a diesel por modelos elétricos nas 21 maiores regiões metropolitanas, priorizando a troca dos veículos mais antigos e poluentes. Essa transição reduziria em 24,6% as emissões do transporte coletivo nessas cidades e poderia gerar uma economia de até R$ 62 milhões por ano em custos de saúde pública. Apesar desses avanços, o Brasil ainda precisa percorrer um caminho longo para que seu setor de transportes esteja alinhado à meta de neutralidade climática até 2050. A eletrificação das frotas de ônibus tem papel essencial para uma transição energética inclusiva que considere os impactos ao meio ambiente, à economia e às pessoas, mas cabe lembrar: ela é apenas a primeira etapa de um esforço mais amplo. Ao priorizar a eletrificação dos ônibus, o país pode não só reduzir emissões e melhorar a qualidade de vida urbana, mas também sinalizar ao mundo que é capaz de liderar pelo exemplo.\n\nClarisse Cunha Linke e Marcel Martin. Brasil precisa priorizar o transporte público para cumprir suas metas climáticas. In: Folha de S. Paulo, 26/10/2025 (com adaptações). Em relação ao texto CG1A1 e às ideias nele veiculadas, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-1",
+     "numero": 1,
+     "formato": "CE",
+     "enunciado_extraido": "Além de prestar informações, o texto também apresenta trechos com viés argumentativo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-2",
+     "numero": 2,
+     "formato": "CE",
+     "enunciado_extraido": "Os benefícios da eletrificação das frotas de ônibus no Brasil citados no texto não estão circunscritos à sustentabilidade ambiental.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-3",
+     "numero": 3,
+     "formato": "CE",
+     "enunciado_extraido": "Entende-se da leitura do texto que o setor de transportes é responsável por mais emissões de carbono que o setor de energia.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-4",
+     "numero": 4,
+     "formato": "CE",
+     "enunciado_extraido": "A eletrificação da frota de ônibus pode contribuir para a melhoria da qualidade do ar nas cidades brasileiras, de acordo com o texto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-5",
+     "numero": 5,
+     "formato": "CE",
+     "enunciado_extraido": "Entende-se da leitura do texto que os avanços verificados nas cidades brasileiras quanto à transformação de seus sistemas de transporte equiparam-se aos de outros países do mundo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-6",
+     "numero": 6,
+     "formato": "CE",
+     "enunciado_extraido": "Conclui-se do texto que o alinhamento do Brasil à meta de neutralidade climática não depende exclusivamente da eletrificação da frota de ônibus.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-7",
+     "numero": 7,
+     "formato": "CE",
+     "enunciado_extraido": "Conforme as informações do texto, as esferas local e federal compartilham a mesma responsabilidade pela implementação das frotas de ônibus eletrificadas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    }
+   ]
+  },
+  {
+   "grupo": "g2",
+   "caderno": "9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Texto CG1A1\n\nO transporte responde por 53,3% das emissões do setor de energia no Brasil, segundo dados do Sistema de Estimativa de Emissões e Remoções de Gases de Efeito Estufa (SEEG) de 2023. O transporte rodoviário por carros, caminhões e ônibus é responsável por mais de 90% dessas emissões de carbono.\n\nQuando o assunto é transição energética justa no setor de transportes, é fundamental começar pela principal forma de deslocamento da população brasileira: os sistemas de transporte coletivo por ônibus. No centro da discussão, está a eletrificação da frota de ônibus, uma das estratégias mais eficazes para reduzir emissões de gases de efeito estufa e melhorar a qualidade do ar nas cidades.\n\nDe acordo com um estudo desenvolvido no Brasil, os ônibus movidos a diesel produzem, em média, 3 a 4 vezes mais emissões de gases de efeito estufa ao longo do ciclo de vida do que os ônibus elétricos, incluída a produção das baterias.\n\nNesse contexto, as cidades brasileiras já apresentaram avanços importantes na transformação de seus sistemas de transporte, ainda que sigam atrás dos esforços de outros países. Na China, por exemplo, ônibus elétricos correspondem a 98% das vendas, enquanto na Europa são a tecnologia mais vendida desde 2024. A América Latina, por sua vez, conta atualmente com mais de 7.000 ônibus elétricos, segundo dados da E-bus Radar, plataforma que monitora frotas de ônibus elétricos e divulga dados para ajudar governos a atingirem suas metas climáticas. Desse total, 1.143 estão no Brasil, e a cidade de São Paulo concentra a maior parte, com 841 veículos.\n\nO desenvolvimento de políticas públicas com metas nacionais de eletrificação e mobilização de investimentos do setor privado é central para impulsionar a eletrificação das frotas de ônibus, garantindo não somente benefícios ambientais, mas também de saúde e qualidade de vida para toda a população.\n\nNo âmbito federal, cabe ao governo estruturar mecanismos de financiamento estáveis, com linhas de crédito contínuas e garantias que ofereçam previsibilidade e segurança aos investimentos, especialmente para municípios com orçamentos menores. Já os governos locais devem avançar na modernização dos marcos regulatórios do transporte público por meio de processos de licitação, contratos e modelos de remuneração que incentivem a qualidade na prestação dos serviços. Segundo um estudo lançado recentemente, o Brasil tem potencial para substituir, nos próximos cinco anos, mais de 14 mil ônibus a diesel por modelos elétricos nas 21 maiores regiões metropolitanas, priorizando a troca dos veículos mais antigos e poluentes. Essa transição reduziria em 24,6% as emissões do transporte coletivo nessas cidades e poderia gerar uma economia de até R$ 62 milhões por ano em custos de saúde pública. Apesar desses avanços, o Brasil ainda precisa percorrer um caminho longo para que seu setor de transportes esteja alinhado à meta de neutralidade climática até 2050. A eletrificação das frotas de ônibus tem papel essencial para uma transição energética inclusiva que considere os impactos ao meio ambiente, à economia e às pessoas, mas cabe lembrar: ela é apenas a primeira etapa de um esforço mais amplo. Ao priorizar a eletrificação dos ônibus, o país pode não só reduzir emissões e melhorar a qualidade de vida urbana, mas também sinalizar ao mundo que é capaz de liderar pelo exemplo.\n\nClarisse Cunha Linke e Marcel Martin. Brasil precisa priorizar o transporte público para cumprir suas metas climáticas. In: Folha de S. Paulo, 26/10/2025 (com adaptações).\n\nA respeito das estruturas linguísticas empregadas no texto CG1A1 e da organização de suas ideias, julgue os itens que se seguem.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-8",
+     "numero": 8,
+     "formato": "CE",
+     "enunciado_extraido": "No último parágrafo, as ações expressas pelas formas verbais \"reduzir\", \"melhorar\", \"sinalizar\" e \"liderar\" são atribuídas ao mesmo agente: \"o país\".",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-9",
+     "numero": 9,
+     "formato": "CE",
+     "enunciado_extraido": "No primeiro período do segundo parágrafo, a substituição do termo \"justa\" por justamente alteraria o sentido do texto e as relações sintáticas originalmente estabelecidas.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-10",
+     "numero": 10,
+     "formato": "CE",
+     "enunciado_extraido": "A expressão \"Nesse contexto\", empregada no início do quarto parágrafo, remete à realidade de o nível de emissão de gases de efeito estufa dos ônibus a diesel superar o dos elétricos.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-11",
+     "numero": 11,
+     "formato": "CE",
+     "enunciado_extraido": "O vocábulo \"Segundo\", no início do sétimo parágrafo, é empregado como conjunção que expressa conformidade.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-12",
+     "numero": 12,
+     "formato": "CE",
+     "enunciado_extraido": "Sem prejuízo da correção gramatical e da coesão do texto, o trecho \"cabe ao governo estruturar mecanismos de financiamento estáveis\" (primeiro período do sexto parágrafo) poderia ser reescrito como cabe o governo à estruturação de mecanismos de financiamento estáveis.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-13",
+     "numero": 13,
+     "formato": "CE",
+     "enunciado_extraido": "No sétimo parágrafo, a expressão \"Essa transição\" (último período) é empregada em referência à possível substituição de ônibus a diesel por elétricos mencionada no período imediatamente anterior.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    }
+   ]
+  },
+  {
+   "grupo": "g3",
+   "caderno": "9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "Texto CG1A1\n\nO transporte responde por 53,3% das emissões do setor de energia no Brasil, segundo dados do Sistema de Estimativa de Emissões e Remoções de Gases de Efeito Estufa (SEEG) de 2023. O transporte rodoviário por carros, caminhões e ônibus é responsável por mais de 90% dessas emissões de carbono.\n\nQuando o assunto é transição energética justa no setor de transportes, é fundamental começar pela principal forma de deslocamento da população brasileira: os sistemas de transporte coletivo por ônibus. No centro da discussão, está a eletrificação da frota de ônibus, uma das estratégias mais eficazes para reduzir emissões de gases de efeito estufa e melhorar a qualidade do ar nas cidades.\n\nDe acordo com um estudo desenvolvido no Brasil, os ônibus movidos a diesel produzem, em média, 3 a 4 vezes mais emissões de gases de efeito estufa ao longo do ciclo de vida do que os ônibus elétricos, incluída a produção das baterias.\n\nNesse contexto, as cidades brasileiras já apresentaram avanços importantes na transformação de seus sistemas de transporte, ainda que sigam atrás dos esforços de outros países. Na China, por exemplo, ônibus elétricos correspondem a 98% das vendas, enquanto na Europa são a tecnologia mais vendida desde 2024. A América Latina, por sua vez, conta atualmente com mais de 7.000 ônibus elétricos, segundo dados da E-bus Radar, plataforma que monitora frotas de ônibus elétricos e divulga dados para ajudar governos a atingirem suas metas climáticas. Desse total, 1.143 estão no Brasil, e a cidade de São Paulo concentra a maior parte, com 841 veículos.\n\nO desenvolvimento de políticas públicas com metas nacionais de eletrificação e mobilização de investimentos do setor privado é central para impulsionar a eletrificação das frotas de ônibus, garantindo não somente benefícios ambientais, mas também de saúde e qualidade de vida para toda a população.\n\nNo âmbito federal, cabe ao governo estruturar mecanismos de financiamento estáveis, com linhas de crédito contínuas e garantias que ofereçam previsibilidade e segurança aos investimentos, especialmente para municípios com orçamentos menores. Já os governos locais devem avançar na modernização dos marcos regulatórios do transporte público por meio de processos de licitação, contratos e modelos de remuneração que incentivem a qualidade na prestação dos serviços. Segundo um estudo lançado recentemente, o Brasil tem potencial para substituir, nos próximos cinco anos, mais de 14 mil ônibus a diesel por modelos elétricos nas 21 maiores regiões metropolitanas, priorizando a troca dos veículos mais antigos e poluentes. Essa transição reduziria em 24,6% as emissões do transporte coletivo nessas cidades e poderia gerar uma economia de até R$ 62 milhões por ano em custos de saúde pública. Apesar desses avanços, o Brasil ainda precisa percorrer um caminho longo para que seu setor de transportes esteja alinhado à meta de neutralidade climática até 2050. A eletrificação das frotas de ônibus tem papel essencial para uma transição energética inclusiva que considere os impactos ao meio ambiente, à economia e às pessoas, mas cabe lembrar: ela é apenas a primeira etapa de um esforço mais amplo. Ao priorizar a eletrificação dos ônibus, o país pode não só reduzir emissões e melhorar a qualidade de vida urbana, mas também sinalizar ao mundo que é capaz de liderar pelo exemplo.\n\nClarisse Cunha Linke e Marcel Martin. Brasil precisa priorizar o transporte público para cumprir suas metas climáticas. In: Folha de S. Paulo, 26/10/2025 (com adaptações).\n\nAcerca dos sentidos e de aspectos gramaticais do texto CG1A1, julgue os próximos itens.",
+   "questoes": [
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-14",
+     "numero": 14,
+     "formato": "CE",
+     "enunciado_extraido": "O trecho \"sigam atrás dos esforços de outros países\" (primeiro período do quarto parágrafo) poderia ser reescrito, sem prejuízo dos sentidos originais e da correção gramatical do texto, da seguinte forma: persigam os esforços de outros países.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-15",
+     "numero": 15,
+     "formato": "CE",
+     "enunciado_extraido": "No segundo período do sexto parágrafo, o termo \"Já\" é empregado com sentido temporal.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-16",
+     "numero": 16,
+     "formato": "CE",
+     "enunciado_extraido": "A vírgula empregada no segundo período do primeiro parágrafo separa termos de uma enumeração.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-17",
+     "numero": 17,
+     "formato": "CE",
+     "enunciado_extraido": "A substituição do vocábulo \"estratégias\" (segundo período do segundo parágrafo) por metas preservaria a correção gramatical e os sentidos do texto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-18",
+     "numero": 18,
+     "formato": "CE",
+     "enunciado_extraido": "No trecho \"correspondem a 98% das vendas\" (segundo período do quarto parágrafo), o emprego do sinal indicativo de crase no vocábulo \"a\" seria gramaticalmente correto devido à presença do numeral cardinal.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-19",
+     "numero": 19,
+     "formato": "CE",
+     "enunciado_extraido": "No segundo período do primeiro parágrafo, os termos do trecho \"é responsável\" poderiam ser flexionados no plural — são responsáveis —, sem prejuízo da correção do texto, dada a previsão gramatical de concordância nominal e verbal, nesse tipo de construção, com os elementos mais próximos —\"carros, caminhões e ônibus\".",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-20",
+     "numero": 20,
+     "formato": "CE",
+     "enunciado_extraido": "Estariam mantidos os sentidos e a correção gramatical do texto caso a expressão \"Apesar desses avanços\" (início do penúltimo parágrafo) fosse reescrita como Não obstante esses avanços.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "C",
+     "anulada": false,
+     "imagens": []
+    }
+   ]
+  },
+  {
+   "grupo": "g4",
+   "caderno": "173TCUAUFC_CG1_01.pdf",
+   "materia": "Língua Portuguesa",
+   "contexto_extraido": "[ℓ1] Com os avanços das tecnologias informáticas, atividades como ir ao banco, assistir a filmes, fazer compras, acompanhar processos judiciais, estudar a distância e solicitar [ℓ4] serviços passaram a ser realizadas até mesmo a partir de um simples smartphone. A tecnologia alterou a noção de tempo, distância e espaço e produziu grandes impactos que afetam a [ℓ7] forma com que cada um se relaciona, trabalha, produz, se comunica e se diverte. Não é à toa que, paralelamente ao mundo real, há um mundo representado virtualmente — o [ℓ10] denominado ciberespaço — com código e linguagem próprios, mas que se inter-relaciona — e muito — com o mundo real. Hoje, essa relação de interdependência entre os mundos real e [ℓ13] virtual é tão forte que se torna difícil pensar na existência de um sem o outro. A administração pública também está cada vez mais imersa nesse mundo. Tanto que o uso da tecnologia tem [ℓ16] permitido a expansão e a melhoria dos serviços oferecidos à sociedade e alterado a forma como o governo trabalha e se relaciona com o público.\n\nInovação tecnológica, dados abertos e big data: um novo momento para o exercício do controle social. In: Revista do Tribunal de Contas da União, ano 46, n.º 131, set.–dez./2014, p. 9. Internet:\n\n< h t t p : / / p o r t a l 2 . t c u . g o v . b r > ( c o m a d a p t a ç õ e s ) . Considerando as ideias e as estruturas linguísticas do texto acima, julgue os itens a seguir.",
+   "questoes": [
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-7",
+     "numero": 7,
+     "formato": "CE",
+     "enunciado_extraido": "A posição da partícula “se” em relação às formas verbais “relaciona” (R.7) e “inter-relaciona” (R.11) é explicada com base na mesma regra de colocação pronominal.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": null,
+     "anulada": true,
+     "imagens": []
+    },
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-8",
+     "numero": 8,
+     "formato": "CE",
+     "enunciado_extraido": "Tanto a forma verbal “passaram” (R.4) quanto o adjetivo “próprios” (R.10) estão flexionados no plural por concordar com termos compostos, ou seja, termos com mais de um núcleo.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    },
+    {
+     "id": "CEB-ANT_TCU_15_AUFC-173TCUAUFC_CG1_01-9",
+     "numero": 9,
+     "formato": "CE",
+     "enunciado_extraido": "Na linha 5, a alteração na posição do adjetivo “simples” em relação a “smartphone” — escrevendo-se smartphone simples — não prejudica a correção gramatical nem altera o sentido do texto.",
+     "alternativas_extraidas": null,
+     "gabarito_oficial": "E",
+     "anulada": false,
+     "imagens": []
+    }
+   ]
+  }
+ ]
+}

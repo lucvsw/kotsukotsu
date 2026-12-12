@@ -106,7 +106,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O segundo e o quinto parágrafos tratam da eletrificação da frota de ônibus, e o quinto traz a construção \"não somente benefícios ambientais, mas também de saúde e qualidade de vida\". O sexto parágrafo menciona ainda estimativa de economia em custos de saúde pública. A habilidade é reunir os benefícios citados em diferentes pontos do texto e ver se o item os restringe a uma única categoria ou considera o conjunto."
+  "conteudo": "O segundo e o quinto parágrafos tratam da eletrificação da frota de ônibus, e o quinto traz a construção \"não somente benefícios ambientais, mas também de saúde e qualidade de vida\". O sétimo parágrafo menciona ainda estimativa de economia em custos de saúde pública. A habilidade é reunir os benefícios citados em diferentes pontos do texto e ver se o item os restringe a uma única categoria ou considera o conjunto."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-3",
@@ -158,7 +158,7 @@
   "confianca": "alta",
   "observacao": "",
   "transcricao": null,
-  "conteudo": "O parágrafo final afirma que a eletrificação das frotas é \"apenas a primeira etapa de um esforço mais amplo\" e que o Brasil tem ainda \"um caminho longo\" até a meta de neutralidade climática até 2050. A habilidade é fazer uma inferência a partir dessas duas informações, avaliando o que a expressão \"apenas a primeira etapa\" permite concluir sobre a relação entre a eletrificação e a meta, sem extrapolar além do que o texto diz."
+  "conteudo": "O penúltimo parágrafo afirma que a eletrificação das frotas é \"apenas a primeira etapa de um esforço mais amplo\" e que o Brasil tem ainda \"um caminho longo\" até a meta de neutralidade climática até 2050. A habilidade é fazer uma inferência a partir dessas duas informações, avaliando o que a expressão \"apenas a primeira etapa\" permite concluir sobre a relação entre a eletrificação e a meta, sem extrapolar além do que o texto diz."
  },
  {
   "id": "CEB-INFRASA_26_ANALISTA-9768E3C308D12FE9C03F9CDBF03E2DC1E7BD91CB01C5CD7805833A95E7A3AFF2-7",
@@ -221,7 +221,7 @@
   "explicacao": "Em 'Segundo um estudo lançado recentemente, o Brasil tem potencial...', 'segundo' equivale a 'conforme' ou 'de acordo com' e indica a fonte da informação, com valor de conformidade. O gabarito oficial aceitou a classificação como conjunção conformativa.",
   "gabarito_confere": "incerto",
   "confianca": "media",
-  "observacao": "O valor de conformidade está correto, mas pela gramática normativa 'segundo' seguido de sintagma nominal ('um estudo lançado recentemente') é preposição acidental; só é conjunção conformativa quando introduz oração ('segundo dizem'). A banca o tratou como conjunção. Na extração, os últimos parágrafos do texto aparecem fundidos; pelos demais itens da prova, o sétimo parágrafo começa de fato em 'Segundo um estudo...'.",
+  "observacao": "O valor de conformidade está correto, mas pela gramática normativa 'segundo' seguido de sintagma nominal ('um estudo lançado recentemente') é preposição acidental; só é conjunção conformativa quando introduz oração ('segundo dizem'). A banca o tratou como conjunção.",
   "transcricao": null,
   "conteudo": "O parágrafo que traz \"Segundo um estudo lançado recentemente\" introduz dados e estimativas por meio dessa palavra, que indica a fonte da informação. \"Segundo\" é palavra de múltipla classificação: pode ser numeral ordinal, preposição acidental ou conjunção, a depender do contexto. A habilidade é reconhecer a classe da palavra pelo que ela introduz (um substantivo, um sintagma ou uma oração) e pelo valor que tem na frase."
  }
