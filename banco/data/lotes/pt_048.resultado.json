@@ -83,7 +83,7 @@
   "molde": "Identificar a proposta de reescrita que preserva a correção gramatical e o sentido do texto",
   "tipo_cobranca": "Troca de conceito vizinho",
   "conceito_chave": "'Se' de indeterminação/impessoalidade x voz passiva sintética",
-  "explicacao": "A reescrita de B é a mesma de D ('para que digamos... para que fiquemos'), mas a denominação está errada: a frase original não está na voz passiva; 'para se ficar em silêncio' traz o 'se' de indeterminação com verbo de ligação, que não admite passiva. O que se fez foi trocar a forma impessoal pela personalizada (D). As demais modificações estão corretamente nomeadas e executadas: desenvolvimento das reduzidas (A), inversão dos termos (C) e passagem ao passado (E).",
+  "explicacao": "A reescrita de B é a mesma de D ('para que digamos... para que fiquemos'), mas a denominação está errada: a frase original não está na voz passiva. Em 'para se dizer alguma coisa' até cabe a leitura de passiva sintética ('alguma coisa' seria o sujeito), mas em 'para se ficar em silêncio' não: 'ficar' não tem objeto direto (é intransitivo, ou de ligação para quem lê 'em silêncio' como predicativo, como em 'ficar calado'), e o 'se' só indetermina o sujeito. Como a frase vale para as duas orações, o que se fez foi trocar a forma impessoal pela personalizada (D). As demais modificações estão corretamente nomeadas e executadas: desenvolvimento das reduzidas (A), inversão dos termos (C) e passagem ao passado (E).",
   "gabarito_confere": "sim",
   "confianca": "media",
   "observacao": "",
