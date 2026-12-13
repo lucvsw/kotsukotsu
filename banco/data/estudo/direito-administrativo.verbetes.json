@@ -1,0 +1,398 @@
+{
+ "materia": "Direito Administrativo",
+ "verbetes": [
+  {
+   "slug": "principios-regime-juridico",
+   "topico": "Princípios da administração pública",
+   "titulo": "Regime jurídico-administrativo e princípios",
+   "expressoes": [
+    "regime jurídico-administrativo",
+    "supremacia do interesse público",
+    "indisponibilidade do interesse público",
+    "princípio da legalidade",
+    "princípio da impessoalidade",
+    "princípio da moralidade",
+    "princípio da publicidade",
+    "princípio da eficiência",
+    "princípios expressos",
+    "princípios implícitos",
+    "princípio da razoabilidade",
+    "princípio da proporcionalidade",
+    "princípio da segurança jurídica",
+    "fontes do direito administrativo"
+   ]
+  },
+  {
+   "slug": "organizacao-administrativa",
+   "topico": "Organização administrativa (direta e indireta)",
+   "titulo": "Administração direta e indireta",
+   "expressoes": [
+    "administração direta",
+    "administração indireta",
+    "descentralização",
+    "desconcentração",
+    "órgão público",
+    "órgãos públicos",
+    "autarquia",
+    "autarquias",
+    "fundação pública",
+    "fundações públicas",
+    "empresa pública",
+    "empresas públicas",
+    "sociedade de economia mista",
+    "empresas estatais",
+    "Lei 13.303",
+    "consórcio público",
+    "agência reguladora",
+    "agências reguladoras",
+    "agência executiva"
+   ]
+  },
+  {
+   "slug": "terceiro-setor",
+   "topico": "Organização administrativa (direta e indireta)",
+   "titulo": "Terceiro setor e parcerias com a sociedade civil",
+   "expressoes": [
+    "terceiro setor",
+    "organização social",
+    "organizações sociais",
+    "OSCIP",
+    "organização da sociedade civil",
+    "organizações da sociedade civil",
+    "termo de colaboração",
+    "termo de fomento",
+    "acordo de cooperação",
+    "contrato de gestão",
+    "Lei 13.019",
+    "Lei 9.637",
+    "Lei 9.790",
+    "serviços sociais autônomos",
+    "entidades paraestatais"
+   ]
+  },
+  {
+   "slug": "poderes-administrativos",
+   "topico": "Poderes administrativos",
+   "titulo": "Poderes administrativos e abuso de poder",
+   "expressoes": [
+    "poderes administrativos",
+    "poder de polícia",
+    "poder hierárquico",
+    "poder disciplinar",
+    "poder regulamentar",
+    "poder normativo",
+    "abuso de poder",
+    "excesso de poder",
+    "desvio de finalidade",
+    "desvio de poder",
+    "polícia administrativa"
+   ]
+  },
+  {
+   "slug": "ato-administrativo",
+   "topico": "Atos administrativos",
+   "titulo": "Ato administrativo: elementos, atributos e espécies",
+   "expressoes": [
+    "ato administrativo",
+    "atos administrativos",
+    "elementos do ato",
+    "atributos do ato",
+    "presunção de legitimidade",
+    "presunção de veracidade",
+    "imperatividade",
+    "autoexecutoriedade",
+    "ato vinculado",
+    "atos vinculados",
+    "ato discricionário",
+    "atos discricionários",
+    "discricionariedade",
+    "mérito administrativo",
+    "teoria dos motivos determinantes",
+    "motivação"
+   ]
+  },
+  {
+   "slug": "extincao-ato-administrativo",
+   "topico": "Atos administrativos",
+   "titulo": "Anulação, revogação e convalidação",
+   "expressoes": [
+    "anulação",
+    "anular",
+    "revogação",
+    "revogar",
+    "convalidação",
+    "convalidar",
+    "Súmula 473",
+    "cassação do ato",
+    "vício sanável",
+    "efeitos ex tunc",
+    "efeitos ex nunc"
+   ]
+  },
+  {
+   "slug": "agentes-publicos-provimento",
+   "topico": "Agentes públicos e Lei 8.112/1990",
+   "titulo": "Agentes públicos: provimento, estabilidade e vacância",
+   "expressoes": [
+    "agentes públicos",
+    "agente público",
+    "agentes políticos",
+    "cargo público",
+    "cargos públicos",
+    "Lei 8.112",
+    "provimento",
+    "nomeação",
+    "posse",
+    "estágio probatório",
+    "estabilidade",
+    "vacância",
+    "readaptação",
+    "reversão",
+    "aproveitamento",
+    "reintegração",
+    "recondução",
+    "redistribuição",
+    "remoção",
+    "concurso público"
+   ]
+  },
+  {
+   "slug": "servidor-direitos-deveres",
+   "topico": "Agentes públicos e Lei 8.112/1990",
+   "titulo": "Direitos, vantagens, deveres e proibições do servidor",
+   "expressoes": [
+    "direitos e vantagens",
+    "gratificação",
+    "licença",
+    "licenças",
+    "afastamento",
+    "teto remuneratório",
+    "remuneração",
+    "vencimento",
+    "subsídio",
+    "deveres do servidor",
+    "proibições",
+    "acumulação de cargos",
+    "acumulação remunerada"
+   ]
+  },
+  {
+   "slug": "processo-disciplinar",
+   "topico": "Agentes públicos e Lei 8.112/1990",
+   "titulo": "Processo disciplinar, penalidades e responsabilidade do servidor",
+   "expressoes": [
+    "processo administrativo disciplinar",
+    "PAD",
+    "sindicância",
+    "comissão processante",
+    "penalidades disciplinares",
+    "advertência",
+    "suspensão",
+    "demissão",
+    "cassação de aposentadoria",
+    "destituição de cargo em comissão",
+    "independência das instâncias",
+    "responsabilidade administrativa",
+    "responsabilidade do servidor"
+   ]
+  },
+  {
+   "slug": "improbidade-administrativa",
+   "topico": "Improbidade administrativa",
+   "titulo": "Improbidade administrativa (Lei 8.429/1992, com a Lei 14.230/2021)",
+   "expressoes": [
+    "improbidade administrativa",
+    "ato de improbidade",
+    "atos de improbidade",
+    "improbidade",
+    "Lei 8.429",
+    "Lei 14.230",
+    "enriquecimento ilícito",
+    "lesão ao erário",
+    "dano ao erário",
+    "atenta contra os princípios",
+    "dolo específico",
+    "acordo de não persecução civil"
+   ]
+  },
+  {
+   "slug": "licitacao",
+   "topico": "Licitações e contratos (Lei 14.133/2021)",
+   "titulo": "Licitação: princípios, modalidades, critérios e fases",
+   "expressoes": [
+    "licitação",
+    "licitações",
+    "Lei 14.133",
+    "modalidades de licitação",
+    "pregão",
+    "concorrência",
+    "leilão",
+    "diálogo competitivo",
+    "critério de julgamento",
+    "critérios de julgamento",
+    "fase preparatória",
+    "habilitação",
+    "agente de contratação",
+    "procedimentos auxiliares",
+    "credenciamento",
+    "sistema de registro de preços",
+    "estudo técnico preliminar",
+    "termo de referência"
+   ]
+  },
+  {
+   "slug": "contratacao-direta",
+   "topico": "Licitações e contratos (Lei 14.133/2021)",
+   "titulo": "Contratação direta: dispensa e inexigibilidade",
+   "expressoes": [
+    "contratação direta",
+    "dispensa de licitação",
+    "licitação dispensável",
+    "licitação dispensada",
+    "dispensável",
+    "inexigibilidade",
+    "inexigível",
+    "notória especialização",
+    "inviabilidade de competição"
+   ]
+  },
+  {
+   "slug": "contratos-administrativos",
+   "topico": "Licitações e contratos (Lei 14.133/2021)",
+   "titulo": "Contratos administrativos, convênios e sanções",
+   "expressoes": [
+    "contrato administrativo",
+    "contratos administrativos",
+    "cláusulas exorbitantes",
+    "alteração unilateral",
+    "equilíbrio econômico-financeiro",
+    "reequilíbrio",
+    "extinção do contrato",
+    "rescisão",
+    "fiscal do contrato",
+    "gestor do contrato",
+    "sanções administrativas",
+    "declaração de inidoneidade",
+    "impedimento de licitar",
+    "convênio",
+    "convênios"
+   ]
+  },
+  {
+   "slug": "servicos-publicos-concessoes",
+   "topico": "Serviços públicos, concessões e PPPs",
+   "titulo": "Serviços públicos, concessão e permissão",
+   "expressoes": [
+    "serviço público",
+    "serviços públicos",
+    "concessão de serviço público",
+    "concessão",
+    "concessionária",
+    "permissão",
+    "permissionária",
+    "Lei 8.987",
+    "encampação",
+    "caducidade",
+    "tarifa",
+    "princípio da continuidade",
+    "serviço adequado",
+    "usuário de serviço público",
+    "Lei 13.460"
+   ]
+  },
+  {
+   "slug": "parcerias-publico-privadas",
+   "topico": "Serviços públicos, concessões e PPPs",
+   "titulo": "Parcerias público-privadas (PPP)",
+   "expressoes": [
+    "parceria público-privada",
+    "parcerias público-privadas",
+    "PPP",
+    "PPPs",
+    "concessão patrocinada",
+    "concessão administrativa",
+    "Lei 11.079",
+    "sociedade de propósito específico",
+    "contraprestação pecuniária",
+    "Lei 13.334",
+    "PPI"
+   ]
+  },
+  {
+   "slug": "processo-administrativo",
+   "topico": "Processo administrativo (Lei 9.784/1999)",
+   "titulo": "Processo administrativo (Lei 9.784/1999)",
+   "expressoes": [
+    "Lei 9.784",
+    "processo administrativo",
+    "delegação de competência",
+    "avocação",
+    "recurso administrativo",
+    "reformatio in pejus",
+    "verdade material",
+    "oficialidade",
+    "decadência administrativa",
+    "prazo decadencial"
+   ]
+  },
+  {
+   "slug": "controle-administracao",
+   "topico": "Controle da administração",
+   "titulo": "Controle da administração pública",
+   "expressoes": [
+    "controle da administração",
+    "controle administrativo",
+    "controle externo",
+    "controle interno",
+    "controle judicial",
+    "controle legislativo",
+    "controle social",
+    "mandado de segurança",
+    "ação popular",
+    "ação civil pública",
+    "tribunal de contas",
+    "Tribunal de Contas da União",
+    "TCU"
+   ]
+  },
+  {
+   "slug": "responsabilidade-civil-estado",
+   "topico": "Responsabilidade civil do Estado",
+   "titulo": "Responsabilidade civil do Estado",
+   "expressoes": [
+    "responsabilidade civil do Estado",
+    "responsabilidade objetiva",
+    "responsabilidade subjetiva",
+    "risco administrativo",
+    "risco integral",
+    "ação regressiva",
+    "direito de regresso",
+    "culpa exclusiva da vítima",
+    "caso fortuito",
+    "força maior",
+    "art. 37, § 6º"
+   ]
+  },
+  {
+   "slug": "bens-publicos-intervencao",
+   "topico": "Bens públicos e intervenção na propriedade",
+   "titulo": "Bens públicos e intervenção do Estado na propriedade",
+   "expressoes": [
+    "bens públicos",
+    "bem público",
+    "bens dominicais",
+    "bens de uso comum",
+    "bens de uso especial",
+    "afetação",
+    "desafetação",
+    "desapropriação",
+    "servidão administrativa",
+    "requisição administrativa",
+    "tombamento",
+    "ocupação temporária",
+    "limitação administrativa",
+    "Estatuto da Cidade"
+   ]
+  }
+ ]
+}

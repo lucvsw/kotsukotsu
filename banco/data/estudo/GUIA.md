@@ -58,3 +58,15 @@ Português do Brasil, frases curtas, tom de um bom professor falando com um alun
 ## Conferência
 
 `cd banco && python3 -I scripts/estudo_checar.py data/estudo/lingua-portuguesa/<slug>.md` precisa dar “ok” (avisos de travessão devem ser resolvidos). Depois `python3 -I scripts/estudo.py` mostra quantas questões o material liga.
+
+## Direito (a partir de 13/12/2026)
+
+Vale tudo o que está acima, com estas diferenças:
+
+- Arquivo em `data/estudo/<pasta da matéria>/<slug>.md` (ex.: `direito-administrativo/`), com `materia:` igual à do catálogo (`direito-administrativo.verbetes.json`). A busca leva `--materia "Direito Administrativo"`.
+- Fontes, nesta ordem: Constituição e leis no texto **vigente** (com as alterações até hoje), súmulas vinculantes, súmulas e teses de repercussão geral ou repetitivos do STF e do STJ; a doutrina (Di Pietro, Carvalho Filho, Celso Antônio Bandeira de Mello, Hely Lopes Meirelles) só para conceitos e quando os autores divergem, dizendo em uma frase o que a banca aceita.
+- Norma que mudou: ensine a regra de hoje. Se um item do banco foi feito com a norma antiga (Lei 8.666/1993, Lei 8.429/1992 antes da Lei 14.230/2021, Lei 8.112 antes de uma alteração), diga em uma frase o que valia, qual lei mudou e o que vale agora; nunca apresente a regra revogada como atual. A explicação do banco marca esses casos com "Desatualizada".
+- Cite artigo, inciso, súmula ou tema só quando tiver certeza do número; na dúvida, descreva a regra sem o número. Julgado incerto fica de fora.
+- Lei seca: a banca troca uma palavra (pode/deve, sempre/em regra, somente, vedado, prazo, quórum, competência). Mostre a palavra que decide e use tabelas para prazos, espécies, requisitos e comparações (ex.: dispensa × inexigibilidade).
+- O 変式 funciona bem com casos hipotéticos: o mesmo caso em que muda um elemento só (o valor, o prazo, o dolo, o tipo de entidade) e muda a resposta.
+- Gabarito discutível ou jurisprudência dividida: diga a outra leitura em uma frase, sem endossar.
