@@ -1,0 +1,492 @@
+{
+ "lote": "dc_009",
+ "materia_esperada": "Direito Constitucional",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-69",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Para além do já existente Tribunal de Contas Estadual, o Estado Alfa, por meio de Emenda à Constituição Estadual regularmente tramitada, criou um novo órgão de fiscalização das contas públicas, a saber, o Tribunal de Contas dos Municípios, integrado por 7 conselheiros e inclusive com atribuição de apreciar e julgar as contas prestadas anualmente pelos prefeitos, sendo devidamente obedecidas as regras orçamentárias para as despesas com sua efetiva instalação.\n\nDiante desse cenário, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "É constitucionalmente vedada a criação desse novo Tribunal de Contas dos Municípios.",
+    "B": "Esse Tribunal de Contas dos Municípios deveria ser integrado por ao menos 9 conselheiros.",
+    "C": "As contas prestadas anualmente pelos prefeitos não podem ser julgadas pelo Tribunal de Contas dos Municípios.",
+    "D": "A atribuição para julgar as contas prestadas anualmente pelos prefeitos será exclusivamente do Tribunal de Contas Estadual.",
+    "E": "Após a criação desse Tribunal de Contas dos Municípios, será este órgão competente para auxiliar a Assembleia Legislativa estadual no controle externo das contas municipais."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-73",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei de Responsabilidade Fiscal (LRF - LC nº 101/2000)) prevê uma série de restrições para a realização de certas despesas públicas nos períodos finais de mandatos de chefes do Poder Executivo.\n\nAcerca desse tema e à luz da LRF, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "É vedado ao chefe do Poder Executivo, no último ano do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito.",
+    "B": "A operação de crédito por antecipação de receita é proibida no último ano de mandato do chefe do Poder Executivo.",
+    "C": "No primeiro quadrimestre do último ano do mandato do chefe do Poder Executivo, se a despesa total com pessoal do Poder Executivo ultrapassar os limites presentes na LRF, o referido Poder fica imediatamente proibido de contratar operações de crédito, inclusive as destinadas ao pagamento da dívida mobiliária.",
+    "D": "No primeiro quadrimestre do último ano do mandato do chefe do Poder Executivo, se a despesa total com pessoal do Poder Executivo ultrapassar os limites presentes na LRF, o referido Poder fica imediatamente proibido de receber transferências voluntárias, inclusive aquelas relativas a ações de educação, saúde e assistência social.",
+    "E": "É nulo de pleno direito o ato de que resulte aumento da despesa com pessoal do Poder Executivo no último ano de mandato do chefe do Poder Executivo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-78",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estatuto da cidade, em sua seção X, prevê a aplicação de operações urbanas consorciadas em áreas delimitadas em lei municipal específica, baseada no plano diretor.\n\nSobre as operações urbanas consorciadas, assinale (V) para a afirmativa verdadeira e (F) para a falsa.\n\n( ) No âmbito das operações urbanas consorciadas pode ser prevista a regularização de construções executadas em desacordo com a legislação vigente. ( ) Os certificados de potencial adicional de construção emitidos pelo Município no âmbito de operações urbanas consorciadas serão livremente negociados. ( ) Nas regiões metropolitanas ou nas aglomerações urbanas instituídas por lei poderão ser realizadas operações consorciadas interfederativas.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F, V e F.",
+    "B": "V, V e V.",
+    "C": "V, F e V.",
+    "D": "V, V e F.",
+    "E": "F, F e V."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_economia_regional_e_politicas_de_-79",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Constituição Federal, o atendimento às exigências fundamentais de ordenação da cidade expressas no plano diretor é condição para o cumprimento da função social da propriedade urbana.\n\nConforme o Estatuto da cidade (Lei nº 10.257, de 2001), o plano diretor deve englobar",
+   "alternativas": {
+    "A": "a área metropolitana como um todo.",
+    "B": "apenas o perímetro urbano do Município.",
+    "C": "apenas as zonas urbanas consolidadas.",
+    "D": "o território do Município como um todo.",
+    "E": "apenas as áreas de expansão urbana."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_politica_economica_e_sistema_fina-81",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Alfa decidiu realizar uma operação de crédito com instituição financeira situada no exterior. A instituição financeira estrangeira, por sua vez, exigiu que o Estado Alfa oferecesse alguma garantia de pagamento da dívida. O chefe do Executivo do Estado Alfa resolveu então requerer à União que oferecesse a garantia em seu favor. Diante desse cenário, e à luz da Resolução do Senado Federal nº 48/2007, para que a União preste tal garantia, será necessário que o Estado Alfa",
+   "alternativas": {
+    "A": "comprove o cumprimento dos limites constitucionais mínimos relativos aos gastos em segurança, educação e saúde.",
+    "B": "comprove o adimplemento quanto ao pagamento de impostos, empréstimos e financiamentos devidos à União, bem como quanto à prestação de contas de recursos anteriormente dela recebidos.",
+    "C": "ofereça contragarantia que abranja o ressarcimento de ao menos 70 % (setenta por cento) dos custos financeiros decorrentes da cobertura do inadimplemento.",
+    "D": "realize o pagamento ou ressarcimento das despesas de natureza administrativa decorrentes da negociação e formalização dos instrumentos contratuais.",
+    "E": "comprove a adimplência quanto aos pagamentos e prestações de contas exigidas para obter a garantia da União até 15 (quinze) dias antes da assinatura do respectivo contrato de garantia."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_politica_economica_e_sistema_fina-84",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Acerca do Novo Regime Fiscal (Teto de Gastos), inserido pela Emenda Constitucional nº 95/2016 e suas alterações, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "O Novo Regime Fiscal vigorará por trinta exercícios financeiros.",
+    "B": "Ficam estabelecidos, para cada exercício, limites globais para as despesas primárias do Congresso Nacional.",
+    "C": "Não se incluem na base de cálculo e nos limites estabelecidos para o Novo Regime Fiscal as despesas com aumento de capital de empresas estatais não dependentes.",
+    "D": "É permitida a abertura de crédito suplementar que amplie o montante total autorizado de despesa primária sujeita aos limites do Novo Regime Fiscal.",
+    "E": "A partir do exercício de 2018, o valor de correção para cálculo do limite será o Índice Geral de Preços – Mercado (IGP-M)."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_politica_economica_e_sistema_fina-91",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação à Comissão de Valores Mobiliários (CVM) é correto afirmar que",
+   "alternativas": {
+    "A": "tem por objetivo fiscalizar, normatizar, disciplinar e desenvolver o mercado de valores imobiliários no Brasil.",
+    "B": "é uma entidade autárquica em regime especial, vinculada ao BACEN, com personalidade jurídica e patrimônio próprios.",
+    "C": "é dotada de autoridade administrativa independente e com subordinação hierárquica ao Ministério da Economia.",
+    "D": "tem autonomia financeira e orçamentária e seus dirigentes têm mandato fixo e estabilidade.",
+    "E": "seu colegiado é formado por 1 presidente e 3 diretores, nomeados pelo Presidente da República e aprovados pelo Senado Federal e pela Câmara dos Deputados."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_legislativo_politicas_microeconomicase4cns21_-84",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Lei nº 13.848, de 25 de junho de 2019, dispõe sobre a gestão, a organização, o processo decisório e o controle social das agências reguladoras, dentre outras medidas.\n\nNo processo decisório, as agências reguladoras devem levar em conta que",
+   "alternativas": {
+    "A": "seu controle externo é exercido pelo Congresso Nacional, com auxílio da Controladoria Geral da União e do Tribunal de Contas da União.",
+    "B": "em seu plano de gestão devem constar metas de desempenho administrativo e operacional e metas de fiscalização a serem atingidas durante sua vigência, compatível com as determinações do órgão de controle.",
+    "C": "recomenda-se a avaliação de resultado regulatório (ARR) quando da adoção e das propostas de alteração de atos normativos de interesse geral dos agentes econômicos.",
+    "D": "devem ser objeto de consulta pública, previamente à tomada de decisão pelo conselho diretor, as propostas de alteração de atos normativos de interesse geral dos agentes econômicos, consumidores ou usuários dos serviços.",
+    "E": "as matérias submetidas a sua decisão devem ser apreciadas nos prazos fixados na legislação e, em caso de omissão, o conselho diretor estará sujeito à crime de responsabilidade."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-27",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No âmbito de processo administrativo fiscal, o contribuinte contestava a veracidade de determinados documentos e entendia que certos fatos demandavam maiores esclarecimentos. Por tal razão, requereu a realização de perícia e de diligências com o objetivo de instruir o feito.\n\nA Administração, no entanto, informou ao contribuinte que essas medidas somente seriam adotadas caso ele arcasse com os respectivos custos, apesar de ser sabido que seriam adotadas por servidores do próprio sujeito ativo da obrigação tributária.\n\nÀ luz da sistemática constitucional, é correto afirmar que",
+   "alternativas": {
+    "A": "a cobrança realizada pela Administração Pública, ao restringir o direito ao devido processo legal, afronta o direito de petição.",
+    "B": "a cobrança realizada tem a natureza jurídica de taxa, devendo ser fixada em valor que considere o débito do contribuinte e o efetivo custo da atividade estatal.",
+    "C": "embora seja possível a cobrança por certos atos praticados pela Administração Pública, na hipótese da narrativa deve prevalecer a presunção de inocência, já que é imputado um ilícito ao contribuinte.",
+    "D": "o custo dos atos administrativos deve ser arcado pelos administrados, o que aponta para a licitude da cobrança, desde que se observe valores fixos, em qualquer processo administrativo fiscal, assegurando o primado da igualdade.",
+    "E": "o exercício do direito de defesa, em qualquer processo administrativo de cunho sancionador, não pode ser obstado pela exigência de pagamento pelas medidas necessárias à descoberta da verdade, logo, a Administração agiu de modo irregular."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-28",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Após um grande movimento social, determinados setores do governo almejavam que o Chefe do Poder Executivo federal apresentasse projeto de lei vinculando um pequeno percentual da arrecadação de imposto de competência da União a finalidades específicas.\n\nAo solicitar que sua assessoria analisasse as possibilidades de vinculação previstas na ordem constitucional, foi-lhe corretamente esclarecido que",
+   "alternativas": {
+    "A": "a vinculação pretendida é peremptoriamente vedada.",
+    "B": "é admitida a vinculação para a destinação de recursos a programas habitacionais.",
+    "C": "a vinculação pretendida somente é possível em relação ao produto da arrecadação de taxa, não de imposto.",
+    "D": "somente é possível a vinculação para a prestação de garantias às operações de crédito por antecipação de receita.",
+    "E": "é admitida a vinculação para a destinação de recursos em caso de realização de atividades da administração tributária."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-29",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Determinado ente da Administração Pública indireta da União, que desempenha atividade econômica, passou por uma ampla remodelagem de sua governança interna, com o aperfeiçoamento do seu programa de integridade.\n\nAo analisar a funcionalidade do órgão de controle interno, bem como a existência, ou não, de zonas de intercessão entre a sua atuação e a do controle externo, a comissão responsável pela reestruturação concluiu corretamente que, na perspectiva constitucional,",
+   "alternativas": {
+    "A": "o órgão interno está hierarquicamente subordinado ao externo, devendo cumprir suas determinações.",
+    "B": "apesar de organicamente separado do órgão externo, o órgão interno deve exercer as mesmas atribuições afetas àquele.",
+    "C": "deve haver total separação entre o órgão interno e o externo, de modo que os juízos de valor daquele sequer sejam conhecidos por este, preservando-se, assim, a sua imparcialidade.",
+    "D": "como parte indissociável da governança administrativa, o controle interno terá suas atribuições definidas em ato regulamentar, podendo ser incumbido, ou não, de avaliar a execução orçamentária.",
+    "E": "os agentes do órgão interno, caso não deem ciência ao órgão competente de controle externo das irregularidades que tenham conhecimento, podem ser responsabilizados pela totalidade dos danos causados, sem prejuízo da ação regressiva contra os autores."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-30",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com o objetivo de aperfeiçoar a Administração Pública federal, foi editada a Lei nº X, que dispõe sobre organização e política remuneratória.\n\nDe acordo com o Art. X.1, a criação de subsidiárias integrais, em que a totalidade do capital social pertença ao ente da Administração Pública indireta responsável pela criação, independe de qualquer manifestação do Poder Legislativo.\n\nO Art. X.2 estatuiu que os entes da Administração Pública indireta que desempenham atividade econômica em sentido estrito e que recebam recursos orçamentários da União para atender a despesas com obras de conservação estão sujeitos ao teto remuneratório constitucional.\n\nPor fim, o Art. X.3 estatuiu que os agentes enquadrados na sistemática de subsídios teriam a verba de representação limitada a 20% do valor do respectivo subsídio.\n\nO Partido Político Alfa, com representação no Congresso Nacional, solicitou que sua assessoria analisasse a conformidade constitucional dos referidos preceitos, sendo-lhe corretamente informado que",
+   "alternativas": {
+    "A": "apenas o Art. X.1 é constitucional.",
+    "B": "apenas o Art. X.2 é constitucional.",
+    "C": "os três preceitos são inconstitucionais.",
+    "D": "apenas os Artigos X.1 e X.2 são constitucionais.",
+    "E": "apenas os Artigos X.1 e X.3 são constitucionais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-31",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Beta editou a Lei estadual nº Y, dispondo, no território estadual, sobre determinada temática afeta à ciência, à tecnologia e à pesquisa. Poucos dias depois, sobreveio a Lei federal nº W, editada pela União, ente federativo que ainda não tinha incursionado nessa temática. Os comandos deste último diploma normativo, que veiculou os aspectos básicos da disciplina normativa da referida temática, de modo a estabelecer um tratamento uniforme em todos os quadrantes da Federação, dispuseram em sentido diametralmente oposto ao da Lei estadual nº X.\n\nConsiderando os balizamentos oferecidos pela sistemática constitucional, é correto afirmar que",
+   "alternativas": {
+    "A": "a Lei federal nº W revogou a Lei estadual nº X.",
+    "B": "a Lei federal nº W avançou em matéria de competência legislativa estadual, sendo, portanto, inconstitucional.",
+    "C": "apesar de ter a sua eficácia suspensa, com a superveniência da Lei federal nº W, a Lei estadual nº X continua válida.",
+    "D": "a lei federal nº W e a lei estadual nº X coexistirão na ordem jurídica, sendo que esta última somente será aplicada no âmbito do Estado Beta.",
+    "E": "como o Estado Beta incursionou em matéria de competência privativa da União, a Lei estadual nº X era inválida, logo, a Lei federal nº W não produziu nenhum efeito útil sobre ela."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-32",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, Deputado Federal, almeja apresentar uma proposição legislativa impedindo que pessoas condenadas pela prática de infrações contra o sistema financeiro nacional exerçam ou voltem a exercer a direção de instituições financeiras.\n\nQuando o objetivo de João se tornou público, a proposição foi muito elogiada por entidades de consumidores e duramente criticada por associações de empregados de instituições financeiras.\n\nÀ luz da sistemática constitucional, é correto afirmar, em relação à proposição que João pretende apresentar, que",
+   "alternativas": {
+    "A": "somente pode ser admitida se a infração tiver natureza criminal.",
+    "B": "a vedação que pretende estabelecer afronta o direito fundamental.",
+    "C": "somente pode ser admitida se a infração tiver natureza administrativa.",
+    "D": "por se tratar de mero efeito da condenação, é consentânea com os princípios constitucionais do direito sancionador.",
+    "E": "na sistemática constitucional, o direito sancionador de natureza penal exige que, entre os efeitos da condenação, esteja a prevenção especial, logo, a ideia é legítima."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-33",
+   "banca": "FGV",
+   "orgao": "Secretaria do Tesouro Nacional",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No âmbito do Estado Alfa, foi editada a Lei nº X, que dispôs sobre o exercício do poder de polícia por esse ente federativo e que cominou a sanção de multa àqueles que incorressem nas infrações ali previstas. Apesar desse diploma normativo estadual ter sido muito elogiado na perspectiva administrativa, era grande a resistência dos seus destinatários em observá-lo, tendo sido proferidos diversos provimentos judiciais, em sede de tutela individual e coletiva, reconhecendo a sua incompatibilidade com a Constituição da República.\n\nÀ luz desse quadro, a Mesa da Assembleia Legislativa do Estado Alfa solicitou que sua procuradoria se manifestasse sobre a possibilidade de a questão ser levada à apreciação do Supremo Tribunal Federal, em sede de controle concentrado de constitucionalidade, de modo que seja requerido o reconhecimento da conformidade constitucional da Lei nº X.\n\nFoi corretamente informado à Mesa que",
+   "alternativas": {
+    "A": "deve ser interposto recurso extraordinário.",
+    "B": "deve ser ajuizada reclamação constitucional.",
+    "C": "deve ser ajuizada ação declaratória de constitucionalidade.",
+    "D": "deve ser ajuizada arguição de descumprimento de preceito fundamental.",
+    "E": "a Mesa de Assembleia Legislativa não tem legitimidade para deflagrar o controle alvitrado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": [
+    "/Users/lucas/Desktop/Lucas/Concurso/banco/data/img/FGV-stn-area-economico-financeira-contratacoescns202-tipo-1-33-0.png"
+   ]
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-55",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Joana, estudante de direito, questionou o seu professor de Direito Constitucional a respeito da classificação, quanto à eficácia da norma obtida a partir da interpretação do disposto no parágrafo único do Art. 75 da Constituição da República de 1988, que tem a seguinte redação: “As Constituições estaduais disporão sobre os Tribunais de Contas respectivos, que serão integrados por sete Conselheiros”. O professor respondeu, corretamente, que se trata de norma de eficácia:",
+   "alternativas": {
+    "A": "plena e aplicabilidade imediata;",
+    "B": "contida e aplicabilidade imediata;",
+    "C": "limitada e de princípio institutivo;",
+    "D": "limitada e de princípio programático;",
+    "E": "estrutural e de princípio programático."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-56",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Maria, residente no Município Alfa, teve conhecimento de que o dirigente máximo de uma sociedade empresária da qual o Município Beta era o seu principal acionista vinha desviando considerável parcela dos recursos arrecadados. Embora tivesse nacionalidade espanhola, Maria residia há muitos anos em solo brasileiro, tendo desenvolvido grande afeto pela República Federativa do Brasil. Por tal razão, procurou um advogado e solicitou informações a respeito de que ação constitucional ela poderia ajuizar para que o referido dirigente fosse condenado a ressarcir os cofres públicos pelos danos causados. O advogado respondeu, corretamente, que Maria:",
+   "alternativas": {
+    "A": "poderia ajuizar uma ação popular;",
+    "B": "poderia ajuizar uma ação civil pública;",
+    "C": "poderia impetrar um mandado de segurança;",
+    "D": "poderia ajuizar uma reclamação constitucional;",
+    "E": "não poderia ajuizar nenhuma ação constitucional."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-57",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Durante certa competição esportiva, a partir de decisões do árbitro, tidas por todos como francamente contrárias ao regulamento da competição, o time Alfa teve três atletas expulsos, o que foi determinante para que o time Beta vencesse a disputa. Irresignado com o ocorrido, o dirigente máximo do time Alfa disse que adotaria as “medidas necessárias” para que a partida fosse anulada. Ao consultar um advogado, foi corretamente informado ao dirigente máximo do time Alfa que:",
+   "alternativas": {
+    "A": "qualquer medida deve ser inicialmente postulada perante a Justiça Desportiva, e somente após esgotadas as suas instâncias a matéria pode ser submetida ao Poder Judiciário;",
+    "B": "o interessado em postular qualquer medida pode escolher entre a Justiça Desportiva e o Poder Judiciário, ressaltando-se que somente este último profere decisões definitivas;",
+    "C": "qualquer medida deve ser inicialmente postulada perante a Justiça Desportiva, sendo cabível a sua imediata desconstituição pelo Poder Judiciário;",
+    "D": "qualquer medida, incluindo a anulação da partida, deve ser postulada perante o Poder Judiciário, única instância cujas decisões são definitivas;",
+    "E": "as decisões do árbitro da partida, conforme a disciplina constitucional do desporto, são definitivas, não podendo ser revistas."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-58",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, deputado estadual, solicitou que sua assessoria jurídica elaborasse projeto de lei a respeito de certa matéria, conforme as diretrizes que estabeleceu. Ato contínuo, a assessoria esclareceu que a referida matéria se enquadrava no conceito constitucional de competência legislativa concorrente, o que significa dizer que o projeto a ser elaborado:",
+   "alternativas": {
+    "A": "somente pode disciplinar a matéria se a União tiver editado normas gerais a respeito da respectiva temática;",
+    "B": "pode disciplinar a matéria, mas deve observar as normas gerais editadas pela União e, à falta destas, será pleno o espaço de conformação do Poder Legislativo estadual;",
+    "C": "pode disciplinar a matéria, e, caso haja conflito com normas federais, deve prevalecer a norma estadual, considerando o princípio da especificidade do interesse;",
+    "D": "pode disciplinar a matéria, e, caso haja conflito com a norma geral editada pela União, a norma estadual será considerada revogada;",
+    "E": "pode disciplinar a matéria, caso venha a ser autorizado pela União, devendo prevalecer a norma de maior hierarquia caso haja conflito com normas federais ou municipais."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-59",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Maria, Inês e Ana, estudantes de direito, travaram intenso debate a respeito da denominada imunidade tributária recíproca. Maria entendia que essa imunidade vedava que um ente federativo cobrasse qualquer tributo de outro ente dessa natureza. Inês, por sua vez, defendia que a imunidade recíproca é extensiva às autarquias, observados os balizamentos constitucionais. Por fim, Ana ressaltou que essa imunidade não é extensiva ao patrimônio relacionado com a exploração de atividades econômicas, que não sejam privativas do poder público, regidas pelas normas aplicáveis a empreendimentos privados. Ao analisar o entendimento das três amigas, Bruna concluiu, corretamente, que:",
+   "alternativas": {
+    "A": "todas estão certas;",
+    "B": "todas estão erradas;",
+    "C": "apenas Inês e Ana estão certas;",
+    "D": "apenas Maria e Ana estão certas;",
+    "E": "apenas Maria e Inês estão certas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcees22-auditor-de-controle-externo-ace-ciencias-economicascienciase-60",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em razão de uma grave crise financeira e da necessidade de ser assegurado o equilíbrio fiscal, o secretário de Finanças do Estado Alfa consultou sua assessoria a respeito da possibilidade, ou não, de haver retenção, pela União, das receitas tributárias a serem repassadas ao Estado, bem como que este viesse a reter as receitas de igual natureza a serem repassadas aos Municípios. A assessoria respondeu, corretamente, que:",
+   "alternativas": {
+    "A": "a União e o Estado podem condicionar a entrega de recursos ao pagamento de seus créditos, inclusive de suas autarquias;",
+    "B": "somente os valores correspondentes aos tributos devidos para a seguridade social podem ser objeto de retenção, o que restringe essa possibilidade à União;",
+    "C": "a retenção somente é admitida quando a lei o autorizar, não sendo possível prevê-la em quaisquer ajustes firmados entre os entes federativos;",
+    "D": "por se tratar de transferências obrigatórias, não voluntárias, de estatura constitucional, não era possível a referida retenção;",
+    "E": "deve ser observada a exceção ao princípio da não retenção, que somente alcança as receitas oriundas de impostos incidentes sobre o patrimônio e a renda, não sobre a circulação."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-33",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Presidente da República apresentou projeto de lei complementar versando sobre matéria de sua iniciativa exclusiva, estranha à sistemática orçamentária. No âmbito da Câmara dos Deputados, foi aprovada emenda que estendia o alcance da proposição legislativa e acarretava aumento de despesa obrigatória, sendo indicada a respectiva fonte de custeio. Após o trâmite regular, o projeto foi aprovado nas duas Casas do Congresso Nacional, mas foi vetado pelo Presidente da República. O veto foi derrubado pelo Poder Legislativo e, ato contínuo, foi promulgada a Lei nº X pelo Presidente do Senado Federal.\n\nCom base nas normas constitucionais afetas ao processo legislativo, é correto afirmar que a narrativa",
+   "alternativas": {
+    "A": "não apresenta nenhuma incorreção.",
+    "B": "somente apresenta incorreção em relação à emenda aprovada pela Câmara dos Deputados.",
+    "C": "somente apresenta incorreção em relação à promulgação realizada pelo Presidente do Senado Federal.",
+    "D": "somente apresenta incorreção em relação à promulgação, que deveria ser realizada em momento anterior à derrubada do veto.",
+    "E": "somente apresenta incorreção em relação à emenda aprovada pela Câmara dos Deputados, e à promulgação realizada pelo Presidente do Senado Federal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-34",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Chefe do Poder Executivo do Estado Alfa foi informado por sua assessoria a respeito da necessidade de aperfeiçoamento da estrutura administrativa, de modo a aumentar o nível de eficiência e a reduzir a despesa pública.\n\nCom esse objetivo, sugeriu-se que o Governador do Estado editasse decreto com os seguintes comandos:\n\nI. extinção de vinte cargos em comissão que estão vagos; II. organização da Administração Pública, sem aumento de despesa; e III. extinção de três órgãos públicos.\n\nConsiderando a simetria com a União, é correto afirmar, em relação às três medidas alvitradas, que",
+   "alternativas": {
+    "A": "todas podem ser adotadas.",
+    "B": "somente a medida II pode ser adotada.",
+    "C": "somente a medida III pode ser adotada.",
+    "D": "somente as medidas I e II podem ser adotadas.",
+    "E": "somente as medidas I e III podem ser adotadas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

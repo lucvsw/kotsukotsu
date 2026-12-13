@@ -25,8 +25,8 @@
 ## AFO e Orçamento Público > Execução orçamentária e financeira
 - Julgar a distinção entre conceitos básicos da execução orçamentária e financeira (crédito, dotação, descentralização, cota, repasse, sub-repasse)  (5)
 - Julgar regra sobre a natureza, a aplicação e a prestação de contas de recursos transferidos por convênio  (3)
+- Julgar as vedações à celebração de convênios e contratos de repasse (valor mínimo, partícipes, vigência, experiência prévia)  (2)
 - Julgar exigência documental para celebração de convênios e transferências voluntárias  (2)
-- Julgar as vedações à celebração de convênios e contratos de repasse (valor mínimo, partícipes, vigência, experiência prévia)  (1)
 - Julgar regra sobre concessão, aplicação ou prestação de contas de suprimento de fundos  (1)
 - Julgar a definição dos instrumentos de transferência de recursos da União (convênio, contrato de repasse, termo de execução descentralizada)  (1)
 
@@ -45,15 +45,17 @@
 - Julgar regra sobre limitação de empenho e as despesas ressalvadas do contingenciamento  (2)
 - Julgar regra da LRF sobre gestão patrimonial (disponibilidades de caixa, recursos previdenciários, alienação de bens, empresas controladas)  (2)
 - Identificar regra da LRF sobre geração de despesa e despesa obrigatória de caráter continuado (estimativa de impacto, compensação)  (1)
+- Identificar entes e órgãos abrangidos pelos limites e normas da Lei de Responsabilidade Fiscal  (1)
 - Identificar regra do Manual de Demonstrativos Fiscais sobre elaboração, prazo e abrangência do RREO ou do RGF  (1)
 - Julgar regra da LRF sobre destinação de recursos públicos ao setor privado e socorro a instituições do sistema financeiro  (1)
 - Julgar os efeitos da calamidade pública reconhecida sobre as regras e os limites da LRF (art. 65)  (1)
 
 ## AFO e Orçamento Público > Orçamento na Constituição
-- Julgar regra constitucional sobre a tramitação e as emendas aos projetos de leis orçamentárias (PPA, LDO, LOA)  (2)
+- Julgar regra constitucional sobre a tramitação e as emendas aos projetos de leis orçamentárias (PPA, LDO, LOA)  (3)
+- Julgar regra constitucional sobre a elaboração e o encaminhamento das propostas orçamentárias dos Poderes e órgãos autônomos  (2)
+- Julgar regra constitucional sobre a relação do PPA com os planos e programas nacionais, regionais e setoriais  (1)
 - Identificar regra constitucional sobre a tramitação e as emendas aos projetos de leis orçamentárias (PPA, LDO, LOA)  (1)
 - Julgar as vedações orçamentárias do art. 167 da Constituição (transposição, remanejamento, créditos sem autorização, vinculação de receitas)  (1)
-- Julgar regra constitucional sobre a elaboração e o encaminhamento das propostas orçamentárias dos Poderes e órgãos autônomos  (1)
 
 ## AFO e Orçamento Público > Princípios orçamentários
 - Julgar o conceito, a previsão normativa ou as exceções de um princípio orçamentário  (9)
@@ -79,6 +81,7 @@
 - Julgar conceito, finalidade ou instrumentos da gestão por competências no setor público  (2)
 
 ## Administração Pública e Gestão > Gestão de processos e projetos
+- Julgar o conceito de cadeia de valor e de valor adicionado  (1)
 - Julgar conceito, finalidade ou conteúdo de processo ou artefato de gerenciamento de projetos (PMBOK)  (1)
 - Julgar os papéis e as responsabilidades dos atores de um projeto (patrocinador, gerente, equipe, partes interessadas)  (1)
 
@@ -114,6 +117,7 @@
 
 ## Auditoria e Controle > Auditoria governamental e controle externo
 - Identificar a função do tribunal de contas (fiscalizadora, judicante, sancionadora, corretiva, consultiva, normativa, ouvidoria) descrita em texto  (1)
+- Identificar princípio fundamental de ética profissional das normas de auditoria governamental (NBASP e ISSAI 130 e 140)  (1)
 
 ## Auditoria e Controle > Controle interno e gestão de riscos (COSO)
 - Julgar regra de norma sobre o sistema de controle interno (conceito, objetivos, componentes, linhas de defesa e funções)  (1)
@@ -123,7 +127,7 @@
 - Julgar a classificação de parágrafo do relatório do auditor independente (opinião, ressalva, ênfase, outros assuntos)  (1)
 
 ## Ciência Política > Sistemas de governo e eleitorais
-- Julgar a distinção entre forma de Estado, forma de governo, sistema de governo e regime político  (2)
+- Julgar a distinção entre forma de Estado, forma de governo, sistema de governo e regime político  (3)
 - Julgar regra constitucional sobre duração de mandatos e periodicidade das eleições  (1)
 
 ## Ciência Política > Sociologia (classes, estratificação, métodos de pesquisa social)
@@ -154,6 +158,7 @@
 - Julgar o conceito ou a aplicação das características qualitativas da informação contábil (relevância, representação fidedigna, compreensibilidade e outras)  (1)
 
 ## Desenvolvimento e Crescimento > Desenvolvimento regional e urbano
+- Julgar requisitos legais para enquadramento como agricultor familiar e beneficiário da política da agricultura familiar  (1)
 - Julgar princípios, diretrizes ou objetivos de política nacional de desenvolvimento urbano ou regional previstos em lei ou projeto de lei  (1)
 - Julgar afirmação sobre instituições, políticas ou obras de desenvolvimento regional no Brasil (SUDENE, DNOCS, semiárido)  (1)
 
@@ -177,6 +182,10 @@
 
 ## Direito Administrativo > Agências reguladoras
 - Julgar afirmação sobre natureza jurídica, regime, autonomia ou forma de atuação das agências reguladoras  (6)
+- Julgar afirmação sobre origem histórica e finalidade das agências reguladoras no Brasil  (1)
+- Julgar regra de escolha e aprovação dos dirigentes de agências reguladoras  (1)
+- Julgar se as agências reguladoras estão sujeitas a controle externo (TCU, Judiciário) apesar de sua autonomia  (1)
+- Julgar se atos das agências reguladoras (nomeação, decisões) podem ser controlados pelo Poder Judiciário  (1)
 
 ## Direito Administrativo > Atos administrativos
 - Julgar regra sobre anulação, revogação, convalidação ou cassação de atos administrativos (requisitos, efeitos, prazos)  (18)
@@ -199,6 +208,8 @@
 ## Direito Administrativo > Controle da administração
 - Julgar afirmação sobre espécies, alcance ou limites do controle da administração pública (administrativo, legislativo, judicial)  (10)
 - Julgar regra ou entendimento jurisprudencial sobre ações de controle judicial da administração (mandado de segurança, ação popular, ação civil pública, ação de improbidade)  (5)
+- Classificar tipo de controle sobre a administração (político, administrativo, judicial) a partir de dispositivo constitucional  (1)
+- Julgar afirmação sobre o alcance do controle jurisdicional da administração pública (legalidade x mérito do ato)  (1)
 - Julgar o entendimento do STF sobre a prescrição da pretensão de ressarcimento ao erário (ilícito civil, improbidade dolosa, decisão de tribunal de contas)  (1)
 - Julgar o entendimento do STF sobre contraditório e ampla defesa nos processos dos tribunais de contas (Súmula Vinculante 3, registro de aposentadorias)  (1)
 
@@ -237,6 +248,8 @@
 - Identificar o instrumento de parceria com o terceiro setor (termo de colaboração, termo de fomento, acordo de cooperação, contrato de gestão, termo de parceria) aplicável a situação hipotética  (2)
 - Identificar a entidade da administração indireta correspondente à definição legal ou às características descritas  (2)
 - Julgar regra da Lei 13.303/2016 sobre governança das empresas estatais (requisitos e vedações para administradores, conselhos e comitês)  (2)
+- Julgar o entendimento do STF sobre a natureza jurídica de entidade em relação à administração pública indireta  (1)
+- Julgar o entendimento do STF sobre autorização legislativa para criação de empresas estatais e subsidiárias  (1)
 - Julgar regra da Lei 11.107/2005 sobre constituição, natureza, atribuições ou controle de consórcios públicos  (1)
 
 ## Direito Administrativo > Poderes administrativos
@@ -254,6 +267,7 @@
 - Julgar o âmbito de aplicação da Lei 9.784/1999 (entes, Poderes, aplicação subsidiária a estados e municípios ou a processos específicos)  (2)
 - Julgar a aplicação de regra da Lei 9.784/1999 (competência, delegação, prazos, anulação) a situação hipotética  (2)
 - Julgar a literalidade de dispositivo de lei estadual de processo administrativo (competência, delegação, comunicação dos atos, prazos, recursos)  (2)
+- Aplicar súmula vinculante do STF sobre processo administrativo (defesa técnica, depósito prévio para recurso) a caso hipotético  (1)
 
 ## Direito Administrativo > Responsabilidade civil do Estado
 - Julgar afirmação sobre a responsabilidade civil do Estado (teorias, excludentes e atenuantes, concessionárias, atos judiciais e omissões)  (6)
@@ -264,6 +278,9 @@
 - Identificar regra da Lei 13.460/2017 sobre direitos do usuário de serviços públicos, manifestações ou ouvidorias  (2)
 - Identificar a forma de extinção da concessão (encampação, caducidade, rescisão, anulação) aplicável a situação hipotética  (2)
 - Julgar afirmação sobre os princípios do serviço público (continuidade, mutabilidade, igualdade, modicidade, atualidade)  (2)
+- Julgar a modalidade de outorga adequada para exploração de infraestrutura de transporte  (1)
+- Julgar a modalidade de outorga adequada para construção e exploração de instalações portuárias  (1)
+- Julgar se determinada forma de delegação de serviço público exige licitação (concessão, permissão, autorização)  (1)
 - Julgar o conceito ou a classificação dos serviços públicos (próprios e impróprios, gerais e individuais, delegáveis e indelegáveis)  (1)
 
 ## Direito Civil e Empresarial > Direito Processual Civil
@@ -284,46 +301,104 @@
 - Julgar regra do Código Civil sobre personalidade, capacidade ou direitos da personalidade  (1)
 
 ## Direito Constitucional > Administração pública na Constituição
-- Julgar a literalidade de dispositivo constitucional sobre a administração pública e os servidores (art. 37 e seguintes)  (10)
-- Julgar o entendimento do STF sobre o direito de greve do servidor público (regulamentação, aplicação analógica da lei geral, desconto dos dias)  (3)
+- Julgar a literalidade de dispositivo constitucional sobre a administração pública e os servidores (art. 37 e seguintes)  (15)
+- Julgar o entendimento do STF sobre o direito de greve do servidor público (regulamentação, aplicação analógica da lei geral, desconto dos dias)  (4)
 - Aplicar regra constitucional sobre acumulação remunerada de cargos, empregos e funções públicas a situação hipotética  (1)
 
 ## Direito Constitucional > Controle de constitucionalidade
-- Identificar a ação de controle de constitucionalidade cabível conforme a origem ou a natureza da norma impugnada (federal, estadual, municipal, pré-constitucional)  (1)
-- Identificar regra sobre legitimados, quórum ou procedimento da ação direta de inconstitucionalidade  (1)
-- Identificar a técnica de decisão ou o efeito da declaração de inconstitucionalidade aplicável a situação hipotética  (1)
+- Identificar a ação de controle de constitucionalidade cabível conforme a origem ou a natureza da norma impugnada (federal, estadual, municipal, pré-constitucional)  (2)
+- Identificar regra sobre legitimados, quórum ou procedimento da ação direta de inconstitucionalidade  (2)
+- Identificar a técnica de decisão ou o efeito da declaração de inconstitucionalidade aplicável a situação hipotética  (2)
+- Julgar o entendimento do STF sobre o controle jurisdicional preventivo de proposições legislativas por mandado de segurança  (1)
+- Identificar a existência de controle preventivo de constitucionalidade no ordenamento (veto jurídico, comissões)  (1)
+- Julgar afirmação sobre o sistema de controle de constitucionalidade (origem histórica, vícios, reserva de plenário, controle preventivo)  (1)
+- Julgar a técnica ou a modalidade de controle de constitucionalidade (difuso incidental ou concentrado) aplicável a situação descrita  (1)
 
 ## Direito Constitucional > Direitos e garantias fundamentais
+- Julgar a literalidade de dispositivo constitucional sobre direitos e deveres individuais e coletivos (art. 5º)  (12)
 - Julgar a constitucionalidade de medida estatal hipotética à luz dos direitos e garantias fundamentais  (4)
-- Julgar a literalidade de dispositivo constitucional sobre direitos e deveres individuais e coletivos (art. 5º)  (3)
-- Aplicar regra constitucional sobre nacionalidade (brasileiro nato, naturalizado, quase-nacionalidade) a situação hipotética  (1)
-- Julgar regra constitucional sobre direitos políticos (alistamento, elegibilidade, inelegibilidades, perda e suspensão)  (1)
+- Aplicar regra constitucional sobre nacionalidade (brasileiro nato, naturalizado, quase-nacionalidade) a situação hipotética  (3)
+- Julgar regra constitucional sobre direitos políticos (alistamento, elegibilidade, inelegibilidades, perda e suspensão)  (2)
+- Julgar a legitimidade ativa ou o objeto de remédio constitucional (ação popular, mandado de segurança, habeas data)  (2)
+- Julgar a titularidade (pessoa natural ou jurídica) de direitos e garantias fundamentais  (1)
+- Julgar regra constitucional sobre autonomia, organização e coligações dos partidos políticos (art. 17)  (1)
+- Julgar se um direito fundamental é absoluto ou admite restrições e limites  (1)
+- Julgar regra constitucional sobre a submissão do Brasil a tribunal penal internacional (art. 5º, §4º)  (1)
+- Julgar o entendimento do STF sobre fidelidade partidária e perda de mandato por troca de partido  (1)
+- Julgar regra constitucional ou sumulada sobre legitimidade e requisitos do mandado de segurança coletivo  (1)
+- Julgar regra ou súmula vinculante sobre direitos sociais e educação  (1)
+- Julgar se determinados direitos e garantias fundamentais se aplicam a pessoas jurídicas ou só a pessoas físicas  (1)
+- Julgar regra constitucional sobre direitos sociais e liberdade de associação sindical  (1)
 
 ## Direito Constitucional > Fiscalização e tribunais de contas
-- Identificar a literalidade de dispositivo constitucional sobre fiscalização contábil, financeira e orçamentária e competências dos tribunais de contas  (2)
+- Identificar a literalidade de dispositivo constitucional sobre fiscalização contábil, financeira e orçamentária e competências dos tribunais de contas  (8)
+- Julgar competência do tribunal de contas e consequências da omissão de prestação de contas (tomada de contas, intervenção)  (1)
 
 ## Direito Constitucional > Ordem econômica e financeira
-- Julgar a literalidade de dispositivo constitucional sobre a ordem econômica (princípios, livre iniciativa, intervenção do Estado)  (8)
+- Julgar a literalidade de dispositivo constitucional sobre a ordem econômica (princípios, livre iniciativa, intervenção do Estado)  (12)
+- Julgar entendimento do STF sobre a constitucionalidade de lei ou norma estadual que afeta a livre iniciativa e a ordem econômica  (1)
+- Julgar a literalidade de dispositivo constitucional sobre associativismo e cooperativismo (art. 5º, XVIII)  (1)
 - Julgar a literalidade de dispositivo constitucional sobre política urbana (plano diretor, função social, usucapião, desapropriação)  (1)
+- Julgar a constitucionalidade de medida estatal hipotética à luz dos princípios da ordem econômica  (1)
 
 ## Direito Constitucional > Organização do Estado
-- Julgar regra de repartição de competências entre os entes federativos prevista na Constituição  (4)
-- Julgar regra constitucional sobre a organização político-administrativa e a autonomia dos entes federativos  (1)
+- Julgar regra de repartição de competências entre os entes federativos prevista na Constituição  (15)
+- Julgar regra constitucional sobre a organização político-administrativa e a autonomia dos entes federativos  (4)
+- Julgar regra constitucional sobre competências e atribuições das Forças Armadas e da segurança pública  (1)
+- Julgar a aplicabilidade a todos os entes de lei federal que fixa piso salarial nacional, à luz do pacto federativo  (1)
 
 ## Direito Constitucional > Organização dos Poderes
-- Julgar regra constitucional sobre competência, composição ou funcionamento de órgão do Poder Judiciário  (3)
+- Julgar regra constitucional sobre competência, composição ou funcionamento de órgão do Poder Judiciário  (5)
+- Julgar regra constitucional sobre requisitos e forma de escolha dos ministros de Estado  (1)
+- Julgar regra constitucional sobre competência, composição ou funcionamento de órgão do Poder Executivo ou Legislativo  (1)
+- Julgar regra constitucional sobre o processo e o julgamento do presidente da República por crime de responsabilidade  (1)
+- Julgar regra constitucional sobre competências do Congresso Nacional e do controle externo  (1)
+- Julgar regra constitucional sobre quórum de deliberação e funcionamento das casas do Congresso Nacional  (1)
+- Julgar regra constitucional sobre as incompatibilidades e as situações de perda do mandato parlamentar  (1)
+- Julgar regra constitucional sobre autonomia e iniciativa orçamentária das funções essenciais à justiça  (1)
+- Julgar afirmação doutrinária sobre os princípios e requisitos do estado de defesa e do estado de sítio  (1)
+- Julgar regra constitucional sobre prerrogativas e estatuto dos congressistas  (1)
+- Julgar regra constitucional sobre a sucessão e a substituição do Presidente da República  (1)
+- Julgar regra constitucional sobre competência privativa do Presidente da República  (1)
+- Julgar regra constitucional sobre competência do Congresso Nacional para autorizar referendo e convocar plebiscito  (1)
+- Julgar regra constitucional sobre competência privativa do Presidente da República e a possibilidade de delegá-la  (1)
+- Julgar regra constitucional sobre funções essenciais à justiça (autonomia da Defensoria Pública)  (1)
+- Julgar afirmação sobre o sistema de jurisdição una ou a revisão judicial dos atos administrativos  (1)
 
 ## Direito Constitucional > Princípios fundamentais
-- Julgar afirmação sobre conceito, classificação, hierarquia ou interpretação das normas constitucionais  (3)
-- Julgar se determinado conteúdo constitucional integra os princípios fundamentais (arts. 1º a 4º da Constituição)  (3)
+- Julgar afirmação sobre conceito, classificação, hierarquia ou interpretação das normas constitucionais  (8)
+- Julgar se determinado conteúdo constitucional integra os princípios fundamentais (arts. 1º a 4º da Constituição)  (6)
+- Julgar a classificação da Constituição Federal de 1988 quanto à estabilidade, origem, forma, extensão ou outros critérios  (2)
 - Julgar a aplicação dos princípios fundamentais da Constituição (dignidade, Estado democrático de direito) a situação concreta  (2)
+- Julgar o fundamento constitucional de um instituto à luz da separação dos Poderes  (1)
+- Julgar afirmação sobre espécies e características do poder constituinte (originário, derivado reformador, decorrente)  (1)
+- Julgar a aplicação de princípios fundamentais (soberania, independência nacional, relações internacionais) a situação concreta  (1)
+- Julgar afirmação sobre a natureza e a força normativa do preâmbulo da Constituição  (1)
 - Identificar a literalidade de dispositivo constitucional sobre princípios fundamentais ou direitos e garantias fundamentais  (1)
 - Classificar uma constituição hipotética quanto à origem, à ontologia (normativa, nominal, semântica) ou a outros critérios  (1)
-- Julgar a classificação da Constituição Federal de 1988 quanto à estabilidade, origem, forma, extensão ou outros critérios  (1)
 
 ## Direito Constitucional > Processo legislativo
 - Julgar limites e rito do poder de reforma constitucional (cláusulas pétreas, iniciativa, votação e promulgação de emendas)  (4)
 - Julgar a espécie normativa (lei ordinária ou complementar) exigida pela Constituição para disciplinar uma matéria  (2)
+- Julgar a iniciativa legislativa (geral, privativa ou reservada) para propor projetos de lei sobre determinada matéria  (1)
+- Julgar o entendimento do STF sobre o controle judicial dos requisitos de relevância e urgência da medida provisória  (1)
+- Julgar regras sobre iniciativa e rito de tramitação das propostas de emenda à Constituição  (1)
+- Julgar a Casa iniciadora e o rito de tramitação de projeto de lei de iniciativa do Presidente da República  (1)
+
+## Direito Constitucional > Remédios constitucionais
+- Julgar regra sobre cabimento, natureza ou legitimidade de remédio constitucional (mandado de segurança, habeas corpus, habeas data)  (2)
+- Julgar a finalidade e as hipóteses de cabimento do habeas data  (1)
+
+## Direito Constitucional > Tributação e orçamento na Constituição
+- Julgar regra constitucional sobre competência para reconhecer calamidade pública de âmbito nacional e regime extraordinário fiscal  (1)
+- Julgar a regra constitucional que excepciona a legalidade tributária ou a anterioridade (alteração de alíquotas por ato do Executivo)  (1)
+- Julgar o entendimento do STF sobre a aplicação do princípio da anterioridade tributária a hipótese concreta  (1)
+- Julgar o entendimento do STF sobre a vedação ao tributo com efeito de confisco  (1)
+- Julgar a competência de órgão do Poder Legislativo sobre matéria financeira e de endividamento público  (1)
+- Julgar regra constitucional que veda receitas de operações de crédito superiores às despesas de capital (regra de ouro)  (1)
+- Julgar a literalidade de dispositivo constitucional sobre competência para instituir tributos e contribuições  (1)
+- Julgar a literalidade de dispositivo da constituição estadual ou da CF sobre processo orçamentário (projeto de lei orçamentária, emendas e adequação ao PPA)  (1)
+- Julgar a literalidade de dispositivo constitucional sobre fundos constitucionais de financiamento e desenvolvimento regional  (1)
 
 ## Direito Financeiro e Tributário > Competência tributária e imunidades
 - Julgar regra constitucional de repartição da competência tributária entre União, estados, Distrito Federal, municípios e territórios  (1)
@@ -351,7 +426,7 @@
 - Julgar afirmação sobre as políticas econômicas e os resultados de um período da história econômica brasileira  (1)
 
 ## Economia Brasileira > Milagre econômico e II PND
-- Julgar afirmação sobre as políticas econômicas e os resultados de um período da história econômica brasileira  (1)
+- Julgar afirmação sobre as políticas econômicas e os resultados de um período da história econômica brasileira  (2)
 
 ## Economia Brasileira > Plano de Metas e PAEG
 - Julgar afirmação sobre as políticas econômicas e os resultados de um período da história econômica brasileira  (2)
@@ -372,6 +447,7 @@
 - Julgar a caracterização das funções alocativa, distributiva e estabilizadora do governo e seus exemplos  (3)
 
 ## Economia do Setor Público > Previdência e seguridade social
+- Julgar o conceito e os componentes da seguridade social na Constituição (saúde, previdência e assistência social)  (1)
 - Identificar princípio ou regra de custeio da previdência pública (contrapartida, caráter contributivo, equilíbrio financeiro e atuarial)  (1)
 
 ## Economia do Setor Público > Regras fiscais (LRF, arcabouço fiscal)
@@ -380,6 +456,7 @@
 
 ## Estatística e Econometria > Dados em painel
 - Interpretar os coeficientes de modelo de dados em painel com dummies de tempo, efeitos não observados e interações  (2)
+- Julgar quais parâmetros são estimáveis em modelo de dados em painel com efeito não observado após primeira diferença  (1)
 
 ## Estatística e Econometria > Estatística descritiva
 - Comparar a dispersão absoluta (desvio-padrão) e relativa (coeficiente de variação) de conjuntos de dados  (1)
@@ -663,6 +740,7 @@
 - Julgar afirmação sobre fundamentos e instrumentos da regulação econômica de falhas de mercado e serviços públicos  (1)
 
 ## Políticas Públicas > Implementação
+- Julgar a composição paritária e as atribuições dos conselhos de saúde e do controle social no SUS  (1)
 - Julgar o conceito e a finalidade dos instrumentos de política pública  (1)
 
 ## Raciocínio Lógico e Matemática > Argumentação e silogismos
@@ -719,11 +797,13 @@
 
 ## Tecnologia da Informação > Governança de TI
 - Julgar regra sobre as fases e os artefatos da contratação de soluções de TI (ETP, termo de referência, IN SGD/ME 94/2022)  (6)
+- Julgar estratégia de gestão de configuração (CMDB) e federação de dados na ITIL v4  (1)
 
 ## Tecnologia da Informação > Informática básica e pacote Office
 - Julgar a função ou o modo de uso de um recurso de editor de texto, planilha ou apresentação  (12)
 - Calcular o resultado de fórmula ou função de planilha eletrônica aplicada a um intervalo de células  (2)
 - Julgar a função ou o modo de uso de ferramenta ou recurso do sistema operacional Windows  (2)
+- Julgar recurso nativo do sistema operacional para compactar e descompactar arquivos  (1)
 - Julgar a função ou o modo de uso de ferramenta ou recurso do sistema operacional Linux  (1)
 
 ## Tecnologia da Informação > Redes e internet
@@ -756,6 +836,7 @@
 - Julgar a aplicação da lei de criação do órgão a uma situação hipotética de fiscalização e sanção  (1)
 - Identificar regra da lei orgânica do tribunal de contas sobre seus instrumentos, competências ou procedimentos de controle  (1)
 - Julgar regras de composição, nomeação e destituição dos órgãos de administração previstas no estatuto ou na lei do órgão  (1)
+- Julgar regra de lei estadual sobre carreira e ingresso de servidores do Poder Judiciário local  (1)
 - Identificar regra do regimento interno da casa legislativa sobre comissões, audiências públicas ou tramitação de proposições  (1)
 - Julgar regra da lei orgânica do órgão sobre a carreira, as garantias ou as prerrogativas de seus membros  (1)
 - Identificar a estrutura ou a vinculação de órgãos prevista na lei de organização administrativa do ente  (1)

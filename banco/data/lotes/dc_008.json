@@ -1,0 +1,448 @@
+{
+ "lote": "dc_008",
+ "materia_esperada": "Direito Constitucional",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-25",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, em atuação em uma estrutura orgânica vinculada ao Chefe do Poder Executivo da União, foi instado, por um colega de trabalho, a esclarecer se as atribuições que a ordem constitucional enuncia como sendo privativas do Presidente da República podem ser delegadas a outros agentes públicos.\n\nFoi corretamente respondido que, nos termos da Constituição da República",
+   "alternativas": {
+    "A": "atribuições privativas são incompatíveis com a delegação.",
+    "B": "todas as atribuições podem ser delegadas, e somente aos agentes indicados.",
+    "C": "somente podem ser delegadas as atribuições especificadas, e apenas aos agentes indicados.",
+    "D": "todas as atribuições podem ser delegadas, sendo que a delegação pode ser realizada a qualquer servidor público federal.",
+    "E": "somente podem ser delegadas as atribuições especificadas, sendo que a delegação pode ser realizada a qualquer servidor público federal."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-68",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Joana travou intenso debate, em um círculo de discussão, a respeito da disciplina constitucional afeta às causas de <u>inelegibilidade</u>.\n\nNa ocasião, ela defendeu que I. As causas de inelegibilidade, por restringirem a cidadania, estão previstas em rol taxativo na ordem constitucional. II. É exigido, do Chefe do Poder Executivo de qualquer nível de governo, que almeje concorrer a outro cargo eletivo, que renuncie ao respectivo mandato até seis meses antes do pleito. III. O cônjuge do Chefe do Poder Executivo é inelegível no território em que este último governa, salvo se titular de mandato eletivo e candidato à reeleição.\n\nÀ luz da sistemática constitucional, está correto o que Joana afirmou em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "III, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas.",
+    "E": "II e III, apenas."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-69",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Maria e João decidiram constituir uma associação civil com o objetivo de defender os interesses dos moradores da região em que residem.\n\nAo conversarem informalmente com Pedro, foram informados:\n\nI. da necessidade de prévia autorização da secretaria competente do Município, considerando a área de atuação do futuro ente. II. de que todos os moradores da região, sem distinção, em observância ao princípio da isonomia, seriam automaticamente associados. III. de que, após ser criada, a associação poderia ter suas atividades suspensas por decisão administrativa, mas não ser extinta dessa forma, caso praticasse atos ilícitos.\n\nEm relação às informações de Pedro, à luz da sistemática constitucional, está <u><b>incorreto</b></u> o que se afirma em",
+   "alternativas": {
+    "A": "I, apenas.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas.",
+    "E": "I, II e III."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-70",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Município Alfa instituiu um programa assistencial para famílias hipossuficientes, com renda mensal igual ou inferior a dois salários mínimos e que não contassem com casa própria.\n\nInês, embora resida sozinha com seus quatro filhos, todos com idade inferior a 10 (dez) anos, receba exatamente aquele valor e more em casa alugada, teve o seu requerimento de inscrição no programa negado sob o argumento de que, no cadastro mantido pela Prefeitura, era proprietária de imóveis, não preenchendo um dos requisitos exigidos para a inscrição no referido programa.\n\nAo requerer uma certidão dessa informação, ela teve o requerimento expressamente negado, em todas as instâncias administrativas, de maneira ilegal, sob o argumento de que eram informações de natureza interna. Com isso, Inês teve violado o seu direito líquido e certo ao conhecimento das informações mantidas pelo Município, as quais estariam obstando a sua inscrição no programa assistencial.\n\nPara a retificação das informações, Inês deve ajuizar",
+   "alternativas": {
+    "A": "o habeas data.",
+    "B": "o direito de petição.",
+    "C": "o mandado de injunção.",
+    "D": "o mandado de segurança.",
+    "E": "a reclamação constitucional."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-71",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Após ampla mobilização dos servidores públicos civis do Município Alfa, o Prefeito Municipal, no presente exercício, apresentou projeto de lei que deu origem à Lei ordinária nº XX/2021, criando o regime próprio de previdência social.\n\nIrresignado com a promulgação desse diploma normativo, um partido político de oposição solicitou que sua assessoria analisasse a compatibilidade formal com a Constituição da República, sendo respondido corretamente que a Lei ordinária nº XX/2021 é",
+   "alternativas": {
+    "A": "inconstitucional, pois é vedada a criação de novos regimes próprios de previdência social.",
+    "B": "inconstitucional, pois todos os servidores públicos municipais do País devem estar vinculados ao regime geral de previdência social.",
+    "C": "constitucional, já que a autonomia política dos Municípios lhes permite estruturar o regime de previdência dos seus servidores, não estando vinculados a outros balizamentos.",
+    "D": "constitucional, já que a autonomia política dos Municípios lhes permite estruturar o regime de previdência dos seus servidores, desde que observadas as normas gerais da União.",
+    "E": "inconstitucional, pois o regime próprio de previdência social dos servidores deve ser uniforme em todo o Estado, devendo o Município Alfa aderir ao regime do Estado em que situado."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-72",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Estado Beta editou a Lei ordinária nº XX/2021, vinculando ao Fundo Estadual de Fomento à Cultura dois por cento de sua receita tributária líquida. Esse Fundo é destinado ao financiamento de programas e projetos culturais.\n\nÀ luz da sistemática constitucional, a Lei ordinária nº XX/2021 é",
+   "alternativas": {
+    "A": "inconstitucional, pois somente a União pode criar fundo de fomento à cultura.",
+    "B": "inconstitucional, pois é vedada a vinculação da receita de impostos a fundo de natureza financeira.",
+    "C": "constitucional, sendo vedada, entre outras destinações, a aplicação dos respectivos recursos no pagamento de serviço da dívida.",
+    "D": "inconstitucional, pois fundo dessa natureza, por simetria com o modelo federal, somente poderia ser criado pela Constituição Estadual.",
+    "E": "constitucional, desde que os recursos do fundo sejam prioritariamente utilizados para atender ao piso salarial mínimo na área de cultura."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-73",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A sociedade empresária XX, constituída sob as leis brasileiras e com sede no País, recebeu do Poder Executivo federal concessão do serviço de radiodifusão sonora.\n\nOs controladores da sociedade empresária debateram a respeito do melhor modelo a ser atribuído à gestão das atividades e ao estabelecimento do conteúdo da programação. Para tanto, consultaram um advogado a respeito da existência de alguma restrição quanto à nacionalidade da pessoa que será responsável por essas atividades, já que a sociedade empresária XX também contava com acionistas estrangeiros, que possuíam vinte por cento do capital votante.\n\nO advogado respondeu, corretamente, que o referido responsável",
+   "alternativas": {
+    "A": "deve ser obrigatoriamente brasileiro nato.",
+    "B": "deve ser obrigatoriamente brasileiro nato ou naturalizado há mais de dez anos.",
+    "C": "deve ser brasileiro nato ou mesmo estrangeiro, desde que o requerimento da naturalização já tenha sido apresentado.",
+    "D": "pode ser estrangeiro, no caso da gestão, mas brasileiro em relação ao estabelecimento do conteúdo da programação.",
+    "E": "pode ser brasileiro ou estrangeiro, desde que, neste último caso, resida há pelo menos cinco anos no território nacional."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-sefazes22-consultor_do_tesouro_estadual_-_ciencias_economicas_e_cienci-74",
+   "banca": "FGV",
+   "orgao": "Secretaria de Estado da Fazenda do Espírito Santo - SEFAZ-ES - Consultor do Tesouro Estadual",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com o objetivo de aumentar a arrecadação e possibilitar a implementação de diversos programas sociais de interesse da coletividade, o Estado Beta editou a Lei ordinária nº XX/2021, dispondo que a autorização para a expedição de nota fiscal, pelas sociedades empresárias que figuravam como contribuintes do ICMS, estava condicionada à apresentação de certidão negativa de débito com o Estado.\n\nIrresignado, o Sindicato das Sociedades Empresárias da Área de Circulação de Mercadorias, solicitou que o seu advogado analisasse a compatibilidade da Lei ordinária nº XX/2021 com a Constituição da República, sendo corretamente respondido que esse diploma normativo é",
+   "alternativas": {
+    "A": "constitucional, pois compete ao Estado legislar concorrentemente com a União sobre Direito Tributário, sendo a medida correta por zelar pelo patrimônio público.",
+    "B": "constitucional, pois compete ao Estado legislar sobre a matéria e a medida decorre da exigência de boa-fé nas relações jurídicas, inclusive as tributárias.",
+    "C": "inconstitucional, pois, apesar de o Estado poder legislar sobre Direito Tributário, veicula espécie de “sanção política”, com ofensa ao princípio da livre atividade econômica.",
+    "D": "inconstitucional, pois compete privativamente à União legislar sobre Direito Tributário, ainda que a determinação seja correta por aumentar a arrecadação.",
+    "E": "constitucional, desde que o comando normativo estadual seja mera reprodução de norma nacional editada pela União em matéria tributária."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-26",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No início da legislatura, seriam definidos os integrantes de determinada Comissão permanente do Senado Federal. Os senadores filiados aos Partidos Políticos Alfa, Beta e Gama, em total de 9 (nove), atuavam sob uma liderança comum no âmbito dessa Casa Legislativa, o que fez que os líderes dos referidos partidos perdessem suas atribuições e prerrogativas regimentais. Com isso, ao ver dos senadores, aumentavam suas chances de participar da referida Comissão.\n\nConsiderando os termos dessa narrativa e à luz da sistemática constitucional vigente, é correto afirmar que",
+   "alternativas": {
+    "A": "todos os partidos políticos têm o direito assegurado de participar da referida Comissão.",
+    "B": "todos os senadores, independente da reunião descrita no enunciado da questão, têm o direito subjetivo de participar da referida comissão.",
+    "C": "deve ser assegurada, tanto quanto possível, a representação proporcional, na referida Comissão, dos partidos políticos e dos partidos reunidos sob uma liderança comum, como descrito no enunciado.",
+    "D": "deve ser sempre assegurada a representação proporcional dos partidos políticos na referida Comissão, mas não a participação de partidos reunidos sob uma liderança comum, como descrito no enunciado.",
+    "E": "deve ser assegurada, tanto quanto possível, a representação proporcional dos partidos políticos na referida Comissão, mas não a participação de partidos reunidos sob uma liderança comum, como descrito no enunciado."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-27",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O parlamentar federal XX estava muito sensibilizado com a reinvindicação de reajuste remuneratório insistentemente apresentada por diversas associações de servidores públicos federais. Por essa razão, solicitou que sua assessoria jurídica elaborasse o respectivo projeto de lei, o qual tinha convicção que seria aprovado, sequencialmente, por cada Casa do Congresso Nacional e sancionado pelo Presidente da República.\n\nCaso fosse promulgada uma lei resultante do processo legislativo descrito na narrativa, seria correto afirmar que ela",
+   "alternativas": {
+    "A": "não apresentaria qualquer vício, tendo total higidez jurídica perante a ordem constitucional.",
+    "B": "apresentaria apenas vício de iniciativa, que seria suprido pela sanção do Presidente da República.",
+    "C": "apresentaria apenas vício procedimental, em relação à sanção do Presidente da República.",
+    "D": "apresentaria apenas vício de iniciativa, que não seria suprido pela sanção do Presidente da República.",
+    "E": "não apresentaria qualquer vício, desde que o projeto tenha sido aprovado pela maioria de três quintos de cada Casa."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-28",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com base em alentado anteprojeto elaborado por uma comissão de notáveis, o Presidente da República apresentou projeto de lei veiculando um “Código Empresarial”, que foi muito elogiado em razão de sua elevada sistematização, além de aumentar a confiabilidade dos empresários, principalmente estrangeiros, na legislação brasileira.\n\nO Chefe do Poder Executivo, sensível a essa constatação e com o objetivo de superar alguns problemas enfrentados pela República Federativa do Brasil junto à Organização Mundial do Comércio, solicitou que o referido projeto tramitasse em regime de urgência, a começar pela Casa Legislativa iniciadora.\n\nÀ luz da sistemática constitucional, é correto afirmar que a Casa Legislativa iniciadora será",
+   "alternativas": {
+    "A": "o Senado Federal, sendo que a aprovação, ou não, do regime de urgência, dependerá de deliberação do plenário da Casa Legislativa.",
+    "B": "a Câmara dos Deputados, sendo que os prazos afetos ao regime de urgência não são aplicados na situação descrita na narrativa.",
+    "C": "o Senado Federal, sendo que a aprovação, ou não, do regime de urgência, dependerá de deliberação da mesa diretora da Casa Legislativa.",
+    "D": "a Câmara dos Deputados, não havendo margem de liberdade para a Casa Legislativa aprovar, ou não, o regime de urgência solicitado pelo Presidente da República.",
+    "E": "a Câmara dos Deputados, não havendo margem de liberdade para a Casa Legislativa aprovar, ou não, o regime de urgência solicitado pelo Presidente da República."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-29",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João e Maria travaram intenso debate a respeito do processo para aprovação da emenda constitucional, mais especificamente a respeito de sua distinção em relação à revisão constitucional. Ao final, concluíram que I. enquanto a emenda constitucional pode ser promulgada a qualquer momento, a revisão constitucional somente pode ser realizada a cada cinco anos; II. o processo legislativo da revisão constitucional é mais qualificado que o da emenda constitucional, exigindo um quórum de aprovação maior; III. os limites a serem observados para a aprovação da emenda constitucional não se identificam com os da revisão constitucional.\n\nEm relação às conclusões de João e Maria",
+   "alternativas": {
+    "A": "apenas a conclusão I está correta.",
+    "B": "apenas a conclusão II está correta.",
+    "C": "apenas a conclusão III está correta.",
+    "D": "apenas as conclusões I e III estão corretas.",
+    "E": "todas estão corretas."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-30",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Presidente da autarquia federal Alfa foi informado pelo órgão de controle interno que era chegado o momento de apresentar suas contas de gestão ao Tribunal de Contas da União.\n\nAo se informar sobre o procedimento a ser seguido na apreciação de suas contas, foi-lhe corretamente informado que o Tribunal de Contas",
+   "alternativas": {
+    "A": "julgaria suas contas, sendo cabível a interposição de recurso para o Congresso Nacional.",
+    "B": "se limitaria a apresentar parecer prévio sobre suas contas, o qual seriam livremente apreciadas pelo Congresso Nacional.",
+    "C": "julgaria suas contas, podendo decorrer da decisão, entre outras consequências, a aplicação de multa e a imputação de débito.",
+    "D": "se limitaria a apresentar parecer prévio sobre suas contas, o qual somente deixaria de prevalecer pelo voto de dois terços dos membros do Congresso Nacional.",
+    "E": "julgaria suas contas, estando autorizado a realizar a imputação de débito, não a aplicar multa, não sendo cabível a interposição de recurso para o Congresso Nacional."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-53",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em razão de grave instabilidade institucional ocorrida em determinada região do País, com a participação direta de certas estruturas estatais de poder, um assessor sugeriu ao Presidente da República que decretasse o estado de sítio.\n\nA sugestão apresentada, considerando os balizamentos oferecidos pela sistemática constitucional, mostra-se",
+   "alternativas": {
+    "A": "incorreta, pois o estado de sítio é decretado pelo Congresso Nacional, cumprindo ao Presidente da República apenas executá-lo.",
+    "B": "correta, devendo o Chefe do Poder Executivo solicitar autorização ao Congresso Nacional para decretar a medida.",
+    "C": "correta, devendo o Chefe do Poder Executivo editar o respectivo decreto, submetendo-o, em seguida, ao Congresso nacional.",
+    "D": "incorreta, pois os fatos descritos não permitem a decretação do estado de sítio.",
+    "E": "correta, devendo o Presidente da República ouvir os Conselhos da República e de Defesa Nacional, e solicitar autorização do Congresso Nacional para decretar a medida."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-54",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com o objetivo de tornar mais equânimes os critérios de promoção dos magistrados, o Estatuto da Magistratura do Estado Alfa dispôs que as promoções dos Juízes de Direito, de entrância para entrância, observariam alternadamente, conforme surgissem as vagas, os critérios do merecimento, da antiguidade e do sorteio, o que foi muito festejado pelos juízes do respectivo Estado.\n\nInsatisfeito com o teor do referido diploma normativo, o Partido Político Alfa, com legitimidade para deflagrar o controle concentrado de constitucionalidade perante o Supremo Tribunal Federal, solicitou que seu advogado se manifestasse sobre a constitucionalidade, ou não, desse diploma normativo.\n\nO advogado respondeu corretamente que o Estatuto da Magistratura do Estado Alfa é",
+   "alternativas": {
+    "A": "formal e materialmente constitucional.",
+    "B": "formal e materialmente inconstitucional.",
+    "C": "formalmente inconstitucional e materialmente constitucional.",
+    "D": "formalmente constitucional e materialmente inconstitucional.",
+    "E": "formal e materialmente constitucional desde que os preceitos do referido diploma normativo estejam lastreados em permissivo da Constituição Estadual."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-55",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Presidente da República foi comunicado por determinado Ministro de Estado sobre a existência de cem cargos públicos de provimento efetivo que não mais se mostravam necessários, sendo sugerida a sua extinção.\n\nNesse caso, à luz da sistemática constitucional, é correto afirmar que a extinção dos referidos cargos públicos",
+   "alternativas": {
+    "A": "quer estejam vagos, quer estejam ocupados, pode ser realizada via decreto do Presidente da República, vedada a delegação da respectiva competência ao Ministro de Estado.",
+    "B": "quer estejam vagos, quer estejam ocupados, pode ser realizada via decreto do Presidente da República, permitida a delegação da respectiva competência ao Ministro de Estado.",
+    "C": "pode ser promovida por decreto do Presidente da República apenas se estiverem vagos, permitida a delegação da respectiva competência ao Ministro de Estado.",
+    "D": "pode ser promovida por decreto do Presidente da República apenas se estiverem vagos, vedada a delegação da respectiva competência ao Ministro de Estado.",
+    "E": "em razão do princípio da paridade das formas, deve ser necessariamente realizada na forma prevista em lei, quer estejam vagos, quer ocupados."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-56",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Cerca de um ano após o deferimento de sua aposentaria pelo órgão federal competente, Joana tomou conhecimento, por meio de uma colega, de que o Tribunal de Contas da União (TCU) identificou irregularidades na contagem de seu tempo de serviço, o que resultou na conclusão de que o benefício previdenciário foi concedido de maneira irregular, sendo, portanto, ilegal.\n\nSurpresa com a informação, Joana consultou um advogado, sendo-lhe corretamente informado que",
+   "alternativas": {
+    "A": "a aposentadoria de Joana somente poderia produzir efeitos após a aprovação do respectivo ato pelo TCU.",
+    "B": "a manifestação do TCU foi ilícita, pois deveria se restringir à emissão de parecer, cabendo ao Poder Legislativo a decisão final.",
+    "C": "a manifestação do TCU afrontou a autonomia política do ente federativo que concedeu a aposentadoria, sendo nitidamente ilícita.",
+    "D": "a manifestação do TCU foi ilícita, pois Joana não foi ouvida no curso do processo administrativo, o que afrontou o contraditório e a ampla defesa.",
+    "E": "a manifestação do TCU produz, como efeito, a negativa de registro do ato de aposentadoria, cabendo ao órgão de origem a adoção das medidas necessárias."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-57",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, ocupante, no âmbito do Estado Alfa, do cargo de provimento efetivo de engenheiro, foi eleito Vereador do Município Beta. Por ter dúvida em relação à possibilidade, ou não, de acumular os cargos e, em caso positivo, se os estipêndios recebidos em cada qual poderiam ser recebidos de maneira cumulativa, João consultou um advogado, o qual lhe respondeu corretamente que ele",
+   "alternativas": {
+    "A": "pode acumular o cargo eletivo com o de provimento efetivo, caso haja compatibilidade de horários, devendo receber os estipêndios de ambos, sendo cada qual cotejado isoladamente com o teto remuneratório constitucional.",
+    "B": "pode acumular o cargo eletivo com o de provimento efetivo, caso haja compatibilidade de horários, devendo receber os estipêndios de ambos, os quais, somados, serão cotejados com o teto remuneratório constitucional.",
+    "C": "pode acumular o cargo eletivo com o de provimento efetivo, caso haja compatibilidade de horários, devendo optar pelo estipêndio de um ou outro.",
+    "D": "não pode acumular o cargo eletivo com o de provimento efetivo, mas pode optar pelo recebimento do estipêndio de valor mais elevado.",
+    "E": "não pode acumular o cargo eletivo com o de provimento efetivo, recebendo apenas os subsídios afetos ao primeiro."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-58",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Juan, brasileiro nato e artista plástico de renome internacional, embora fosse apaixonado pelo Brasil, requereu a nacionalidade do País Alfa, que integra a União Europeia, de modo a facilitar o recebimento de financiamentos e a realização de negócios no âmbito dos demais países que integram o referido bloco. O seu requerimento foi deferido, o que aumentou, inclusive, a facilidade do ingresso de Juan no território de Alfa nas sucessivas viagens que realizava, no curso do ano, a partir do território brasileiro.\n\nAnos depois, Juan foi condenado, em sentença transitada em julgado, pela prática de crime no País Alfa. Como se encontrava em território brasileiro, o referido País solicitou a sua extradição.\n\nÀ luz da sistemática constitucional, é correto afirmar, consoante a narrativa, que Juan",
+   "alternativas": {
+    "A": "possui dupla nacionalidade, sendo uma delas brasileira, o que obsta o deferimento da extradição pretendida, qualquer que seja o crime praticado.",
+    "B": "por ter a nacionalidade do País requerente, a extradição sempre deve ser deferida, ainda que mantenha, regularmente, a nacionalidade brasileira.",
+    "C": "deve ter declarada a perda da nacionalidade brasileira pelo órgão competente, sendo possível, atendidos os requisitos formais exigidos, que seja deferida a extradição requerida.",
+    "D": "é brasileiro nato, o que significa dizer que a nacionalidade do País Alfa, também ostentada por ele, não possui validade perante a lei brasileira, o que impede o deferimento da extradição.",
+    "E": "possui dupla nacionalidade, sendo uma delas brasileira, o que obsta o deferimento da extradição pretendida, salvo se o crime praticado for o de tráfico ilícito de substâncias entorpecentes."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-59",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Partido Político Alfa, que somente contava com representantes na Câmara dos Deputados, não no Senado Federal, foi procurado pelo Prefeito de uma grande capital brasileira, seu filiado, e questionado sobre a possibilidade de a Lei municipal nº XX/1987 ser submetida ao controle concentrado de constitucionalidade, considerando os diversos problemas que vinha causando à administração municipal, embora fosse visível a sua incompatibilidade com a ordem constitucional vigente, afrontando um de seus princípios estruturais.\n\nAo consultar seu advogado, foi corretamente informado ao Partido Político Alfa que a Lei municipal nº XX/1987",
+   "alternativas": {
+    "A": "somente poderia ser impugnada em sede de controle difuso de constitucionalidade.",
+    "B": "poderia ser impugnada em sede de controle concentrado de constitucionalidade, apenas perante o Supremo Tribunal Federal, e Alfa teria legitimidade para deflagrá-lo.",
+    "C": "poderia ser impugnada em sede de controle concentrado de constitucionalidade, apenas perante o Supremo Tribunal Federal, e Alfa não teria legitimidade para deflagrá-lo.",
+    "D": "poderia ser impugnada em sede de controle concentrado de constitucionalidade, apenas perante o Tribunal de Justiça do respectivo Estado, mas Alfa não teria legitimidade para deflagrá-lo.",
+    "E": "poderia ser impugnada em sede de controle concentrado de constitucionalidade, perante o Tribunal de Justiça do respectivo Estado ou perante o Supremo Tribunal Federal, e Alfa teria legitimidade para deflagrá-lo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-senado22-assessoramento_em_orcamentos_orcamento_e_analise_economicae4-60",
+   "banca": "FGV",
+   "orgao": "Senado Federal",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ana, professora e estudiosa do federalismo, foi questionada por uma aluna a respeito dos balizamentos constitucionais a serem observados para a decretação de intervenção no ente federativo que não aplicar a receita mínima exigida na manutenção e desenvolvimento do ensino, conforme previsto na Constituição da República.\n\nAo contínuo ao questionamento, Ana respondeu corretamente no sentido de que",
+   "alternativas": {
+    "A": "a intervenção da União nos Estados e no Distrito Federal será da espécie provocada, enquanto a intervenção do Estado em seus Municípios será espontânea.",
+    "B": "a intervenção da União nos Estados e no Distrito Federal será da espécie espontânea, enquanto a intervenção do Estado em seus Municípios será provocada.",
+    "C": "se trata de violação a um dos princípios sensíveis previstos na ordem constitucional, sendo que a intervenção, nesse caso, em qualquer ente federativo, sempre será provocada.",
+    "D": "se trata de violação a um dos princípios sensíveis previstos na ordem constitucional, sendo que a intervenção, nesse caso, em qualquer ente federativo, sempre será espontânea.",
+    "E": "embora a ordem constitucional admitida a decretação da intervenção, observados os princípios do contraditório e da ampla defesa, é imperativa a realização de prévia mediação, sob supervisão do Supremo Tribunal Federal."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

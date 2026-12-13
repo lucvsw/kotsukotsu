@@ -1,0 +1,364 @@
+{
+ "lote": "dc_010",
+ "materia_esperada": "Direito Constitucional",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-tcepa24-cns301-auditor-de-controle-externo-planejamento-economiacns3-37",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Pará",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Considerando o delineamento constitucional conferido aos cargos em comissão e a orientação do Supremo Tribunal Federal acerca do tema, é correto afirmar que tais cargos",
+   "alternativas": {
+    "A": "devem ser necessariamente ocupados por servidores de carreira, que tenham cargo efetivo.",
+    "B": "podem ser criados para atividades burocráticas, técnicas e operacionais da Administração.",
+    "C": "conferem a seus ocupantes, que não tenham realizado concurso público, a garantia da estabilidade, após três anos de efetivo exercício.",
+    "D": "não podem ser em número superior ao dos cargos efetivos do ente federativo que os criar.",
+    "E": "podem ser criados por Decreto, que não precisa pormenorizar as atribuições que serão exercidas pelos respectivos agentes."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-29",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "A Emenda Constitucional nº X (ECX) alterou o Art. W da Constituição da República, que veicula comando afeto ao direito constitucional financeiro, direcionado ao ciclo orçamentário, em norma de aplicabilidade imediata e eficácia contida.\n\nEm razão da natureza dessa norma, surgiram dúvidas, no âmbito do controle externo de determinado Tribunal de Contas, em relação à necessidade, ou não, de ser observada.\n\nA dúvida decorria do fato de existir lei estadual preexistente, a LY, dispondo em sentido contrário, e de ainda não ter sido editada lei posterior à ECX sobre a temática, federal ou estadual.\n\nNa situação descrita, é correto afirmar que a ECX",
+   "alternativas": {
+    "A": "suspendeu a eficácia da LY, o que irá perdurar até a sua regulamentação.",
+    "B": "revogou a LY, produzindo efeitos independentemente de qualquer regulamentação.",
+    "C": "somente produzirá efeitos após a edição de lei federal que veiculará as normas gerais.",
+    "D": "somente produzirá efeitos após a sua regulamentação, com a edição de lei federal ou estadual.",
+    "E": "somente terá a sua eficácia integrada após a sua regulamentação, mas isso não obsta a produção de alguns efeitos, como a revogação da LY."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-31",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em auditoria realizada no último quadrimestre do exercício financeiro, o Tribunal de Contas de determinado Estado constatou que o Poder Executivo estadual ultrapassou o limite máximo de despesa total com pessoal previsto na Lei de Responsabilidade Fiscal.\n\nVerificou-se, ainda, que o ente federativo permaneceu acima do referido limite ao final do prazo de recondução legalmente previsto, sem adoção integral das medidas exigidas.\n\nConsiderando a disciplina da Lei de Responsabilidade Fiscal, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "A extrapolação do limite de despesa com pessoal enseja automaticamente a nulidade de todos os atos de gestão praticados no período, independente da análise do prazo de recondução legalmente previsto ou da adoção de medidas corretivas.",
+    "B": "A não recondução da despesa com pessoal ao limite legal no prazo previsto impede o ente de receber transferências voluntárias, obter garantia e contratar operações de crédito, ressalvadas as destinadas ao refinanciamento da dívida mobiliária e à redução da despesa com pessoal.",
+    "C": "O Tribunal de Contas do Estado deve determinar exclusivamente a aplicação de sanções pessoais ao gestor, não lhe sendo permitido impor restrições institucionais ao ente federativo.",
+    "D": "A superação do limite de despesa com pessoal autoriza automaticamente a dispensa de servidores estáveis, independentemente da observância das regras constitucionais relativas à estabilidade e ao devido processo legal.",
+    "E": "O descumprimento do limite de despesa com pessoal, ainda que reiterado, não interfere na validade dos contratos administrativos celebrados pelo ente federativo, desde que haja disponibilidade financeira comprovada."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-52",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Tribunal de Contas da União (TCU) é órgão de controle externo responsável pelo controle da Administração Pública no âmbito federal.\n\nConsiderando as disposições acerca do tema na Constituição Federal de 1988, é correto afirmar que o TCU",
+   "alternativas": {
+    "A": "em nenhuma hipótese poderá fiscalizar a atuação de órgãos e entidades estaduais e municipais, sendo tal competência exclusiva dos respectivos Tribunais de Contas.",
+    "B": "poderá fiscalizar a atuação de órgãos e entidades estaduais e municipais no que diz respeito aos recursos repassados a esses pela União mediante convênio, acordo, ajuste ou outros instrumentos congêneres.",
+    "C": "poderá sustar ato ou contrato do órgão Estadual quando não atendida a determinação exarada pelo Tribunal de Contas Estadual respectivo, observados os princípios da accountability e responsabilidade fiscal.",
+    "D": "é a entidade Superior Fiscalizadora do Estado Brasileiro, tendo competência para reformar, em sede recursal, as decisões exaradas pelos Tribunais de Contas dos Estados.",
+    "E": "poderá, de ofício ou por provocação, mediante decisão de dois terços dos seus membros, após reiteradas decisões sobre matéria de controle, aprovar súmula que, a partir de sua publicação na imprensa oficial, terá efeito vinculante em relação aos Tribunais de Contas dos Estados e Municípios."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-53",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Os Tribunais de Contas dos Municípios são órgãos responsáveis pela fiscalização das contas de todos os municípios de determinado Estado.\n\nQuanto à prestação de contas, nos termos da jurisprudência do Supremo Tribunal Federal, é correto afirmar que os Tribunais de Contas dos Municípios devem prestar contas perante",
+   "alternativas": {
+    "A": "a Câmara Municipal, por serem órgãos municipais sujeitos ao modelo de controle externo previsto na Constituição Federal.",
+    "B": "a Assembleia Legislativa, por serem órgãos estaduais sujeitos ao modelo de controle externo previsto na Constituição Federal.",
+    "C": "o Tribunal de Contas do Estado, por serem órgãos municipais sujeitos ao modelo de controle externo previsto na Constituição Federal.",
+    "D": "o Tribunal de Contas do Estado, por serem órgãos estaduais sujeitos ao modelo de controle externo previsto na Constituição Federal.",
+    "E": "o Tribunal de Justiça do Estado, por serem órgãos estaduais sujeitos ao modelo de controle externo previsto na Constituição Federal."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-57",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Bruno, agente público ordenador de despesas na autarquia estadual Alfa, foi condenado definitivamente em processo de tomada de contas, sendo-lhe imputado o dever de ressarcimento ao erário e pagamento de multa, nos termos do acórdão proferido pelo TCE-SC.\n\nConsiderando o postulado do devido processo legal e os recursos previstos na Lei Orgânica do TCE-SC, é correto afirmar que, no caso concreto, a impugnação da decisão por Bruno se dará por meio de",
+   "alternativas": {
+    "A": "recurso de reconsideração, sem efeito suspensivo, interposto uma só vez por escrito, dentro do prazo de quarenta e cinco dias, contados da publicação da decisão no Diário Oficial Eletrônico do Tribunal de Contas.",
+    "B": "recurso de agravo, sem efeito suspensivo, interposto uma só vez por escrito, dentro do prazo de quinze dias contados da publicação da decisão no Diário Oficial Eletrônico do Tribunal de Contas.",
+    "C": "recurso de reexame, sem efeito suspensivo, interposto uma só vez por escrito, dentro do prazo de dez dias contados da publicação da decisão no Diário Oficial Eletrônico do Tribunal de Contas.",
+    "D": "recurso de reconsideração, com efeito suspensivo, interposto uma só vez por escrito, dentro do prazo de trinta dias contados da publicação da decisão no Diário Oficial Eletrônico do Tribunal de Contas.",
+    "E": "recurso de apelação, com efeito suspensivo, interposto uma só vez por escrito, dentro do prazo de trinta dias contados da publicação da decisão no Diário Oficial Eletrônico do Tribunal de Contas."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcesc26-cns005-auditor-fiscal-de-controle-externo-economia-cns005-ti-60",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Secretário de Estado, Sérgio, deixou de prestar contas a respeito da aquisição de materiais de escritório para as 10 unidades administrativas das quais é gestor, o que acarretou a instauração de tomada de contas por parte do Tribunal de Contas de Santa Catarina.\n\nConsiderando as espécies de decisão que podem ser proferidas em respectivo processo, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Definitiva é a decisão pela qual o Tribunal julga regulares, regulares com ressalva ou irregulares as contas.",
+    "B": "Definitiva é a decisão pela qual o Tribunal julga parcialmente regulares, regulares com observações ou irregulares as contas.",
+    "C": "Terminativa é a decisão pela qual o Tribunal ordena o trancamento das contas que forem consideradas irregulares ou parcialmente irregulares.",
+    "D": "Preliminar é a decisão pela qual o Tribunal, após se pronunciar quanto ao mérito das contas, resolve sobrestar o julgamento, ordenar a citação dos responsáveis ou, ainda, determinar as diligências necessárias ao saneamento do processo.",
+    "E": "Preliminar é a decisão pela qual o Tribunal, após se pronunciar quanto ao mérito das contas, resolve arquivar, suspender o julgamento, ou, ainda, determinar o trancamento das contas consideradas iliquidáveis."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tceto22-auditor_de_controle_externo_-_ciencias_economicasaudcieeco_t-65",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Estado do Tocantins",
+   "ano": 2022,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ao final de um determinado período de apuração, um estado da federação apurou uma Receita Corrente Líquida de R$ 12 bilhões. A partir das disposições da Lei de Responsabilidade Fiscal, o percentual de despesa total com pessoal do tribunal de contas do referido ente:",
+   "alternativas": {
+    "A": "deve se limitar a 2,5% da RCL;",
+    "B": "está limitado a 2% da RCL;",
+    "C": "corresponde a 0,6% da RCL;",
+    "D": "é apurado de forma consolidada com o Poder Executivo;",
+    "E": "é definido juntamente com o do Poder Legislativo."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-47",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Segundo a Constituição da República, o controle externo de cada município é exercido pelo Poder Legislativo municipal com auxílio do órgão municipal de contas, onde houver, ou de órgão estadual de contas.\n\nConsiderando esse modelo de controle externo, caso um município que ainda não possua, mas pretenda instituir, um órgão de contas municipal:",
+   "alternativas": {
+    "A": "poderá criar um tribunal de contas do município se previamente autorizado por lei municipal, desde que previsto na lei orgânica do ente federado;",
+    "B": "poderá criar um tribunal de contas do município se previamente autorizado por lei estadual aprovada pela assembleia legislativa do estado e ratificada por lei municipal;",
+    "C": "poderá criar um tribunal de contas do município se previamente autorizado por lei federal aprovada pelo Congresso Nacional e ratificada por lei municipal;",
+    "D": "de acordo com o arcabouço constitucional vigente, não poderá criar um órgão municipal de contas, pois essa possibilidade é vedada pela Constituição da República;",
+    "E": "poderá criar um conselho municipal de contas, única forma admitida pela Constituição da República para novos órgãos municipais de contas, se previamente autorizado por lei municipal e previsto na lei orgânica do ente federado."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-48",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com o art. 11 da Lei Orgânica do Município de São Paulo ”qualquer munícipe, partido político, associação ou entidade é parte legítima para denunciar irregularidades à Câmara Municipal ou ao Tribunal de Contas, bem como aos órgãos do Poder Executivo”.\n\nSegundo o Regimento Interno do Tribunal de Contas do Município de São Paulo, que disciplinou os requisitos de admissibilidade e processamento para essas denúncias, é correto afirmar que:",
+   "alternativas": {
+    "A": "são admitidas somente denúncias cujo autor esteja identificado, vedando-se o anonimato;",
+    "B": "o denunciante está dispensado de apresentar provas ou indícios da ilegalidade ou irregularidade noticiada;",
+    "C": "constatada a existência de irregularidade durante a apuração, os responsáveis serão sumariamente condenados pelo tribunal, dispensando-se o contraditório nos casos de denúncia;",
+    "D": "concluída a fase instrutória, os autos poderão ser submetidos a qualquer dos órgãos colegiados (tribunal pleno ou câmaras);",
+    "E": "uma vez recebida e conhecida pelo relator, não pode o tribunal determinar o arquivamento de denúncia inepta."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-49",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "As transferências voluntárias da União para estados e municípios realizadas mediante convênios, contratos de repasse e termos de parceria fazem parte de um sistema de cooperação para execução de ações de interesse recíproco, financiadas majoritariamente com recursos do orçamento federal. Suponha que a União, por meio do Ministério da Cultura, transfira voluntariamente, mediante convênio, recursos para a Secretaria Municipal de Cultura de São Paulo para financiar um projeto na área de preservação da memória. O município cofinancia a ação por meio do aporte de uma contrapartida de 10% do total do ajuste.\n\nQuanto à jurisdição dos órgãos de controle externo, é correto afirmar que:",
+   "alternativas": {
+    "A": "compete exclusivamente ao Tribunal de Contas da União a fiscalização do ajuste, pois os recursos são majoritariamente federais;",
+    "B": "há uma competência concorrente do Tribunal de Contas do Município e do Tribunal de Contas da União, de forma autônoma e independente;",
+    "C": "compete ao Tribunal de Contas do Município fiscalizar somente a aplicação dos recursos da contrapartida do ajuste;",
+    "D": "compete exclusivamente ao Tribunal de Contas do Município a fiscalização do ajuste, pois os recursos têm como destino o orçamento do município;",
+    "E": "o Tribunal de Contas do Município pode fiscalizar o ajuste desde que previamente autorizado pelo Tribunal de Contas da União, mediante acordo de cooperação."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-57",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Rafael é servidor público ocupante de cargo efetivo de Técnico Administrativo do Poder Executivo municipal. Por meio de uma portaria assinada pelo Prefeito, Rafael foi cedido para o Poder Legislativo do mesmo município, para exercer a função de chefe de gabinete de Vereador, no período de 01/06/14 até 01/06/16. Em meados de 2015, por necessidade do serviço, o Prefeito expediu nova portaria revogando a cessão de diversos servidores (dentre eles, a de Rafael) a órgãos estranhos ao executivo municipal e determinando seu retorno ao órgão de origem, em 30 dias. Inconformado, Rafael impetrou mandado de segurança, pleiteando a manutenção de sua cessão à câmara municipal até o dia 01/06/16. A pretensão de Rafael merece ser julgada:",
+   "alternativas": {
+    "A": "procedente, porque a revogação da cessão é ato administrativo discricionário e, por tal razão, o Poder Judiciário, em regra, pode controlar o seu mérito e concluir, pelo princípio da proporcionalidade, que a contribuição do servidor cedido à Câmara, no caso concreto, é mais importante que a alegação de necessidade de pessoal no executivo;",
+    "B": "procedente, porque a revogação da cessão é ato administrativo vinculado e, por tal razão, o Poder Judiciário pode controlar o seu mérito e concluir que deve ser respeitado o direito subjetivo do servidor de permanecer cedido até o prazo final previsto na portaria (01/06/16), pela aplicação da teoria dos motivos determinantes;",
+    "C": "procedente, porque a revogação da cessão é ato administrativo discricionário e, por tal razão, o Poder Judiciário, em regra, pode controlar o seu mérito e concluir que deve ser respeitado o direito subjetivo do servidor de permanecer cedido até o prazo final previsto na portaria (01/06/16), pela aplicação do princípio da inafastabilidade do controle jurisdicional;",
+    "D": "improcedente, porque a revogação da cessão é ato administrativo discricionário e, por tal razão, o Poder Judiciário, em regra, deve controlar apenas a sua legalidade (e não o seu mérito) e o Prefeito pode revogar a cessão antes do prazo final, por motivos de oportunidade e conveniência, que atendam ao interesse público;",
+    "E": "improcedente, eis que, apesar de a revogação da cessão ser um ato administrativo vinculado e, por isso, tanto a Administração quanto o Poder Judiciário, podem analisar o seu mérito, revisando os valores de oportunidade e conveniência na manutenção do ato, na hipótese em tela deve ser respeitada a supremacia do Poder Executivo."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tcm-sp-TCM_SP_Agente_de_Fiscalizacao_-_Especialidade_-_Economia_(NS-60",
+   "banca": "FGV",
+   "orgao": "Tribunal de Contas do Município de São Paulo",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Antônio é servidor público estatutário municipal estável ocupante de cargo efetivo. Após estudos estratégicos sobre pessoal, realizados pela Secretaria Municipal de Administração, foi editada lei municipal extinguindo alguns cargos do Poder Executivo, dentre eles o ocupado por Antônio. De acordo com a disciplina constitucional que rege a matéria, Antônio:",
+   "alternativas": {
+    "A": "ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo;",
+    "B": "será promovido, por critério de ascensão, a outro cargo efetivo existente, com remuneração proporcional ao tempo de contribuição;",
+    "C": "será reconduzido a outro cargo efetivo que exija mesma escolaridade, com proventos proporcionais ao tempo de contribuição;",
+    "D": "será reintegrado a outro cargo efetivo vago já existente, com atribuições compatíveis com aquelas de seu cargo originário, mantida sua remuneração;",
+    "E": "ficará em readaptação a outro cargo efetivo vago já existente, com atribuições compatíveis com aquelas de seu cargo originário."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-66",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em um determinado órgão da administração direta, durante o período de execução orçamentária, constatou-se a necessidade de abertura de um crédito adicional para contratação de serviço, não constante no orçamento, de manutenção do sistema de ar condicionado, após uma pane que danificou o sistema. Esse crédito adicional:",
+   "alternativas": {
+    "A": "dispensa a indicação de fonte de recursos para abertura;",
+    "B": "estava autorizado na Lei Orçamentária;",
+    "C": "não poderá ser prorrogado;",
+    "D": "pode ser aberto por decreto do Poder Executivo;",
+    "E": "deve ser considerado no cálculo do excesso de arrecadação."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-69",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um servidor de um órgão da administração direta é responsável por despesas em regime de adiantamento. De acordo com as normas aplicáveis ao regime de adiantamento, esse servidor:",
+   "alternativas": {
+    "A": "poderá ser responsável por mais dois adiantamentos;",
+    "B": "não deve ter o cargo de guarda e utilização dos materiais que adquirir, salvo se for o único da repartição;",
+    "C": "não poderá ser declarado em alcance se prestar contas do adiantamento no prazo;",
+    "D": "poderá aplicar os recursos em qualquer despesa permitida em lei para o regime de adiantamento;",
+    "E": "não poderá aplicar os recursos em despesas com ajuda de custo."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjba-TJBAHIA_Analista_Judiciario_-_Area_de_Apoio_Especializado_-_-70",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça do Estado da Bahia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em uma determinada unidade da federação, a Secretaria Estadual de Habitação precisa descentralizar um crédito orçamentário para o Fundo Estadual de Habitação.\n\nO procedimento a ser realizado é um(a):",
+   "alternativas": {
+    "A": "destaque;",
+    "B": "provimento;",
+    "C": "provisão;",
+    "D": "transposição;",
+    "E": "transferência."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-tjmtservidor-cns105-analista-judiciario-economia-t01-36",
+   "banca": "FGV",
+   "orgao": "Tribunal de Justiça de Mato Grosso - Servidores",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Determinado órgão, em âmbito nacional, tem a competência de controlar a atuação administrativa e financeira do Poder Judiciário e o cumprimento dos deveres funcionais dos juízes, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura.\n\nNesse cenário, considerando as disposições da Constituição Federal de 1988, se está diante de uma competência do",
+   "alternativas": {
+    "A": "Tribunal Superior do Trabalho.",
+    "B": "Conselho Nacional de Justiça.",
+    "C": "Superior Tribunal de Justiça.",
+    "D": "Tribunal Superior Eleitoral.",
+    "E": "Supremo Tribunal Federal."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}

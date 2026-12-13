@@ -1,0 +1,490 @@
+{
+ "lote": "dc_007",
+ "materia_esperada": "Direito Constitucional",
+ "textos": {},
+ "questoes": [
+  {
+   "id": "FGV-cgepb23-cge-pb-2023-auditor-de-contas-publicas-auditoria-contabil-e--30",
+   "banca": "FGV",
+   "orgao": "Controladoria Geral do Estado da Paraíba",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Lei de iniciativa parlamentar do Município Beta criou conselho popular com atribuição de participar do planejamento municipal, fiscalizar a respectiva execução e opinar sobre questões consideradas relevantes. Diante do exposto, é correto afirmar que a Lei é:",
+   "alternativas": {
+    "A": "inconstitucional por violação ao princípio da separação de poderes;",
+    "B": "constitucional, pois a Constituição da República não prevê a regra de iniciativa privativa do chefe do Poder Executivo;",
+    "C": "inconstitucional por violação à regra de iniciativa privativa do chefe do Poder Executivo para criar órgãos da Administração Pública;",
+    "D": "constitucional por observância aos princípios democrático e da separação de poderes;",
+    "E": "inconstitucional por violação ao princípio republicano."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-33",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Presidente da República editou quatro medidas provisórias (MPs), cada qual com o seguinte objeto: (1ª MP) autorizou que os Estados e o Distrito Federal legislassem sobre sistema de consórcios e sorteios em seu território; (2ª MP) alterou a alíquota de certo imposto de competência da União; (3ª MP) abriu créditos extraordinários ao orçamento da União, com o objetivo de atender a despesas imprevisíveis e urgentes decorrentes de comoção interna; e (4ª MP) alterou as regras do processo disciplinar dos servidores públicos civis da União.\n\nO Partido Político Alfa, insatisfeito com a edição das medidas provisórias, consultou o seu advogado a respeito da compatibilidade formal desses diplomas normativos com a ordem constitucional, considerando o objeto de cada qual.\n\nO advogado, abstendo-se de considerações em torno de sua relevância e urgência, respondeu corretamente que, sob a ótica formal,",
+   "alternativas": {
+    "A": "apenas a 2ª, a 3ª e a 4ª medidas provisórias são constitucionais.",
+    "B": "apenas a 1ª e a 4ª medidas provisórias são constitucionais.",
+    "C": "apenas a 2ª e a 3ª medidas provisórias são constitucionais.",
+    "D": "todas as medidas provisórias são constitucionais.",
+    "E": "apenas a 2ª medida provisória é constitucional."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-34",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Determinado diploma normativo editado pela União dispôs que era vedada a adesão, a certo regime tributário diferenciado, pela microempresa e pela empresa de pequeno porte que possuíssem débito com as Fazendas Públicas Federal, Estadual ou Municipal.\n\nIrresignado com o teor desse diploma normativo, o Partido Político Alfa, que defendia, como principal ideologia, o liberalismo econômico, consultou um advogado a respeito de sua compatibilidade com os princípios gerais da atividade econômica consagrados na Constituição da República de 1988.\n\nO advogado respondeu corretamente a Alfa que a parte do diploma normativo descrita na narrativa é",
+   "alternativas": {
+    "A": "inconstitucional, pois configura verdadeira “sanção política”, tratando-se de meio indireto de cobrança de tributos que afronta a igualdade que deve caracterizar a exploração da atividade econômica.",
+    "B": "inconstitucional, pois é ilícita a imposição de qualquer restrição ou condicionamento ao exercício da atividade econômica, além daquelas expressamente previstas na ordem constitucional.",
+    "C": "inconstitucional, pois a ordem constitucional assegura o tratamento diferenciado das empresas de pequeno porte que tenham sua sede e administração no País, as quais devem ser excluídas do alcance do diploma normativo.",
+    "D": "constitucional, pois o exercício da atividade econômica por operadores privados sempre pressupõe autorização do Poder Público, logo, não há óbice em restringir benefícios ao seu exercício nas hipóteses de afronta à juridicidade.",
+    "E": "constitucional, pois, longe de afrontar a livre concorrência, impede que pessoas jurídicas que infrinjam as leis fiscais possam se beneficiar de um regime tributário diferenciado, o que lhes daria melhores condições de atuar no mercado."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-35",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Joana, estudante de direito, solicitou que Ana, sua colega, lhe explicasse algumas características das competências recursais do Supremo Tribunal Federal.\n\nDe acordo com Ana:\n\n1. os recursos de competência do Supremo Tribunal Federal são apenas os de fundamentação vinculada; 2. nenhuma sentença proferida por órgão jurisdicional de primeira instância pode ser objeto de recurso a ser julgado diretamente pelo Supremo Tribunal Federal; e 3. acórdãos proferidos pelos Tribunais Superiores não podem ser objeto de recurso direcionado ao Supremo Tribunal Federal.\n\nClovis, professor de Direito Constitucional, ao ouvir as afirmações de Ana, concluiu corretamente que",
+   "alternativas": {
+    "A": "todas estão certas.",
+    "B": "todas estão erradas.",
+    "C": "apenas a informação 2 está errada.",
+    "D": "apenas as afirmações 2 e 3 estão erradas.",
+    "E": "apenas as afirmações 1 e 3 estão erradas."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-36",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Chefe do Poder Executivo do Município Alfa foi informado por sua assessoria a respeito da necessidade de ser encaminhada a prestação de contas anual ao Tribunal de Contas.\n\nAo questionar sua assessoria a respeito do papel desempenhado pelo Tribunal de Contas na análise das contas apresentadas, foi- lhe corretamente informado que esse órgão deve",
+   "alternativas": {
+    "A": "julgar as contas, quer sejam de gestão, quer de governo, sendo cabível recurso para a Câmara Municipal de Alfa.",
+    "B": "apenas emitir parecer em relação às contas de governo e às contas de gestão, sendo que a Câmara Municipal de Alfa somente poderá rejeitá-lo pelo voto de dois terços dos seus membros.",
+    "C": "julgar as contas de governo e emitir parecer prévio em relação às contas de gestão, não estando a Câmara Municipal de Alfa vinculada a este último, podendo acolhê-lo ou rejeitá- lo livremente.",
+    "D": "julgar as contas de gestão e emitir parecer prévio em relação às contas de governo, sendo que a Câmara Municipal de Alfa somente poderá rejeitar este último pelo voto de três quintos dos seus membros.",
+    "E": "julgar as contas de gestão e emitir parecer prévio em relação às contas de governo, sendo que a Câmara Municipal de Alfa somente poderá rejeitar este último pelo voto da maioria absoluta dos seus membros."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-37",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Maria, estudante de Direito, questionou um professor a respeito da possibilidade de órgãos ou entidades da administração pública virem a ter subsidiárias, visando ao melhor cumprimento dos objetivos a que se destinam.\n\nO professor respondeu corretamente que",
+   "alternativas": {
+    "A": "somente a lei pode criar subsidiárias de órgãos ou entidades da administração pública.",
+    "B": "somente a lei pode autorizar a criação de subsidiárias por órgãos ou entidades da administração pública.",
+    "C": "a lei pode criar uma subsidiária de empresa pública, sendo que ambas integrarão a administração pública indireta.",
+    "D": "a lei pode autorizar a criação de subsidiária de sociedade de economia mista, sendo que aquela não integrará a administração pública indireta.",
+    "E": "as subsidiárias, entes da administração pública indireta, podem ser criadas a partir de autorização legal e estão sujeitas aos princípios regentes da administração pública."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-38",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Município Alfa, situado em localidade bucólica e muito procurado por pessoas que almejavam se afastar da agitação dos centros urbanos, editou a Lei nº XX. Esse diploma normativo estabeleceu a vedação de que correspondências fossem distribuídas e entregues nos horários que indicou, nos quais, conforme fora apurado em audiências públicas, grande parte dos munícipes preferia não ser incomodada. Em caso de descumprimento da vedação, seria aplicada a penalidade de multa e, na hipótese de reincidência, a de cassação do alvará.\n\nIrresignada com o teor da Lei nº XX, uma associação comercial situada no Município Alfa consultou um advogado a respeito de sua compatibilidade formal com a Constituição da República, sendo-lhe corretamente respondido que o referido diploma normativo é",
+   "alternativas": {
+    "A": "constitucional, pois o Município Alfa pode suplementar as normas editadas pela União e pelo Estado em matéria de proteção ao consumidor.",
+    "B": "inconstitucional, pois compete privativamente à União legislar sobre o exercício de atividade econômica.",
+    "C": "constitucional, pois trata de matéria tipicamente local, de competência legislativa do Município Alfa.",
+    "D": "constitucional, pois é competência comum de todos os entes federativos zelar pela proteção à saúde.",
+    "E": "inconstitucional, pois compete privativamente à União legislar sobre serviço postal."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cgesc22-cns105_-_auditor_do_estado_-_economia_manhacns105_tipo_1-39",
+   "banca": "FGV",
+   "orgao": "Controladoria-Geral do Estado de Santa Catarina",
+   "ano": 2023,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, filiado ao Partido Político Alfa, foi eleito Deputado Federal. Logo após a proclamação dos eleitos, tomou conhecimento de que Alfa não alcançara a denominada “cláusula de desempenho”, prevista na Constituição da República de 1988. Preocupado com este fato, consultou um advogado a respeito da possibilidade de, após a sua posse, se desligar de Alfa e se filiar a outro partido político que tenha atingido a cláusula de desempenho, mas preservando o mandato obtido.\n\nO advogado respondeu corretamente que o objetivo alvitrado por João",
+   "alternativas": {
+    "A": "é amparado pela ordem constitucional, mas a nova filiação não será considerada para fins de distribuição dos recursos do fundo partidário e acesso gratuito ao tempo de rádio e de televisão.",
+    "B": "não é amparado pela ordem constitucional, salvo se o não atingimento da “cláusula de desempenho” configurar justa causa, prevista em lei, o que permitirá o desligamento independente da aquiescência de Alfa.",
+    "C": "é amparado pela ordem constitucional, desde que haja anuência de Alfa, e a nova filiação será considerada para fins de distribuição dos recursos do fundo partidário e acesso gratuito ao tempo de rádio e de televisão.",
+    "D": "não é amparado pela ordem constitucional, pois, nas eleições proporcionais, o mandato é outorgado ao partido político, não ao candidato eleito, o que impede a filiação a novo partido político sem a perda do mandato.",
+    "E": "não é amparado pela ordem constitucional, pois o não atingimento da “cláusula de desempenho” somente produz efeitos em relação ao funcionamento parlamentar na Casa legislativa, não tendo relação com o mandato de João."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-33",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Sobre as leis do orçamento, é correto afirmar que",
+   "alternativas": {
+    "A": "lei que dispõe sobre o plano plurianual é de iniciativa exclusiva do Poder Legislativo.",
+    "B": "lei que dispõe sobre as diretrizes orçamentárias é de iniciativa concorrente do Poder Legislativo e do Poder Executivo.",
+    "C": "lei que dispõe sobre os orçamentos anuais é de iniciativa exclusiva do Poder Executivo.",
+    "D": "a lei de diretrizes orçamentárias compreende o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público.",
+    "E": "cabe à lei ordinária, de iniciativa do Poder Executivo, estabelecer normas de gestão financeira e patrimonial da administração direta e indireta bem como condições para a instituição e funcionamento de fundos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-40",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação os instrumentos da transparência da gestão fiscal, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n\n( ) O Relatório Resumido da Execução Orçamentária é um instrumento de transparência previsto na Constituição Federal e deve, quando for o caso, apresentar justificativas da limitação de empenho. ( ) As empresas estatais dependentes são dispensadas de utilizar sistemas únicos de execução orçamentária e financeira, mantidos e gerenciados pelo Poder Executivo. ( ) Os entes da Federação devem disponibilizar a qualquer pessoa física ou jurídica, o acesso a informações, quanto à receita, referentes ao lançamento e ao recebimento de toda a receita das unidades gestoras, inclusive referente a recursos extraordinários.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "V – F – F.",
+    "B": "V – F – V.",
+    "C": "F – V – V.",
+    "D": "F – V – F.",
+    "E": "V – V – F."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-cmfor-consultor-legislativo-orcamento-e-financas-publicascns010-ti-47",
+   "banca": "FGV",
+   "orgao": "Câmara Municipal de Fortaleza",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com a Constituição Federal de 1988 e a jurisprudência do STF e do STJ, <u><b>não</b></u> incide contribuição previdenciária sobre",
+   "alternativas": {
+    "A": "o pagamento de terço constitucional de férias.",
+    "B": "o auxílio-alimentação pago em pecúnia.",
+    "C": "as horas extras e seu respectivo adicional.",
+    "D": "o valor pago a título de aviso prévio indenizado.",
+    "E": "o 13º salário."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-42",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Uma distribuidora avalia ampliar o prazo de crédito aos clientes. As vendas anuais passariam de R$ 4 milhões para R$ 5 milhões, com margem de contribuição de 30%, antes das perdas por inadimplência e dos custos adicionais de cobrança. As perdas esperadas passariam de 1% para 2% das vendas totais. A mudança exigiria R$ 500 mil adicionais de investimento médio em recebíveis, com custo de oportunidade de 20% ao ano, e R$ 20 mil anuais de despesas adicionais de cobrança. Há capacidade ociosa e os demais gastos permaneceriam constantes. Desconsidere tributos. Considerando os efeitos informados, a decisão baseada no ganho econômico anual incremental, após remunerar o capital adicional, é:",
+   "alternativas": {
+    "A": "adotar a mudança, com ganho de R$ 80 mil.",
+    "B": "adotar a mudança, com ganho de R$ 120 mil.",
+    "C": "adotar a mudança, com ganho de R$ 140 mil.",
+    "D": "adotar a mudança, com ganho de R$ 180 mil.",
+    "E": "não adotar a mudança, com perda de R$ 280 mil."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dataprev26-analista-de-tecnologia-da-informacao-gestao-economico-financ-48",
+   "banca": "FGV",
+   "orgao": "Empresa de Tecnologia e Informações da Previdência - DATAPREV",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Um Município avalia um centro de capacitação pela perspectiva da sociedade. Todos os valores a seguir já estão expressos em valor presente. O projeto gera R$ 4,8 milhões de benefícios de produtividade e R$ 0,4 milhão de benefícios ambientais, contabilizados sem sobreposição. Consome R$ 3,1 milhões de recursos para implantação e operação e ocupa um terreno público cujo uso alternativo geraria benefício líquido de R$ 0,6 milhão. O custo informado não inclui esse uso do terreno. Há ainda um subsídio de R$ 0,9 milhão, transferido entre agentes incluídos na análise, sem custos administrativos ou distorções adicionais de financiamento. Considerando esses efeitos, o benefício social líquido do projeto é igual a",
+   "alternativas": {
+    "A": "R$ 0,6 milhão.",
+    "B": "R$ 0,9 milhão.",
+    "C": "R$ 1,5 milhão.",
+    "D": "R$ 2,1 milhões.",
+    "E": "R$ 2,4 milhões."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpe-ro-DEF_RO_Analista_da_Defensoria_Publica_-_Especialidade_-_Anal-46",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Rondônia",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em uma unidade da Federação, uma determinada receita de origem tributária foi lançada no primeiro bimestre, arrecadada no terceiro e recolhida no quarto bimestre. No Balanço Orçamentário que compõe o Relatório Resumido da Execução Orçamentária, essa receita será incluída como realizada:",
+   "alternativas": {
+    "A": "a partir do primeiro bimestre;",
+    "B": "a partir do terceiro bimestre;",
+    "C": "apenas no terceiro bimestre;",
+    "D": "a partir do quarto bimestre;",
+    "E": "apenas no quarto bimestre."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-dpmt-DEF-MT_2015_Analista_(Economista)_(NS007)_Tipo_1-79",
+   "banca": "FGV",
+   "orgao": "Defensoria Pública do Estado de Mato Grosso",
+   "ano": 2015,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Em relação às competências do presidente do Tribunal de Contas do Estado do Mato Grosso, segundo o seu Regimento Interno (Resolução nº 14/2007), assinale a afirmativa <u><b>incorreta.</b></u>",
+   "alternativas": {
+    "A": "Ordenar as despesas do Tribunal de Contas, nos casos e limites fixados em lei.",
+    "B": "Autorizar e homologar processos de licitação do Tribunal.",
+    "C": "Autorizar convênios.",
+    "D": "Expedir certidões requeridas ao Tribunal de Contas, desde que seja no formato de lei.",
+    "E": "Presidir as reuniões do Tribunal Pleno e a Câmara durante todo o ano civil."
+   },
+   "gabarito": "E",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpes26-agente-tecnico-economista-cns111-tipo-1-19",
+   "banca": "FGV",
+   "orgao": "Ministério Público do Estado do Espírito Santo",
+   "ano": 2026,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Ana, servidora ocupante de cargo em comissão no âmbito do Ministério Público do Estado do Espírito Santo (MPES), foi informada sobre uma reunião que seria realizada pelo conselho responsável pela gestão do Fundo Estadual de Reparação de Interesses Difusos Lesados, que teria uma pauta de grande relevância para a atuação finalística da Instituição. Ao delinear as medidas de apoio que tinha o munus de adotar na referida reunião, Ana partiu da premissa correta de que o Fundo",
+   "alternativas": {
+    "A": "conta com a atuação de representante do MPES em seu conselho, apesar de integrar a estrutura do Poder Executivo.",
+    "B": "integra a estrutura do MPES, sendo que o seu conselho conta com a participação de membros da Instituição, do Poder Executivo e de associações.",
+    "C": "é estrutura autônoma e independente, cuja atuação é fiscalizada pelo MPES, que participa das reuniões do seu conselho sem ter direito a voto.",
+    "D": "é parte integrante do Fundo Especial do MPES, sendo que os seus recursos estão finalisticamente comprometidos com a defesa de interesses difusos e coletivos.",
+    "E": "conta com representantes dos três poderes e instituições constitucionalmente autônomas, bem como com representantes da sociedade civil organizada, sendo presidido pelo Procurador-Geral de Justiça."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-21",
+   "banca": "FGV",
+   "orgao": "Ministério Público da União",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Por ser tema de legítimo interesse internacional, a proteção dos direitos humanos não é reduzida ao domínio reservado do Estado, ou seja, não se restringe à competência nacional exclusiva ou à jurisdição doméstica exclusiva. Contudo, há especificidades no tratamento dos tratados internacionais de proteção dos direitos humanos no ordenamento jurídico brasileiro, que ocorrem de acordo com as regras previstas na Constituição Federal de 1988. Sobre o tema, analise as afirmativas a seguir, à luz da Constituição Federal e da doutrina majoritária. I. Compete privativamente ao presidente da República promulgar um ato internacional, depois de devidamente ratificado, para que este seja incorporado à legislação interna. II. No Direito brasileiro vigora um sistema misto, pois, a partir da Emenda Constitucional nº 45/2004, a Constituição Federal passou a contar com um rito especial para aprovação dos tratados internacionais que versam sobre direitos humanos. III. Os tratados internacionais sobre direitos humanos que forem aprovados por dois quintos dos votos dos membros de cada Casa do Congresso Nacional, em dois turnos de votação, serão equivalentes às emendas constitucionais. IV. Nas hipóteses de grave violação de direitos humanos, o procurador-geral da República, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o Supremo Tribunal Federal, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal. Está correto o que se afirma em:",
+   "alternativas": {
+    "A": "I e IV, apenas;",
+    "B": "III e IV, apenas;",
+    "C": "I, II e III, apenas;",
+    "D": "I, II e IV, apenas;",
+    "E": "I, II, III e IV."
+   },
+   "gabarito": null,
+   "anulada": true,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-mpu2025-a17-analista-do-mpu-perito-em-economiaa17-tipo-1-24",
+   "banca": "FGV",
+   "orgao": "Ministério Público da União",
+   "ano": 2025,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "No dia 8 de março de 2023, foi publicado o Decreto nº 11.430, que dispõe sobre ações de equidade entre mulheres e homens no ambiente de trabalho como critério de desempate em licitações, criando uma cota para mulheres, neste caso, vítimas de violência, em contratos da Administração Pública federal. No Supremo Tribunal Federal, tramitam Ações Diretas de Inconstitucionalidade (ADIs) contra leis estaduais que estabelecem percentuais para o ingresso de mulheres na Polícia Militar e no Corpo de Bombeiros por concurso público. Num panorama geral, no que se refere à inserção das mulheres no mercado de trabalho, é correto afirmar que:",
+   "alternativas": {
+    "A": "o Estado Democrático de Direito brasileiro, ao reconhecer, na Constituição Federal e nas leis, a igualdade formal entre homens e mulheres, potencializa a igualdade material, que é aquela prevista em lei ao dispor que todos são iguais perante a lei;",
+    "B": "critérios diferenciados em concursos públicos para o ingresso em cargos e funções públicas não são admitidos, ainda que se fale em exigências específicas relacionadas à natureza do cargo;",
+    "C": "o Poder Legislativo pode erigir condição de admissão no sentido de estabelecer percentuais para o ingresso de mulheres em concursos públicos, já que a Constituição Federal prevê que os cargos públicos são acessíveis “na forma da lei”;",
+    "D": "a Constituição Federal proíbe, especificamente no que diz respeito às relações de trabalho, a diferenciação de critério de admissão por motivo de sexo, preceito extensível à admissão no serviço público por expressa disposição constitucional;",
+    "E": "as normas delegam à Administração um espaço de discricionariedade que permite restrições à participação das mulheres nos certames sem que isso configure violação a dispositivos constitucionais pelas leis estaduais."
+   },
+   "gabarito": "D",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefeiturademacae24-analista-previdenciario-especialidade-economiacns107-tipo-1-31",
+   "banca": "FGV",
+   "orgao": "Prefeitura de Macaé",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "De acordo com o Art. 194 da Constituição Federal de 1988, a seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social. Um dos princípios constitucionais da Seguridade Social é a diversidade da base de financiamento. Além das fontes normais de arrecadação, nada impede que outras sejam instituídas pela União, desde que o faça mediante",
+   "alternativas": {
+    "A": "Lei Complementar.",
+    "B": "Lei Ordinária.",
+    "C": "Emenda Constitucional.",
+    "D": "Medida Provisória.",
+    "E": "Decreto Autônomo."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-21",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "João, vereador junto à Câmara Municipal de Alfa, almeja apresentar proposição com o objetivo de aumentar o subsídio dos vereadores para a legislatura seguinte. Ao solicitar que sua assessoria realizasse uma análise preliminar em relação aos balizamentos a serem observados nessa iniciativa, foi-lhe informado que:\n\nI. É necessária a edição de lei. II. A soma da verba de representação com o subsídio não pode exceder o teto remuneratório constitucional. III. O valor do subsídio é influenciado por critérios demográficos e pelo subsídio de outros parlamentares.\n\nApós consultar a Constituição da República, João concluiu corretamente, em relação aos balizamentos informados, que",
+   "alternativas": {
+    "A": "todos estão corretos.",
+    "B": "apenas o balizamento I está correto.",
+    "C": "apenas o balizamento III está correto.",
+    "D": "apenas os balizamentos I e II estão corretos.",
+    "E": "apenas os balizamentos II e III estão corretos."
+   },
+   "gabarito": "C",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-22",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Com o objetivo de minimizar os efeitos da inflação e da correlata desequiparação entre padrões remuneratórios que deveriam ser equivalentes, foi editada a Lei nº X, no âmbito do Município Alfa, dispondo que seriam diretamente aplicados aos servidores municipais os percentuais de reajuste estabelecidos em lei estadual, desde que não superiores à inflação do período, concedidos aos servidores estaduais ocupantes de cargos em que haja identidade de atribuições. Essa medida, apesar de comemorada por alguns setores, foi duramente combatida por outros.\n\nÀ luz da sistemática constitucional, é correto afirmar que a alteração na lei orgânica deve ser considerada",
+   "alternativas": {
+    "A": "inconstitucional, por implementar vinculação remuneratória que é vedada.",
+    "B": "constitucional, já que a equivalência preconizada decorre de imposição constitucional.",
+    "C": "constitucional, desde que a alteração tenha contado com a aquiescência do Poder Executivo.",
+    "D": "constitucional, considerando a isonomia que deve existir na valoração dos referenciais de trabalho e remuneração.",
+    "E": "inconstitucional, pois a remuneração do servidor municipal deve observar os parâmetros estabelecidos em lei estadual."
+   },
+   "gabarito": "A",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-23",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "O Prefeito do Município Beta almejava realizar operação de crédito, junto a uma instituição financeira privada, com o objetivo de obter recursos para efetuar o pagamento de despesas com pessoal ativo e inativo.\n\nAo consultar os órgãos competentes do Município Beta, foi corretamente esclarecido ao Chefe do Poder Executivo que a realização da referida operação de crédito é, na perspectiva da Constituição da República",
+   "alternativas": {
+    "A": "peremptoriamente vedada.",
+    "B": "possível, quando autorizada mediante crédito especial, com finalidade precisa.",
+    "C": "possível, quando autorizada mediante crédito extraordinário, permanecendo segmentada, fora do caixa único.",
+    "D": "possível, quando autorizada mediante crédito suplementar, que deve ser aprovado pelo Poder Legislativo pela maioria de dois terços.",
+    "E": "direcionada à satisfação das despesas de capital, mas os valores que sobejarem, e apenas eles, podem ser direcionados às despesas de pessoal."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  },
+  {
+   "id": "FGV-prefvitoria-analista-em-gestao-publica-economistaangp-03-tipo-1-24",
+   "banca": "FGV",
+   "orgao": "Prefeitura Municipal de Vitória",
+   "ano": 2024,
+   "formato": "ME",
+   "texto": null,
+   "comando": null,
+   "enunciado": "Fiscais do Município Alfa constataram que Maria solicitou alvará de localização para o desempenho de determinada atividade econômica. No entanto, a exploração dessa atividade, que associava serviços manuais com o uso da tecnologia, de modo que fosse possível personalizar o serviço desejado pelo cliente, não apresentava regulamentação legal.\n\nÀ luz dessa constatação, os fiscais concluíram corretamente que",
+   "alternativas": {
+    "A": "é vedado o exercício da atividade, considerando a ausência de permissivo legal.",
+    "B": "a ausência de permissivo legal permite que Maria explore livremente a atividade.",
+    "C": "a ausência de permissivo legal, embora necessário, não obsta que o Poder Judiciário autorize o exercício da atividade.",
+    "D": "a ausência de permissivo legal assegura, ao Poder Executivo, a faculdade de permitir, ou não, o exercício da atividade.",
+    "E": "a ausência de permissivo legal exige que o Poder Executivo adote as medidas necessárias à sua edição, se provocado por Maria."
+   },
+   "gabarito": "B",
+   "anulada": false,
+   "justificativa_banca": null,
+   "imagens": []
+  }
+ ]
+}
